@@ -1,0 +1,18 @@
+{
+  "name": "Example Person",
+  "years": "1900–1980",
+  "knownFor": "Short biography",
+  "type": "Y",
+  "group": "R1b",
+  "branch": "R-M269",
+  "method": "documented genetic test",
+  "sample": "",
+  "status": "reported",
+  "source": "Genopoisk",
+  "urls": ["https://example.org/evidence"],
+  "nomenclature": "YFull",
+  "treeUrl": "https://www.yfull.com/tree/R-M269/",
+  "photo": "",
+  "ru": {"name":"Пример персоны","knownFor":"Краткое описание","method":"Документированный генетический тест","status":"сообщается"},
+  "en": {"name":"Example Person","knownFor":"Short biography","method":"Documented genetic test","status":"reported"}
+}

@@ -1,0 +1,31 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+const people=JSON.parse(fs.readFileSync(new URL('../data/people.json',import.meta.url)));
+const translations=JSON.parse(fs.readFileSync(new URL('../data/translations.json',import.meta.url)));
+
+test('every person has an ID, evidence URL and both language views',()=>{
+ assert.equal(people.length,259);
+ assert.equal(new Set(people.map(p=>p.id)).size,people.length);
+ for(const p of people){
+  assert.ok(['Y','MT'].includes(p.type),`type ${p.id}`);
+  assert.ok(p.name&&p.group&&p.branch,`identity ${p.id}`);
+  assert.ok(p.urls.length,`source ${p.id}`);
+  for(const u of p.urls)assert.equal(new URL(u).protocol,'https:',`source URL ${p.id}`);
+  assert.ok(translations.ru[p.id]?.name,`Russian name ${p.id}`);
+  if(/[А-Яа-яЁё]/.test([p.name,p.knownFor,p.method,p.status].join(' ')))assert.ok(translations.en[p.id]?.name,`English name ${p.id}`);
+ }
+});
+
+test('Y-DNA and mtDNA totals match the imported workbook',()=>{
+ assert.equal(people.filter(p=>p.type==='Y').length,167);
+ assert.equal(people.filter(p=>p.type==='MT').length,92);
+});
+
+test('tree links are restricted to YFull and FTDNA Discover',()=>{
+ for(const p of people.filter(x=>x.treeUrl)){
+  const u=new URL(p.treeUrl);
+  assert.equal(u.protocol,'https:');
+  assert.ok(['www.yfull.com','yfull.com','discover.familytreedna.com'].includes(u.hostname));
+ }
+});
