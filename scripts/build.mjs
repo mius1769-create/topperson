@@ -16,5 +16,5 @@ for(const p of people){
 }
 fs.writeFileSync(path.join(root,'data.js'),'window.HAPLO_RECORDS='+JSON.stringify(people)+';\n');
 fs.writeFileSync(path.join(root,'translations.js'),'window.HAPLO_TRANSLATIONS='+JSON.stringify(translations)+';\n');
-fs.writeFileSync(path.join(root,'photos.js'),'const PHOTOS='+JSON.stringify(photos)+';\nfor(const r of window.HAPLO_RECORDS||[]){if(PHOTOS.commons[r.id]){r.photo=PHOTOS.commons[r.id].local||PHOTOS.commons[r.id].url;r.photoCredit=PHOTOS.commons[r.id].credit;r.photoLicense=PHOTOS.commons[r.id].license;r.photoSource="Wikimedia Commons"}if(PHOTOS.local[r.id]){r.photo=PHOTOS.local[r.id];r.photoCredit=null;r.photoLicense=null;r.photoSource="Project archive"}}\n');
+fs.writeFileSync(path.join(root,'photos.js'),'const PHOTOS='+JSON.stringify(photos)+';\nfor(const r of window.HAPLO_RECORDS||[]){if(PHOTOS.commons[r.id]){r.photo=PHOTOS.commons[r.id].local||PHOTOS.commons[r.id].url;r.photoCredit=PHOTOS.commons[r.id].credit;r.photoLicense=PHOTOS.commons[r.id].license;r.photoSource="Wikimedia Commons"}if(PHOTOS.local[r.id]){r.photo=PHOTOS.local[r.id];r.photoCredit=null;r.photoLicense=null;r.photoSource="Project archive"}if(PHOTOS.manual?.[r.id]){r.photoAttribution=PHOTOS.manual[r.id].attribution}}\n');
 console.log(`Built ${people.length} records`);
