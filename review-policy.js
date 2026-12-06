@@ -1,4 +1,5 @@
-const established=new Set(['A','B','A/B']);
+const established=new Set(['A','B']);
+const directAnchors=new Map([[2,'G-L166'],[99,'R-SUR51'],[249,'H1'],[259,'H1']]);
 
 export function cleanSuggestedBranch(value){
  const text=String(value||'').trim();
@@ -19,7 +20,12 @@ export function applyReview(person,review){
   urls:[...new Set([...review.urls,...person.urls])],
   unpublished:review.grade==='D'
  };
- if(promoted){
+ if(review.grade==='A/B'){
+  next.branch=directAnchors.get(person.id)||person.group;
+  next.candidateBranch=branch&&branch!==next.branch?branch:null;
+  delete next.treeUrl;
+ }
+ else if(promoted){
   next.branch=branch;
   if(person.type==='Y'&&review.urls.some(u=>u.includes('ftdnastat.github.io/')))
    next.treeUrl=`https://discover.familytreedna.com/y-dna/${encodeURIComponent(branch)}/tree`;

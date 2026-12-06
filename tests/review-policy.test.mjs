@@ -25,6 +25,10 @@ test('confirmed branches replace old claims while candidates do not become tree 
  assert.equal(get(225).group,'R1b');
  assert.equal(get(225).branch,'R-DF98');
  assert.equal(get(184).branch,'T2a1a*');
+ assert.equal(get(2).branch,'G-L166');
+ assert.equal(get(2).candidateBranch,'G-FGC5672');
+ assert.equal(get(249).branch,'H1');
+ assert.equal(get(249).candidateBranch,'H1af2a');
  assert.equal(get(123).unpublished,true);
  assert.equal(get(125).unpublished,true);
  assert.equal(get(47).branch,get(47).group);
