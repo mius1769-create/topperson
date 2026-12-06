@@ -8,7 +8,7 @@ vm.runInNewContext(fs.readFileSync(new URL('../display-records.js',import.meta.u
 const shown=context.window.HAPLO_DISPLAY_RECORDS;
 
 test('duplicate source rows render one card per person and DNA type',()=>{
- for(const [keep,hide] of [[175,260],[156,257],[252,157],[210,246]]){
+ for(const [keep,hide] of [[175,260],[156,257],[252,157],[210,246],[210,105],[215,113],[40,228],[41,229],[47,232],[153,256],[164,258]]){
   assert.ok(shown.some(p=>p.id===keep));
   assert.ok(!shown.some(p=>p.id===hide));
  }

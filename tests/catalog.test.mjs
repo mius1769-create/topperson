@@ -37,3 +37,8 @@ test('Lermontov attribution cites the resolved FTDNA subclade and lineage caveat
  assert.ok(p.urls.includes('https://discover.familytreedna.com/y-dna/R-FT28743/notable'));
  assert.doesNotMatch(translations.ru[245].method,/12 маркер/);
 });
+
+test('English names stay aligned with source IDs around the mtDNA entries',()=>{
+ for(const [id,name] of [[176,'Condoleezza Rice'],[177,'Malcolm Gladwell'],[178,'Nakht-Ankh']])
+  assert.equal(translations.en[id].name,name);
+});

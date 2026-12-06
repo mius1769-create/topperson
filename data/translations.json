@@ -2152,18 +2152,18 @@
       "status": "deep ancestral segment not specified"
     },
     "177": {
-      "name": "Condoleezza Rice",
-      "knownFor": "political scientist and diplomat, 66th U.S. Secretary of State",
-      "method": "PBS Finding Your Roots",
-      "sample": "personal test through program",
-      "status": "deep ancestral segment not specified"
-    },
-    "178": {
       "name": "Malcolm Gladwell",
       "knownFor": "journalist and author",
       "method": "PBS Faces of America",
       "sample": "personal test through program",
       "status": "listed in Eupedia"
+    },
+    "178": {
+      "name": "Nakht-Ankh",
+      "knownFor": "Ancient Egyptian priest, one of the two brothers",
+      "method": "analysis of ancient DNA from a mummy",
+      "sample": "own remains",
+      "status": "confirmed by research"
     },
     "179": {
       "name": "Khnum-Nakht",
