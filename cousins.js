@@ -1,7 +1,7 @@
 import {snpFromInput,exactClade,parseCladePage,findCatalogKin} from './cousins-core.js';
 
 const base='https://ftdnastat.github.io';
-const people=window.HAPLO_RECORDS||[];
+const people=window.HAPLO_DISPLAY_RECORDS||[];
 const translations=window.HAPLO_TRANSLATIONS||{ru:{},en:{}};
 const form=document.querySelector('#subclade-form');
 const input=document.querySelector('#subclade-input');
