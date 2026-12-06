@@ -1704,9 +1704,9 @@
     "245": {
       "name": "Михаил Лермонтов",
       "knownFor": "поэт и писатель",
-      "method": "тест 12 маркеров",
-      "sample": "личный/родственный тест",
-      "status": "не глубокий субклад"
+      "method": "полногеномное исследование Y-ДНК прямого патрилинейного представителя рода",
+      "sample": "современный патрилинейный представитель рода; не останки поэта",
+      "status": "субклад линии подтверждён; атрибуция поэту через мужскую родословную"
     },
     "246": {
       "name": "Томас Джефферсон",
@@ -2630,9 +2630,9 @@
     "245": {
       "name": "Mikhail Lermontov",
       "knownFor": "poet and writer",
-      "method": "12-marker test",
-      "sample": "personal/relative test",
-      "status": "not deep subclade"
+      "method": "whole-genome Y-DNA study of a direct patrilineal representative of the family",
+      "sample": "living patrilineal relative; not the poet's remains",
+      "status": "lineage subclade confirmed; attribution to the poet follows the male-line pedigree"
     },
     "246": {
       "name": "Thomas Jefferson",

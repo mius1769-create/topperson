@@ -3894,14 +3894,16 @@
     "knownFor": "поэт и писатель",
     "type": "Y",
     "group": "R1b",
-    "branch": "R1b (12 STR; в MolGen обсуждалась ветвь Oisin)",
-    "method": "тест 12 маркеров",
-    "sample": "личный/родственный тест",
-    "status": "не глубокий субклад",
-    "source": "MolGen",
+    "branch": "R-FT28743",
+    "method": "полногеномное исследование Y-ДНК прямого патрилинейного представителя рода",
+    "sample": "современный патрилинейный представитель рода; не останки поэта",
+    "status": "субклад линии подтверждён; атрибуция поэту через мужскую родословную",
+    "source": "FTDNA Discover / СВРТ",
     "urls": [
-      "https://forum.molgen.org/index.php?topic=36.30"
-    ]
+      "https://discover.familytreedna.com/y-dna/R-FT28743/notable",
+      "https://www.svrt.ru/smi/2024-03-04.pdf"
+    ],
+    "treeUrl": "https://discover.familytreedna.com/y-dna/R-FT28743/notable"
   },
   {
     "id": 246,

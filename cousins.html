@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b2b">
+  <meta name="description" content="Найдите известных людей на общей ветви Y-ДНК и оценку возраста предкового субклада по FTDNA Discover.">
+  <title>Ваш субклад — Линии истории</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="cousins.css">
+</head>
+<body class="cousins-page">
+  <header class="tree-top">
+    <a class="tree-brand" href="index.html">✳ <span id="brand">Линии истории</span></a>
+    <nav><a href="index.html" id="home-link">Главная</a><a href="tree.html" id="tree-link">Древо</a><strong id="cousins-link">Ваш субклад</strong><a href="index.html?add=1" id="add-link">Добавить персону</a></nav>
+    <div class="tree-language" role="group" aria-label="Language"><button type="button" data-lang="ru" class="active">RU</button><span>/</span><button type="button" data-lang="en">EN</button></div>
+  </header>
+  <main class="cousins-shell">
+    <section class="cousins-hero">
+      <div class="eyebrow dark" id="hero-kicker">НАЙТИ СВОЮ ВЕТВЬ</div>
+      <h1 id="hero-title">Кто на вашей ветви истории?</h1>
+      <p id="hero-desc">Введите свой подтверждённый Y-ДНК субклад по FTDNA. Мы поднимемся по дереву и покажем известных людей, для которых в каталоге записан общий SNP. Возраст общей ветви берём из FTDNA Discover через FTDNAStat.</p>
+      <form id="subclade-form" class="subclade-form">
+        <label for="subclade-input" id="input-label">Ваш субклад Y-ДНК</label>
+        <div class="subclade-row"><input id="subclade-input" name="subclade" required maxlength="64" autocomplete="off" spellcheck="false" placeholder="Например, I-P109"><button type="submit" id="find-button">Найти общую ветвь ↗</button></div>
+        <div class="examples"><span id="examples-label">Попробуйте:</span><button type="button" data-example="I-P109">I-P109</button><button type="button" data-example="I-Z58">I-Z58</button></div>
+      </form>
+      <p class="hero-caveat" id="hero-caveat">TMRCA ветви — статистическая оценка времени жизни общего предка её тестированных носителей. Она не устанавливает имя предка и не равна точному TMRCA двух конкретных людей.</p>
+    </section>
+    <section class="cousins-results" aria-live="polite">
+      <div class="results-head"><div><div class="eyebrow dark" id="results-kicker">СОПОСТАВЛЕНИЕ</div><h2 id="results-title">Введите субклад, чтобы начать</h2></div><span id="results-count"></span></div>
+      <div id="result-status" class="result-status"></div>
+      <div id="source-summary" class="source-summary" hidden></div>
+      <div id="kin-results" class="kin-results"></div>
+    </section>
+    <section class="method-note"><h2 id="method-title">Как читать результат</h2><p id="method-body">Связь показывается только при совпадении SNP, явно указанного в записи каталога, с вашей ветвью или её предками в FTDNAStat. Запись о знаменитом человеке может опираться на данные потомков или родословную: откройте карточку и проверьте метод атрибуции.</p><p id="method-source">Источник датировок: <a href="https://ftdnastat.github.io/en/about/how/" target="_blank" rel="noopener noreferrer">ftdnastat</a>, данные <a href="https://discover.familytreedna.com/" target="_blank" rel="noopener noreferrer">FamilyTreeDNA Discover</a>. FTDNAStat: CC BY 4.0.</p></section>
+  </main>
+  <script src="data.js"></script><script src="photos.js"></script><script src="portraits.js"></script><script src="translations.js"></script><script type="module" src="cousins.js"></script>
+</body>
+</html>

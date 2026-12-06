@@ -29,3 +29,11 @@ test('tree links are restricted to YFull and FTDNA Discover',()=>{
   assert.ok(['www.yfull.com','yfull.com','discover.familytreedna.com'].includes(u.hostname));
  }
 });
+
+test('Lermontov attribution cites the resolved FTDNA subclade and lineage caveat',()=>{
+ const p=people.find(x=>x.id===245);
+ assert.equal(p.branch,'R-FT28743');
+ assert.match(p.sample,/не останки поэта/);
+ assert.ok(p.urls.includes('https://discover.familytreedna.com/y-dna/R-FT28743/notable'));
+ assert.doesNotMatch(translations.ru[245].method,/12 маркер/);
+});
