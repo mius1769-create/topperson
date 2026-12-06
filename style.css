@@ -46,3 +46,4 @@ body:has(.featured) .hero-p4{right:5%;top:39%}
 .illustration-note{font-size:12px;color:#7b8b90;font-style:italic}
 .source-links .tree-link-button{display:inline-block;background:#e6f7f0;border:1px solid #88ceb6;border-radius:5px;padding:6px 9px;text-decoration:none;font-weight:700}
 .person-meta .review-candidate{color:#8b5814;font-weight:700}.person-meta .review-note{background:#f0f7f4;border-left:3px solid #69b89f;padding:8px 10px;margin-top:10px}
+.person-biography{margin-top:18px;color:#334f52;font-size:14px;line-height:1.65}.person-biography p{margin:0 0 10px}.person-biography p:last-child{margin-bottom:0}
