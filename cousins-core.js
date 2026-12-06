@@ -45,7 +45,7 @@ export function findCatalogKin(people,userSnp,path){
  const ancestry=(path||[]).map(x=>x.snp).filter(Boolean);
  if(!ancestry.includes(userSnp))ancestry.push(userSnp);
  const candidates=[];
- for(const person of people.filter(x=>x.type==='Y')){
+ for(const person of people.filter(x=>x.type==='Y'&&!x.unpublished&&!['C','D','B/C','A/C'].includes(x.reviewGrade))){
   const tokens=recordSnps(person.branch);
   const common=ancestry.map((snp,index)=>({snp,index})).filter(x=>tokens.includes(x.snp)).at(-1);
   if(common)candidates.push({person,shared:common.snp,depth:common.index,exact:common.snp===userSnp});

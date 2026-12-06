@@ -1,0 +1,39 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {applyReview,cleanSuggestedBranch} from '../review-policy.js';
+const people=JSON.parse(fs.readFileSync(new URL('../data/people.json',import.meta.url)));
+const review=JSON.parse(fs.readFileSync(new URL('../data/subclade-review.json',import.meta.url)));
+const byId=new Map(review.records.map(r=>[r.id,r]));
+const reviewed=people.map(p=>applyReview(p,byId.get(p.id)));
+const get=id=>reviewed.find(p=>p.id===id);
+
+test('all 173 feedback rows map to one original record and preserve provenance',()=>{
+ assert.equal(review.records.length,173);
+ assert.equal(byId.size,173);
+ for(const r of review.records){
+  const p=get(r.id);
+  assert.equal(p.originalBranch,r.originalBranch);
+  assert.equal(p.reviewGrade,r.grade);
+  assert.ok(r.urls.every(u=>p.urls.includes(u)));
+ }
+});
+
+test('confirmed branches replace old claims while candidates do not become tree nodes',()=>{
+ assert.equal(get(3).branch,'G-P287');
+ assert.equal(get(22).branch,'I-Y47396');
+ assert.equal(get(225).group,'R1b');
+ assert.equal(get(225).branch,'R-DF98');
+ assert.equal(get(184).branch,'T2a1a*');
+ assert.equal(get(123).unpublished,true);
+ assert.equal(get(125).unpublished,true);
+ assert.equal(get(47).branch,get(47).group);
+ assert.equal(get(47).candidateBranch,'I-CTS10228');
+ assert.equal(get(245).branch,'R-FT28743');
+ assert.equal(cleanSuggestedBranch('не установлено; Q1b1a — гипотеза'),null);
+});
+
+test('D cases are absent from the built public data',()=>{
+ const bundle=fs.readFileSync(new URL('../data.js',import.meta.url),'utf8');
+ for(const id of [24,123,125,126,239,240,241])assert.doesNotMatch(bundle,new RegExp('"id":'+id+'[,}]'));
+});
