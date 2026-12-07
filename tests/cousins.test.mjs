@@ -36,7 +36,7 @@ test('catalog snapshot returns reviewed R-Z282 neighbors for R-L1029',()=>{
 });
 
 test('mtDNA query falls back to the nearest represented ancestor',()=>{
- const people=[{id:1,type:'MT',branch:'U5a',group:'U'},{id:2,type:'MT',branch:'U5a2',group:'U'},{id:3,type:'MT',branch:'U5b',group:'U'},{id:4,type:'MT',branch:'H1',group:'H'}];
+ const people=[{id:1,type:'MT',branch:'U5a1a1',group:'U'},{id:2,type:'MT',branch:'U5a2',group:'U'},{id:3,type:'MT',branch:'U5b',group:'U'},{id:4,type:'MT',branch:'H1',group:'H'}];
  assert.equal(mtClade('mt-U5a1a1'), 'U5A1A1');
  const result=findMtKin(people,'U5a1a1');
  assert.equal(result.shared,'U5A');

@@ -74,14 +74,11 @@ export function mtClade(value){
 export function findMtKin(people,input){
  const query=mtClade(input);
  if(!query)return {shared:null,matches:[]};
- const candidates=people.filter(p=>p.type==='MT'&&!p.unpublished).map(person=>{
-  const clade=mtClade(person.branch)||mtClade(person.group);
-  let n=0;while(n<Math.min(query.length,clade?.length||0)&&query[n]===clade[n])n++;
-  return {person,clade,common:query.slice(0,n)};
- }).filter(x=>x.common&&/^[A-Z]/.test(x.common));
- const depth=Math.max(0,...candidates.map(x=>x.common.length));
- const shared=query.slice(0,depth);
- return {shared:shared||null,matches:candidates.filter(x=>x.common===shared).sort((a,b)=>a.person.id-b.person.id)};
+ const rows=people.filter(p=>p.type==='MT'&&!p.unpublished).map(person=>({person,clade:mtClade(person.branch)||mtClade(person.group)})).filter(x=>x.clade);
+ const root=query.match(/^[A-Z]+\d+[A-Z]/)?.[0]||query;
+ let shared=root;
+ while(shared&&!rows.some(x=>x.clade.startsWith(shared)))shared=shared.slice(0,-1);
+ return {shared:shared||null,matches:shared?rows.filter(x=>x.clade.startsWith(shared)).sort((a,b)=>a.person.id-b.person.id):[]};
 }
 
 const yGroupAnchors=[
