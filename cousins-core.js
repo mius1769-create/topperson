@@ -65,3 +65,36 @@ export function findCatalogKin(people,userSnp,path,kinPaths={},maxSharedYears=50
  }
  return candidates.sort((a,b)=>b.depth-a.depth||a.person.id-b.person.id);
 }
+
+export function mtClade(value){
+ const token=String(value||'').toUpperCase().replace(/^MT-?/,'').trim().split(/[\s(>/*]/)[0];
+ return /^[A-Z]{1,3}[0-9A-Z]*$/.test(token)?token:null;
+}
+
+export function findMtKin(people,input){
+ const query=mtClade(input);
+ if(!query)return {shared:null,matches:[]};
+ const candidates=people.filter(p=>p.type==='MT'&&!p.unpublished).map(person=>{
+  const clade=mtClade(person.branch)||mtClade(person.group);
+  let n=0;while(n<Math.min(query.length,clade?.length||0)&&query[n]===clade[n])n++;
+  return {person,clade,common:query.slice(0,n)};
+ }).filter(x=>x.common&&/^[A-Z]/.test(x.common));
+ const depth=Math.max(0,...candidates.map(x=>x.common.length));
+ const shared=query.slice(0,depth);
+ return {shared:shared||null,matches:candidates.filter(x=>x.common===shared).sort((a,b)=>a.person.id-b.person.id)};
+}
+
+const yGroupAnchors=[
+ ['I2a1a','M26'],['E1b1a','M2'],['E1b1b','M35'],['Q1b','L275'],
+ ['R1a','M420'],['R1b','M343'],['I1','M253'],['I2','P215'],
+ ['J1','M267'],['J2','M172'],['G2a','P15'],['G2','P287'],
+ ['A','A'],['E','M96'],['G','M201'],['Q','M242'],['T','M184']
+];
+
+export function findBroadYKin(people,query,path){
+ const snps=new Set((path||[]).map(x=>x.snp));
+ const prefix=String(query||'').trim().toUpperCase().split('-')[0];
+ const group=yGroupAnchors.find(([name,anchor])=>snps.has(anchor)&&people.some(p=>p.type==='Y'&&p.group===name))?.[0]
+  ||(people.some(p=>p.type==='Y'&&p.group===prefix)?prefix:null);
+ return {group,matches:group?people.filter(p=>p.type==='Y'&&!p.unpublished&&p.group===group).sort((a,b)=>a.id-b.id).map(person=>({person,shared:group,broad:true})):[]};
+}

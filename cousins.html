@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101b2b">
-  <meta name="description" content="Найдите известных людей на общей ветви Y-ДНК и оценку возраста предкового субклада по FTDNA Discover.">
+  <meta name="description" content="Найдите известных людей на общей ветви Y-ДНК или мтДНК.">
   <title>Ваш субклад — Линии истории</title>
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="cousins.css">
@@ -19,7 +19,8 @@
     <section class="cousins-hero">
       <div class="eyebrow dark" id="hero-kicker">НАЙТИ СВОЮ ВЕТВЬ</div>
       <h1 id="hero-title">Кто на вашей ветви истории?</h1>
-      <p id="hero-desc">Введите свой Y-ДНК субклад. Мы найдём ближайший общий узел с проверенными линиями известных людей, включая соседние ветви. Показываем только общие узлы не старше примерно 5000 лет; возраст ветви берём из FTDNA Discover через FTDNAStat.</p>
+      <div class="dna-mode" role="group" aria-label="Тип ДНК"><button type="button" data-dna-type="Y" class="active" aria-pressed="true">Y-ДНК</button><button type="button" data-dna-type="MT" aria-pressed="false">мтДНК</button></div>
+      <p id="hero-desc">Введите свой Y-ДНК субклад. Мы найдём ближайший общий узел с проверенными линиями известных людей, включая соседние ветви. Если такой узел не найден, покажем представленную в каталоге широкую гаплогруппу отдельно.</p>
       <form id="subclade-form" class="subclade-form">
         <label for="subclade-input" id="input-label">Ваш субклад Y-ДНК</label>
         <div class="subclade-row"><input id="subclade-input" name="subclade" required maxlength="64" autocomplete="off" spellcheck="false" placeholder="Например, I-P109"><button type="submit" id="find-button">Найти общую ветвь ↗</button></div>

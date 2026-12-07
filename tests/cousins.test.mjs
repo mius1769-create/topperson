@@ -2,7 +2,7 @@ import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
-import {snpFromInput,recordSnps,exactClade,parseCladePage,findCatalogKin} from '../cousins-core.js';
+import {snpFromInput,recordSnps,exactClade,parseCladePage,findCatalogKin,findBroadYKin,findMtKin,mtClade} from '../cousins-core.js';
 
 test('subclade input and catalog SNP paths are strict',()=>{
  assert.deepEqual(snpFromInput(' i-p109 '),{input:'I-P109',prefix:'I',snp:'P109'});
@@ -33,6 +33,31 @@ test('catalog snapshot returns reviewed R-Z282 neighbors for R-L1029',()=>{
  const paths=JSON.parse(fs.readFileSync(new URL('../data/kin-paths.json',import.meta.url))).records;
  const path=['M207','M173','M420','M198','M417','Z282','M458','CTS11962','L1029'].map((snp,i)=>({snp,years:[28000,22000,17000,8500,5300,4800,4300,3100,null][i]}));
  assert.deepEqual(findCatalogKin(context.window.HAPLO_DISPLAY_RECORDS,'L1029',path,paths).map(x=>[x.person.id,x.shared]),[[89,'Z282'],[97,'Z282']]);
+});
+
+test('mtDNA query falls back to the nearest represented ancestor',()=>{
+ const people=[{id:1,type:'MT',branch:'U5a',group:'U'},{id:2,type:'MT',branch:'U5a2',group:'U'},{id:3,type:'MT',branch:'U5b',group:'U'},{id:4,type:'MT',branch:'H1',group:'H'}];
+ assert.equal(mtClade('mt-U5a1a1'), 'U5A1A1');
+ const result=findMtKin(people,'U5a1a1');
+ assert.equal(result.shared,'U5A');
+ assert.deepEqual(result.matches.map(x=>x.person.id),[1,2]);
+ assert.deepEqual(findMtKin(people,'L0d').matches,[]);
+});
+
+test('Y fallback stays inside the represented haplogroup',()=>{
+ const people=[{id:1,type:'Y',group:'R1a'},{id:2,type:'Y',group:'R1b'},{id:3,type:'Y',group:'I1'}];
+ const path=[{snp:'M207'},{snp:'M420'},{snp:'Z282'},{snp:'L1029'}];
+ assert.deepEqual(findBroadYKin(people,'R-L1029',path).matches.map(x=>x.person.id),[1]);
+ assert.equal(findBroadYKin(people,'R-L1029',[]).matches.length,0);
+});
+
+test('published catalog has mtDNA H1af2 matches and a broad Y T group',()=>{
+ const context={window:{}};
+ vm.runInNewContext(fs.readFileSync(new URL('../data.js',import.meta.url),'utf8'),context);
+ vm.runInNewContext(fs.readFileSync(new URL('../display-records.js',import.meta.url),'utf8'),context);
+ const people=context.window.HAPLO_DISPLAY_RECORDS;
+ assert.deepEqual(Array.from(findMtKin(people,'H1af2').matches,x=>x.person.id),[250,251]);
+ assert.equal(findBroadYKin(people,'T-M184',[{snp:'M184'}]).matches.length,5);
 });
 
 test('FTDNAStat page parsing retains Discover range and source path',()=>{

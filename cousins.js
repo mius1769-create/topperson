@@ -1,39 +1,98 @@
-import {snpFromInput,exactClade,parseCladePage,findCatalogKin} from './cousins-core.js';
+import {snpFromInput,exactClade,parseCladePage,findCatalogKin,findBroadYKin,findMtKin,mtClade} from './cousins-core.js';
 
 const base='https://ftdnastat.github.io';
 const people=window.HAPLO_DISPLAY_RECORDS||[];
-const kinPathsPromise=fetch('data/kin-paths.json').then(r=>r.ok?r.json():{records:{}}).catch(()=>({records:{}}));
 const translations=window.HAPLO_TRANSLATIONS||{ru:{},en:{}};
+const kinPathsPromise=fetch('data/kin-paths.json').then(r=>r.ok?r.json():{records:{}}).catch(()=>({records:{}}));
 const form=document.querySelector('#subclade-form');
 const input=document.querySelector('#subclade-input');
 const status=document.querySelector('#result-status');
 const results=document.querySelector('#kin-results');
 const summary=document.querySelector('#source-summary');
-let lang=localStorage.getItem('haplo-lang')==='en'?'en':'ru';
-let revision=0;
 const pageCache=new Map();
+let lang=localStorage.getItem('haplo-lang')==='en'?'en':'ru';
+let dnaType=new URLSearchParams(location.search).get('type')==='mt'?'MT':'Y';
+let revision=0;
+
 const copy={
- ru:{brand:'Линии истории',home:'Главная',tree:'Древо',nav:'Ваш субклад',add:'Добавить персону',kicker:'НАЙТИ СВОЮ ВЕТВЬ',title:'Кто на вашей ветви истории?',desc:'Введите свой Y-ДНК субклад. Мы найдём ближайший общий узел с проверенными линиями известных людей, включая соседние ветви. Показываем только общие узлы не старше примерно 5000 лет; возраст ветви берём из FTDNA Discover через FTDNAStat.',label:'Ваш субклад Y-ДНК',find:'Найти общую ветвь ↗',examples:'Попробуйте:',caveat:'TMRCA ветви — статистическая оценка времени жизни общего предка её тестированных носителей. Она не устанавливает имя предка и не равна точному TMRCA двух конкретных людей.',rk:'СОПОСТАВЛЕНИЕ',start:'Введите субклад, чтобы начать',method:'Как читать результат',methodBody:'В выдачу входят только записи с проверенной атрибуцией уровня A, B или A/B и восстановленным путём по FTDNAStat. Сравнивается ближайший общий узел двух ветвей, включая соседние линии. Дата относится к узлу, а не к паре людей.',source:'Источник датировок:',loading:'Проверяем дерево FTDNAStat…',invalid:'Введите субклад в формате I-P109 или P109.',unresolved:'В FTDNAStat нет однозначной страницы для этого SNP. Показаны только точные совпадения из каталога; датировка недоступна.',empty:'Среди проверенных линий нет общего узла моложе примерно 5000 лет. Расширение списка потребует проверки дополнительных персон.',found:'Найдено записей',shared:'Общая ветвь',age:'TMRCA ветви',years:'лет назад',missingAge:'Оценка FTDNA Discover для этой ветви недоступна',methodLabel:'Основание записи',open:'Открыть карточку в дереве ↗',chain:'Подтверждённая цепочка FTDNAStat',sourceError:'FTDNAStat сейчас недоступен. Показаны только точные совпадения SNP без датировки.',range:'диапазон',asOf:'Данные',noPersonal:'Это возраст ветви; личный общий предок пары мог жить позже.'},
- en:{brand:'Lines of History',home:'Home',tree:'Tree',nav:'Your subclade',add:'Add a person',kicker:'FIND YOUR BRANCH',title:'Who shares your branch of history?',desc:'Enter your Y-DNA subclade. We find the nearest shared node with reviewed lineages of notable people, including neighboring branches. Shared nodes older than about 5,000 years are excluded. Branch ages come from FTDNA Discover via ftdnastat.',label:'Your Y-DNA subclade',find:'Find a shared branch ↗',examples:'Try:',caveat:'A branch TMRCA is a statistical estimate for the tested carriers of that branch. It neither names an ancestor nor gives the exact TMRCA of two particular people.',rk:'MATCHES',start:'Enter a subclade to begin',method:'How to read the result',methodBody:'Results include only reviewed A, B, or A/B attributions with a traceable ftdnastat path. We compare the nearest shared node of the two branches, including neighboring lines. The date belongs to that node, not to the two people.',source:'Age source:',loading:'Checking the ftdnastat tree…',invalid:'Enter a subclade such as I-P109 or P109.',unresolved:'No unambiguous ftdnastat page was found for this SNP. Only exact catalog SNP matches are shown, without an age.',empty:'No reviewed lineage shares a node younger than about 5,000 years. More people can appear after their attributions are verified.',found:'Records found',shared:'Shared branch',age:'Branch TMRCA',years:'years ago',missingAge:'No FTDNA Discover estimate available for this branch',methodLabel:'Record basis',open:'Open profile in the tree ↗',chain:'Confirmed ftdnastat path',sourceError:'ftdnastat is currently unavailable. Only exact SNP matches are shown without an age.',range:'range',asOf:'Data',noPersonal:'This is a branch age; a pair’s own shared ancestor may be more recent.'}
+ ru:{brand:'Линии истории',home:'Главная',tree:'Древо',nav:'Ваш субклад',add:'Добавить персону',kicker:'НАЙТИ СВОЮ ВЕТВЬ',title:'Кто на вашей ветви истории?',find:'Найти общую ветвь ↗',examples:'Попробуйте:',rk:'СОПОСТАВЛЕНИЕ',start:'Введите субклад, чтобы начать',method:'Как читать результат',source:'Источник датировок:',loading:'Проверяем дерево FTDNAStat…',invalidY:'Введите субклад в формате R-L1029 или L1029.',invalidMt:'Введите материнскую ветвь, например U5a1a1.',unresolved:'Для SNP нет однозначной страницы FTDNAStat. Показаны только точные совпадения, без датировки.',sourceError:'FTDNAStat сейчас недоступен. Показаны только точные совпадения, без датировки.',found:'Найдено записей',shared:'Общая ветвь',broadShared:'Общая гаплогруппа',age:'TMRCA ветви',years:'лет назад',missingAge:'Оценка FTDNA Discover недоступна',methodLabel:'Основание записи',open:'Открыть карточку в дереве ↗',chain:'Цепочка FTDNAStat',range:'диапазон',asOf:'Данные',noPersonal:'Это возраст ветви; личный общий предок пары мог жить позже.',broad:'Показана широкая группа каталога. Близость родства и TMRCA здесь не установлены.',emptyY:'В проверенных ветвях нет общего узла моложе примерно 5000 лет, а широкая группа не определена.',emptyMt:'В каталоге пока нет персон на этой материнской ветви или её предках.',mtResult:'Показана ближайшая представленная в каталоге материнская ветвь. Совпадение широкой ветви не устанавливает близкое родство.',
+  Y:{desc:'Введите свой Y-ДНК субклад. Мы найдём ближайший общий узел с проверенными линиями известных людей, включая соседние ветви. Если такой узел не найден, покажем представленную в каталоге широкую гаплогруппу отдельно.',label:'Ваш субклад Y-ДНК',placeholder:'Например, R-L1029',caveat:'TMRCA ветви — статистическая оценка времени жизни общего предка её тестированных носителей. Она не устанавливает имя предка и не равна точному TMRCA двух конкретных людей.',methodBody:'Ближайшие общие узлы рассчитываются по путям FTDNAStat для проверенных Y-ДНК записей A, B и A/B. Широкая группа каталога показывается отдельно, если близкий узел не найден; это не доказательство близкого родства.',examples:['R-L1029','I-P109']},
+  MT:{desc:'Введите свой материнский субклад. Сайт поднимется к ближайшей представленной ветви каталога: например, U5a1a1 → U5a1 → U5a. Показываются люди на этой ветви и её дочерних линиях.',label:'Ваш субклад мтДНК',placeholder:'Например, U5a1a1',caveat:'Общая материнская ветвь не указывает дату личной общей праматери. Для мтДНК здесь не рассчитывается TMRCA.',methodBody:'Для мтДНК сравниваются названия субкладов по иерархическому префиксу. Результаты берутся из опубликованного каталога; если точной ветви нет, показывается ближайшая представленная родительская ветвь. Проверяйте атрибуцию в карточке.',examples:['H1af2','J1c2c']}
+ },
+ en:{brand:'Lines of History',home:'Home',tree:'Tree',nav:'Your subclade',add:'Add a person',kicker:'FIND YOUR BRANCH',title:'Who shares your branch of history?',find:'Find a shared branch ↗',examples:'Try:',rk:'MATCHES',start:'Enter a subclade to begin',method:'How to read the result',source:'Age source:',loading:'Checking the FTDNAStat tree…',invalidY:'Enter a subclade such as R-L1029 or L1029.',invalidMt:'Enter a maternal branch such as U5a1a1.',unresolved:'No unique FTDNAStat page was found. Only exact matches are shown, without an age.',sourceError:'FTDNAStat is unavailable. Only exact matches are shown, without an age.',found:'Records found',shared:'Shared branch',broadShared:'Shared haplogroup',age:'Branch TMRCA',years:'years ago',missingAge:'No FTDNA Discover estimate available',methodLabel:'Record basis',open:'Open profile in the tree ↗',chain:'FTDNAStat path',range:'range',asOf:'Data',noPersonal:'This is a branch age; the two people may share a more recent ancestor.',broad:'This is a broad catalog group. Close kinship and TMRCA are not established.',emptyY:'No reviewed branch shares a node younger than about 5,000 years, and no broad catalog group was identified.',emptyMt:'The catalog has no people on this maternal branch or its ancestors yet.',mtResult:'Showing the nearest maternal branch represented in the catalog. A broad branch does not establish close kinship.',
+  Y:{desc:'Enter your Y-DNA subclade. We find the nearest shared node with reviewed lineages, including neighboring branches. If none is found, a broad catalog haplogroup is shown separately.',label:'Your Y-DNA subclade',placeholder:'For example, R-L1029',caveat:'A branch TMRCA is a statistical estimate for tested carriers. It neither names an ancestor nor gives the exact TMRCA of two people.',methodBody:'Nearest shared nodes use FTDNAStat paths for reviewed A, B and A/B Y-DNA records. A broad catalog group appears separately when no nearby node is found; it does not prove close kinship.',examples:['R-L1029','I-P109']},
+  MT:{desc:'Enter your maternal subclade. The site climbs to the nearest catalog branch: for example, U5a1a1 → U5a1 → U5a. People on that branch and its descendants are shown.',label:'Your mtDNA subclade',placeholder:'For example, U5a1a1',caveat:'A shared maternal branch does not date a personal common maternal ancestor. This site does not calculate mtDNA TMRCA.',methodBody:'mtDNA subclade labels are compared by their hierarchical prefix. Results come from the published catalog; if an exact branch is absent, the closest represented parent branch is shown. Review the attribution in each profile.',examples:['H1af2','J1c2c']}
+ }
 };
 const t=()=>copy[lang];
-const el=(tag,cls,value)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(value!==undefined)e.textContent=value;return e};
-function localize(){document.documentElement.lang=lang;const ids={'brand':'brand','home-link':'home','tree-link':'tree','cousins-link':'nav','add-link':'add','hero-kicker':'kicker','hero-title':'title','hero-desc':'desc','input-label':'label','find-button':'find','examples-label':'examples','hero-caveat':'caveat','results-kicker':'rk','method-title':'method','method-body':'methodBody'};for(const [id,key] of Object.entries(ids))document.getElementById(id).textContent=t()[key];document.getElementById('method-source').firstChild.textContent=t().source+' ';document.querySelectorAll('[data-lang]').forEach(b=>b.classList.toggle('active',b.dataset.lang===lang));if(!input.value.trim())document.getElementById('results-title').textContent=t().start;input.placeholder=lang==='ru'?'Например, I-P109':'For example, I-P109'}
-function urlFor(slug){return `${base}/en/clade/${encodeURIComponent(slug)}/`}
-async function fetchText(url){const response=await fetch(url,{signal:AbortSignal.timeout(12000)});if(!response.ok)throw Error(`HTTP ${response.status}`);return response.text()}
-async function cladePage(slug){if(!pageCache.has(slug))pageCache.set(slug,fetchText(urlFor(slug)).then(html=>parseCladePage(html)).catch(e=>{pageCache.delete(slug);throw e}));return pageCache.get(slug)}
+const el=(tag,cls,value)=>{const node=document.createElement(tag);if(cls)node.className=cls;if(value!==undefined)node.textContent=value;return node};
 function label(person){return translations[lang]?.[person.id]?.name||person.name}
 function years(person){const value=translations[lang]?.[person.id]?.years||person.years||'';return window.HAPLO_LOCAL_YEARS?.(value,lang)||value}
-function ageText(age){return age?`${age.mean.toLocaleString(lang==='ru'?'ru-RU':'en-US')} ${t().years} (${t().range} ${age.low.toLocaleString(lang==='ru'?'ru-RU':'en-US')}–${age.high.toLocaleString(lang==='ru'?'ru-RU':'en-US')})`:t().missingAge}
-function renderMatch(match,ageInfo){const person=match.person,card=el('article','kin-card');const photo=person.photo?el('img','kin-photo'):el('span','kin-photo kin-initial',label(person).slice(0,1));if(person.photo){photo.src=person.photo;photo.alt='';photo.loading='lazy';photo.onerror=()=>{photo.onerror=null;photo.src=person.fallbackPortrait}}const body=el('div','kin-body'),head=el('div','kin-title');head.append(el('h3','',label(person)),el('span','kin-years',years(person)));body.append(head);for(const paragraph of person.biography?.[lang]||[translations[lang]?.[person.id]?.knownFor||person.knownFor])body.append(el('p','kin-known',paragraph));const meta=el('div','kin-meta');meta.append(el('span','kin-shared',`${t().shared}: ${match.shared}`));meta.append(el('span','kin-age',`${t().age}: ${ageText(ageInfo?.age)}`));body.append(meta);if(person.method)body.append(el('p','kin-method',`${t().methodLabel}: ${translations[lang]?.[person.id]?.method||person.method}`));const links=el('div','kin-links');const profile=el('a','',t().open);profile.href=`tree.html?person=${person.id}`;links.append(profile);if(ageInfo?.url){const source=el('a','',`FTDNAStat ↗`);source.href=ageInfo.url;source.target='_blank';source.rel='noopener noreferrer';links.append(source)}body.append(links);card.append(photo,body);return card}
-async function search(value){const run=++revision,requested=snpFromInput(value);results.replaceChildren();summary.hidden=true;summary.replaceChildren();if(!requested){status.textContent=t().invalid;return}history.replaceState(null,'',`?clade=${encodeURIComponent(requested.input)}`);status.textContent=t().loading;let page=null,sourceIssue=null;
- try{const rows=await fetch(`${base}/search/clade-${requested.snp[0].toLowerCase()}.json`,{signal:AbortSignal.timeout(12000)}).then(r=>{if(!r.ok)throw Error(`HTTP ${r.status}`);return r.json()});const hit=exactClade(rows,requested);if(hit)page={slug:hit[1],...(await cladePage(hit[1]))};else sourceIssue='unresolved'}catch{sourceIssue='sourceError'}
- if(run!==revision)return;const kinPaths=(await kinPathsPromise).records||{};const matches=findCatalogKin(people,requested.snp,page?.path||[],kinPaths);document.getElementById('results-title').textContent=`${requested.input}`;document.getElementById('results-count').textContent=matches.length?`${t().found}: ${matches.length}`:'';
- if(page?.path?.length){summary.hidden=false;summary.append(el('strong','',t().chain+': '),el('span','',page.path.map(p=>p.name).join(' → ')));if(page.updated)summary.append(el('small','',`${t().asOf}: ${page.updated}`))}
- status.textContent=sourceIssue?t()[sourceIssue]:matches.length?t().noPersonal:t().empty;
- if(!matches.length)return;
- const ages=new Map();for(const m of matches){const crumb=page?.path?.find(x=>x.snp===m.shared);if(!crumb)continue;const slug=crumb.url?.split('/').filter(Boolean).at(-1)||page.slug;if(!ages.has(m.shared))ages.set(m.shared,slug===page.slug?Promise.resolve(page):cladePage(slug).catch(()=>null))}
- const resolved=new Map(await Promise.all([...ages].map(async ([s,p])=>[s,await p])));if(run!==revision)return;
- for(const match of matches){const data=resolved.get(match.shared);const crumb=page?.path?.find(x=>x.snp===match.shared);results.append(renderMatch(match,data?{age:data.age,url:crumb?.url||`${base}/en/clade/${page.slug}/`}:null))}
+function localize(){
+ document.documentElement.lang=lang;
+ const ids={'brand':'brand','home-link':'home','tree-link':'tree','cousins-link':'nav','add-link':'add','hero-kicker':'kicker','hero-title':'title','find-button':'find','examples-label':'examples','results-kicker':'rk','method-title':'method'};
+ for(const [id,key] of Object.entries(ids))document.getElementById(id).textContent=t()[key];
+ for(const [id,key] of [['hero-desc','desc'],['input-label','label'],['hero-caveat','caveat'],['method-body','methodBody']])document.getElementById(id).textContent=t()[dnaType][key];
+ input.placeholder=t()[dnaType].placeholder;
+ document.getElementById('method-source').hidden=dnaType==='MT';
+ document.getElementById('method-source').firstChild.textContent=t().source+' ';
+ document.querySelectorAll('[data-lang]').forEach(b=>b.classList.toggle('active',b.dataset.lang===lang));
+ document.querySelector('[data-dna-type="MT"]').textContent=lang==='ru'?'мтДНК':'mtDNA';
+ document.querySelectorAll('[data-dna-type]').forEach(b=>{b.classList.toggle('active',b.dataset.dnaType===dnaType);b.setAttribute('aria-pressed',b.dataset.dnaType===dnaType?'true':'false')});
+ document.querySelectorAll('[data-example]').forEach((b,i)=>{b.dataset.example=t()[dnaType].examples[i];b.textContent=t()[dnaType].examples[i]});
+ if(!input.value.trim())document.getElementById('results-title').textContent=t().start;
 }
-form.addEventListener('submit',event=>{event.preventDefault();search(input.value.trim())});document.querySelectorAll('[data-example]').forEach(button=>button.addEventListener('click',()=>{input.value=button.dataset.example;search(input.value)}));document.querySelectorAll('[data-lang]').forEach(button=>button.addEventListener('click',()=>{lang=button.dataset.lang;localStorage.setItem('haplo-lang',lang);localize();if(input.value.trim())search(input.value.trim())}));localize();const initial=new URLSearchParams(location.search).get('clade');if(initial){input.value=initial;search(initial)}
+function urlFor(slug){return `${base}/en/clade/${encodeURIComponent(slug)}/`}
+async function cladePage(slug){
+ if(!pageCache.has(slug))pageCache.set(slug,fetch(urlFor(slug),{signal:AbortSignal.timeout(12000)}).then(r=>{if(!r.ok)throw Error(`HTTP ${r.status}`);return r.text()}).then(parseCladePage).catch(e=>{pageCache.delete(slug);throw e}));
+ return pageCache.get(slug);
+}
+function ageText(age){const locale=lang==='ru'?'ru-RU':'en-US';return age?`${age.mean.toLocaleString(locale)} ${t().years} (${t().range} ${age.low.toLocaleString(locale)}–${age.high.toLocaleString(locale)})`:t().missingAge}
+function renderMatch(match,ageInfo){
+ const person=match.person,card=el('article','kin-card');
+ const photo=person.photo?el('img','kin-photo'):el('span','kin-photo kin-initial',label(person).slice(0,1));
+ if(person.photo){photo.src=person.photo;photo.alt='';photo.loading='lazy';photo.onerror=()=>{photo.onerror=null;photo.src=person.fallbackPortrait}}
+ const body=el('div','kin-body'),head=el('div','kin-title');head.append(el('h3','',label(person)),el('span','kin-years',years(person)));body.append(head);
+ for(const paragraph of person.biography?.[lang]||[translations[lang]?.[person.id]?.knownFor||person.knownFor])body.append(el('p','kin-known',paragraph));
+ const meta=el('div','kin-meta');meta.append(el('span','kin-shared',`${match.broad?t().broadShared:t().shared}: ${match.shared}`));
+ if(dnaType==='Y'&&!match.broad)meta.append(el('span','kin-age',`${t().age}: ${ageText(ageInfo?.age)}`));
+ body.append(meta);
+ if(person.method)body.append(el('p','kin-method',`${t().methodLabel}: ${translations[lang]?.[person.id]?.method||person.method}`));
+ const links=el('div','kin-links'),profile=el('a','',t().open);profile.href=`tree.html?person=${person.id}`;links.append(profile);
+ if(ageInfo?.url){const source=el('a','','FTDNAStat ↗');source.href=ageInfo.url;source.target='_blank';source.rel='noopener noreferrer';links.append(source)}
+ body.append(links);card.append(photo,body);return card;
+}
+function resetResults(){results.replaceChildren();summary.hidden=true;summary.replaceChildren();document.getElementById('results-count').textContent='';status.textContent=''}
+async function search(value){
+ const run=++revision,query=String(value||'').trim();resetResults();
+ const parsed=dnaType==='Y'?snpFromInput(query):mtClade(query);
+ if(!parsed){status.textContent=dnaType==='Y'?t().invalidY:t().invalidMt;return}
+ history.replaceState(null,'',`?type=${dnaType.toLowerCase()}&clade=${encodeURIComponent(dnaType==='Y'?parsed.input:parsed)}`);
+ if(dnaType==='MT'){
+  const found=findMtKin(people,parsed);document.getElementById('results-title').textContent=parsed;
+  document.getElementById('results-count').textContent=found.matches.length?`${t().found}: ${found.matches.length}`:'';
+  status.textContent=found.matches.length?`${t().mtResult} ${t().shared}: ${found.shared}.`:t().emptyMt;
+  for(const match of found.matches)results.append(renderMatch({...match,shared:found.shared},null));
+  return;
+ }
+ status.textContent=t().loading;let page=null,sourceIssue=null;
+ try{const rows=await fetch(`${base}/search/clade-${parsed.snp[0].toLowerCase()}.json`,{signal:AbortSignal.timeout(12000)}).then(r=>{if(!r.ok)throw Error(`HTTP ${r.status}`);return r.json()});const hit=exactClade(rows,parsed);if(hit)page={slug:hit[1],...(await cladePage(hit[1]))};else sourceIssue='unresolved'}catch{sourceIssue='sourceError'}
+ if(run!==revision)return;
+ const paths=(await kinPathsPromise).records||{};
+ const reviewed=findCatalogKin(people,parsed.snp,page?.path||[],paths);
+ const broad=reviewed.length?{matches:[]}:findBroadYKin(people,parsed.input,page?.path||[]);
+ const matches=reviewed.length?reviewed:broad.matches;
+ document.getElementById('results-title').textContent=parsed.input;
+ document.getElementById('results-count').textContent=matches.length?`${t().found}: ${matches.length}`:'';
+ if(page?.path?.length){summary.hidden=false;summary.append(el('strong','',t().chain+': '),el('span','',page.path.map(p=>p.name).join(' → ')));if(page.updated)summary.append(el('small','',`${t().asOf}: ${page.updated}`))}
+ status.textContent=broad.matches.length?t().broad:sourceIssue?t()[sourceIssue]:reviewed.length?t().noPersonal:t().emptyY;
+ if(!matches.length)return;
+ const ages=new Map();for(const match of reviewed){const crumb=page?.path?.find(x=>x.snp===match.shared);if(!crumb)continue;const slug=crumb.url?.split('/').filter(Boolean).at(-1)||page.slug;if(!ages.has(match.shared))ages.set(match.shared,slug===page.slug?Promise.resolve(page):cladePage(slug).catch(()=>null))}
+ const resolved=new Map(await Promise.all([...ages].map(async ([s,p])=>[s,await p])));if(run!==revision)return;
+ for(const match of matches){const data=resolved.get(match.shared),crumb=page?.path?.find(x=>x.snp===match.shared);results.append(renderMatch(match,data?{age:data.age,url:crumb?.url||urlFor(page.slug)}:null))}
+}
+form.addEventListener('submit',event=>{event.preventDefault();search(input.value)});
+document.querySelectorAll('[data-example]').forEach(button=>button.addEventListener('click',()=>{input.value=button.dataset.example;search(input.value)}));
+document.querySelectorAll('[data-lang]').forEach(button=>button.addEventListener('click',()=>{lang=button.dataset.lang;localStorage.setItem('haplo-lang',lang);localize();if(input.value.trim())search(input.value)}));
+document.querySelectorAll('[data-dna-type]').forEach(button=>button.addEventListener('click',()=>{dnaType=button.dataset.dnaType;revision++;input.value='';resetResults();history.replaceState(null,'',`?type=${dnaType.toLowerCase()}`);localize()}));
+localize();const initial=new URLSearchParams(location.search).get('clade');if(initial){input.value=initial;search(initial)}
