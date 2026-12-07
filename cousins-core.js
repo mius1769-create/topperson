@@ -1,3 +1,4 @@
+const baseUrl='https://ftdnastat.github.io';
 export function snpFromInput(value){
  const input=String(value||'').trim().toUpperCase().replace(/\*$/,'');
  const m=/^(?:([A-Z]{1,3}\d*[A-Z]?)-)?([A-Z]{1,5}\d[A-Z0-9._-]*)$/.exec(input);
@@ -33,7 +34,13 @@ export function exactClade(rows,requested){
 export function parseCladePage(html){
  const scripts=[...String(html).matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(x=>{try{return JSON.parse(x[1])}catch{return null}}).filter(Boolean);
  const crumbs=scripts.find(x=>x['@type']==='BreadcrumbList')?.itemListElement||[];
- const path=crumbs.filter(x=>/\/clade\/[^/]+\/$/.test(x.item||'')).map(x=>({name:x.name,url:x.item,snp:String(x.name).split('-').slice(1).join('-').toUpperCase()}));
+ const pathNav=String(html).match(/<nav class="path"[^>]*>([\s\S]*?)<\/nav>/i)?.[1]||'';
+ const path=[...pathNav.matchAll(/<span>(?:<a href="([^"]+)">)?<b>([A-Z0-9._-]+)<\/b>(?:<\/a>)?(?:\s*<span class="age">([^<]+)<\/span>)?<\/span>/gi)].map(x=>{
+  const ageText=x[3]||'';const n=Number(ageText.replace(/[^\d.,]/g,'').replaceAll(',',''));
+  const years=Number.isFinite(n)&&n>0?(ageText.includes('k')?Math.round(n*1000):n):null;
+  return {name:x[2],url:x[1]?new URL(x[1],baseUrl).href:null,snp:x[2].split('-').slice(1).join('-').toUpperCase(),years};
+ });
+ if(!path.length)path.push(...crumbs.filter(x=>/\/clade\/[^/]+\/$/.test(x.item||'')).map(x=>({name:x.name,url:x.item,snp:String(x.name).split('-').slice(1).join('-').toUpperCase(),years:null})));
  const row=String(html).match(/<th[^>]*class="discover"[^>]*>[\s\S]*?<\/th>\s*<td>[\s\S]*?<\/td>\s*<td>([\s\S]*?)<\/td>/i);
  const value=row?.[1].replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim()||'';
  const numbers=[...value.matchAll(/[\d,]+/g)].map(x=>Number(x[0].replaceAll(',','')));
@@ -41,14 +48,20 @@ export function parseCladePage(html){
  return {path,age:numbers.length>=3?{mean:numbers[0],low:numbers[1],high:numbers[2]}:null,updated:dataset?.dateModified||null};
 }
 
-export function findCatalogKin(people,userSnp,path){
- const ancestry=(path||[]).map(x=>x.snp).filter(Boolean);
- if(!ancestry.includes(userSnp))ancestry.push(userSnp);
+export function findCatalogKin(people,userSnp,path,kinPaths={},maxSharedYears=5000){
  const candidates=[];
- for(const person of people.filter(x=>x.type==='Y'&&!x.unpublished&&!['C','D','B/C','A/C'].includes(x.reviewGrade))){
-  const tokens=recordSnps(person.branch);
-  const common=ancestry.map((snp,index)=>({snp,index})).filter(x=>tokens.includes(x.snp)).at(-1);
-  if(common)candidates.push({person,shared:common.snp,depth:common.index,exact:common.snp===userSnp});
+ for(const person of people.filter(x=>x.type==='Y'&&!x.unpublished&&['A','B','A/B'].includes(x.reviewGrade))){
+  const recordPath=kinPaths[person.id]?.path||[];
+  let common=null;
+  if(path.length&&recordPath.length){
+   for(let i=0;i<Math.min(path.length,recordPath.length);i++){
+    if(path[i].snp!==recordPath[i].snp)break;
+    common={snp:path[i].snp,index:i,years:path[i].years};
+   }
+  }else if(recordSnps(person.branch).includes(userSnp)){
+   common={snp:userSnp,index:path.findIndex(x=>x.snp===userSnp),years:path.find(x=>x.snp===userSnp)?.years||null};
+  }
+  if(common&&(common.years===null||common.years<=maxSharedYears))candidates.push({person,shared:common.snp,depth:common.index,exact:common.snp===userSnp,sharedYears:common.years});
  }
  return candidates.sort((a,b)=>b.depth-a.depth||a.person.id-b.person.id);
 }

@@ -1,5 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import vm from 'node:vm';
 import {snpFromInput,recordSnps,exactClade,parseCladePage,findCatalogKin} from '../cousins-core.js';
 
 test('subclade input and catalog SNP paths are strict',()=>{
@@ -11,8 +13,26 @@ test('subclade input and catalog SNP paths are strict',()=>{
 
 test('a shared SNP must be explicit in the person record',()=>{
  const path=[{name:'I-S25366',snp:'S25366'},{name:'I-P109',snp:'P109'}];
- const people=[{id:1,type:'Y',branch:'L22 > P109 > Y14225'},{id:2,type:'Y',branch:'L22 > Y3549'},{id:3,type:'MT',branch:'P109'}];
+ const people=[{id:1,type:'Y',branch:'L22 > P109 > Y14225',reviewGrade:'B'},{id:2,type:'Y',branch:'L22 > Y3549',reviewGrade:'B'},{id:3,type:'MT',branch:'P109',reviewGrade:'B'}];
  assert.deepEqual(findCatalogKin(people,'P109',path).map(x=>x.person.id),[1]);
+});
+
+test('neighboring R-Z280 and R-L1029 share Z282 within the age cutoff',()=>{
+ const user=['M207','M173','M420','M198','M417','Z282','M458','CTS11962','L1029'].map((snp,i)=>({snp,years:[28000,22000,17000,8500,5300,4800,4300,3100,null][i]}));
+ const other=['M207','M173','M420','M198','M417','Z282','Z280','Z92'].map(snp=>({snp}));
+ const people=[{id:1,type:'Y',branch:'R-YP682',reviewGrade:'A'},{id:2,type:'Y',branch:'R-Z93',reviewGrade:'C'}];
+ const matches=findCatalogKin(people,'L1029',user,{1:{path:other}});
+ assert.deepEqual(matches.map(x=>[x.person.id,x.shared]),[[1,'Z282']]);
+ assert.equal(findCatalogKin(people,'L1029',user,{1:{path:other}},4000).length,0);
+});
+
+test('catalog snapshot returns reviewed R-Z282 neighbors for R-L1029',()=>{
+ const context={window:{}};
+ vm.runInNewContext(fs.readFileSync(new URL('../data.js',import.meta.url),'utf8'),context);
+ vm.runInNewContext(fs.readFileSync(new URL('../display-records.js',import.meta.url),'utf8'),context);
+ const paths=JSON.parse(fs.readFileSync(new URL('../data/kin-paths.json',import.meta.url))).records;
+ const path=['M207','M173','M420','M198','M417','Z282','M458','CTS11962','L1029'].map((snp,i)=>({snp,years:[28000,22000,17000,8500,5300,4800,4300,3100,null][i]}));
+ assert.deepEqual(findCatalogKin(context.window.HAPLO_DISPLAY_RECORDS,'L1029',path,paths).map(x=>[x.person.id,x.shared]),[[89,'Z282'],[97,'Z282']]);
 });
 
 test('FTDNAStat page parsing retains Discover range and source path',()=>{

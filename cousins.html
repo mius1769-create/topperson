@@ -19,11 +19,11 @@
     <section class="cousins-hero">
       <div class="eyebrow dark" id="hero-kicker">НАЙТИ СВОЮ ВЕТВЬ</div>
       <h1 id="hero-title">Кто на вашей ветви истории?</h1>
-      <p id="hero-desc">Введите свой подтверждённый Y-ДНК субклад по FTDNA. Мы поднимемся по дереву и покажем известных людей, для которых в каталоге записан общий SNP. Возраст общей ветви берём из FTDNA Discover через FTDNAStat.</p>
+      <p id="hero-desc">Введите свой Y-ДНК субклад. Мы найдём ближайший общий узел с проверенными линиями известных людей, включая соседние ветви. Показываем только общие узлы не старше примерно 5000 лет; возраст ветви берём из FTDNA Discover через FTDNAStat.</p>
       <form id="subclade-form" class="subclade-form">
         <label for="subclade-input" id="input-label">Ваш субклад Y-ДНК</label>
         <div class="subclade-row"><input id="subclade-input" name="subclade" required maxlength="64" autocomplete="off" spellcheck="false" placeholder="Например, I-P109"><button type="submit" id="find-button">Найти общую ветвь ↗</button></div>
-        <div class="examples"><span id="examples-label">Попробуйте:</span><button type="button" data-example="I-P109">I-P109</button><button type="button" data-example="I-Z58">I-Z58</button></div>
+        <div class="examples"><span id="examples-label">Попробуйте:</span><button type="button" data-example="R-L1029">R-L1029</button><button type="button" data-example="I-P109">I-P109</button></div>
       </form>
       <p class="hero-caveat" id="hero-caveat">TMRCA ветви — статистическая оценка времени жизни общего предка её тестированных носителей. Она не устанавливает имя предка и не равна точному TMRCA двух конкретных людей.</p>
     </section>
@@ -33,7 +33,7 @@
       <div id="source-summary" class="source-summary" hidden></div>
       <div id="kin-results" class="kin-results"></div>
     </section>
-    <section class="method-note"><h2 id="method-title">Как читать результат</h2><p id="method-body">Связь показывается только при совпадении SNP, явно указанного в записи каталога, с вашей ветвью или её предками в FTDNAStat. Запись о знаменитом человеке может опираться на данные потомков или родословную: откройте карточку и проверьте метод атрибуции.</p><p id="method-source">Источник датировок: <a href="https://ftdnastat.github.io/en/about/how/" target="_blank" rel="noopener noreferrer">ftdnastat</a>, данные <a href="https://discover.familytreedna.com/" target="_blank" rel="noopener noreferrer">FamilyTreeDNA Discover</a>. FTDNAStat: CC BY 4.0.</p></section>
+    <section class="method-note"><h2 id="method-title">Как читать результат</h2><p id="method-body">В выдачу входят только записи с проверенной атрибуцией уровня A, B или A/B и восстановленным путём по FTDNAStat. Сравнивается ближайший общий узел двух ветвей, включая соседние линии. Дата относится к узлу, а не к паре людей.</p><p id="method-source">Источник датировок: <a href="https://ftdnastat.github.io/en/about/how/" target="_blank" rel="noopener noreferrer">ftdnastat</a>, данные <a href="https://discover.familytreedna.com/" target="_blank" rel="noopener noreferrer">FamilyTreeDNA Discover</a>. FTDNAStat: CC BY 4.0.</p></section>
   </main>
   <script src="data.js"></script><script src="display-records.js"></script><script src="photos.js"></script><script src="portraits.js"></script><script src="translations.js"></script><script type="module" src="cousins.js"></script>
 </body>
