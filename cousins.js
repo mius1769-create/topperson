@@ -48,7 +48,13 @@ async function cladePage(slug,kind='clade'){
  if(!pageCache.has(key))pageCache.set(key,fetch(urlFor(slug,kind),{signal:AbortSignal.timeout(12000)}).then(r=>{if(!r.ok)throw Error(`HTTP ${r.status}`);return r.text()}).then(parseCladePage).catch(e=>{pageCache.delete(key);throw e}));
  return pageCache.get(key);
 }
-function ageText(age){const locale=lang==='ru'?'ru-RU':'en-US';return age?`${age.mean.toLocaleString(locale)} ${t().years} (${t().range} ${age.low.toLocaleString(locale)}–${age.high.toLocaleString(locale)})`:t().missingAge}
+function ancestorText(age){
+ if(!age)return t().missingAge;
+ const locale=lang==='ru'?'ru-RU':'en-US';
+ const low=(age.low/1000).toLocaleString(locale,{maximumFractionDigits:1});
+ const high=(age.high/1000).toLocaleString(locale,{maximumFractionDigits:1});
+ return lang==='ru'?`Ваш общий предок по этой линии мог жить примерно ${low}–${high} тыс. лет назад.`:`Your shared ancestor on this lineage may have lived roughly ${low}–${high} thousand years ago.`;
+}
 function renderMatch(match,ageInfo,userLine){
  const person=match.person,card=el('article','kin-card');
  const photo=person.photo?el('img','kin-photo'):el('span','kin-photo kin-initial',label(person).slice(0,1));
@@ -59,7 +65,12 @@ function renderMatch(match,ageInfo,userLine){
  const yPrefix=match.person.branch.match(/^[A-Z]+(?=-)/)?.[0];
  relation.append(el('div','kin-user-line',`${t().yourLine}: ${userLine}`));
  relation.append(el('div','kin-common-line',`${match.broad?t().broadShared:`${t().sharedWith} ${label(person)}`}: ${dnaType==='Y'&&!match.broad&&yPrefix?`${yPrefix}-`:''}${match.shared}`));
- if(!match.broad)relation.append(el('div','kin-tmrca',`${t().commonAge}: ${ageInfo?.age?`≈ ${ageText(ageInfo.age)}`:t().missingAge}`));
+ if(!match.broad){
+  relation.append(el('div','kin-tmrca',ancestorText(ageInfo?.age)));
+  const test=el('a','kin-test-link',lang==='ru'?'Уточнить по ДНК-тесту ↗':'Refine with a DNA test ↗');
+  test.href=dnaType==='Y'?'https://genopoisk.ru/strelka':'https://genopoisk.ru/fullmt';
+  test.target='_blank';test.rel='noopener noreferrer';relation.append(test);
+ }
  body.append(relation);
  if(person.method)body.append(el('p','kin-method',`${t().methodLabel}: ${translations[lang]?.[person.id]?.method||person.method}`));
  const links=el('div','kin-links'),profile=el('a','',t().open);profile.href=`tree.html?person=${person.id}`;links.append(profile);
