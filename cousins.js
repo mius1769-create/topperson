@@ -57,6 +57,10 @@ function ancestorText(age){
 }
 function renderMatch(match,ageInfo,userLine){
  const person=match.person,card=el('article','kin-card');
+ card.tabIndex=0;
+ card.setAttribute('aria-label',`${t().open}: ${label(person)}`);
+ card.addEventListener('click',event=>{if(event.target.closest('a'))return;location.href=`tree.html?person=${person.id}`});
+ card.addEventListener('keydown',event=>{if(event.key==='Enter'&&!event.target.closest('a'))location.href=`tree.html?person=${person.id}`});
  const photo=person.photo?el('img','kin-photo'):el('span','kin-photo kin-initial',label(person).slice(0,1));
  if(person.photo){photo.src=person.photo;photo.alt='';photo.loading='lazy';photo.onerror=()=>{photo.onerror=null;photo.src=person.fallbackPortrait}}
  const body=el('div','kin-body'),head=el('div','kin-title');head.append(el('h3','',label(person)),el('span','kin-years',years(person)));body.append(head);
