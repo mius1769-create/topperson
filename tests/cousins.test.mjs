@@ -68,3 +68,10 @@ test('FTDNAStat page parsing retains Discover range and source path',()=>{
  assert.equal(result.updated,'2026-12-06');
  assert.equal(exactClade([['I-P109','i-p109',2371,'']],snpFromInput('I-P109'))[1],'i-p109');
 });
+
+test('FTDNAStat maternal metric retains TMRCA range',()=>{
+ const html='<nav class="path"><span><a href="/en/mt-clade/h1/"><b>H1</b></a> <span class="age">7,900 years</span></span><span><b>H1a</b></span></nav><div class="metric"><div class="m-val">4,800 years</div><div class="m-lab">age by Discover</div><div class="m-note">the common foremother lived 4,200 to 5,400 years ago</div></div>';
+ const result=parseCladePage(html);
+ assert.deepEqual(result.age,{mean:4800,low:4200,high:5400});
+ assert.equal(result.path.at(-1).snp,'H1A');
+});

@@ -38,14 +38,17 @@ export function parseCladePage(html){
  const path=[...pathNav.matchAll(/<span>(?:<a href="([^"]+)">)?<b>([A-Z0-9._-]+)<\/b>(?:<\/a>)?(?:\s*<span class="age">([^<]+)<\/span>)?<\/span>/gi)].map(x=>{
   const ageText=x[3]||'';const n=Number(ageText.replace(/[^\d.,]/g,'').replaceAll(',',''));
   const years=Number.isFinite(n)&&n>0?(ageText.includes('k')?Math.round(n*1000):n):null;
-  return {name:x[2],url:x[1]?new URL(x[1],baseUrl).href:null,snp:x[2].split('-').slice(1).join('-').toUpperCase(),years};
+  return {name:x[2],url:x[1]?new URL(x[1],baseUrl).href:null,snp:(x[2].includes('-')?x[2].split('-').slice(1).join('-'):x[2]).toUpperCase(),years};
  });
  if(!path.length)path.push(...crumbs.filter(x=>/\/clade\/[^/]+\/$/.test(x.item||'')).map(x=>({name:x.name,url:x.item,snp:String(x.name).split('-').slice(1).join('-').toUpperCase(),years:null})));
  const row=String(html).match(/<th[^>]*class="discover"[^>]*>[\s\S]*?<\/th>\s*<td>[\s\S]*?<\/td>\s*<td>([\s\S]*?)<\/td>/i);
  const value=row?.[1].replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim()||'';
  const numbers=[...value.matchAll(/[\d,]+/g)].map(x=>Number(x[0].replaceAll(',','')));
+ const mtMetric=String(html).match(/<div class="m-val">\s*([\d,.]+k?) years<\/div>\s*<div class="m-lab">age by Discover<\/div>\s*<div class="m-note">the common foremother lived\s*([\d,.]+k?) to ([\d,.]+k?) years ago/i);
+ const yearsFromText=value=>{const n=Number(value.replaceAll(',','').replace('k',''));return Number.isFinite(n)?Math.round(n*(value.includes('k')?1000:1)):null};
+ const mtAge=mtMetric?{mean:yearsFromText(mtMetric[1]),low:yearsFromText(mtMetric[2]),high:yearsFromText(mtMetric[3])}:null;
  const dataset=scripts.find(x=>x['@type']==='Dataset');
- return {path,age:numbers.length>=3?{mean:numbers[0],low:numbers[1],high:numbers[2]}:null,updated:dataset?.dateModified||null};
+ return {path,age:numbers.length>=3?{mean:numbers[0],low:numbers[1],high:numbers[2]}:mtAge,updated:dataset?.dateModified||null};
 }
 
 export function findCatalogKin(people,userSnp,path,kinPaths={},maxSharedYears=5000){
