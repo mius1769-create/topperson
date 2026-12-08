@@ -48,12 +48,12 @@ async function cladePage(slug,kind='clade'){
  if(!pageCache.has(key))pageCache.set(key,fetch(urlFor(slug,kind),{signal:AbortSignal.timeout(12000)}).then(r=>{if(!r.ok)throw Error(`HTTP ${r.status}`);return r.text()}).then(parseCladePage).catch(e=>{pageCache.delete(key);throw e}));
  return pageCache.get(key);
 }
-function ancestorText(age){
+function ancestorText(age,branch){
  if(!age)return t().missingAge;
  const locale=lang==='ru'?'ru-RU':'en-US';
  const low=(age.low/1000).toLocaleString(locale,{maximumFractionDigits:1});
  const high=(age.high/1000).toLocaleString(locale,{maximumFractionDigits:1});
- return lang==='ru'?`Ваш общий предок по этой линии мог жить примерно ${low}–${high} тыс. лет назад.`:`Your shared ancestor on this lineage may have lived roughly ${low}–${high} thousand years ago.`;
+ return lang==='ru'?`Возраст общего узла ${branch} — примерно ${low}–${high} тыс. лет`:`Estimated age of the shared node ${branch}: ${low}–${high} thousand years`;
 }
 function renderMatch(match,ageInfo,userLine){
  const person=match.person,card=el('article','kin-card');
@@ -70,7 +70,7 @@ function renderMatch(match,ageInfo,userLine){
  relation.append(el('div','kin-user-line',`${t().yourLine}: ${userLine}`));
  relation.append(el('div','kin-common-line',`${match.broad?t().broadShared:`${t().sharedWith} ${label(person)}`}: ${dnaType==='Y'&&!match.broad&&yPrefix?`${yPrefix}-`:''}${match.shared}`));
  if(!match.broad){
-  relation.append(el('div','kin-tmrca',ancestorText(ageInfo?.age)));
+  relation.append(el('div','kin-tmrca',ancestorText(ageInfo?.age,`${dnaType==='Y'&&yPrefix?`${yPrefix}-`:''}${match.shared}`)));
   const test=el('a','kin-test-link',lang==='ru'?'Уточнить по ДНК-тесту ↗':'Refine with a DNA test ↗');
   test.href=dnaType==='Y'?'https://genopoisk.ru/strelka':'https://genopoisk.ru/fullmt';
   test.target='_blank';test.rel='noopener noreferrer';relation.append(test);
