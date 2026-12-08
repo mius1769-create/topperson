@@ -68,7 +68,7 @@ function renderMatch(match,ageInfo,userLine){
  const relation=el('div','kin-relationship');
  const yPrefix=match.person.branch.match(/^[A-Z]+(?=-)/)?.[0];
  relation.append(el('div','kin-user-line',`${t().yourLine}: ${userLine}`));
- relation.append(el('div','kin-common-line',`${match.broad?t().broadShared:`${t().sharedWith} ${label(person)}`}: ${dnaType==='Y'&&!match.broad&&yPrefix?`${yPrefix}-`:''}${match.shared}`));
+ relation.append(el('div','kin-common-line',`${match.broad?t().broadShared:t().shared}: ${dnaType==='Y'&&!match.broad&&yPrefix?`${yPrefix}-`:''}${match.shared}`));
  if(!match.broad){
   relation.append(el('div','kin-tmrca',ancestorText(ageInfo?.age,`${dnaType==='Y'&&yPrefix?`${yPrefix}-`:''}${match.shared}`)));
   const test=el('a','kin-test-link',lang==='ru'?'Уточнить по ДНК-тесту ↗':'Refine with a DNA test ↗');
