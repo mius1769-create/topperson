@@ -23,7 +23,7 @@ for(const p of people){
  if(p.treeUrl){const u=new URL(p.treeUrl);if(u.protocol!=='https:'||!['www.yfull.com','yfull.com','discover.familytreedna.com'].includes(u.hostname))throw Error(`Record ${p.id} invalid tree URL`)}
 }
 const publicPeople=people.filter(p=>!p.unpublished);
-fs.writeFileSync(path.join(root,'data.js'),'window.HAPLO_RECORDS='+JSON.stringify(publicPeople)+';\n');
+fs.writeFileSync(path.join(root,'data.js'),'window.HAPLO_SOURCE_COUNT='+sourcePeople.length+';\nwindow.HAPLO_RECORDS='+JSON.stringify(publicPeople)+';\n');
 fs.writeFileSync(path.join(root,'translations.js'),'window.HAPLO_TRANSLATIONS='+JSON.stringify(translations)+';\n');
 fs.writeFileSync(path.join(root,'photos.js'),'const PHOTOS='+JSON.stringify(photos)+';\nfor(const r of window.HAPLO_RECORDS||[]){if(PHOTOS.commons[r.id]){r.photo=PHOTOS.commons[r.id].local||PHOTOS.commons[r.id].url;r.photoCredit=PHOTOS.commons[r.id].credit;r.photoLicense=PHOTOS.commons[r.id].license;r.photoSource="Wikimedia Commons"}if(PHOTOS.local[r.id]){r.photo=PHOTOS.local[r.id];r.photoCredit=null;r.photoLicense=null;r.photoSource="Project archive"}if(PHOTOS.manual?.[r.id]){r.photoAttribution=PHOTOS.manual[r.id].attribution;r.photoAttributionEn=PHOTOS.manual[r.id].attributionEn}}\n');
 console.log(`Built ${publicPeople.length} public records; ${people.length-publicPeople.length} withheld`);
