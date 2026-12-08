@@ -1,5 +1,5 @@
 const established=new Set(['A','B']);
-const directAnchors=new Map([[2,'G-L166'],[99,'R-SUR51'],[249,'H1'],[259,'H1']]);
+const directAnchors=new Map([[2,'G-L166'],[249,'H1af2']]);
 
 export function cleanSuggestedBranch(value){
  const text=String(value||'').trim();
@@ -22,7 +22,7 @@ export function applyReview(person,review){
  };
  if(review.grade==='A/B'){
   next.branch=directAnchors.get(person.id)||person.group;
-  next.candidateBranch=branch&&branch!==next.branch?branch:null;
+  next.candidateBranch=review.suggestedBranch.split(';').map(cleanSuggestedBranch).find(value=>value&&value!==next.branch)||null;
   delete next.treeUrl;
  }
  else if(promoted){

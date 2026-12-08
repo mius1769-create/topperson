@@ -26,9 +26,15 @@ test('confirmed branches replace old claims while candidates do not become tree 
  assert.equal(get(225).branch,'R-DF98');
  assert.equal(get(184).branch,'T2a1a*');
  assert.equal(get(2).branch,'G-L166');
- assert.equal(get(2).candidateBranch,'G-FGC5672');
- assert.equal(get(249).branch,'H1');
+ assert.equal(get(2).candidateBranch,'G-L91');
+ assert.equal(get(99).branch,'R-ARP10');
+ assert.equal(get(99).reviewGrade,'A');
+ assert.equal(get(120).unpublished,true);
+ assert.equal(get(153).branch,'H');
+ assert.equal(get(153).reviewGrade,'A');
+ assert.equal(get(249).branch,'H1af2');
  assert.equal(get(249).candidateBranch,'H1af2a');
+ assert.equal(get(259).branch,'H1af2');
  assert.equal(get(123).unpublished,true);
  assert.equal(get(125).unpublished,true);
  assert.equal(get(47).branch,get(47).group);
@@ -39,5 +45,12 @@ test('confirmed branches replace old claims while candidates do not become tree 
 
 test('D cases are absent from the built public data',()=>{
  const bundle=fs.readFileSync(new URL('../data.js',import.meta.url),'utf8');
- for(const id of [24,123,125,126,239,240,241])assert.doesNotMatch(bundle,new RegExp('"id":'+id+'[,}]'));
+ for(const id of [24,120,123,125,126,239,240,241])assert.doesNotMatch(bundle,new RegExp('"id":'+id+'[,}]'));
+});
+
+test('2026 recheck retains all 145 reviewed IDs and source provenance',()=>{
+ assert.equal(review.recheck.records,145);
+ assert.match(review.recheck.sha256,/^[a-f0-9]{64}$/);
+ assert.ok(byId.get(99).urls.includes('https://doi.org/10.1016/j.isci.2026.116365'));
+ assert.ok(byId.get(153).urls.includes('https://pubmed.ncbi.nlm.nih.gov/16687224/'));
 });

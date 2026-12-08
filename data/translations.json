@@ -682,7 +682,7 @@
     "99": {
       "name": "Бела III Венгерский",
       "knownFor": "король Венгрии",
-      "method": "свои останки; подтверждение ниже по течению не подтверждено",
+      "method": "прямой анализ останков; ARP10 подтверждён SNP",
       "sample": "",
       "status": "R1a подтверждена; нижележащая ветвь вероятна"
     },
@@ -1060,7 +1060,7 @@
     "153": {
       "name": "Свейн II из Дании",
       "knownFor": "король Дании",
-      "method": "не уточнён в записи Eupedia",
+      "method": "прямой анализ останков; мтДНК H по HVR1 и позиции 7028",
       "sample": "не уточнено",
       "status": "глубокий субклад не указан"
     },
@@ -1815,6 +1815,9 @@
     }
   },
   "en": {
+    "99": {
+      "method": "direct analysis of remains; ARP10 confirmed by SNP"
+    },
     "129": {
       "name": "Eva Longoria",
       "knownFor": "actress, producer, director, activist and entrepreneur",
@@ -1986,7 +1989,7 @@
     "153": {
       "name": "Sweyn II of Denmark",
       "knownFor": "king of Denmark",
-      "method": "not specified in Eupedia entry",
+      "method": "direct analysis of remains; mtDNA H from HVR1 and position 7028",
       "sample": "not specified",
       "status": "deep subclade not specified"
     },

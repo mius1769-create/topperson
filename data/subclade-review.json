@@ -8,14 +8,20 @@
       "name": "Эци",
       "type": "Y",
       "originalBranch": "L91 / G2a2a2",
-      "suggestedBranch": "G-FGC5672",
+      "suggestedBranch": "G-L91 (A); G-FGC5672* (B)",
       "grade": "A/B",
-      "verdict": "Прямой геном; более глубокая сторонняя интерпретация BAM. Discover указывает G-L166; FGC5672* в древней базе.",
+      "verdict": "G-L91 опубликован научно; FGC5672* в компиляции древних образцов и вторичной интерпретации BAM. Не найдено независимого научного назначения более глубокого SNP.",
       "urls": [
         "https://popgen.us/2014/09/oetzi-the-icemans-y-haplogroup-update/",
         "https://haplotree.info/maps/ancient_dna/samples.php?searchcolumn=Y_Haplotree_Variant&searchfor=G-FGC5672%2A",
         "https://ftdnastat.github.io/en/clade/g-m201/"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "G-FGC5672",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Источник 2; Источник 3; Доп. источник 1; Доп. источник 2"
+      }
     },
     {
       "id": 3,
@@ -35,37 +41,55 @@
       "name": "Ричард Стоктон",
       "type": "Y",
       "originalBranch": "L497 > Z1816 > FGC809 > Z39863",
-      "suggestedBranch": "G-Z39863",
+      "suggestedBranch": "G-Z39863; G-Z45487 / G-Z45498 (проверить линии)",
       "grade": "B/C",
-      "verdict": "Фамильный проект подтверждает G-M201 для конкретной линии Стоктонов; Z39863 опубликован во вторичном источнике.",
+      "verdict": "Проект показывает разных предков Richard Stockton и разные ветви, включая G-Z45498 Big Y-500 у линии 1675–1741 из Bunbury; нельзя автоматически переносить их SNP на подписанта Декларации. Z39863 сохранить как кандидат.",
       "urls": [
         "https://www.familytreedna.com/groups/stockton/about/background",
         "https://www.eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "G-Z39863",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Источник 2; Доп. источник 1; Доп. источник 2"
+      }
     },
     {
       "id": 9,
-      "name": "Алиса Купер",
+      "name": "Элис Купер (Винсент Дэймон Фёрнье)",
       "type": "Y",
       "originalBranch": "L497 > Z1816 > Z726 > Z16775 > Z17394 > Z34079 / FT106898",
       "suggestedBranch": "G-FT106898 (Z34079)",
       "grade": "C",
-      "verdict": "Алиасы по Eupedia; предполагаемая отцовская линия дальнего кузена, не личный тест.",
+      "verdict": "Eupedia называет дальнего родственника Vincent Furnier. Нет независимой родословной и раскрытого результата теста.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "G-FT106898 (Z34079)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 10,
       "name": "Ларри Бирд",
       "type": "Y",
       "originalBranch": "Z6748",
-      "suggestedBranch": "G-Z6748",
+      "suggestedBranch": "G-FGC486 (кандидат); G-Z6748 (прежний кандидат)",
       "grade": "C",
-      "verdict": "По предполагаемым патрилинейным родственникам в G-L497 project.",
+      "verdict": "Big Y-500 участника проекта Byrd подтверждает G-FGC486; в группе указан Thomas Bird из Broxton. Родословную баскетболиста к конкретной линии подтвердить не удалось. Источник связи — форум.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "G-Z6748",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1; Доп. источник 2"
+      }
     },
     {
       "id": 12,
@@ -74,10 +98,16 @@
       "originalBranch": "—",
       "suggestedBranch": "G-M201",
       "grade": "C",
-      "verdict": "Передача PBS: тест родственника королевы Нур по отцу; терминальный SNP не опубликован.",
+      "verdict": "Передача PBS: тест родственника королевы Нур по отцу; терминальный SNP не опубликован. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "G-M201",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1"
+      }
     },
     {
       "id": 13,
@@ -86,10 +116,16 @@
       "originalBranch": "—",
       "suggestedBranch": "G2a (G-P15)",
       "grade": "C",
-      "verdict": "Сообщение о предке Heinrich Stehli; связь и SNP требуют проверки.",
+      "verdict": "Сообщение о предке Heinrich Stehli; связь и SNP требуют проверки. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "G2a (G-P15)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1"
+      }
     },
     {
       "id": 14,
@@ -98,10 +134,16 @@
       "originalBranch": "—",
       "suggestedBranch": "G2a (G-P15)",
       "grade": "C",
-      "verdict": "Сообщение о результатах PBS; глубже не установлено.",
+      "verdict": "Сообщение о результатах PBS; глубже не установлено. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "G2a (G-P15)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1"
+      }
     },
     {
       "id": 21,
@@ -110,10 +152,16 @@
       "originalBranch": "—",
       "suggestedBranch": "I-M253",
       "grade": "C",
-      "verdict": "Предполагаемая линия по Wilson DNA Project; точный SNP не подтверждён.",
+      "verdict": "Предполагаемая линия по Wilson DNA Project; точный SNP не подтверждён. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_I1_Y-DNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "I-M253",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1"
+      }
     },
     {
       "id": 23,
@@ -122,10 +170,16 @@
       "originalBranch": "—",
       "suggestedBranch": "I-M253",
       "grade": "C",
-      "verdict": "Вероятная линия фамильного проекта; не объединять со Стоунволлом без доказательства.",
+      "verdict": "Вероятная линия фамильного проекта; не объединять со Стоунволлом без доказательства. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://www.eupedia.com/forum/threads/president-andrew-jackson-belonged-to-haplogroup-i1.30167/"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "I-M253",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1"
+      }
     },
     {
       "id": 24,
@@ -134,11 +188,17 @@
       "originalBranch": "—",
       "suggestedBranch": "R-U106 (кандидат)",
       "grade": "D",
-      "verdict": "Конфликт с утверждением I1: обсуждение конкретной линии John Jackson (1715–1801) указывает R-U106; нужен SNP и родословная.",
+      "verdict": "Конфликт с утверждением I1: обсуждение конкретной линии John Jackson (1715–1801) указывает R-U106; нужен SNP и родословная. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://www.eupedia.com/forum/threads/y-dna-haplogroups-of-prominent-leaders-of-the-american-civil-war.40869/",
         "https://www.familytreedna.com/groups/jackson/about/results"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "R-U106 (кандидат)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Источник 2"
+      }
     },
     {
       "id": 26,
@@ -172,34 +232,52 @@
       "originalBranch": "Z63 > BY151 > BY351",
       "suggestedBranch": "I-BY351",
       "grade": "C",
-      "verdict": "Исходная линия по родственникам; глубже не верифицировано.",
+      "verdict": "Исходная линия по родственникам; глубже не верифицировано. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://www.eupedia.com/genetics/famous_y-dna_by_haplogroup.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "I-BY351",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1"
+      }
     },
     {
       "id": 33,
       "name": "Франклин Д. Рузвельт",
       "type": "Y",
       "originalBranch": "same as Theodore Roosevelt",
-      "suggestedBranch": "I-BY213758",
+      "suggestedBranch": "I-BY213758 (предикция)",
       "grade": "C",
-      "verdict": "Указан по фамильной линии Roosevelt; прямой тест президентов отсутствует.",
+      "verdict": "УТОЧНИТЬ статус: администраторы I-Z382 перечисляют полную линию Z382 > FGC24333 > S26361 > S16414 > S22349 > FGC24357 > FGC24347 > FGC24356 > S10350 > BY19383 > Y125947 > S14393 > FT268649 > BY213758 (predicted). Не следует повышать до подтверждённого SNP; I-FGC24333 — более широкая групповая атрибуция.",
       "urls": [
         "https://www.eupedia.com/forum/threads/searching-for-famous-i1-individuals.30154/page-3"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "I-BY213758",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 34,
       "name": "Корделл Хулл",
       "type": "Y",
       "originalBranch": "Z58 > Z59 > Z60 > CTS7362 > Z73 > Y3657 > Z2900 > Y7654 > S2122 > Y11026 > Y13938 / BY2841",
-      "suggestedBranch": "I-BY2841 (Y13938)",
+      "suggestedBranch": "I-BY2841",
       "grade": "C",
-      "verdict": "Два названия SNP в опубликованной линии родственников.",
+      "verdict": "Проект Hull содержит Big Y-результаты I-BY2841. Требуется доказательство родства именно с Корделлом, поскольку ветви Hull различны.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_I1_Y-DNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "I-BY2841 (Y13938)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1; Доп. источник 2"
+      }
     },
     {
       "id": 35,
@@ -208,10 +286,16 @@
       "originalBranch": "—",
       "suggestedBranch": "I-M253",
       "grade": "C",
-      "verdict": "Вторичный источник сообщает о тестах родственников/сопоставлении родословной; терминальный SNP неизвестен.",
+      "verdict": "Вторичный источник сообщает о тестах родственников/сопоставлении родословной; терминальный SNP неизвестен. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_I1_Y-DNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "I-M253",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1"
+      }
     },
     {
       "id": 36,
@@ -220,10 +304,16 @@
       "originalBranch": "Z138",
       "suggestedBranch": "I-Z138",
       "grade": "C",
-      "verdict": "По тестам родственников.",
+      "verdict": "По тестам родственников. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_I1_Y-DNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "I-Z138",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1"
+      }
     },
     {
       "id": 37,
@@ -232,10 +322,16 @@
       "originalBranch": "—",
       "suggestedBranch": "I-M253",
       "grade": "C",
-      "verdict": "Вторичный источник сообщает о тестах родственников/сопоставлении родословной; терминальный SNP неизвестен.",
+      "verdict": "Частный блог ссылается на Geni descendant testing. Не найдено первичного SNP-теста или проверенной цепочки.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_I1_Y-DNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "I-M253",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 38,
@@ -244,11 +340,17 @@
       "originalBranch": "Z60 > Z140 > Z141",
       "suggestedBranch": "I-Z141",
       "grade": "C",
-      "verdict": "Сообщение о Faulconer DNA Project; нет доказательства более глубокой ветви.",
+      "verdict": "Faulconer project содержит неоднородные линии; конкретный глубокий SNP писателя не подтверждён.",
       "urls": [
         "https://www.familytreedna.com/public/faulconer?iframe=ydna-results-overview",
         "https://www.eupedia.com/europe/Haplogroup_I1_Y-DNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "I-Z141",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Источник 2; Доп. источник 1"
+      }
     },
     {
       "id": 39,
@@ -257,48 +359,72 @@
       "originalBranch": "—",
       "suggestedBranch": "I-M253",
       "grade": "C",
-      "verdict": "Вторичный источник сообщает о тестах родственников/сопоставлении родословной; терминальный SNP неизвестен.",
+      "verdict": "Вторичный источник сообщает о тестах родственников/сопоставлении родословной; терминальный SNP неизвестен. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_I1_Y-DNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "I-M253",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1"
+      }
     },
     {
       "id": 40,
       "name": "Варрен Баффетт",
       "type": "Y",
       "originalBranch": "—",
-      "suggestedBranch": "I-M253",
+      "suggestedBranch": "I-M253 (I1)",
       "grade": "B/C",
-      "verdict": "23andMe сообщила о личных тестах двух Баффеттов и отсутствии тесного родства; I1 назван во вторичном источнике, подветви неизвестны.",
+      "verdict": "NHGRI 2014, слайд 31: на скриншоте 23andMe обе персоны отнесены к I1. Существование публичного результата подтверждается, точные downstream SNP не раскрыты.",
       "urls": [
         "https://www.23andme.org/blog/articles/haplogroups-of-the-rich-and-famous/",
         "https://www.eupedia.com/europe/Haplogroup_I1_Y-DNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "I-M253",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Источник 2; Доп. источник 1"
+      }
     },
     {
       "id": 41,
       "name": "Джимми Баффетт",
       "type": "Y",
       "originalBranch": "—",
-      "suggestedBranch": "I-M253",
+      "suggestedBranch": "I-M253 (I1)",
       "grade": "B/C",
-      "verdict": "23andMe сообщила о личных тестах двух Баффеттов и отсутствии тесного родства; I1 назван во вторичном источнике, подветви неизвестны.",
+      "verdict": "NHGRI 2014, слайд 31: на скриншоте 23andMe обе персоны отнесены к I1. Существование публичного результата подтверждается, точные downstream SNP не раскрыты.",
       "urls": [
         "https://www.23andme.org/blog/articles/haplogroups-of-the-rich-and-famous/",
         "https://www.eupedia.com/europe/Haplogroup_I1_Y-DNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "I-M253",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Источник 2; Доп. источник 1"
+      }
     },
     {
       "id": 42,
       "name": "Билл Клинтон",
       "type": "Y",
       "originalBranch": "—",
-      "suggestedBranch": "I-M253",
+      "suggestedBranch": "I-M253 (кандидат)",
       "grade": "C",
-      "verdict": "Вторичный источник сообщает о тестах родственников/сопоставлении родословной; терминальный SNP неизвестен.",
+      "verdict": "Тема Eupedia прямо обозначает вероятностную атрибуцию к линии Blythe; точный SNP не установлен.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_I1_Y-DNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "I-M253",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 43,
@@ -307,10 +433,16 @@
       "originalBranch": "—",
       "suggestedBranch": "I-M253",
       "grade": "C",
-      "verdict": "Результат PBS в пересказе, дополнительные SNP не опубликованы.",
+      "verdict": "Блог ссылается на Finding Your Roots, сезон 2, серия 8. Точных SNP нет.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_I1_Y-DNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "I-M253",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 46,
@@ -331,23 +463,35 @@
       "originalBranch": "Din-N / I2a1b3a",
       "suggestedBranch": "I-CTS10228 (предположительно)",
       "grade": "C",
-      "verdict": "Известен STR-кластер Din-N родственников; терминальный SNP не подтверждён.",
+      "verdict": "Известен STR-кластер Din-N родственников; терминальный SNP не подтверждён. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://forum.molgen.org/index.php?topic=57.0",
         "https://www.eupedia.com/europe/Haplogroup_I2_Y-DNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "I-CTS10228 (предположительно)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Источник 2"
+      }
     },
     {
       "id": 49,
-      "name": "Генри Луц",
+      "name": "Генри Люс",
       "type": "Y",
       "originalBranch": "M223 > L1193",
       "suggestedBranch": "I-L1193",
       "grade": "C",
-      "verdict": "Существующая атрибуция; терминальный SNP не подтверждён.",
+      "verdict": "Исправить имя: Henry Luce — Генри Люс, издатель. Вторичные источники указывают Luce Surname Project; первичный SNP конкретной линии не найден.",
       "urls": [
         "https://www.eupedia.com/genetics/famous_y-dna_by_haplogroup.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "I-L1193",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 50,
@@ -356,34 +500,52 @@
       "originalBranch": "Y3684 / Y3713",
       "suggestedBranch": "I-Y3684 (Y3713)",
       "grade": "C",
-      "verdict": "Сообщение о родственнике и эквивалентных SNP.",
+      "verdict": "Eupedia заявляет о тесте близкого родственника без открытого номера образца и родословной; SNP не считать личным.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_I2_Y-DNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "I-Y3684 (Y3713)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 51,
-      "name": "Винс Ваун",
+      "name": "Винс Вон",
       "type": "Y",
       "originalBranch": "M284 > L1195 > Y3709 > FT63416",
       "suggestedBranch": "I-FT63416",
       "grade": "C",
-      "verdict": "Вероятная линия по Vaughn Surname Project.",
+      "verdict": "iGENEA повторяет атрибуцию; публичный Big Y образец Milne с этим SNP не подтверждает родство актёра.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_I2_Y-DNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "I-FT63416",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1; Доп. источник 2"
+      }
     },
     {
       "id": 52,
       "name": "Энда Кени",
       "type": "Y",
       "originalBranch": "M223 > CTS616+; Y4450 > L1229 > Y4332",
-      "suggestedBranch": "I-CTS616; кандидат I-Y4332",
+      "suggestedBranch": "I-CTS616; I-Y4332 (кандидат)",
       "grade": "B/C",
-      "verdict": "CTS616+ сообщён Spencer Wells для личного теста; Y4332 только по фамильному проекту, не приравнивать к личному SNP.",
+      "verdict": "Irish Times подтверждает личное исследование Genographic Project. CTS616+ — пересказ доклада Wells в Eupedia, Y4332 отдельно не доказан.",
       "urls": [
         "https://eupedia.com/europe/Haplogroup_I2_Y-DNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "I-CTS616; кандидат I-Y4332",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1; Доп. источник 2"
+      }
     },
     {
       "id": 53,
@@ -402,12 +564,18 @@
       "name": "Джон Тайлер",
       "type": "Y",
       "originalBranch": "L801 > Z170 > CTS1977 > Y4946 > Y5282 > CTS1858 > CTS10148",
-      "suggestedBranch": "I-CTS10148",
+      "suggestedBranch": "I-CTS10148; I-BY158849 (кандидат)",
       "grade": "C",
-      "verdict": "Самый глубокий SNP из исходной линии; дополнительная верификация не найдена.",
+      "verdict": "В группе Tyler есть SNP CTS10148 и Big Y-700 I-BY158849. Нельзя переносить последний SNP на президента без доказательства, что он возник до расхождения родственных линий.",
       "urls": [
         "https://www.eupedia.com/genetics/famous_y-dna_by_haplogroup.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "I-CTS10148",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 55,
@@ -428,10 +596,16 @@
       "originalBranch": "L801 > Z170 > Y16963 > L1290 > Y6647 > Y6644 > Y6639 > Y8830 > Y8831",
       "suggestedBranch": "I-Y8831",
       "grade": "C",
-      "verdict": "Самый глубокий SNP из исходной линии; независимая верификация не найдена.",
+      "verdict": "Дополнительное вторичное указание iGENEA; доказательность не повысилась без доступного отчёта и родословной.",
       "urls": [
         "https://www.eupedia.com/genetics/famous_y-dna_by_haplogroup.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "I-Y8831",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 58,
@@ -452,10 +626,16 @@
       "originalBranch": "—",
       "suggestedBranch": "J-M267",
       "grade": "C",
-      "verdict": "J1 по косвенному сообщению в PBS; глубокий SNP неизвестен.",
+      "verdict": "PBS подтверждает наличие генеалогического выпуска, а не конкретный SNP J-M267. Дополнительные SNP не найдены.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_J1_Y-DNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "J-M267",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 62,
@@ -477,10 +657,16 @@
       "originalBranch": "Z18271",
       "suggestedBranch": "J-Z18271",
       "grade": "C",
-      "verdict": "Вторичная атрибуция, подтверждение SNP самого Хофмана отсутствует.",
+      "verdict": "Частный блог воспроизводит версию Eupedia. Не найден личный тест или отчёт SNP.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_J1_Y-DNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "J-Z18271",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 65,
@@ -489,10 +675,16 @@
       "originalBranch": "—",
       "suggestedBranch": "J-M267",
       "grade": "C",
-      "verdict": "Форумное предположение; без опубликованных SNP самого человека.",
+      "verdict": "Форумное предположение; без опубликованных SNP самого человека. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_J1_Y-DNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "J-M267",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1"
+      }
     },
     {
       "id": 68,
@@ -501,10 +693,16 @@
       "originalBranch": "J2a1-F3133 > Y14698/FGC9962",
       "suggestedBranch": "J-Y14698 (FGC9962)",
       "grade": "C",
-      "verdict": "В исходном источнике два обозначения, более глубокий результат не подтверждён.",
+      "verdict": "В исходном источнике два обозначения, более глубокий результат не подтверждён. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://www.eupedia.com/genetics/famous_y-dna_by_haplogroup.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "J-Y14698 (FGC9962)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1"
+      }
     },
     {
       "id": 69,
@@ -513,10 +711,16 @@
       "originalBranch": "J2a1-L556/L560",
       "suggestedBranch": "J-L556 / J-L560",
       "grade": "C",
-      "verdict": "Не подтверждена эквивалентность или порядок обоих SNP; не выбирать произвольно.",
+      "verdict": "Не подтверждена эквивалентность или порядок обоих SNP; не выбирать произвольно. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://www.eupedia.com/genetics/famous_y-dna_by_haplogroup.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "J-L556 / J-L560",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1"
+      }
     },
     {
       "id": 72,
@@ -525,34 +729,52 @@
       "originalBranch": "—",
       "suggestedBranch": "J-M172",
       "grade": "C",
-      "verdict": "Публичное сообщение о J2; глубже неизвестно.",
+      "verdict": "Публичное сообщение о J2; глубже неизвестно. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_J2_Y-DNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "J-M172",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1"
+      }
     },
     {
       "id": 80,
-      "name": "Александр Мошайский",
+      "name": "Александр Можайский",
       "type": "Y",
       "originalBranch": "—",
       "suggestedBranch": "R-M420 (R1a)",
       "grade": "C",
-      "verdict": "Вторичная публикация перечисляет R1a; данных для дальнейшего ветвления нет. Для Бена Карсона упомянута передача/книга Finding Your Roots.",
+      "verdict": "Вторичная публикация перечисляет R1a; данных для дальнейшего ветвления нет. Для Бена Карсона упомянута передача/книга Finding Your Roots. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://mail.eupedia.com/europe/Haplogroup_R1a_Y-DNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "R-M420 (R1a)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1"
+      }
     },
     {
       "id": 81,
-      "name": "Николай Прзевальский",
+      "name": "Николай Пржевальский",
       "type": "Y",
       "originalBranch": "—",
       "suggestedBranch": "R-M420 (R1a)",
       "grade": "C",
-      "verdict": "Вторичная публикация перечисляет R1a; данных для дальнейшего ветвления нет. Для Бена Карсона упомянута передача/книга Finding Your Roots.",
+      "verdict": "Вторичная публикация перечисляет R1a; данных для дальнейшего ветвления нет. Для Бена Карсона упомянута передача/книга Finding Your Roots. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://mail.eupedia.com/europe/Haplogroup_R1a_Y-DNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "R-M420 (R1a)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1"
+      }
     },
     {
       "id": 83,
@@ -561,10 +783,16 @@
       "originalBranch": "—",
       "suggestedBranch": "R-M420 (R1a)",
       "grade": "C",
-      "verdict": "Вторичная публикация перечисляет R1a; данных для дальнейшего ветвления нет. Для Бена Карсона упомянута передача/книга Finding Your Roots.",
+      "verdict": "Вторичная публикация перечисляет R1a; данных для дальнейшего ветвления нет. Для Бена Карсона упомянута передача/книга Finding Your Roots. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://mail.eupedia.com/europe/Haplogroup_R1a_Y-DNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "R-M420 (R1a)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1"
+      }
     },
     {
       "id": 84,
@@ -573,10 +801,16 @@
       "originalBranch": "—",
       "suggestedBranch": "R-M420 (R1a)",
       "grade": "C",
-      "verdict": "Вторичная публикация перечисляет R1a; данных для дальнейшего ветвления нет. Для Бена Карсона упомянута передача/книга Finding Your Roots.",
+      "verdict": "Вторичная публикация перечисляет R1a; данных для дальнейшего ветвления нет. Для Бена Карсона упомянута передача/книга Finding Your Roots. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://mail.eupedia.com/europe/Haplogroup_R1a_Y-DNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "R-M420 (R1a)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1"
+      }
     },
     {
       "id": 85,
@@ -585,10 +819,16 @@
       "originalBranch": "—",
       "suggestedBranch": "R-M420 (R1a)",
       "grade": "C",
-      "verdict": "Вторичная публикация перечисляет R1a; данных для дальнейшего ветвления нет. Для Бена Карсона упомянута передача/книга Finding Your Roots.",
+      "verdict": "Eupedia Forum ссылается на книгу Finding Your Roots (2014), стр. 81–82. SNP глубже R1a не обнаружен.",
       "urls": [
         "https://mail.eupedia.com/europe/Haplogroup_R1a_Y-DNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "R-M420 (R1a)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 86,
@@ -597,10 +837,16 @@
       "originalBranch": "—",
       "suggestedBranch": "R-M420 (R1a)",
       "grade": "C",
-      "verdict": "Вторичная публикация перечисляет R1a; данных для дальнейшего ветвления нет. Для Бена Карсона упомянута передача/книга Finding Your Roots.",
+      "verdict": "Вторичная публикация перечисляет R1a; данных для дальнейшего ветвления нет. Для Бена Карсона упомянута передача/книга Finding Your Roots. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://mail.eupedia.com/europe/Haplogroup_R1a_Y-DNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "R-M420 (R1a)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1"
+      }
     },
     {
       "id": 87,
@@ -609,22 +855,34 @@
       "originalBranch": "—",
       "suggestedBranch": "R-M420 (R1a)",
       "grade": "C",
-      "verdict": "Вторичная публикация перечисляет R1a; данных для дальнейшего ветвления нет. Для Бена Карсона упомянута передача/книга Finding Your Roots.",
+      "verdict": "Вторичная публикация перечисляет R1a; данных для дальнейшего ветвления нет. Для Бена Карсона упомянута передача/книга Finding Your Roots. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://mail.eupedia.com/europe/Haplogroup_R1a_Y-DNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "R-M420 (R1a)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1"
+      }
     },
     {
       "id": 91,
       "name": "Том Хэнкс",
       "type": "Y",
       "originalBranch": "Z284 > S4458 > S5301 > S5153 > YP959",
-      "suggestedBranch": "R-YP959",
+      "suggestedBranch": "R-YP957 (=YP959)",
       "grade": "C",
-      "verdict": "Вывод из Hanks DNA Surname Project, по родословной.",
+      "verdict": "YFull объединяет YP957 и YP959 в один SNP-блок; смена обозначения, не доказательство более глубокой ветви или принадлежности актёра.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_R1a_Y-DNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "R-YP959",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1; Доп. источник 2"
+      }
     },
     {
       "id": 92,
@@ -633,34 +891,52 @@
       "originalBranch": "R1a; likely Z284 > L448",
       "suggestedBranch": "R-M420; кандидат R-L448",
       "grade": "C",
-      "verdict": "PBS сообщает R1a; L448 лишь по однофамильцам проекта, без доказанной принадлежности к той же ветви.",
+      "verdict": "PBS сообщает R1a; L448 лишь по однофамильцам проекта, без доказанной принадлежности к той же ветви. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_R1a_Y-DNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "R-M420; кандидат R-L448",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1"
+      }
     },
     {
       "id": 93,
       "name": "Никола Тесла",
       "type": "Y",
       "originalBranch": "M458 / L1029",
-      "suggestedBranch": "R-L1029",
+      "suggestedBranch": "R-L1029 (кандидат)",
       "grade": "C",
-      "verdict": "По родственным ветвям проекта Poreklo; не прямой тест Теслы.",
+      "verdict": "Повторная проверка вторичного источника: Poreklo упоминается как данные родственной линии Tesla. Первичный SNP-тест и родословная к изобретателю отдельно не найдены.",
       "urls": [
         "https://www.eupedia.com/genetics/famous_y-dna_by_haplogroup.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "R-L1029",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 94,
       "name": "Рудольф Хесс",
       "type": "Y",
       "originalBranch": "M458?",
-      "suggestedBranch": "R-M458 (кандидат)",
-      "grade": "C",
-      "verdict": "Предположительный SNP; доказательства более глубокой ветви отсутствуют.",
+      "suggestedBranch": "R-M458 (STR-предикция)",
+      "grade": "A/C",
+      "verdict": "McCall et al. 2019 подтвердили идентичность заключённого Spandau #7 по STR и родственнику. Непосредственный SNP M458 не опубликован; это вторичная интерпретация.",
       "urls": [
         "https://www.eupedia.com/genetics/famous_y-dna_by_haplogroup.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "R-M458 (кандидат)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1; Доп. источник 2"
+      }
     },
     {
       "id": 97,
@@ -679,13 +955,20 @@
       "name": "Бела III Венгерский",
       "type": "Y",
       "originalBranch": "R1a; possibly Z93 > Z2123 > Y934",
-      "suggestedBranch": "R-ARP11 (семейство R-ARP)",
-      "grade": "A/B",
-      "verdict": "Научная работа установила R-SUR51 / R-ARP по останкам Белы III и HU52; Discover уточняет династическую ветвь R-ARP11.",
+      "suggestedBranch": "R-ARP10",
+      "grade": "A",
+      "verdict": "ИЗМЕНИТЬ. Статья 2026, табл. 1: HU3B (Бела III) и HU52 положительны по ARP11 и ARP10, ветвь ARP10 ниже ARP11. ARP10 GRCh38 8825556 A→DelA.",
       "urls": [
+        "https://doi.org/10.1016/j.isci.2026.116365",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC7809292/",
         "https://ftdnastat.github.io/en/clade/r-m420/"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "R-ARP11 (семейство R-ARP)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Источник 2; Доп. источник 1; Доп. источник 2"
+      }
     },
     {
       "id": 104,
@@ -694,49 +977,73 @@
       "originalBranch": "—",
       "suggestedBranch": "Q-L275 (Q1b)",
       "grade": "C",
-      "verdict": "Публичное указание Q1b; Y2200 только неподтверждённая гипотеза.",
+      "verdict": "Публичное указание Q1b; Y2200 только неподтверждённая гипотеза. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_Q_Y-DNA.shtml",
         "https://www.eupedia.com/forum/threads/famous-jews-and-their-y-dna.44663/"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "Q-L275 (Q1b)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Источник 2"
+      }
     },
     {
       "id": 106,
       "name": "Рамесес III",
       "type": "Y",
       "originalBranch": "E1b1a",
-      "suggestedBranch": "E-M2 (STR-прогноз); Discover E-P2",
+      "suggestedBranch": "E-M2 (STR-предикция); E-P2 (Discover)",
       "grade": "C",
-      "verdict": "В исследовании использован предиктор STR, не SNP-типирование. E1b1a = E-M2 в использованной номенклатуре; Discover консервативнее.",
+      "verdict": "BMJ 2012 сообщает предсказание по STR, не SNP. Нового WGS/SNP подтверждения не найдено.",
       "urls": [
         "https://www.bmj.com/content/345/bmj.e8268",
         "https://ftdnastat.github.io/en/clade/e-m96/"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "E-M2 (STR-прогноз); Discover E-P2",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Источник 2; Доп. источник 1"
+      }
     },
     {
       "id": 112,
       "name": "Джон К. Калхун",
       "type": "Y",
       "originalBranch": "E-V13 > BY3880 > Y16729 > Y16721 > Y16733",
-      "suggestedBranch": "E-Y16733",
-      "grade": "C",
-      "verdict": "Последний SNP исходной цепочки, глубже не подтверждено.",
+      "suggestedBranch": "E-FTA41789 (кандидат)",
+      "grade": "B/C",
+      "verdict": "Big Y-700 нескольких представителей Calhoun подтверждают FTA41789. Родственная атрибуция в генеалогическом блоге; необходима непрерывная патрилинейная цепочка к президенту Сената/вице-президенту.",
       "urls": [
         "https://www.eupedia.com/genetics/famous_y-dna_by_haplogroup.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "E-Y16733",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1; Доп. источник 2"
+      }
     },
     {
       "id": 113,
-      "name": "Гиузеппе Гарбальди",
+      "name": "Джузеппе Гарибальди",
       "type": "Y",
       "originalBranch": "E-V13",
       "suggestedBranch": "E-M35; кандидат E-V13",
       "grade": "C",
-      "verdict": "Discover указывает E-M35, публичный результат Garibaldi также E-M35. E-V13 не доказан для исторической персоны.",
+      "verdict": "Discover указывает E-M35, публичный результат Garibaldi также E-M35. E-V13 не доказан для исторической персоны. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://ftdnastat.github.io/en/clade/e-m96/",
         "https://www.familytreedna.com/public/Italy?iframe=ydna-results-overview"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "E-M35; кандидат E-V13",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Источник 2"
+      }
     },
     {
       "id": 114,
@@ -745,10 +1052,16 @@
       "originalBranch": "E-V13",
       "suggestedBranch": "E-V13 (кандидат)",
       "grade": "C",
-      "verdict": "Гипотеза по исходному источнику; не подтверждён терминальный SNP самой персоны.",
+      "verdict": "Wright surname project включает разные линии; вторичная атрибуция к Robert Wright of Brook Hall не документирует SNP конкретной ветви.",
       "urls": [
         "https://www.eupedia.com/genetics/famous_y-dna_by_haplogroup.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "E-V13 (кандидат)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1; Доп. источник 2"
+      }
     },
     {
       "id": 115,
@@ -757,22 +1070,34 @@
       "originalBranch": "E-V13",
       "suggestedBranch": "E-V13 (кандидат)",
       "grade": "C",
-      "verdict": "Гипотеза по исходному источнику; не подтверждён терминальный SNP самой персоны.",
+      "verdict": "Wright surname project включает разные линии; вторичная атрибуция к Robert Wright of Brook Hall не документирует SNP конкретной ветви.",
       "urls": [
         "https://www.eupedia.com/genetics/famous_y-dna_by_haplogroup.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "E-V13 (кандидат)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1; Доп. источник 2"
+      }
     },
     {
       "id": 116,
       "name": "Линдон Б. Джонсон",
       "type": "Y",
       "originalBranch": "E-V13 predicted",
-      "suggestedBranch": "E-V13 (кандидат)",
+      "suggestedBranch": "E-FT14641 (кандидат)",
       "grade": "C",
-      "verdict": "Гипотеза по исходному источнику; не подтверждён терминальный SNP самой персоны.",
+      "verdict": "Форум указывает историческое размещение Discover; Big Y-700 B2565 с предком Thomas C. Johnston (1867) действительно E-FT14641. Отношение к президенту не доказано.",
       "urls": [
         "https://www.eupedia.com/genetics/famous_y-dna_by_haplogroup.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "E-V13 (кандидат)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1; Доп. источник 2; Доп. источник 3"
+      }
     },
     {
       "id": 118,
@@ -781,157 +1106,235 @@
       "originalBranch": "E-M34",
       "suggestedBranch": "E-M34",
       "grade": "C",
-      "verdict": "Сохранено исходное утверждение, глубже не подтверждено.",
+      "verdict": "Сохранено исходное утверждение, глубже не подтверждено. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://www.eupedia.com/genetics/famous_y-dna_by_haplogroup.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "E-M34",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1"
+      }
     },
     {
       "id": 120,
       "name": "Альберт Эйнштейн",
       "type": "Y",
       "originalBranch": "E-Z830",
-      "suggestedBranch": "E-Z830",
-      "grade": "C",
-      "verdict": "Вторичная атрибуция; дополнительный SNP не найден.",
+      "suggestedBranch": "E-Z830 (спорная атрибуция)",
+      "grade": "D",
+      "verdict": "ПОНИЗИТЬ ДОСТОВЕРНОСТЬ. ISOGG Wiki прямо отмечает спорность: не опубликована проверяемая патрилинейная цепочка от протестированного родственника до Эйнштейна. Не публиковать как факт.",
       "urls": [
         "https://www.eupedia.com/genetics/famous_y-dna_by_haplogroup.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "E-Z830",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 123,
-      "name": "Франц Крафка",
+      "name": "Франц Кафка",
       "type": "Y",
       "originalBranch": "Y161794 / M81 branch",
       "suggestedBranch": "E-Y161794 (кандидат)",
       "grade": "D",
-      "verdict": "Только тест однофамильца Kafka из Чехии; документальное доказательство родства не найдено. Не публиковать как факт.",
+      "verdict": "Только тест однофамильца Kafka из Чехии; документальное доказательство родства не найдено. Не публиковать как факт. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://eupedia.com/europe/Haplogroup_E1b1b_Y-DNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "E-Y161794 (кандидат)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1"
+      }
     },
     {
       "id": 125,
-      "name": "Каравагго",
+      "name": "Караваджо",
       "type": "Y",
       "originalBranch": "E1b1b1",
-      "suggestedBranch": "E-M35 (кандидат)",
+      "suggestedBranch": "не установлено; E-M35 (гипотеза)",
       "grade": "D",
-      "verdict": "STR-предикция по предполагаемым останкам; идентификация оспорена, Y-STR сопоставления не опубликованы.",
+      "verdict": "Исключить: опубликованное научное возражение к идентификации останков отмечает отсутствие опубликованного сопоставления Y-STR, статистики и подробного метода.",
       "urls": [
         "https://iris.unito.it/retrieve/handle/2318/1730241/585579/Caravaggio%20Rebuttal%20final%20draft.pdf",
         "https://dienekes.blogspot.com/2010/06/y-chromosome-of-caravaggio.html"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "E-M35 (кандидат)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Источник 2; Доп. источник 1"
+      }
     },
     {
       "id": 133,
       "name": "Иосиф II",
       "type": "MT",
       "originalBranch": "H3s (по матрилинейной линии)",
-      "suggestedBranch": "H; кандидат H3s",
+      "suggestedBranch": "H; H3s (кандидат)",
       "grade": "C",
-      "verdict": "H3s предложен по 152C, 194T, 263G в контрольном регионе; без полной кодирующей области не считать подтверждённым. Для исторических персон — перенос по матрилинейной родословной.",
+      "verdict": "Eupedia сообщает 152C, 194T, 263G в материнской линии; H3s обозначен как вероятный. Без полного митогенома и проверки матрилинии не повышать.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_H_mtDNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "H; кандидат H3s",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 134,
       "name": "Леопольд II",
       "type": "MT",
       "originalBranch": "H3s (по матрилинейной линии)",
-      "suggestedBranch": "H; кандидат H3s",
+      "suggestedBranch": "H; H3s (кандидат)",
       "grade": "C",
-      "verdict": "H3s предложен по 152C, 194T, 263G в контрольном регионе; без полной кодирующей области не считать подтверждённым. Для исторических персон — перенос по матрилинейной родословной.",
+      "verdict": "Eupedia сообщает 152C, 194T, 263G в материнской линии; H3s обозначен как вероятный. Без полного митогенома и проверки матрилинии не повышать.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_H_mtDNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "H; кандидат H3s",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 135,
       "name": "Фердинанд I",
       "type": "MT",
       "originalBranch": "H3s (по матрилинейной линии)",
-      "suggestedBranch": "H; кандидат H3s",
+      "suggestedBranch": "H; H3s (кандидат)",
       "grade": "C",
-      "verdict": "H3s предложен по 152C, 194T, 263G в контрольном регионе; без полной кодирующей области не считать подтверждённым. Для исторических персон — перенос по матрилинейной родословной.",
+      "verdict": "Eupedia сообщает 152C, 194T, 263G в материнской линии; H3s обозначен как вероятный. Без полного митогенома и проверки матрилинии не повышать.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_H_mtDNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "H; кандидат H3s",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 136,
       "name": "Фридрих Вильгельм II, король Пруссии",
       "type": "MT",
       "originalBranch": "H3s (по матрилинейной линии)",
-      "suggestedBranch": "H; кандидат H3s",
+      "suggestedBranch": "H; H3s (кандидат)",
       "grade": "C",
-      "verdict": "H3s предложен по 152C, 194T, 263G в контрольном регионе; без полной кодирующей области не считать подтверждённым. Для исторических персон — перенос по матрилинейной родословной.",
+      "verdict": "Eupedia сообщает 152C, 194T, 263G в материнской линии; H3s обозначен как вероятный. Без полного митогенома и проверки матрилинии не повышать.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_H_mtDNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "H; кандидат H3s",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 137,
       "name": "Пётр II России",
       "type": "MT",
       "originalBranch": "H3s (по матрилинейной линии)",
-      "suggestedBranch": "H; кандидат H3s",
+      "suggestedBranch": "H; H3s (кандидат)",
       "grade": "C",
-      "verdict": "H3s предложен по 152C, 194T, 263G в контрольном регионе; без полной кодирующей области не считать подтверждённым. Для исторических персон — перенос по матрилинейной родословной.",
+      "verdict": "Eupedia сообщает 152C, 194T, 263G в материнской линии; H3s обозначен как вероятный. Без полного митогенома и проверки матрилинии не повышать.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_H_mtDNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "H; кандидат H3s",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 139,
       "name": "Вильям I Нидерландов",
       "type": "MT",
       "originalBranch": "H3s (по матрилинейной линии)",
-      "suggestedBranch": "H; кандидат H3s",
+      "suggestedBranch": "H; H3s (кандидат)",
       "grade": "C",
-      "verdict": "H3s предложен по 152C, 194T, 263G в контрольном регионе; без полной кодирующей области не считать подтверждённым. Для исторических персон — перенос по матрилинейной родословной.",
+      "verdict": "Eupedia сообщает 152C, 194T, 263G в материнской линии; H3s обозначен как вероятный. Без полного митогенома и проверки матрилинии не повышать.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_H_mtDNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "H; кандидат H3s",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 140,
       "name": "Виктор Эммануэль II Италии",
       "type": "MT",
       "originalBranch": "H3s (по матрилинейной линии)",
-      "suggestedBranch": "H; кандидат H3s",
+      "suggestedBranch": "H; H3s (кандидат)",
       "grade": "C",
-      "verdict": "H3s предложен по 152C, 194T, 263G в контрольном регионе; без полной кодирующей области не считать подтверждённым. Для исторических персон — перенос по матрилинейной родословной.",
+      "verdict": "Eupedia сообщает 152C, 194T, 263G в материнской линии; H3s обозначен как вероятный. Без полного митогенома и проверки матрилинии не повышать.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_H_mtDNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "H; кандидат H3s",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 141,
       "name": "Леопольд II Бельгийский",
       "type": "MT",
       "originalBranch": "H3s (по матрилинейной линии)",
-      "suggestedBranch": "H; кандидат H3s",
+      "suggestedBranch": "H; H3s (кандидат)",
       "grade": "C",
-      "verdict": "H3s предложен по 152C, 194T, 263G в контрольном регионе; без полной кодирующей области не считать подтверждённым. Для исторических персон — перенос по матрилинейной родословной.",
+      "verdict": "Eupedia сообщает 152C, 194T, 263G в материнской линии; H3s обозначен как вероятный. Без полного митогенома и проверки матрилинии не повышать.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_H_mtDNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "H; кандидат H3s",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 144,
       "name": "Анна из Баварии и Венгрии",
       "type": "MT",
       "originalBranch": "не определён",
-      "suggestedBranch": "H1af2a (линия; условно)",
-      "grade": "B/C",
-      "verdict": "Анна Богемская и Венгерская — матрилинейный предок Виктории по Eupedia; при подтверждении всей родословной возможен перенос, не личный тест.",
+      "suggestedBranch": "H1af2 (условно); H1af2a (альтернативное дерево, кандидат)",
+      "grade": "C",
+      "verdict": "Полный митогеном Александры известен; перенос на историческую персону условен до подтверждения непрерывной матрилинейной генеалогии.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_H_mtDNA.shtml",
         "https://doi.org/10.1073/pnas.0811190106",
         "https://forum.molgen.org/index.php?topic=15368.15"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "H1af2a (линия; условно)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Источник 2; Источник 3; Доп. источник 1; Доп. источник 2"
+      }
     },
     {
       "id": 150,
@@ -940,10 +1343,16 @@
       "originalBranch": "H",
       "suggestedBranch": "H",
       "grade": "C",
-      "verdict": "Сообщение о тестировании в BBC, полный митогеном не найден.",
+      "verdict": "iGENEA также утверждает личный mtDNA-тест и H, отчёт митогенома не раскрыт.",
       "urls": [
         "https://www.eupedia.com/genetics/famous_mtdna_by_haplogroup.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "H",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 153,
@@ -951,11 +1360,18 @@
       "type": "MT",
       "originalBranch": "H",
       "suggestedBranch": "H",
-      "grade": "C",
-      "verdict": "Опубликованная широкая атрибуция; более глубокий SNP не установлен.",
+      "grade": "A",
+      "verdict": "ПОВЫСИТЬ ДОСТОВЕРНОСТЬ. Dissing et al. 2007: HVR1 и позиция 7028, повторено в независимой лаборатории. H5a относится к женщине, которую ошибочно считали матерью короля, а не к королю. Глубже не доказано.",
       "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/16687224/",
         "https://www.eupedia.com/genetics/famous_mtdna_by_haplogroup.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "H",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1; Доп. источник 2"
+      }
     },
     {
       "id": 163,
@@ -964,10 +1380,16 @@
       "originalBranch": "J",
       "suggestedBranch": "J",
       "grade": "C",
-      "verdict": "Нет опубликованного полного митогенома и точного субклада.",
+      "verdict": "Нет опубликованного полного митогенома и точного субклада. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://www.eupedia.com/genetics/famous_mtdna_by_haplogroup.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "J",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1"
+      }
     },
     {
       "id": 170,
@@ -976,34 +1398,52 @@
       "originalBranch": "K",
       "suggestedBranch": "K",
       "grade": "C",
-      "verdict": "Публичная вторичная атрибуция; глубокий субклад неизвестен.",
+      "verdict": "Публичная вторичная атрибуция; глубокий субклад неизвестен. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_K_mtDNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "K",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1"
+      }
     },
     {
       "id": 171,
-      "name": "Стيفен Колберт",
+      "name": "Стивен Колберт",
       "type": "MT",
       "originalBranch": "K",
       "suggestedBranch": "K",
       "grade": "C",
-      "verdict": "Публичная вторичная атрибуция; глубокий субклад неизвестен.",
+      "verdict": "Публичная вторичная атрибуция; глубокий субклад неизвестен. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_K_mtDNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "K",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1"
+      }
     },
     {
       "id": 176,
-      "name": "Кондоэзза Райс",
+      "name": "Кондолиза Райс",
       "type": "MT",
       "originalBranch": "L",
       "suggestedBranch": "L (макрогруппа)",
       "grade": "C",
-      "verdict": "Глубже L по имеющимся источникам не установлено; не присваивать L2 по общей частоте.",
+      "verdict": "Глубже L по имеющимся источникам не установлено; не присваивать L2 по общей частоте. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://www.eupedia.com/genetics/famous_mtdna_by_haplogroup.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "L (макрогруппа)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1"
+      }
     },
     {
       "id": 205,
@@ -1011,11 +1451,17 @@
       "type": "MT",
       "originalBranch": "V",
       "suggestedBranch": "V",
-      "grade": "C",
-      "verdict": "Spencer Wells назвал V; более глубокая ветвь не опубликована.",
+      "grade": "B/C",
+      "verdict": "NHGRI 2014, слайд 32: скриншот 23andMe указывает V для Франклина и Боно. Первичные митогеномы не раскрыты, точнее не доказано.",
       "urls": [
         "https://www.eupedia.com/genetics/famous_mtdna_by_haplogroup.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "V",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 210,
@@ -1037,10 +1483,16 @@
       "originalBranch": "T-M70 (глубже не указано в записи)",
       "suggestedBranch": "T-M70",
       "grade": "C",
-      "verdict": "Форумная атрибуция, более глубокий SNP не опубликован.",
+      "verdict": "Форум MolGen перечисляет композитора и борца; глубокий SNP и независимая доказательная цепочка не найдены.",
       "urls": [
         "https://forum.molgen.org/index.php?topic=10564.0"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "T-M70",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 213,
@@ -1059,48 +1511,72 @@
       "name": "Сергей Эйзенштейн",
       "type": "Y",
       "originalBranch": "E-Y15936 (предикция)",
-      "suggestedBranch": "E-Y15936 (STR-прогноз)",
+      "suggestedBranch": "E-Y15936 (STR-предикция)",
       "grade": "C",
-      "verdict": "MolGen прямо обозначает результат как predict по однородцу.",
+      "verdict": "MolGen явно помечает predict., патернальный однофамилец/однородец #75916. Не переносить как SNP-положительный результат.",
       "urls": [
         "https://forum.molgen.org/index.php?topic=1473.75"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "E-Y15936 (STR-прогноз)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 221,
       "name": "Арон Долгопольский",
       "type": "Y",
       "originalBranch": "E-BY7521 / E-BY36678",
-      "suggestedBranch": "E-BY7521 (YFull E-BY36678)",
+      "suggestedBranch": "E-BY7521 (YFull E-BY36678, по MolGen)",
       "grade": "C",
-      "verdict": "MolGen сообщает FTDNA и YFull обозначения результата патернального родственника.",
+      "verdict": "MolGen указывает тест патернального родственника #IN96150. Не опубликована проверяемая родословная.",
       "urls": [
         "https://forum.molgen.org/index.php?topic=1473.75"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "E-BY7521 (YFull E-BY36678)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 222,
       "name": "Захир аль-Умар аз-Зейдани",
       "type": "Y",
       "originalBranch": "E-FGC63283 / E-Y81625",
-      "suggestedBranch": "E-FGC63283 (YFull E-Y81625)",
+      "suggestedBranch": "E-FGC63283 (YFull E-Y81625, по MolGen)",
       "grade": "C",
-      "verdict": "MolGen: патернальный однородец; родословная и происхождение результата не проверены независимо.",
+      "verdict": "MolGen указывает тест патернального однородца #IN119682. Связь с исторической персоной не доказана.",
       "urls": [
         "https://forum.molgen.org/index.php?topic=1473.75"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "E-FGC63283 (YFull E-Y81625)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 223,
       "name": "Габриэль ле Ру",
       "type": "Y",
       "originalBranch": "E-FTC51151 / E-BY6375",
-      "suggestedBranch": "E-FTC51151 (YFull E-BY6375)",
+      "suggestedBranch": "E-FTC51151 (YFull E-BY6375, по MolGen)",
       "grade": "C",
-      "verdict": "MolGen указывает тесты патрилинейных потомков; первичные результаты отдельно не проверены.",
+      "verdict": "MolGen указывает тесты патрилинейных потомков, без доступной проверки ветви и генеалогии.",
       "urls": [
         "https://forum.molgen.org/index.php?topic=1473.75"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "E-FTC51151 (YFull E-BY6375)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 225,
@@ -1122,12 +1598,18 @@
       "name": "Александр Соколов",
       "type": "Y",
       "originalBranch": "G-Y12975",
-      "suggestedBranch": "G-Y12975 (кандидат)",
+      "suggestedBranch": "G-Y12975 (STR-предикция)",
       "grade": "C",
-      "verdict": "Форумная атрибуция; независимая проверка SNP не найдена.",
+      "verdict": "MolGen конкретизирует личный тест SI13158, 37 STR, прогноз. Точный SNP не подтверждён.",
       "urls": [
         "https://forum.molgen.org/index.php?topic=1693.0"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "G-Y12975 (кандидат)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 232,
@@ -1136,11 +1618,17 @@
       "originalBranch": "I2",
       "suggestedBranch": "I-CTS10228 (предположительно)",
       "grade": "C",
-      "verdict": "Известен STR-кластер Din-N родственников; терминальный SNP не подтверждён.",
+      "verdict": "Известен STR-кластер Din-N родственников; терминальный SNP не подтверждён. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://forum.molgen.org/index.php?topic=57.0",
         "https://www.eupedia.com/europe/Haplogroup_I2_Y-DNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "I-CTS10228 (предположительно)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Источник 2"
+      }
     },
     {
       "id": 239,
@@ -1149,10 +1637,16 @@
       "originalBranch": "Q1b1a (предположение о связи)",
       "suggestedBranch": "не установлено; Q1b1a — гипотеза",
       "grade": "D",
-      "verdict": "Нет подтверждённой связи с тестируемым родственником; не использовать как установленную.",
+      "verdict": "Нет подтверждённой связи с тестируемым родственником; не использовать как установленную. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://forum.molgen.org/index.php?topic=3221.0"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "не установлено; Q1b1a — гипотеза",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1"
+      }
     },
     {
       "id": 240,
@@ -1161,10 +1655,16 @@
       "originalBranch": "D-P99 (предположение)",
       "suggestedBranch": "не установлено; D-P99 — гипотеза",
       "grade": "D",
-      "verdict": "Популяционная/родословная гипотеза; без подтверждённых SNP самой персоны или документированных родственников.",
+      "verdict": "Популяционная/родословная гипотеза; без подтверждённых SNP самой персоны или документированных родственников. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://forum.molgen.org/index.php?topic=11854.15"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "не установлено; D-P99 — гипотеза",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1"
+      }
     },
     {
       "id": 241,
@@ -1173,10 +1673,16 @@
       "originalBranch": "D-P99 (предположение)",
       "suggestedBranch": "не установлено; D-P99 — гипотеза",
       "grade": "D",
-      "verdict": "Популяционная/родословная гипотеза; без подтверждённых SNP самой персоны или документированных родственников.",
+      "verdict": "Популяционная/родословная гипотеза; без подтверждённых SNP самой персоны или документированных родственников. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://forum.molgen.org/index.php?topic=11854.15"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "не установлено; D-P99 — гипотеза",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1"
+      }
     },
     {
       "id": 242,
@@ -1185,22 +1691,34 @@
       "originalBranch": "R-FT32400; обсуждается CTS3873",
       "suggestedBranch": "R-FT32400 (кандидат)",
       "grade": "C",
-      "verdict": "Форум сообщает результат предполагаемого патернального потомка Степана Миклухи; CTS3873 обсуждается, не считать эквивалентом автоматически.",
+      "verdict": "MolGen прямо сообщает об автосомном совпаденце; автосомное совпадение само по себе не доказывает непрерывную мужскую линию.",
       "urls": [
         "https://forum.molgen.org/index.php?topic=36.105"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "R-FT32400 (кандидат)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 243,
       "name": "Мухаммед Али",
       "type": "Y",
       "originalBranch": "R1b-L1066 / Z2183",
-      "suggestedBranch": "R-L1066 (YFull R-Z2183, по форуму)",
+      "suggestedBranch": "R-L1066 (R-Z2183 по MolGen)",
       "grade": "C",
-      "verdict": "Ссылка форума на Discover; первичные результаты закрыты; не переносить вывод на всю семью Clay.",
+      "verdict": "Форум ссылается на Discover и результаты предполагаемых кузенов Clay; публичный результат и патрилинейное родство не установлены.",
       "urls": [
         "https://forum.molgen.org/index.php?topic=36.105"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "R-L1066 (YFull R-Z2183, по форуму)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 244,
@@ -1209,22 +1727,34 @@
       "originalBranch": "R1b-FT121274; в обсуждении также L20",
       "suggestedBranch": "R-FT121274 (кандидат)",
       "grade": "C",
-      "verdict": "Форум ссылается на Discover; текущая независимая проверка не выполнена; L20 не подставлять вместо глубокого SNP.",
+      "verdict": "WikiTree перечисляет R-FT121274 среди множества Jackson-линий, но не подтверждает прямой мужской путь к Майклу Джексону.",
       "urls": [
         "https://forum.molgen.org/index.php?topic=36.105"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "R-FT121274 (кандидат)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 253,
       "name": "Галина Бурдонская",
       "type": "MT",
       "originalBranch": "J (глубина не указана в сообщении)",
-      "suggestedBranch": "J",
+      "suggestedBranch": "J (кандидат)",
       "grade": "C",
-      "verdict": "Форумная атрибуция, нет опубликованной проверенной полной последовательности.",
+      "verdict": "MolGen содержит отдельное обсуждение Галины Бурдонской. Чужие J1c2c1 в соседних сообщениях нельзя переносить на неё.",
       "urls": [
         "https://forum.molgen.org/index.php?topic=5323.0"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "J",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 4,
@@ -1244,12 +1774,18 @@
       "name": "Филип Хамман",
       "type": "Y",
       "originalBranch": "G2a3b1",
-      "suggestedBranch": "G-P303",
-      "grade": "B/C",
-      "verdict": "Старое обозначение G2a3b1; сообщается о тестах потомков разных сыновей. SNP глубже не установлен.",
+      "suggestedBranch": "G-P303; G-Z37851 (кандидат)",
+      "grade": "C",
+      "verdict": "В фамильном проекте G-Z37851 у заявленного предка Johann Jacob Hamman; документальная связь с Филипом не установлена.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "G-P303",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 18,
@@ -1328,12 +1864,18 @@
       "name": "Теодор Рузвельт",
       "type": "Y",
       "originalBranch": "Z382 > FGC24333 > S26361 > S16414 > S22349 > FGC24357 > FGC24347 > FGC24356 > S10350 > BY19383 > Y125947 > S14393 > FT268649 > BY213758",
-      "suggestedBranch": "I-BY213758",
+      "suggestedBranch": "I-BY213758 (предикция)",
       "grade": "C",
-      "verdict": "Указан по фамильной линии Roosevelt; прямой тест президентов отсутствует.",
+      "verdict": "УТОЧНИТЬ статус: администраторы I-Z382 перечисляют полную линию Z382 > FGC24333 > S26361 > S16414 > S22349 > FGC24357 > FGC24347 > FGC24356 > S10350 > BY19383 > Y125947 > S14393 > FT268649 > BY213758 (predicted). Не следует повышать до подтверждённого SNP; I-FGC24333 — более широкая групповая атрибуция.",
       "urls": [
         "https://www.eupedia.com/forum/threads/searching-for-famous-i1-individuals.30154/page-3"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "I-BY213758",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 44,
@@ -1354,10 +1896,16 @@
       "originalBranch": "PH908",
       "suggestedBranch": "I-PH908",
       "grade": "C",
-      "verdict": "Отнесение из вторичного источника; первичный результат не найден.",
+      "verdict": "Отнесение из вторичного источника; первичный результат не найден. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://www.eupedia.com/genetics/famous_y-dna_by_haplogroup.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "I-PH908",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1"
+      }
     },
     {
       "id": 56,
@@ -1366,11 +1914,17 @@
       "originalBranch": "L801 > Z170 > CTS6433",
       "suggestedBranch": "I-CTS6433",
       "grade": "C",
-      "verdict": "Образцы, приписанные Наполеону III и потомку; не равнозначны независимой подтверждённой идентификации.",
+      "verdict": "Образцы, приписанные Наполеону III и потомку; не равнозначны независимой подтверждённой идентификации. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://jacqmace.wixsite.com/histoires/adn-bonaparte",
         "https://www.eupedia.com/europe/Haplogroup_I2_Y-DNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "I-CTS6433",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Источник 2"
+      }
     },
     {
       "id": 59,
@@ -1379,10 +1933,16 @@
       "originalBranch": "P58 > YSC0000234 > L858 > Z640",
       "suggestedBranch": "J-Z640",
       "grade": "C",
-      "verdict": "Вторичный источник указывает образец потомка в Syrian DNA project.",
+      "verdict": "Вторичный источник указывает образец потомка в Syrian DNA project. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_J1_Y-DNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "J-Z640",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1"
+      }
     },
     {
       "id": 70,
@@ -1391,22 +1951,34 @@
       "originalBranch": "J2a1b",
       "suggestedBranch": "J2a1b (J-M67, старая номенклатура)",
       "grade": "C",
-      "verdict": "Старое обозначение; SNP первичного теста не проверен.",
+      "verdict": "Старое обозначение; SNP первичного теста не проверен. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://www.eupedia.com/genetics/famous_y-dna_by_haplogroup.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "J2a1b (J-M67, старая номенклатура)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1"
+      }
     },
     {
       "id": 73,
       "name": "Адам Сандлер",
       "type": "Y",
       "originalBranch": "J2a1-Z30390",
-      "suggestedBranch": "J-Z30390",
+      "suggestedBranch": "J-Z30390; J-Y15234 (кандидат группы)",
       "grade": "C",
-      "verdict": "Тест родственника в пересказе.",
+      "verdict": "Форум связывает актёра с Movsha Sandler, b. ca. 1798, Pusalotas. Публичная карта J2 содержит группу Z30390-Y15234, но персональную цепочку и отдельный результат этого образца проверить не удалось.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_J2_Y-DNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "J-Z30390",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1; Доп. источник 2"
+      }
     },
     {
       "id": 76,
@@ -1415,10 +1987,16 @@
       "originalBranch": "J2b2a-Z631",
       "suggestedBranch": "J-Z631",
       "grade": "C",
-      "verdict": "Исходный источник: субклад, нет новых доказательств.",
+      "verdict": "Eupedia сообщает о тесте патрилинейного кузена; более глубокий SNP не раскрыт.",
       "urls": [
         "https://www.eupedia.com/genetics/famous_y-dna_by_haplogroup.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "J-Z631",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 77,
@@ -1427,10 +2005,16 @@
       "originalBranch": "J2b2a-Z8429",
       "suggestedBranch": "J-Z8429",
       "grade": "C",
-      "verdict": "Исходный источник: субклад, нет новых доказательств.",
+      "verdict": "Исходный источник: субклад, нет новых доказательств. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://www.eupedia.com/genetics/famous_y-dna_by_haplogroup.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "J-Z8429",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1"
+      }
     },
     {
       "id": 78,
@@ -1451,34 +2035,52 @@
       "originalBranch": "J2b1a-Y101509",
       "suggestedBranch": "J-Y101509",
       "grade": "C",
-      "verdict": "Исходный источник: субклад, нет новых доказательств.",
+      "verdict": "Исходный источник: субклад, нет новых доказательств. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://www.eupedia.com/genetics/famous_y-dna_by_haplogroup.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "J-Y101509",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1"
+      }
     },
     {
       "id": 82,
-      "name": "Джесс Хейдж",
+      "name": "Джесси Джеймс",
       "type": "Y",
       "originalBranch": "Y2395 > Z284 > L448 > CTS4179 > YP386",
-      "suggestedBranch": "R-YP386 (STR-прогноз)",
+      "suggestedBranch": "R-YP386 (STR-предикция)",
       "grade": "C",
-      "verdict": "Ошибка ФИО: Jesse James (Джесси Джеймс). Вывод NevGen по STR родственника; терминальный SNP не подтверждён.",
+      "verdict": "Исправить имя: Джесси Джеймс. Форум описывает расчёт NevGen по STR родственника; положительный SNP не опубликован.",
       "urls": [
         "https://eupedia.com/forum/threads/famous-r1a-individuals.40103/"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "R-YP386 (STR-прогноз)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 88,
       "name": "Фрэнсис Дрейк",
       "type": "Y",
       "originalBranch": "L664",
-      "suggestedBranch": "R-L664",
+      "suggestedBranch": "R-L664 (кандидат)",
       "grade": "C",
-      "verdict": "Исходная атрибуция по линии Drake; глубже не подтверждено.",
+      "verdict": "Проект Drake содержит линию Francis Drake XVII века из Нью-Джерси; это не английский мореплаватель XVI века. Без документированной связи перенос не доказан.",
       "urls": [
         "https://www.eupedia.com/genetics/famous_y-dna_by_haplogroup.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "R-L664",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 89,
@@ -1499,10 +2101,16 @@
       "originalBranch": "Z280 Pomeranian P269",
       "suggestedBranch": "R-Z280 (P269 — кандидат)",
       "grade": "C",
-      "verdict": "P269 — исходная метка кластера; нет проверенной SNP-атрибуции.",
+      "verdict": "P269 — исходная метка кластера; нет проверенной SNP-атрибуции. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://www.eupedia.com/genetics/famous_y-dna_by_haplogroup.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "R-Z280 (P269 — кандидат)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1"
+      }
     },
     {
       "id": 96,
@@ -1511,10 +2119,16 @@
       "originalBranch": "Z280 > S18681",
       "suggestedBranch": "R-S18681",
       "grade": "C",
-      "verdict": "Исходная атрибуция по линии Amsberg; глубокий SNP не перепроверен.",
+      "verdict": "Исходная атрибуция по линии Amsberg; глубокий SNP не перепроверен. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://www.eupedia.com/genetics/famous_y-dna_by_haplogroup.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "R-S18681",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1"
+      }
     },
     {
       "id": 105,
@@ -1549,10 +2163,16 @@
       "originalBranch": "E-V13 > Z17107",
       "suggestedBranch": "E-Z17107",
       "grade": "C",
-      "verdict": "Исходный источник: предполагаемая линия, независимой генотипизации персоны не найдено.",
+      "verdict": "Исходный источник: предполагаемая линия, независимой генотипизации персоны не найдено. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://www.eupedia.com/genetics/famous_y-dna_by_haplogroup.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "E-Z17107",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1"
+      }
     },
     {
       "id": 119,
@@ -1571,60 +2191,90 @@
       "name": "Николас Кейдж",
       "type": "Y",
       "originalBranch": "M84",
-      "suggestedBranch": "E-M84",
+      "suggestedBranch": "E-M84; E-Z21429 (новый кандидат)",
       "grade": "C",
-      "verdict": "Вторичная атрибуция линии Coppola.",
+      "verdict": "Каталог e1b1b.net приводит более глубокий E-Z21429, но без опубликованного образца или родословной. Сохранить только как гипотезу.",
       "urls": [
         "https://www.eupedia.com/genetics/famous_y-dna_by_haplogroup.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "E-M84",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 126,
       "name": "Адольф Гитлер",
       "type": "Y",
       "originalBranch": "E1b1b",
-      "suggestedBranch": "E-M215 (кандидат)",
+      "suggestedBranch": "E-M215 (кандидат); точный SNP не опубликован",
       "grade": "D",
-      "verdict": "Заявления о тестах родственников, проверяемые SNP и цепочка происхождения не представлены. Не публиковать как подтверждено.",
+      "verdict": "В отличие от старой версии, в 2025 исследователи Aarhus University сообщили об анализе ДНК крови с дивана в бункере (Channel 4). Но доступного первичного SNP-отчёта о гаплогруппе нет. E1b1b из публикации 2010 остаётся косвенным утверждением.",
       "urls": [
         "https://www.eupedia.com/genetics/famous_y-dna_by_haplogroup.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "E-M215 (кандидат)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1; Доп. источник 2; Доп. источник 3"
+      }
     },
     {
       "id": 127,
       "name": "Дэвид Аттенборо",
       "type": "Y",
       "originalBranch": "E1b1b1",
-      "suggestedBranch": "E-M35",
+      "suggestedBranch": "E-M35; E-BY70909 (новый кандидат)",
       "grade": "C",
-      "verdict": "Вторичная атрибуция E1b1b1; глубже не подтверждено.",
+      "verdict": "Университет Leicester подтверждает участие Дэвида в исследовании Y-ДНК фамилий; точный SNP не опубликован в сообщении университета. E-BY70909 назван каталогом e1b1b.net, без раскрытого SNP-теста. Для брата условный перенос.",
       "urls": [
         "https://www.eupedia.com/genetics/famous_y-dna_by_haplogroup.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "E-M35",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1; Доп. источник 2"
+      }
     },
     {
       "id": 128,
       "name": "Ричард Аттенборо",
       "type": "Y",
       "originalBranch": "E1b1b1",
-      "suggestedBranch": "E-M35",
+      "suggestedBranch": "E-M35; E-BY70909 (новый кандидат)",
       "grade": "C",
-      "verdict": "Вторичная атрибуция E1b1b1; глубже не подтверждено.",
+      "verdict": "Университет Leicester подтверждает участие Дэвида в исследовании Y-ДНК фамилий; точный SNP не опубликован в сообщении университета. E-BY70909 назван каталогом e1b1b.net, без раскрытого SNP-теста. Для брата условный перенос.",
       "urls": [
         "https://www.eupedia.com/genetics/famous_y-dna_by_haplogroup.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "E-M35",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1; Доп. источник 2"
+      }
     },
     {
       "id": 132,
       "name": "Кристина Люиза из Оеттингена-Оеттингена",
       "type": "MT",
       "originalBranch": "H3s (вероятно)",
-      "suggestedBranch": "H; кандидат H3s",
+      "suggestedBranch": "H; H3s (кандидат)",
       "grade": "C",
-      "verdict": "H3s предложен по 152C, 194T, 263G в контрольном регионе; без полной кодирующей области не считать подтверждённым. Для исторических персон — перенос по матрилинейной родословной.",
+      "verdict": "Eupedia сообщает 152C, 194T, 263G в материнской линии; H3s обозначен как вероятный. Без полного митогенома и проверки матрилинии не повышать.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_H_mtDNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "H; кандидат H3s",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 146,
@@ -1632,12 +2282,18 @@
       "type": "MT",
       "originalBranch": "H15a1b",
       "suggestedBranch": "H15a1b (кандидат)",
-      "grade": "C",
-      "verdict": "Первичное исследование волос подтвердило редкий HVS1-вариант, но не полный митогеном; H15a1b — вторичное назначение.",
+      "grade": "A/C",
+      "verdict": "Lucotte 2010 сообщает HVS1-профиль волос семьи Наполеона, а не полный митогеном. H15a1b не следует считать прямым результатом.",
       "urls": [
         "https://pubmed.ncbi.nlm.nih.gov/21092341/",
         "https://www.eupedia.com/genetics/famous_mtdna_by_haplogroup.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "H15a1b (кандидат)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Источник 2; Доп. источник 1"
+      }
     },
     {
       "id": 180,
@@ -1645,12 +2301,18 @@
       "type": "MT",
       "originalBranch": "R30b",
       "suggestedBranch": "R30b",
-      "grade": "B/C",
-      "verdict": "Тесты матрилинейных родственниц; более глубокое назначение не опубликовано.",
+      "grade": "B",
+      "verdict": "Пресс-релиз BritainsDNA, размещённый UCL: одинаковая последовательность двух матрилинейных потомков Eliza Kewark. Для Дианы — вывод по родословной, не личный тест; глубже не опубликовано.",
       "urls": [
         "https://www.itv.com/news/update/2013-06-14/prince-william-has-indian-ancestry/",
         "https://www.igenea.com/en/famous-people/diana"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "R30b",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Источник 2; Доп. источник 1"
+      }
     },
     {
       "id": 183,
@@ -1659,11 +2321,17 @@
       "originalBranch": "T2",
       "suggestedBranch": "T2a1a (по материнской линии)",
       "grade": "B/C",
-      "verdict": "Перенос по опубликованной матрилинейной генеалогии общей линии Николая II; не индивидуальный анализ, возможны частные мутации.",
+      "verdict": "Научно подтверждён митогеном Николая II, GenBank FJ656215, и его совпадение с профилем волос из реликвии (Genes 2022). Для этой персоны перенос по матрилинейной схеме Eupedia; отдельный тест и каждая генеалогическая связь не верифицированы. Более глубокий SNP не установлен.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_T_mtDNA.shtml",
         "https://www.mdpi.com/2073-4425/13/2/202"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "T2a1a (по материнской линии)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Источник 2; Доп. источник 1; Доп. источник 2"
+      }
     },
     {
       "id": 184,
@@ -1685,11 +2353,17 @@
       "originalBranch": "T2",
       "suggestedBranch": "T2a1a (по материнской линии)",
       "grade": "B/C",
-      "verdict": "Перенос по опубликованной матрилинейной генеалогии общей линии Николая II; не индивидуальный анализ, возможны частные мутации.",
+      "verdict": "Научно подтверждён митогеном Николая II, GenBank FJ656215, и его совпадение с профилем волос из реликвии (Genes 2022). Для этой персоны перенос по матрилинейной схеме Eupedia; отдельный тест и каждая генеалогическая связь не верифицированы. Более глубокий SNP не установлен.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_T_mtDNA.shtml",
         "https://www.mdpi.com/2073-4425/13/2/202"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "T2a1a (по материнской линии)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Источник 2; Доп. источник 1; Доп. источник 2"
+      }
     },
     {
       "id": 186,
@@ -1698,11 +2372,17 @@
       "originalBranch": "T2",
       "suggestedBranch": "T2a1a (по материнской линии)",
       "grade": "B/C",
-      "verdict": "Перенос по опубликованной матрилинейной генеалогии общей линии Николая II; не индивидуальный анализ, возможны частные мутации.",
+      "verdict": "Научно подтверждён митогеном Николая II, GenBank FJ656215, и его совпадение с профилем волос из реликвии (Genes 2022). Для этой персоны перенос по матрилинейной схеме Eupedia; отдельный тест и каждая генеалогическая связь не верифицированы. Более глубокий SNP не установлен.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_T_mtDNA.shtml",
         "https://www.mdpi.com/2073-4425/13/2/202"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "T2a1a (по материнской линии)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Источник 2; Доп. источник 1; Доп. источник 2"
+      }
     },
     {
       "id": 187,
@@ -1711,11 +2391,17 @@
       "originalBranch": "T2",
       "suggestedBranch": "T2a1a (по материнской линии)",
       "grade": "B/C",
-      "verdict": "Перенос по опубликованной матрилинейной генеалогии общей линии Николая II; не индивидуальный анализ, возможны частные мутации.",
+      "verdict": "Научно подтверждён митогеном Николая II, GenBank FJ656215, и его совпадение с профилем волос из реликвии (Genes 2022). Для этой персоны перенос по матрилинейной схеме Eupedia; отдельный тест и каждая генеалогическая связь не верифицированы. Более глубокий SNP не установлен.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_T_mtDNA.shtml",
         "https://www.mdpi.com/2073-4425/13/2/202"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "T2a1a (по материнской линии)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Источник 2; Доп. источник 1; Доп. источник 2"
+      }
     },
     {
       "id": 188,
@@ -1724,37 +2410,55 @@
       "originalBranch": "T2",
       "suggestedBranch": "T2a1a (по материнской линии)",
       "grade": "B/C",
-      "verdict": "Перенос по опубликованной матрилинейной генеалогии общей линии Николая II; не индивидуальный анализ, возможны частные мутации.",
+      "verdict": "Научно подтверждён митогеном Николая II, GenBank FJ656215, и его совпадение с профилем волос из реликвии (Genes 2022). Для этой персоны перенос по матрилинейной схеме Eupedia; отдельный тест и каждая генеалогическая связь не верифицированы. Более глубокий SNP не установлен.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_T_mtDNA.shtml",
         "https://www.mdpi.com/2073-4425/13/2/202"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "T2a1a (по материнской линии)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Источник 2; Доп. источник 1; Доп. источник 2"
+      }
     },
     {
       "id": 189,
-      "name": "Джеймс Кэрни, 3-й дук Фифе",
+      "name": "Джеймс Карнеги, 3-й герцог Файф",
       "type": "MT",
       "originalBranch": "T2",
       "suggestedBranch": "T2a1a (по материнской линии)",
       "grade": "B/C",
-      "verdict": "Перенос по опубликованной матрилинейной генеалогии общей линии Николая II; не индивидуальный анализ, возможны частные мутации.",
+      "verdict": "Научно подтверждён митогеном Николая II, GenBank FJ656215, и его совпадение с профилем волос из реликвии (Genes 2022). Для этой персоны перенос по матрилинейной схеме Eupedia; отдельный тест и каждая генеалогическая связь не верифицированы. Более глубокий SNP не установлен.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_T_mtDNA.shtml",
         "https://www.mdpi.com/2073-4425/13/2/202"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "T2a1a (по материнской линии)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Источник 2; Доп. источник 1; Доп. источник 2"
+      }
     },
     {
       "id": 190,
-      "name": "Маурисс Нассау, принц Оранж",
+      "name": "Мориц Оранский",
       "type": "MT",
       "originalBranch": "T2",
       "suggestedBranch": "T2a1a (по материнской линии)",
       "grade": "B/C",
-      "verdict": "Перенос по опубликованной матрилинейной генеалогии общей линии Николая II; не индивидуальный анализ, возможны частные мутации.",
+      "verdict": "Научно подтверждён митогеном Николая II, GenBank FJ656215, и его совпадение с профилем волос из реликвии (Genes 2022). Для этой персоны перенос по матрилинейной схеме Eupedia; отдельный тест и каждая генеалогическая связь не верифицированы. Более глубокий SNP не установлен.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_T_mtDNA.shtml",
         "https://www.mdpi.com/2073-4425/13/2/202"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "T2a1a (по материнской линии)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Источник 2; Доп. источник 1; Доп. источник 2"
+      }
     },
     {
       "id": 191,
@@ -1763,11 +2467,17 @@
       "originalBranch": "T2",
       "suggestedBranch": "T2a1a (по материнской линии)",
       "grade": "B/C",
-      "verdict": "Перенос по опубликованной матрилинейной генеалогии общей линии Николая II; не индивидуальный анализ, возможны частные мутации.",
+      "verdict": "Научно подтверждён митогеном Николая II, GenBank FJ656215, и его совпадение с профилем волос из реликвии (Genes 2022). Для этой персоны перенос по матрилинейной схеме Eupedia; отдельный тест и каждая генеалогическая связь не верифицированы. Более глубокий SNP не установлен.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_T_mtDNA.shtml",
         "https://www.mdpi.com/2073-4425/13/2/202"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "T2a1a (по материнской линии)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Источник 2; Доп. источник 1; Доп. источник 2"
+      }
     },
     {
       "id": 192,
@@ -1776,11 +2486,17 @@
       "originalBranch": "T2",
       "suggestedBranch": "T2a1a (по материнской линии)",
       "grade": "B/C",
-      "verdict": "Перенос по опубликованной матрилинейной генеалогии общей линии Николая II; не индивидуальный анализ, возможны частные мутации.",
+      "verdict": "Научно подтверждён митогеном Николая II, GenBank FJ656215, и его совпадение с профилем волос из реликвии (Genes 2022). Для этой персоны перенос по матрилинейной схеме Eupedia; отдельный тест и каждая генеалогическая связь не верифицированы. Более глубокий SNP не установлен.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_T_mtDNA.shtml",
         "https://www.mdpi.com/2073-4425/13/2/202"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "T2a1a (по материнской линии)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Источник 2; Доп. источник 1; Доп. источник 2"
+      }
     },
     {
       "id": 193,
@@ -1789,11 +2505,17 @@
       "originalBranch": "T2",
       "suggestedBranch": "T2a1a (по материнской линии)",
       "grade": "B/C",
-      "verdict": "Перенос по опубликованной матрилинейной генеалогии общей линии Николая II; не индивидуальный анализ, возможны частные мутации.",
+      "verdict": "Научно подтверждён митогеном Николая II, GenBank FJ656215, и его совпадение с профилем волос из реликвии (Genes 2022). Для этой персоны перенос по матрилинейной схеме Eupedia; отдельный тест и каждая генеалогическая связь не верифицированы. Более глубокий SNP не установлен.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_T_mtDNA.shtml",
         "https://www.mdpi.com/2073-4425/13/2/202"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "T2a1a (по материнской линии)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Источник 2; Доп. источник 1; Доп. источник 2"
+      }
     },
     {
       "id": 194,
@@ -1802,11 +2524,17 @@
       "originalBranch": "T2",
       "suggestedBranch": "T2a1a (по материнской линии)",
       "grade": "B/C",
-      "verdict": "Перенос по опубликованной матрилинейной генеалогии общей линии Николая II; не индивидуальный анализ, возможны частные мутации.",
+      "verdict": "Научно подтверждён митогеном Николая II, GenBank FJ656215, и его совпадение с профилем волос из реликвии (Genes 2022). Для этой персоны перенос по матрилинейной схеме Eupedia; отдельный тест и каждая генеалогическая связь не верифицированы. Более глубокий SNP не установлен.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_T_mtDNA.shtml",
         "https://www.mdpi.com/2073-4425/13/2/202"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "T2a1a (по материнской линии)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Источник 2; Доп. источник 1; Доп. источник 2"
+      }
     },
     {
       "id": 195,
@@ -1815,11 +2543,17 @@
       "originalBranch": "T2",
       "suggestedBranch": "T2a1a (по материнской линии)",
       "grade": "B/C",
-      "verdict": "Перенос по опубликованной матрилинейной генеалогии общей линии Николая II; не индивидуальный анализ, возможны частные мутации.",
+      "verdict": "Научно подтверждён митогеном Николая II, GenBank FJ656215, и его совпадение с профилем волос из реликвии (Genes 2022). Для этой персоны перенос по матрилинейной схеме Eupedia; отдельный тест и каждая генеалогическая связь не верифицированы. Более глубокий SNP не установлен.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_T_mtDNA.shtml",
         "https://www.mdpi.com/2073-4425/13/2/202"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "T2a1a (по материнской линии)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Источник 2; Доп. источник 1; Доп. источник 2"
+      }
     },
     {
       "id": 196,
@@ -1828,11 +2562,17 @@
       "originalBranch": "T2",
       "suggestedBranch": "T2a1a (по материнской линии)",
       "grade": "B/C",
-      "verdict": "Перенос по опубликованной матрилинейной генеалогии общей линии Николая II; не индивидуальный анализ, возможны частные мутации.",
+      "verdict": "Научно подтверждён митогеном Николая II, GenBank FJ656215, и его совпадение с профилем волос из реликвии (Genes 2022). Для этой персоны перенос по матрилинейной схеме Eupedia; отдельный тест и каждая генеалогическая связь не верифицированы. Более глубокий SNP не установлен.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_T_mtDNA.shtml",
         "https://www.mdpi.com/2073-4425/13/2/202"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "T2a1a (по материнской линии)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Источник 2; Доп. источник 1; Доп. источник 2"
+      }
     },
     {
       "id": 197,
@@ -1841,11 +2581,17 @@
       "originalBranch": "T2",
       "suggestedBranch": "T2a1a (по материнской линии)",
       "grade": "B/C",
-      "verdict": "Перенос по опубликованной матрилинейной генеалогии общей линии Николая II; не индивидуальный анализ, возможны частные мутации.",
+      "verdict": "Научно подтверждён митогеном Николая II, GenBank FJ656215, и его совпадение с профилем волос из реликвии (Genes 2022). Для этой персоны перенос по матрилинейной схеме Eupedia; отдельный тест и каждая генеалогическая связь не верифицированы. Более глубокий SNP не установлен.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_T_mtDNA.shtml",
         "https://www.mdpi.com/2073-4425/13/2/202"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "T2a1a (по материнской линии)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Источник 2; Доп. источник 1; Доп. источник 2"
+      }
     },
     {
       "id": 198,
@@ -1854,11 +2600,17 @@
       "originalBranch": "T2",
       "suggestedBranch": "T2a1a (по материнской линии)",
       "grade": "B/C",
-      "verdict": "Перенос по опубликованной матрилинейной генеалогии общей линии Николая II; не индивидуальный анализ, возможны частные мутации.",
+      "verdict": "Научно подтверждён митогеном Николая II, GenBank FJ656215, и его совпадение с профилем волос из реликвии (Genes 2022). Для этой персоны перенос по матрилинейной схеме Eupedia; отдельный тест и каждая генеалогическая связь не верифицированы. Более глубокий SNP не установлен.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_T_mtDNA.shtml",
         "https://www.mdpi.com/2073-4425/13/2/202"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "T2a1a (по материнской линии)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Источник 2; Доп. источник 1; Доп. источник 2"
+      }
     },
     {
       "id": 199,
@@ -1867,11 +2619,17 @@
       "originalBranch": "T2",
       "suggestedBranch": "T2a1a (по материнской линии)",
       "grade": "B/C",
-      "verdict": "Перенос по опубликованной матрилинейной генеалогии общей линии Николая II; не индивидуальный анализ, возможны частные мутации.",
+      "verdict": "Научно подтверждён митогеном Николая II, GenBank FJ656215, и его совпадение с профилем волос из реликвии (Genes 2022). Для этой персоны перенос по матрилинейной схеме Eupedia; отдельный тест и каждая генеалогическая связь не верифицированы. Более глубокий SNP не установлен.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_T_mtDNA.shtml",
         "https://www.mdpi.com/2073-4425/13/2/202"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "T2a1a (по материнской линии)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Источник 2; Доп. источник 1; Доп. источник 2"
+      }
     },
     {
       "id": 200,
@@ -1880,24 +2638,36 @@
       "originalBranch": "T2",
       "suggestedBranch": "T2a1a (по материнской линии)",
       "grade": "B/C",
-      "verdict": "Перенос по опубликованной матрилинейной генеалогии общей линии Николая II; не индивидуальный анализ, возможны частные мутации.",
+      "verdict": "Научно подтверждён митогеном Николая II, GenBank FJ656215, и его совпадение с профилем волос из реликвии (Genes 2022). Для этой персоны перенос по матрилинейной схеме Eupedia; отдельный тест и каждая генеалогическая связь не верифицированы. Более глубокий SNP не установлен.",
       "urls": [
         "https://www.eupedia.com/europe/Haplogroup_T_mtDNA.shtml",
         "https://www.mdpi.com/2073-4425/13/2/202"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "T2a1a (по материнской линии)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Источник 2; Доп. источник 1; Доп. источник 2"
+      }
     },
     {
       "id": 201,
       "name": "Джесси Джеймс",
       "type": "MT",
       "originalBranch": "T2",
-      "suggestedBranch": "T2 (кандидат глубже не проверен)",
+      "suggestedBranch": "T2 (HVR-профиль)",
       "grade": "A/C",
-      "verdict": "HVR-профиль получен в исследовании останков и материнских родственников; отдельная более глубокая ветвь не подтверждена.",
+      "verdict": "Stone et al. 2001: последовательности зубов, волос и двух материнских родственников совпали. HVR1 16126C, 16274A, 16294T, 16296T, 16304C (вторичная таблица); без кодирующей области точнее T2 не доказано.",
       "urls": [
         "https://pubmed.ncbi.nlm.nih.gov/11210907/",
         "https://www.eupedia.com/europe/Haplogroup_T_mtDNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "T2 (кандидат глубже не проверен)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Источник 2; Доп. источник 1; Доп. источник 2"
+      }
     },
     {
       "id": 204,
@@ -1905,11 +2675,17 @@
       "type": "MT",
       "originalBranch": "V",
       "suggestedBranch": "V",
-      "grade": "C",
-      "verdict": "Исходная широкая атрибуция; данных о точном митогеноме нет.",
+      "grade": "B/C",
+      "verdict": "NHGRI 2014, слайд 32: скриншот 23andMe указывает V для Франклина и Боно. Первичные митогеномы не раскрыты, точнее не доказано.",
       "urls": [
         "https://www.eupedia.com/genetics/famous_mtdna_by_haplogroup.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "V",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 207,
@@ -1930,10 +2706,16 @@
       "originalBranch": "T-M70",
       "suggestedBranch": "T-M70",
       "grade": "C",
-      "verdict": "Форумная атрибуция, более глубокий SNP не опубликован.",
+      "verdict": "Форум MolGen перечисляет композитора и борца; глубокий SNP и независимая доказательная цепочка не найдены.",
       "urls": [
         "https://forum.molgen.org/index.php?topic=10564.0"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "T-M70",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 215,
@@ -1942,11 +2724,17 @@
       "originalBranch": "E-V13",
       "suggestedBranch": "E-M35; кандидат E-V13",
       "grade": "C",
-      "verdict": "Discover указывает E-M35, публичный результат Garibaldi также E-M35. E-V13 не доказан для исторической персоны.",
+      "verdict": "Discover указывает E-M35, публичный результат Garibaldi также E-M35. E-V13 не доказан для исторической персоны. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://ftdnastat.github.io/en/clade/e-m96/",
         "https://www.familytreedna.com/public/Italy?iframe=ydna-results-overview"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "E-M35; кандидат E-V13",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Источник 2"
+      }
     },
     {
       "id": 216,
@@ -1955,60 +2743,90 @@
       "originalBranch": "E-BY172399",
       "suggestedBranch": "E-BY172399 (кандидат)",
       "grade": "C",
-      "verdict": "MolGen указывает гаплотипы родственных мужских линий, прямой SNP не подтверждён.",
+      "verdict": "MolGen: гаплотипы родственников, личный тест не раскрыт.",
       "urls": [
         "https://forum.molgen.org/index.php?topic=1473.30"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "E-BY172399 (кандидат)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 217,
       "name": "Теодор фон Карман",
       "type": "Y",
       "originalBranch": "E-BY36678",
-      "suggestedBranch": "E-BY36678",
+      "suggestedBranch": "E-BY36678 (кандидат)",
       "grade": "C",
-      "verdict": "Исходный форумный результат, первичный генотип и родословная отдельно не подтверждены.",
+      "verdict": "MolGen: гаплотипы родственников, без доказанной цепочки и независимого отчёта.",
       "urls": [
         "https://forum.molgen.org/index.php?topic=1473.30"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "E-BY36678",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 224,
       "name": "Евгений Гришковец",
       "type": "Y",
       "originalBranch": "G2a",
-      "suggestedBranch": "G2a (G-P15)",
+      "suggestedBranch": "G-P15 (G2a)",
       "grade": "C",
-      "verdict": "Форумное сообщение; точный SNP не установлен.",
+      "verdict": "Форум содержит только краткое утверждение G2a, без отчёта личного теста.",
       "urls": [
         "https://forum.molgen.org/index.php?topic=1693.0"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "G2a (G-P15)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 228,
       "name": "Уоррен Баффет",
       "type": "Y",
       "originalBranch": "I1",
-      "suggestedBranch": "I-M253",
+      "suggestedBranch": "I-M253 (I1)",
       "grade": "B/C",
-      "verdict": "23andMe сообщила о личных тестах двух Баффеттов и отсутствии тесного родства; I1 назван во вторичном источнике, подветви неизвестны.",
+      "verdict": "NHGRI 2014, слайд 31: на скриншоте 23andMe обе персоны отнесены к I1. Существование публичного результата подтверждается, точные downstream SNP не раскрыты.",
       "urls": [
         "https://www.23andme.org/blog/articles/haplogroups-of-the-rich-and-famous/",
         "https://www.eupedia.com/europe/Haplogroup_I1_Y-DNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "I-M253",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Источник 2; Доп. источник 1"
+      }
     },
     {
       "id": 229,
       "name": "Джимми Баффет",
       "type": "Y",
       "originalBranch": "I1",
-      "suggestedBranch": "I-M253",
+      "suggestedBranch": "I-M253 (I1)",
       "grade": "B/C",
-      "verdict": "23andMe сообщила о личных тестах двух Баффеттов и отсутствии тесного родства; I1 назван во вторичном источнике, подветви неизвестны.",
+      "verdict": "NHGRI 2014, слайд 31: на скриншоте 23andMe обе персоны отнесены к I1. Существование публичного результата подтверждается, точные downstream SNP не раскрыты.",
       "urls": [
         "https://www.23andme.org/blog/articles/haplogroups-of-the-rich-and-famous/",
         "https://www.eupedia.com/europe/Haplogroup_I1_Y-DNA.shtml"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "I-M253",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Источник 2; Доп. источник 1"
+      }
     },
     {
       "id": 230,
@@ -2017,10 +2835,16 @@
       "originalBranch": "I2",
       "suggestedBranch": "I2 (I-P215)",
       "grade": "C",
-      "verdict": "Форумное сообщение, точный SNP и непрерывная линия не подтверждены.",
+      "verdict": "Форумные сообщения не сопровождаются достаточной независимой доказательной цепочкой; более глубокие SNP не подтверждены.",
       "urls": [
         "https://forum.molgen.org/index.php?topic=57.0"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "I2 (I-P215)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 231,
@@ -2029,10 +2853,16 @@
       "originalBranch": "I2",
       "suggestedBranch": "I2 (I-P215)",
       "grade": "C",
-      "verdict": "Форумное сообщение, точный SNP и непрерывная линия не подтверждены.",
+      "verdict": "Форумные сообщения не сопровождаются достаточной независимой доказательной цепочкой; более глубокие SNP не подтверждены.",
       "urls": [
         "https://forum.molgen.org/index.php?topic=57.0"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "I2 (I-P215)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 233,
@@ -2041,10 +2871,16 @@
       "originalBranch": "I2",
       "suggestedBranch": "I2 (I-P215)",
       "grade": "C",
-      "verdict": "Форумное сообщение, точный SNP и непрерывная линия не подтверждены.",
+      "verdict": "Форумные сообщения не сопровождаются достаточной независимой доказательной цепочкой; более глубокие SNP не подтверждены.",
       "urls": [
         "https://forum.molgen.org/index.php?topic=57.0"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "I2 (I-P215)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 234,
@@ -2053,10 +2889,16 @@
       "originalBranch": "I2",
       "suggestedBranch": "I2 (I-P215)",
       "grade": "C",
-      "verdict": "Форумное сообщение, точный SNP и непрерывная линия не подтверждены.",
+      "verdict": "Форумные сообщения не сопровождаются достаточной независимой доказательной цепочкой; более глубокие SNP не подтверждены.",
       "urls": [
         "https://forum.molgen.org/index.php?topic=57.0"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "I2 (I-P215)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 235,
@@ -2065,10 +2907,16 @@
       "originalBranch": "J1",
       "suggestedBranch": "J-M267",
       "grade": "C",
-      "verdict": "Форумная атрибуция J1; глубже не подтверждено.",
+      "verdict": "Форумная атрибуция; первичное SNP-типирование не найдено.",
       "urls": [
         "https://forum.molgen.org/index.php?topic=1846.15"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "J-M267",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 236,
@@ -2077,35 +2925,53 @@
       "originalBranch": "J2",
       "suggestedBranch": "J-M172",
       "grade": "C",
-      "verdict": "Форумная атрибуция J2; глубже не подтверждено.",
+      "verdict": "Форумная атрибуция J2; глубже не подтверждено. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
       "urls": [
         "https://forum.molgen.org/index.php?topic=849.0"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "J-M172",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1"
+      }
     },
     {
       "id": 237,
       "name": "Роберт Трухильо",
       "type": "Y",
       "originalBranch": "Q-CTS1780",
-      "suggestedBranch": "Q-CTS1780",
+      "suggestedBranch": "Q-CTS1780 (кандидат)",
       "grade": "C",
-      "verdict": "Форумное сообщение, первичный результат не проверен.",
+      "verdict": "MolGen сообщает тест родственника по мужской линии. Родословная и полный SNP-отчёт не опубликованы.",
       "urls": [
         "https://forum.molgen.org/index.php?topic=3221.0"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "Q-CTS1780",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Доп. источник 1"
+      }
     },
     {
       "id": 249,
       "name": "Александра Фёдоровна",
       "type": "MT",
       "originalBranch": "H1af2a (ветвь обсуждается как H1af2)",
-      "suggestedBranch": "H1af2a (YFull); H1af2 (FTDNA/PhyloTree)",
+      "suggestedBranch": "H1af2 (A); H1af2a (современное альтернативное обозначение, B)",
       "grade": "A/B",
-      "verdict": "Полный митогеном Александры и двух материнских родственников Виктории совпадает; H1af2a приведён в современной вторичной классификации YFull, оригинальное исследование H1. Виктория — по родословной.",
+      "verdict": "Genes 2022: полное совпадение с митогеномом Александры (FJ656214); определяющий C4137T. H1af2a приводится в альтернативной классификации; прямой узел YFull не удалось повторно открыть.",
       "urls": [
         "https://doi.org/10.1073/pnas.0811190106",
         "https://forum.molgen.org/index.php?topic=15368.15"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "H1af2a (YFull); H1af2 (FTDNA/PhyloTree)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Источник 2; Доп. источник 1; Доп. источник 2; Доп. источник 3"
+      }
     },
     {
       "id": 252,
@@ -2125,13 +2991,26 @@
       "name": "Королева Виктория",
       "type": "MT",
       "originalBranch": "H1af2a",
-      "suggestedBranch": "H1af2a (YFull); H1af2 (FTDNA/PhyloTree)",
-      "grade": "A/B",
-      "verdict": "Полный митогеном Александры и двух материнских родственников Виктории совпадает; H1af2a приведён в современной вторичной классификации YFull, оригинальное исследование H1. Виктория — по родословной.",
+      "suggestedBranch": "H1af2 (B); H1af2a (альтернативное обозначение, кандидат)",
+      "grade": "B",
+      "verdict": "У Виктории не личный тест: профиль потомков по прямой материнской линии, включая Александру. Genes 2022 явно называет H1af2, C4137T.",
       "urls": [
         "https://doi.org/10.1073/pnas.0811190106",
         "https://forum.molgen.org/index.php?topic=15368.15"
-      ]
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "H1af2a (YFull); H1af2 (FTDNA/PhyloTree)",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Источник 2; Доп. источник 1; Доп. источник 2"
+      }
     }
-  ]
+  ],
+  "recheck": {
+    "date": "2026-12-07",
+    "sourceFile": "Вставленный текст.txt",
+    "sha256": "9b12706a813f77ad24a14bb1e6f64dafc5faebc836a81d840044acfeffaf2c69",
+    "records": 145,
+    "sourceLinks": "Pasted TSV contains source labels only; previous URLs retained, independently verified DOI added for ID 99."
+  }
 }

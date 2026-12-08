@@ -21,9 +21,9 @@ test('neighboring R-Z280 and R-L1029 share Z282 within the age cutoff',()=>{
  const user=['M207','M173','M420','M198','M417','Z282','M458','CTS11962','L1029'].map((snp,i)=>({snp,years:[28000,22000,17000,8500,5300,4800,4300,3100,null][i]}));
  const other=['M207','M173','M420','M198','M417','Z282','Z280','Z92'].map(snp=>({snp}));
  const people=[{id:1,type:'Y',branch:'R-YP682',reviewGrade:'A'},{id:2,type:'Y',branch:'R-Z93',reviewGrade:'C'}];
- const matches=findCatalogKin(people,'L1029',user,{1:{path:other}});
+ const matches=findCatalogKin(people,'L1029',user,{1:{reportedBranch:'R-YP682',path:other}});
  assert.deepEqual(matches.map(x=>[x.person.id,x.shared]),[[1,'Z282']]);
- assert.equal(findCatalogKin(people,'L1029',user,{1:{path:other}},4000).length,0);
+ assert.equal(findCatalogKin(people,'L1029',user,{1:{reportedBranch:'R-YP682',path:other}},4000).length,0);
 });
 
 test('catalog snapshot returns reviewed R-Z282 neighbors for R-L1029',()=>{
@@ -56,8 +56,15 @@ test('published catalog has mtDNA H1af2 matches and a broad Y T group',()=>{
  vm.runInNewContext(fs.readFileSync(new URL('../data.js',import.meta.url),'utf8'),context);
  vm.runInNewContext(fs.readFileSync(new URL('../display-records.js',import.meta.url),'utf8'),context);
  const people=context.window.HAPLO_DISPLAY_RECORDS;
- assert.deepEqual(Array.from(findMtKin(people,'H1af2').matches,x=>x.person.id),[250,251]);
+ assert.deepEqual(Array.from(findMtKin(people,'H1af2').matches,x=>x.person.id),[249,250,251,259]);
  assert.equal(findBroadYKin(people,'T-M184',[{snp:'M184'}]).matches.length,5);
+});
+
+test('changed subclades cannot reuse an obsolete kinship path',()=>{
+ const people=[{id:99,type:'Y',reviewGrade:'A',branch:'R-ARP10'}];
+ const userPath=[{snp:'M207',years:28000},{snp:'Z282',years:4700}];
+ const stale={99:{reportedBranch:'R-SUR51',path:userPath}};
+ assert.equal(findCatalogKin(people,'Z282',userPath,stale).length,0);
 });
 
 test('FTDNAStat page parsing retains Discover range and source path',()=>{
