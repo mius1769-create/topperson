@@ -3,10 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101b2b">
+  <meta name="theme-color" content="#f6faf8">
   <meta name="description" content="Интерактивное дерево гаплогрупп и известных людей с проверяемыми источниками.">
   <title>Линии истории — дерево гаплогрупп</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="theme-light.css">
 </head>
 <body>
   <header class="topbar">
@@ -16,7 +17,15 @@
   <main id="top">
     <section class="hero">
       <div class="hero-copy"><div class="eyebrow" id="hero-kicker">ГЕНЕТИЧЕСКАЯ ГЕНЕАЛОГИЯ • ОТКРЫТЫЙ ПРОЕКТ</div><h1 id="hero-title">У каждой ветви<br><em>есть история.</em></h1><p id="hero-desc">Исследуйте Y-ДНК и материнские линии известных людей. В каждой записи показаны обозначение ветви, способ определения и источник из базы Генопоиска.</p><div class="hero-actions"><a class="primary hero-find" href="cousins.html" id="hero-find">Найти свою линию <span aria-hidden="true">↗</span></a><a class="hero-tree-link" href="tree.html"><span id="hero-cta">Исследовать древо</span> <span aria-hidden="true">→</span></a></div></div>
-      <div class="hero-art"><a class="hero-person hero-p1" href="tree.html?person=91"><img src="assets/tom-hanks.png" alt=""><span>Том Хэнкс <small>R1a</small></span></a><a class="hero-person hero-p2" href="tree.html?person=119"><img src="assets/napoleon.png" alt=""><span>Наполеон <small>E1b1b</small></span></a><a class="hero-person hero-p3" href="tree.html?person=4"><img src="assets/stalin.png" alt=""><span>Иосиф Сталин <small>G2a</small></span></a><a class="hero-person hero-p4" href="tree.html?person=3"><img src="assets/richard-iii.png" alt=""><span>Ричард III <small>G2</small></span></a><span class="art-label" id="art-label" hidden></span></div>
+      <div class="hero-art">
+        <img class="hero-globe" src="assets/hero-globe-v2.png" alt="" aria-hidden="true">
+        <svg class="hero-links" viewBox="0 0 760 650" preserveAspectRatio="none" aria-hidden="true"><path d="M 175 190 L 391 362 L 617 173 L 175 190"/><circle cx="175" cy="190" r="7"/><circle cx="391" cy="362" r="9"/><circle cx="617" cy="173" r="7"/></svg>
+        <img class="hero-modern" src="assets/hero-modern-man-v2.png" alt="" aria-hidden="true">
+        <a class="hero-person hero-p1" href="tree.html?person=89"><img src="assets/user-89.jpg" alt=""><span>Сомерлед из Аргилла <small>R-L448</small></span></a>
+        <a class="hero-person hero-p2" href="tree.html?person=97"><img src="assets/user-97.jpg" alt=""><span>Александр Пушкин <small>R-Z92</small></span></a>
+        <a class="hero-node" href="cousins.html?type=y&amp;clade=R-L1029"><strong>R-Z282</strong><span id="hero-node-label">общий узел ветвей</span> <span aria-hidden="true">↗</span></a>
+        <span class="hero-visual-note" id="hero-visual-note">Иллюстрация поиска общей ветви</span>
+      </div>
     </section>
     <section class="featured" aria-label="Персоны проекта"><div class="featured-head"><h2 id="featured-title">Персоны проекта</h2><a href="#tree" id="featured-all">Смотреть всех персон →</a></div><div class="featured-grid"><a href="tree.html?person=91" class="featured-card"><img src="assets/tom-hanks.png" alt=""><span><strong>Том Хэнкс</strong><small>R1a · Y-ДНК</small></span></a><a href="tree.html?person=119" class="featured-card"><img src="assets/napoleon.png" alt=""><span><strong>Наполеон Бонапарт</strong><small>E1b1b · Y-ДНК</small></span></a><a href="tree.html?person=4" class="featured-card"><img src="assets/stalin.png" alt=""><span><strong>Иосиф Сталин</strong><small>G2a · Y-ДНК</small></span></a><a href="tree.html?person=3" class="featured-card"><img src="assets/richard-iii.png" alt=""><span><strong>Ричард III</strong><small>G2 · Y-ДНК</small></span></a></div></section>
     <section class="stats" aria-label="Состав базы"><div><strong id="stat-records-count"></strong><span id="stat-records">исходных записей</span></div><div><strong id="stat-public-count"></strong><span id="stat-public">публичных карточек</span></div><div><strong id="stat-y-count"></strong><span id="stat-y">карточек Y-ДНК</span></div><div><strong id="stat-mt-count"></strong><span id="stat-mt">карточек мтДНК</span></div><div class="stats-note" id="stats-note">Публичный каталог не включает неопубликованные записи и повторные карточки одной персоны.</div></section>
