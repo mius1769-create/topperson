@@ -3,15 +3,18 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {applyReview} from '../review-policy.js';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
-const sourcePeople=JSON.parse(fs.readFileSync(path.join(root,'data/people.json'),'utf8'));
+const originalPeople=JSON.parse(fs.readFileSync(path.join(root,'data/people.json'),'utf8'));
+const notable=JSON.parse(fs.readFileSync(path.join(root,'data/ftdnastat-notables.json'),'utf8')).records;
+const sourcePeople=[...originalPeople,...notable.map(entry=>entry.person)];
 const review=JSON.parse(fs.readFileSync(path.join(root,'data/subclade-review.json'),'utf8'));
-const biographies=JSON.parse(fs.readFileSync(path.join(root,'data/biographies.json'),'utf8'));
+const biographies={...JSON.parse(fs.readFileSync(path.join(root,'data/biographies.json'),'utf8')),...Object.fromEntries(notable.map(entry=>[entry.person.id,entry.biography]))};
 const byId=new Map(review.records.map(r=>[r.id,r]));
 const people=sourcePeople.map(p=>{
  const reviewed=applyReview(p,byId.get(p.id));
  return biographies[p.id]?{...reviewed,biography:biographies[p.id]}:reviewed;
 });
 const translations=JSON.parse(fs.readFileSync(path.join(root,'data/translations.json'),'utf8'));
+for(const entry of notable){translations.ru[entry.person.id]=entry.translation;translations.en[entry.person.id]={name:entry.person.name,knownFor:entry.person.knownFor,method:entry.person.method,sample:'',status:entry.person.status}}
 const photos=JSON.parse(fs.readFileSync(path.join(root,'data/photos.json'),'utf8'));
 const ids=new Set();
 for(const p of people){

@@ -53,7 +53,7 @@ export function parseCladePage(html){
 
 export function findCatalogKin(people,userSnp,path,kinPaths={},maxSharedYears=5000){
  const candidates=[];
- for(const person of people.filter(x=>x.type==='Y'&&!x.unpublished&&['A','B','A/B'].includes(x.reviewGrade))){
+ for(const person of people.filter(x=>x.type==='Y'&&!x.unpublished&&(['A','B','A/B'].includes(x.reviewGrade)||x.source==='FTDNAStat'))){
   const indexed=kinPaths[person.id];
   const recordPath=indexed?.reportedBranch===person.branch?indexed.path||[]:[];
   let common=null;

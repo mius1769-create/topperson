@@ -5,8 +5,8 @@ import {exactClade,parseCladePage,recordSnps,snpFromInput} from '../cousins-core
 const context={window:{}};
 vm.runInNewContext(fs.readFileSync(new URL('../data.js',import.meta.url),'utf8'),context);
 vm.runInNewContext(fs.readFileSync(new URL('../display-records.js',import.meta.url),'utf8'),context);
-const people=context.window.HAPLO_DISPLAY_RECORDS.filter(p=>p.type==='Y'&&['A','B','A/B'].includes(p.reviewGrade));
-const original=new Map(JSON.parse(fs.readFileSync(new URL('../data/people.json',import.meta.url))).map(p=>[p.id,p]));
+const people=context.window.HAPLO_DISPLAY_RECORDS.filter(p=>p.type==='Y'&&(['A','B','A/B'].includes(p.reviewGrade)||p.source==='FTDNAStat'));
+const original=new Map([...JSON.parse(fs.readFileSync(new URL('../data/people.json',import.meta.url))),...JSON.parse(fs.readFileSync(new URL('../data/ftdnastat-notables.json',import.meta.url))).records.map(x=>x.person)].map(p=>[p.id,p]));
 const indexCache=new Map(),pageCache=new Map();
 async function index(letter){if(!indexCache.has(letter))indexCache.set(letter,fetch(`https://ftdnastat.github.io/search/clade-${letter.toLowerCase()}.json`,{signal:AbortSignal.timeout(15000)}).then(r=>{if(!r.ok)throw Error(`index HTTP ${r.status}`);return r.json()}));return indexCache.get(letter)}
 async function page(slug){if(!pageCache.has(slug))pageCache.set(slug,fetch(`https://ftdnastat.github.io/en/clade/${slug}/`,{signal:AbortSignal.timeout(15000)}).then(r=>{if(!r.ok)throw Error(`page HTTP ${r.status}`);return r.text()}).then(parseCladePage));return pageCache.get(slug)}

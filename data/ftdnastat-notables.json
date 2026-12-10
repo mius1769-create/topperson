@@ -1,0 +1,1486 @@
+{
+  "retrieved": "2026-12-09",
+  "scope": "40 curated notable carriers from FTDNAStat Y-DNA branch pages",
+  "records": [
+    {
+      "person": {
+        "id": 261,
+        "name": "Emperor Higashiyama",
+        "years": "1675–1710",
+        "knownFor": "a Japanese emperor of the Edo period",
+        "type": "Y",
+        "group": "D",
+        "branch": "D-Z1504",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/d-m174/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/D-Z1504/tree"
+      },
+      "translation": {
+        "name": "Император Хигасияма",
+        "knownFor": "японский император периода Эдо",
+        "method": "размещение в Notable carriers FTDNA Discover; основание для конкретной персоны не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Император Хигасияма — японский император периода Эдо.",
+          "Правил Японией в конце XVII — начале XVIII века."
+        ],
+        "en": [
+          "Emperor Higashiyama was a Japanese emperor of the Edo period.",
+          "He reigned in Japan in the late seventeenth and early eighteenth centuries."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 262,
+        "name": "Hattori Hanzō (服部 半蔵)",
+        "years": "1542–1596",
+        "knownFor": "a Japanese samurai and military commander",
+        "type": "Y",
+        "group": "O",
+        "branch": "O-FGC50540",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/o-m175/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/O-FGC50540/tree"
+      },
+      "translation": {
+        "name": "Хаттори Хандзо",
+        "knownFor": "японский самурай и военачальник",
+        "method": "размещение в Notable carriers FTDNA Discover; основание для конкретной персоны не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Хаттори Хандзо — японский самурай и военачальник.",
+          "Его имя связано со службой Токугаве Иэясу и объединением Японии."
+        ],
+        "en": [
+          "Hattori Hanzō (服部 半蔵) was a Japanese samurai and military commander.",
+          "He is remembered for his service to Tokugawa Ieyasu during Japan's unification."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 263,
+        "name": "Richard Warren",
+        "years": "1578–1628",
+        "knownFor": "an English settler in North America",
+        "type": "Y",
+        "group": "E",
+        "branch": "E-FTC19215",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/e-m96/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/E-FTC19215/tree"
+      },
+      "translation": {
+        "name": "Ричард Уоррен",
+        "knownFor": "английский переселенец в Северную Америку",
+        "method": "размещение в Notable carriers FTDNA Discover; основание для конкретной персоны не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Ричард Уоррен — английский переселенец в Северную Америку.",
+          "Прибыл в Плимут на «Мэйфлауэре» и стал одним из подписантов Мэйфлауэрского соглашения."
+        ],
+        "en": [
+          "Richard Warren was an English settler in North America.",
+          "He arrived at Plymouth aboard the Mayflower and signed the Mayflower Compact."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 264,
+        "name": "Patrick Sarsfield",
+        "years": "1655–1693",
+        "knownFor": "an Irish soldier and commander",
+        "type": "Y",
+        "group": "E",
+        "branch": "E-Y111022",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/e-m96/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/E-Y111022/tree"
+      },
+      "translation": {
+        "name": "Патрик Сарсфилд",
+        "knownFor": "ирландский военный деятель",
+        "method": "размещение в Notable carriers FTDNA Discover; основание для конкретной персоны не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Патрик Сарсфилд — ирландский военный деятель.",
+          "Был одним из лидеров якобитов во время Войны двух королей в Ирландии."
+        ],
+        "en": [
+          "Patrick Sarsfield was an Irish soldier and commander.",
+          "He became a prominent Jacobite commander during the Williamite War in Ireland."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 265,
+        "name": "Hiram R. Revels",
+        "years": "1827–1901",
+        "knownFor": "an American politician and minister",
+        "type": "Y",
+        "group": "E",
+        "branch": "E-BY149549",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/e-m96/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/E-BY149549/tree"
+      },
+      "translation": {
+        "name": "Хайрам Ревелс",
+        "knownFor": "американский политик и священнослужитель",
+        "method": "размещение в Notable carriers FTDNA Discover; основание для конкретной персоны не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Хайрам Ревелс — американский политик и священнослужитель.",
+          "Стал первым афроамериканцем, избранным в Сенат США."
+        ],
+        "en": [
+          "Hiram R. Revels was an American politician and minister.",
+          "He became the first African American to serve in the United States Senate."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 266,
+        "name": "William Brewster",
+        "years": "1566–1644",
+        "knownFor": "an English Puritan and colonist",
+        "type": "Y",
+        "group": "I",
+        "branch": "I-FT1754",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/i-m170/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/I-FT1754/tree"
+      },
+      "translation": {
+        "name": "Уильям Брюстер",
+        "knownFor": "английский пуританин и колонист",
+        "method": "размещение в Notable carriers FTDNA Discover; основание для конкретной персоны не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Уильям Брюстер — английский пуританин и колонист.",
+          "Был одним из руководителей плимутских переселенцев, прибывших на «Мэйфлауэре»."
+        ],
+        "en": [
+          "William Brewster was an English Puritan and colonist.",
+          "He was a leader of the Plymouth settlers who traveled on the Mayflower."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 267,
+        "name": "Francis Cooke",
+        "years": "1583–1663",
+        "knownFor": "an English settler in Plymouth Colony",
+        "type": "Y",
+        "group": "I",
+        "branch": "I-FGC57472",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/i-m170/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/I-FGC57472/tree"
+      },
+      "translation": {
+        "name": "Фрэнсис Кук",
+        "knownFor": "английский колонист в Плимуте",
+        "method": "размещение в Notable carriers FTDNA Discover; основание для конкретной персоны не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Фрэнсис Кук — английский колонист в Плимуте.",
+          "Прибыл в Северную Америку на «Мэйфлауэре» и стал одним из первых жителей колонии."
+        ],
+        "en": [
+          "Francis Cooke was an English settler in Plymouth Colony.",
+          "He arrived in North America on the Mayflower and helped establish Plymouth Colony."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 268,
+        "name": "William Bradford",
+        "years": "1590–1657",
+        "knownFor": "an English colonist and governor of Plymouth Colony",
+        "type": "Y",
+        "group": "I",
+        "branch": "I-FGC72882",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/i-m170/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/I-FGC72882/tree"
+      },
+      "translation": {
+        "name": "Уильям Брэдфорд",
+        "knownFor": "английский колонист и губернатор Плимута",
+        "method": "размещение в Notable carriers FTDNA Discover; основание для конкретной персоны не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Уильям Брэдфорд — английский колонист и губернатор Плимута.",
+          "Описал историю переселенцев в хронике «История Плимутского поселения»."
+        ],
+        "en": [
+          "William Bradford was an English colonist and governor of Plymouth Colony.",
+          "He chronicled the settlers' history in Of Plymouth Plantation."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 269,
+        "name": "Emanuel Swedenborg",
+        "years": "1688–1772",
+        "knownFor": "a Swedish scientist, philosopher and theologian",
+        "type": "Y",
+        "group": "I",
+        "branch": "I-Y113353",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/i-m170/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/I-Y113353/tree"
+      },
+      "translation": {
+        "name": "Эммануил Сведенборг",
+        "knownFor": "шведский учёный, философ и богослов",
+        "method": "размещение в Notable carriers FTDNA Discover; основание для конкретной персоны не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Эммануил Сведенборг — шведский учёный, философ и богослов.",
+          "Его религиозные труды повлияли на последующие духовные движения."
+        ],
+        "en": [
+          "Emanuel Swedenborg was a Swedish scientist, philosopher and theologian.",
+          "His theological writings influenced later religious movements."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 270,
+        "name": "Benjamin Rush",
+        "years": "1746–1813",
+        "knownFor": "an American physician and political figure",
+        "type": "Y",
+        "group": "I",
+        "branch": "I-BY114902",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/i-m170/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/I-BY114902/tree"
+      },
+      "translation": {
+        "name": "Бенджамин Раш",
+        "knownFor": "американский врач и политический деятель",
+        "method": "размещение в Notable carriers FTDNA Discover; основание для конкретной персоны не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Бенджамин Раш — американский врач и политический деятель.",
+          "Подписал Декларацию независимости США и участвовал в развитии американской медицины."
+        ],
+        "en": [
+          "Benjamin Rush was an American physician and political figure.",
+          "He signed the United States Declaration of Independence and helped shape early American medicine."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 271,
+        "name": "Stephen F. Austin",
+        "years": "1793–1836",
+        "knownFor": "an American colonizer and political figure",
+        "type": "Y",
+        "group": "I",
+        "branch": "I-Z166",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/i-m170/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/I-Z166/tree"
+      },
+      "translation": {
+        "name": "Стивен Остин",
+        "knownFor": "американский колонизатор и политический деятель",
+        "method": "размещение в Notable carriers FTDNA Discover; основание для конкретной персоны не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Стивен Остин — американский колонизатор и политический деятель.",
+          "Сыграл ключевую роль в заселении Техаса американскими переселенцами."
+        ],
+        "en": [
+          "Stephen F. Austin was an American colonizer and political figure.",
+          "He played a central role in bringing American settlers to Texas."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 272,
+        "name": "Oliver Winchester",
+        "years": "1810–1880",
+        "knownFor": "an American businessman",
+        "type": "Y",
+        "group": "I",
+        "branch": "I-BY186305",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/i-m170/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/I-BY186305/tree"
+      },
+      "translation": {
+        "name": "Оливер Винчестер",
+        "knownFor": "американский предприниматель",
+        "method": "размещение в Notable carriers FTDNA Discover; основание для конкретной персоны не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Оливер Винчестер — американский предприниматель.",
+          "Его оружейная компания прославилась производством винтовок Winchester."
+        ],
+        "en": [
+          "Oliver Winchester was an American businessman.",
+          "His firearms company became known for Winchester repeating rifles."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 273,
+        "name": "Ivar Aasen",
+        "years": "1813–1896",
+        "knownFor": "a Norwegian linguist and poet",
+        "type": "Y",
+        "group": "I",
+        "branch": "I-Y31088",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/i-m170/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/I-Y31088/tree"
+      },
+      "translation": {
+        "name": "Ивар Осен",
+        "knownFor": "норвежский лингвист и поэт",
+        "method": "размещение в Notable carriers FTDNA Discover; основание для конкретной персоны не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Ивар Осен — норвежский лингвист и поэт.",
+          "Создал основу нюнорска, одного из двух письменных стандартов норвежского языка."
+        ],
+        "en": [
+          "Ivar Aasen was a Norwegian linguist and poet.",
+          "He developed the basis of Nynorsk, one of Norway's two written language standards."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 274,
+        "name": "Aleksis Kivi",
+        "years": "1834–1872",
+        "knownFor": "a Finnish writer and playwright",
+        "type": "Y",
+        "group": "I",
+        "branch": "I-FTA44407",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/i-m170/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/I-FTA44407/tree"
+      },
+      "translation": {
+        "name": "Алексис Киви",
+        "knownFor": "финский писатель и драматург",
+        "method": "размещение в Notable carriers FTDNA Discover; основание для конкретной персоны не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Алексис Киви — финский писатель и драматург.",
+          "Автор романа «Семеро братьев», классического произведения финской литературы."
+        ],
+        "en": [
+          "Aleksis Kivi was a Finnish writer and playwright.",
+          "He wrote Seven Brothers, a landmark novel in Finnish literature."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 275,
+        "name": "Mark Twain",
+        "years": "1835–1910",
+        "knownFor": "an American writer and humorist",
+        "type": "Y",
+        "group": "I",
+        "branch": "I-S63",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/i-m170/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/I-S63/tree"
+      },
+      "translation": {
+        "name": "Марк Твен",
+        "knownFor": "американский писатель и юморист",
+        "method": "размещение в Notable carriers FTDNA Discover; основание для конкретной персоны не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Марк Твен — американский писатель и юморист.",
+          "Создал «Приключения Тома Сойера» и «Приключения Гекльберри Финна»."
+        ],
+        "en": [
+          "Mark Twain was an American writer and humorist.",
+          "He wrote The Adventures of Tom Sawyer and Adventures of Huckleberry Finn."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 276,
+        "name": "\"Wild Bill\" Hickok",
+        "years": "1837–1876",
+        "knownFor": "an American gunfighter and Old West figure",
+        "type": "Y",
+        "group": "I",
+        "branch": "I-A1843",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/i-m170/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/I-A1843/tree"
+      },
+      "translation": {
+        "name": "Дикий Билл Хикок",
+        "knownFor": "американский стрелок и деятель Дикого Запада",
+        "method": "размещение в Notable carriers FTDNA Discover; основание для конкретной персоны не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Дикий Билл Хикок — американский стрелок и деятель Дикого Запада.",
+          "Его жизнь и гибель стали частью легенд об американском фронтире."
+        ],
+        "en": [
+          "\"Wild Bill\" Hickok was an American gunfighter and Old West figure.",
+          "His life and death became part of the mythology of the American frontier."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 277,
+        "name": "John Morton",
+        "years": "1725–1777",
+        "knownFor": "an American political figure of the eighteenth century",
+        "type": "Y",
+        "group": "N",
+        "branch": "N-FT145276",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/n-m231/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/N-FT145276/tree"
+      },
+      "translation": {
+        "name": "Джон Мортон",
+        "knownFor": "американский политический деятель XVIII века",
+        "method": "размещение в Notable carriers FTDNA Discover; основание для конкретной персоны не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Джон Мортон — американский политический деятель XVIII века.",
+          "Как представитель Пенсильвании подписал Декларацию независимости США."
+        ],
+        "en": [
+          "John Morton was an American political figure of the eighteenth century.",
+          "As a Pennsylvania delegate, he signed the United States Declaration of Independence."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 278,
+        "name": "Elias Lönnrot",
+        "years": "1802–1884",
+        "knownFor": "a Finnish physician, philologist and folklorist",
+        "type": "Y",
+        "group": "N",
+        "branch": "N-FT403557",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/n-m231/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/N-FT403557/tree"
+      },
+      "translation": {
+        "name": "Элиас Лённрот",
+        "knownFor": "финский врач, филолог и фольклорист",
+        "method": "размещение в Notable carriers FTDNA Discover; основание для конкретной персоны не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Элиас Лённрот — финский врач, филолог и фольклорист.",
+          "Составил эпос «Калевала» на основе собранных народных песен."
+        ],
+        "en": [
+          "Elias Lönnrot was a Finnish physician, philologist and folklorist.",
+          "He compiled the Kalevala from collected oral poetry."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 279,
+        "name": "Henryk Sienkiewicz",
+        "years": "1846–1916",
+        "knownFor": "a Polish novelist",
+        "type": "Y",
+        "group": "N",
+        "branch": "N-Tat",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/n-m231/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/N-Tat/tree"
+      },
+      "translation": {
+        "name": "Генрик Сенкевич",
+        "knownFor": "польский писатель",
+        "method": "размещение в Notable carriers FTDNA Discover; основание для конкретной персоны не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Генрик Сенкевич — польский писатель.",
+          "Автор романа «Камо грядеши»; получил Нобелевскую премию по литературе."
+        ],
+        "en": [
+          "Henryk Sienkiewicz was a Polish novelist.",
+          "He wrote Quo Vadis and received the Nobel Prize in Literature."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 280,
+        "name": "Muhammad ibn Abd al-Wahhab",
+        "years": "1703–1792",
+        "knownFor": "an Arabian Islamic theologian of the eighteenth century",
+        "type": "Y",
+        "group": "J",
+        "branch": "J-ZS3887",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/j-m304/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/J-ZS3887/tree"
+      },
+      "translation": {
+        "name": "Мухаммад ибн Абд аль-Ваххаб",
+        "knownFor": "аравийский исламский богослов XVIII века",
+        "method": "размещение в Notable carriers FTDNA Discover; основание для конкретной персоны не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Мухаммад ибн Абд аль-Ваххаб — аравийский исламский богослов XVIII века.",
+          "Его религиозное учение повлияло на историю Саудовской Аравии."
+        ],
+        "en": [
+          "Muhammad ibn Abd al-Wahhab was an Arabian Islamic theologian of the eighteenth century.",
+          "His religious teachings influenced the history of Saudi Arabia."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 281,
+        "name": "Brian Boru",
+        "years": "941 CE – 1014",
+        "knownFor": "an Irish high king",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-DC782",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m207/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-DC782/tree"
+      },
+      "translation": {
+        "name": "Бриан Бору",
+        "knownFor": "ирландский верховный король",
+        "method": "размещение в Notable carriers FTDNA Discover; основание для конкретной персоны не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Бриан Бору — ирландский верховный король.",
+          "Известен объединением ирландских сил и битвой при Клонтарфе 1014 года."
+        ],
+        "en": [
+          "Brian Boru was an Irish high king.",
+          "He is remembered for uniting Irish forces and the Battle of Clontarf in 1014."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 282,
+        "name": "Otto the Great",
+        "years": "912 CE – 973 CE",
+        "knownFor": "a German king and emperor",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-OTTO1",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m207/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-OTTO1/tree"
+      },
+      "translation": {
+        "name": "Оттон I Великий",
+        "knownFor": "германский король и император",
+        "method": "размещение в Notable carriers FTDNA Discover; основание для конкретной персоны не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Оттон I Великий — германский король и император.",
+          "В 962 году был коронован императором, укрепив Оттоновскую державу."
+        ],
+        "en": [
+          "Otto the Great was a German king and emperor.",
+          "His imperial coronation in 962 strengthened the Ottonian realm."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 283,
+        "name": "Robert the Bruce",
+        "years": "1274–1329",
+        "knownFor": "a Scottish king",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-FTB15831",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m207/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-FTB15831/tree"
+      },
+      "translation": {
+        "name": "Роберт Брюс",
+        "knownFor": "шотландский король",
+        "method": "размещение в Notable carriers FTDNA Discover; основание для конкретной персоны не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Роберт Брюс — шотландский король.",
+          "Возглавил борьбу за независимость Шотландии и победил при Бэннокбёрне."
+        ],
+        "en": [
+          "Robert the Bruce was a Scottish king.",
+          "He led Scotland's independence struggle and won the Battle of Bannockburn."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 284,
+        "name": "Samuel Adams",
+        "years": "1722–1803",
+        "knownFor": "an American political leader",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-Z4471",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m207/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-Z4471/tree"
+      },
+      "translation": {
+        "name": "Сэмюэл Адамс",
+        "knownFor": "американский политический деятель",
+        "method": "размещение в Notable carriers FTDNA Discover; основание для конкретной персоны не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Сэмюэл Адамс — американский политический деятель.",
+          "Был одним из организаторов движения за независимость американских колоний."
+        ],
+        "en": [
+          "Samuel Adams was an American political leader.",
+          "He helped organize the movement for independence in the American colonies."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 285,
+        "name": "George Washington",
+        "years": "1732–1799",
+        "knownFor": "an American military leader and statesman",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-FTE202",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m207/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-FTE202/tree"
+      },
+      "translation": {
+        "name": "Джордж Вашингтон",
+        "knownFor": "американский военачальник и государственный деятель",
+        "method": "размещение в Notable carriers FTDNA Discover; основание для конкретной персоны не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Джордж Вашингтон — американский военачальник и государственный деятель.",
+          "Командовал Континентальной армией и стал первым президентом США."
+        ],
+        "en": [
+          "George Washington was an American military leader and statesman.",
+          "He commanded the Continental Army and became the first president of the United States."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 286,
+        "name": "Daniel Boone",
+        "years": "1734–1820",
+        "knownFor": "an American frontiersman",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-FT385804",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m207/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-FT385804/tree"
+      },
+      "translation": {
+        "name": "Дэниел Бун",
+        "knownFor": "американский первопроходец",
+        "method": "размещение в Notable carriers FTDNA Discover; основание для конкретной персоны не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Дэниел Бун — американский первопроходец.",
+          "Его путешествия через Камберлендский проход связаны с заселением Кентукки."
+        ],
+        "en": [
+          "Daniel Boone was an American frontiersman.",
+          "His journeys through the Cumberland Gap are closely tied to the settlement of Kentucky."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 287,
+        "name": "John Adams",
+        "years": "1735–1826",
+        "knownFor": "an American statesman",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-Z4471",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m207/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-Z4471/tree"
+      },
+      "translation": {
+        "name": "Джон Адамс",
+        "knownFor": "американский государственный деятель",
+        "method": "размещение в Notable carriers FTDNA Discover; основание для конкретной персоны не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Джон Адамс — американский государственный деятель.",
+          "Участвовал в провозглашении независимости и стал вторым президентом США."
+        ],
+        "en": [
+          "John Adams was an American statesman.",
+          "He helped secure independence and became the second president of the United States."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 288,
+        "name": "Robert Burns",
+        "years": "1759–1796",
+        "knownFor": "a Scottish poet",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-BY133097",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m207/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-BY133097/tree"
+      },
+      "translation": {
+        "name": "Роберт Бёрнс",
+        "knownFor": "шотландский поэт",
+        "method": "размещение в Notable carriers FTDNA Discover; основание для конкретной персоны не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Роберт Бёрнс — шотландский поэт.",
+          "Его стихи и песни стали важной частью шотландской литературы и культуры."
+        ],
+        "en": [
+          "Robert Burns was a Scottish poet.",
+          "His poems and songs became central to Scottish literature and culture."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 289,
+        "name": "Martin Van Buren",
+        "years": "1782–1862",
+        "knownFor": "an American statesman",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-FTC36275",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m207/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-FTC36275/tree"
+      },
+      "translation": {
+        "name": "Мартин Ван Бюрен",
+        "knownFor": "американский государственный деятель",
+        "method": "размещение в Notable carriers FTDNA Discover; основание для конкретной персоны не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Мартин Ван Бюрен — американский государственный деятель.",
+          "Был восьмым президентом США и одним из организаторов Демократической партии."
+        ],
+        "en": [
+          "Martin Van Buren was an American statesman.",
+          "He served as the eighth president of the United States and helped build the Democratic Party."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 290,
+        "name": "Washington Irving",
+        "years": "1783–1859",
+        "knownFor": "an American writer",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-S8075",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m207/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-S8075/tree"
+      },
+      "translation": {
+        "name": "Вашингтон Ирвинг",
+        "knownFor": "американский писатель",
+        "method": "размещение в Notable carriers FTDNA Discover; основание для конкретной персоны не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Вашингтон Ирвинг — американский писатель.",
+          "Известен рассказами «Легенда о Сонной Лощине» и «Рип ван Винкль»."
+        ],
+        "en": [
+          "Washington Irving was an American writer.",
+          "He is known for The Legend of Sleepy Hollow and Rip Van Winkle."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 291,
+        "name": "Joseph Smith",
+        "years": "1805–1844",
+        "knownFor": "an American religious leader",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-BY60318",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m207/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-BY60318/tree"
+      },
+      "translation": {
+        "name": "Джозеф Смит",
+        "knownFor": "американский религиозный деятель",
+        "method": "размещение в Notable carriers FTDNA Discover; основание для конкретной персоны не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Джозеф Смит — американский религиозный деятель.",
+          "Основал движение святых последних дней в XIX веке."
+        ],
+        "en": [
+          "Joseph Smith was an American religious leader.",
+          "He founded the Latter Day Saint movement in the nineteenth century."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 292,
+        "name": "Charles Darwin",
+        "years": "1809–1882",
+        "knownFor": "a British naturalist",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-M269",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m207/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-M269/tree"
+      },
+      "translation": {
+        "name": "Чарлз Дарвин",
+        "knownFor": "британский натуралист",
+        "method": "размещение в Notable carriers FTDNA Discover; основание для конкретной персоны не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Чарлз Дарвин — британский натуралист.",
+          "Сформулировал теорию эволюции путём естественного отбора."
+        ],
+        "en": [
+          "Charles Darwin was a British naturalist.",
+          "He developed the theory of evolution by natural selection."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 293,
+        "name": "Gregor Mendel",
+        "years": "1822–1884",
+        "knownFor": "an Austrian monk and researcher of heredity",
+        "type": "Y",
+        "group": "R1a",
+        "branch": "R-GJM7",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m207/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-GJM7/tree"
+      },
+      "translation": {
+        "name": "Грегор Мендель",
+        "knownFor": "австрийский монах и исследователь наследственности",
+        "method": "размещение в Notable carriers FTDNA Discover; основание для конкретной персоны не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Грегор Мендель — австрийский монах и исследователь наследственности.",
+          "Его опыты с горохом заложили основы генетики."
+        ],
+        "en": [
+          "Gregor Mendel was an Austrian monk and researcher of heredity.",
+          "His experiments with pea plants laid foundations for genetics."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 294,
+        "name": "Ulysses S. Grant",
+        "years": "1822–1885",
+        "knownFor": "an American general and statesman",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-BY16583",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m207/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-BY16583/tree"
+      },
+      "translation": {
+        "name": "Улисс Грант",
+        "knownFor": "американский генерал и государственный деятель",
+        "method": "размещение в Notable carriers FTDNA Discover; основание для конкретной персоны не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Улисс Грант — американский генерал и государственный деятель.",
+          "Командовал армиями Союза в Гражданской войне и стал президентом США."
+        ],
+        "en": [
+          "Ulysses S. Grant was an American general and statesman.",
+          "He commanded Union armies in the Civil War and later became president of the United States."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 295,
+        "name": "Thomas Edison",
+        "years": "1847–1931",
+        "knownFor": "an American inventor and entrepreneur",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-S11625",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m207/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-S11625/tree"
+      },
+      "translation": {
+        "name": "Томас Эдисон",
+        "knownFor": "американский изобретатель и предприниматель",
+        "method": "размещение в Notable carriers FTDNA Discover; основание для конкретной персоны не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Томас Эдисон — американский изобретатель и предприниматель.",
+          "Работал над фонографом, электрическим освещением и другими технологиями."
+        ],
+        "en": [
+          "Thomas Edison was an American inventor and entrepreneur.",
+          "His work included the phonograph, electric lighting and other technologies."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 296,
+        "name": "Georg Stiernhielm",
+        "years": "1598–1672",
+        "knownFor": "a Swedish poet and scholar",
+        "type": "Y",
+        "group": "R1a",
+        "branch": "R-JN82",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m207/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-JN82/tree"
+      },
+      "translation": {
+        "name": "Георг Шернъельм",
+        "knownFor": "шведский поэт и учёный",
+        "method": "размещение в Notable carriers FTDNA Discover; основание для конкретной персоны не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Георг Шернъельм — шведский поэт и учёный.",
+          "Его творчество занимает заметное место в истории шведской поэзии XVII века."
+        ],
+        "en": [
+          "Georg Stiernhielm was a Swedish poet and scholar.",
+          "His writings hold an important place in the history of seventeenth-century Swedish poetry."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 297,
+        "name": "Myles Standish",
+        "years": "1584–1656",
+        "knownFor": "an English military officer in Plymouth Colony",
+        "type": "Y",
+        "group": "I",
+        "branch": "I-FT276480",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/i-m170/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/I-FT276480/tree"
+      },
+      "translation": {
+        "name": "Майлз Стэндиш",
+        "knownFor": "английский военный деятель в Плимутской колонии",
+        "method": "размещение в Notable carriers FTDNA Discover; основание для конкретной персоны не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Майлз Стэндиш — английский военный деятель в Плимутской колонии.",
+          "Служил военным руководителем первых плимутских переселенцев."
+        ],
+        "en": [
+          "Myles Standish was an English military officer in Plymouth Colony.",
+          "He served as a military leader for the early Plymouth settlers."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 298,
+        "name": "John Alden",
+        "years": "1598–1687",
+        "knownFor": "an English settler in Plymouth Colony",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-FTC62332",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m207/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-FTC62332/tree"
+      },
+      "translation": {
+        "name": "Джон Олден",
+        "knownFor": "английский переселенец в Плимутскую колонию",
+        "method": "размещение в Notable carriers FTDNA Discover; основание для конкретной персоны не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Джон Олден — английский переселенец в Плимутскую колонию.",
+          "Прибыл на «Мэйфлауэре» и подписал Мэйфлауэрское соглашение."
+        ],
+        "en": [
+          "John Alden was an English settler in Plymouth Colony.",
+          "He traveled on the Mayflower and signed the Mayflower Compact."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 299,
+        "name": "Alexander McGillivray",
+        "years": "1750–1793",
+        "knownFor": "a Muscogee leader in North America",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-FT97453",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m207/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-FT97453/tree"
+      },
+      "translation": {
+        "name": "Александр Макгилливрей",
+        "knownFor": "вождь народа маскоги в Северной Америке",
+        "method": "размещение в Notable carriers FTDNA Discover; основание для конкретной персоны не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Александр Макгилливрей — вождь народа маскоги в Северной Америке.",
+          "Вёл переговоры с властями США от имени криков в конце XVIII века."
+        ],
+        "en": [
+          "Alexander McGillivray was a Muscogee leader in North America.",
+          "He negotiated with United States officials on behalf of the Creek people in the late eighteenth century."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 300,
+        "name": "Fukuoka Takachika",
+        "years": "1835–1919",
+        "knownFor": "a Japanese statesman of the Meiji era",
+        "type": "Y",
+        "group": "D",
+        "branch": "D-FTJ51902",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/d-m174/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/D-FTJ51902/tree"
+      },
+      "translation": {
+        "name": "Фукуока Такачика",
+        "knownFor": "японский государственный деятель эпохи Мэйдзи",
+        "method": "размещение в Notable carriers FTDNA Discover; основание для конкретной персоны не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Фукуока Такачика — японский государственный деятель эпохи Мэйдзи.",
+          "Участвовал в формировании нового правительства после реставрации Мэйдзи."
+        ],
+        "en": [
+          "Fukuoka Takachika was a Japanese statesman of the Meiji era.",
+          "He took part in building the new government after the Meiji Restoration."
+        ],
+        "source": null
+      }
+    }
+  ]
+}

@@ -3,6 +3,18 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 const people=JSON.parse(fs.readFileSync(new URL('../data/people.json',import.meta.url)));
 const translations=JSON.parse(fs.readFileSync(new URL('../data/translations.json',import.meta.url)));
+const supplemental=JSON.parse(fs.readFileSync(new URL('../data/ftdnastat-notables.json',import.meta.url))).records;
+
+test('supplemental FTDNAStat people have distinct IDs, sources and bilingual profiles',()=>{
+ assert.equal(supplemental.length,40);
+ assert.equal(new Set(supplemental.map(x=>x.person.id)).size,40);
+ for(const {person,translation,biography} of supplemental){
+  assert.ok(person.id>260&&person.type==='Y'&&person.source==='FTDNAStat');
+  assert.ok(person.urls.some(url=>url.includes('ftdnastat.github.io/en/clade/')));
+  assert.ok(translation.name);
+  for(const lang of ['ru','en'])assert.equal(biography[lang].length,2);
+ }
+});
 
 test('every person has an ID, evidence URL and both language views',()=>{
  assert.equal(people.length,259);

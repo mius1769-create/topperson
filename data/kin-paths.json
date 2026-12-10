@@ -1,5 +1,5 @@
 {
-  "retrieved": "2026-12-06",
+  "retrieved": "2026-12-09",
   "records": {
     "2": {
       "reportedBranch": "G-L166",
@@ -655,6 +655,78 @@
         }
       ]
     },
+    "99": {
+      "reportedBranch": "R-ARP10",
+      "matchedBranch": "R-Y934",
+      "path": [
+        {
+          "name": "R-M207",
+          "url": "https://ftdnastat.github.io/en/clade/r-m207/",
+          "snp": "M207",
+          "years": 28000
+        },
+        {
+          "name": "R-M173",
+          "url": "https://ftdnastat.github.io/en/clade/r-m173/",
+          "snp": "M173",
+          "years": 22000
+        },
+        {
+          "name": "R-M420",
+          "url": "https://ftdnastat.github.io/en/clade/r-m420/",
+          "snp": "M420",
+          "years": 17000
+        },
+        {
+          "name": "R-M198",
+          "url": "https://ftdnastat.github.io/en/clade/r-m198/",
+          "snp": "M198",
+          "years": 8500
+        },
+        {
+          "name": "R-M417",
+          "url": "https://ftdnastat.github.io/en/clade/r-m417/",
+          "snp": "M417",
+          "years": 5300
+        },
+        {
+          "name": "R-Z93",
+          "url": "https://ftdnastat.github.io/en/clade/r-z93/",
+          "snp": "Z93",
+          "years": 4700
+        },
+        {
+          "name": "R-Z94",
+          "url": "https://ftdnastat.github.io/en/clade/r-z94/",
+          "snp": "Z94",
+          "years": 4600
+        },
+        {
+          "name": "R-Z2124",
+          "url": "https://ftdnastat.github.io/en/clade/r-z2124/",
+          "snp": "Z2124",
+          "years": 4500
+        },
+        {
+          "name": "R-Z2125",
+          "url": "https://ftdnastat.github.io/en/clade/r-z2125/",
+          "snp": "Z2125",
+          "years": 4400
+        },
+        {
+          "name": "R-Z2123",
+          "url": "https://ftdnastat.github.io/en/clade/r-z2123/",
+          "snp": "Z2123",
+          "years": 4300
+        },
+        {
+          "name": "R-Y934",
+          "url": null,
+          "snp": "Y934",
+          "years": null
+        }
+      ]
+    },
     "119": {
       "reportedBranch": "E-BY36878",
       "matchedBranch": "E-M34",
@@ -765,6 +837,198 @@
           "name": "R-DF98",
           "url": null,
           "snp": "DF98",
+          "years": null
+        }
+      ]
+    },
+    "271": {
+      "reportedBranch": "I-Z166",
+      "matchedBranch": "I-Z166",
+      "path": [
+        {
+          "name": "I-M170",
+          "url": "https://ftdnastat.github.io/en/clade/i-m170/",
+          "snp": "M170",
+          "years": 28000
+        },
+        {
+          "name": "I-P215",
+          "url": "https://ftdnastat.github.io/en/clade/i-p215/",
+          "snp": "P215",
+          "years": 25000
+        },
+        {
+          "name": "I-M223",
+          "url": "https://ftdnastat.github.io/en/clade/i-m223/",
+          "snp": "M223",
+          "years": 17000
+        },
+        {
+          "name": "I-CTS616",
+          "url": "https://ftdnastat.github.io/en/clade/i-cts616/",
+          "snp": "CTS616",
+          "years": 12000
+        },
+        {
+          "name": "I-Z180",
+          "url": "https://ftdnastat.github.io/en/clade/i-z180/",
+          "snp": "Z180",
+          "years": 3100
+        },
+        {
+          "name": "I-Z166",
+          "url": null,
+          "snp": "Z166",
+          "years": null
+        }
+      ]
+    },
+    "275": {
+      "reportedBranch": "I-S63",
+      "matchedBranch": "I-S63",
+      "path": [
+        {
+          "name": "I-M170",
+          "url": "https://ftdnastat.github.io/en/clade/i-m170/",
+          "snp": "M170",
+          "years": 28000
+        },
+        {
+          "name": "I-M253",
+          "url": "https://ftdnastat.github.io/en/clade/i-m253/",
+          "snp": "M253",
+          "years": 20000
+        },
+        {
+          "name": "I-S63",
+          "url": null,
+          "snp": "S63",
+          "years": null
+        }
+      ]
+    },
+    "281": {
+      "reportedBranch": "R-DC782",
+      "matchedBranch": "R-DC782",
+      "path": [
+        {
+          "name": "R-M207",
+          "url": "https://ftdnastat.github.io/en/clade/r-m207/",
+          "snp": "M207",
+          "years": 28000
+        },
+        {
+          "name": "R-M173",
+          "url": "https://ftdnastat.github.io/en/clade/r-m173/",
+          "snp": "M173",
+          "years": 22000
+        },
+        {
+          "name": "R-M343",
+          "url": "https://ftdnastat.github.io/en/clade/r-m343/",
+          "snp": "M343",
+          "years": 20000
+        },
+        {
+          "name": "R-M269",
+          "url": "https://ftdnastat.github.io/en/clade/r-m269/",
+          "snp": "M269",
+          "years": 6500
+        },
+        {
+          "name": "R-L23",
+          "url": "https://ftdnastat.github.io/en/clade/r-l23/",
+          "snp": "L23",
+          "years": 6400
+        },
+        {
+          "name": "R-L51",
+          "url": "https://ftdnastat.github.io/en/clade/r-l51/",
+          "snp": "L51",
+          "years": 6100
+        },
+        {
+          "name": "R-L151",
+          "url": "https://ftdnastat.github.io/en/clade/r-l151/",
+          "snp": "L151",
+          "years": 5000
+        },
+        {
+          "name": "R-P312",
+          "url": "https://ftdnastat.github.io/en/clade/r-p312/",
+          "snp": "P312",
+          "years": 4800
+        },
+        {
+          "name": "R-L21",
+          "url": "https://ftdnastat.github.io/en/clade/r-l21/",
+          "snp": "L21",
+          "years": 4700
+        },
+        {
+          "name": "R-DF13",
+          "url": "https://ftdnastat.github.io/en/clade/r-df13/",
+          "snp": "DF13",
+          "years": 4600
+        },
+        {
+          "name": "R-Z253",
+          "url": "https://ftdnastat.github.io/en/clade/r-z253/",
+          "snp": "Z253",
+          "years": 4500
+        },
+        {
+          "name": "R-Z2534",
+          "url": "https://ftdnastat.github.io/en/clade/r-z2534/",
+          "snp": "Z2534",
+          "years": 4400
+        },
+        {
+          "name": "R-ZZ34_1",
+          "url": "https://ftdnastat.github.io/en/clade/r-zz34-1/",
+          "snp": "ZZ34_1",
+          "years": 1200
+        },
+        {
+          "name": "R-DC782",
+          "url": null,
+          "snp": "DC782",
+          "years": null
+        }
+      ]
+    },
+    "292": {
+      "reportedBranch": "R-M269",
+      "matchedBranch": "R-M269",
+      "path": [
+        {
+          "name": "R-M207",
+          "url": "https://ftdnastat.github.io/en/clade/r-m207/",
+          "snp": "M207",
+          "years": 28000
+        },
+        {
+          "name": "R-M173",
+          "url": "https://ftdnastat.github.io/en/clade/r-m173/",
+          "snp": "M173",
+          "years": 22000
+        },
+        {
+          "name": "R-M343",
+          "url": "https://ftdnastat.github.io/en/clade/r-m343/",
+          "snp": "M343",
+          "years": 20000
+        },
+        {
+          "name": "R-P297",
+          "url": "https://ftdnastat.github.io/en/clade/r-p297/",
+          "snp": "P297",
+          "years": 15000
+        },
+        {
+          "name": "R-M269",
+          "url": null,
+          "snp": "M269",
           "years": null
         }
       ]
