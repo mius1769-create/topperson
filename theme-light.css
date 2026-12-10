@@ -46,12 +46,32 @@ body:has(.featured) .hero-p2{left:auto;right:0;top:11%}
 .featured-card{background:#fff;border-color:#d6e7dc;box-shadow:0 9px 25px #31574b0e}
 .featured-card:hover{background:#f2fbf6;border-color:#80c8ad}
 .featured-card small{color:#5d8077}
+body:has(.featured) .branch-map{background:linear-gradient(145deg,#fff 15%,#f0f9f4);color:#183d3b;border:1px solid #d5e8df;box-shadow:0 12px 34px #31574b0c}
+body:has(.featured) .map-head{color:#157a69}
+body:has(.featured) .map-head span:last-child{color:inherit}
+body:has(.featured) .orientation button{background:#fff;border-color:#c5ded2;color:#35635b}
+body:has(.featured) .orientation button.active{background:#207969;border-color:#207969;color:#fff}
+body:has(.featured) .orientation button span{color:inherit}
+body:has(.featured) .map-root{position:relative;background:#e2f4e9;border-color:#abd9c6;color:#185a4f;box-shadow:none}
+body:has(.featured) .map-group{background:#fff;border-color:#c8e1d5;color:#204e49;box-shadow:0 3px 12px #29594b09}
+body:has(.featured) .map-group small{color:#67877e}
+body:has(.featured) .map-group:hover,body:has(.featured) .map-group.active{background:#e4f6eb;border-color:#5fbea1;color:#145d50}
 body:has(.featured) .map-scroll.horizontal,body:has(.featured) .map-scroll.vertical{display:block;overflow:visible;padding:18px 4px 4px}
 body:has(.featured) .map-trunk{display:none}
 body:has(.featured) .map-groups,body:has(.featured) .map-scroll.vertical .map-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px;min-width:0;max-height:none;overflow:visible;border:0;padding:16px 0 0}
 body:has(.featured) .map-group,body:has(.featured) .map-scroll.vertical .map-group{width:auto;max-width:none;min-width:0}
 body:has(.featured) .map-group:before{display:none}
-body:has(.featured) .map-scroll.vertical .map-groups{grid-template-columns:1fr}
+body:has(.featured) .map-scroll.vertical .map-groups{display:block;padding-top:10px}
+body:has(.featured) .phylo-tree,body:has(.featured) .phylo-children{list-style:none;margin:0;padding:0}
+body:has(.featured) .map-scroll.vertical .map-root:after{content:"";position:absolute;left:24px;top:100%;height:28px;border-left:2px solid #acd9c7}
+body:has(.featured) .phylo-tree{margin-left:24px;padding-left:14px;border-left:2px solid #acd9c7}
+body:has(.featured) .phylo-item{position:relative;margin:8px 0}
+body:has(.featured) .phylo-tree>.phylo-item:before{content:"";position:absolute;left:-14px;top:17px;width:14px;border-top:2px solid #acd9c7}
+body:has(.featured) .phylo-children{margin-left:9px;padding-left:14px;border-left:2px solid #acd9c7}
+body:has(.featured) .phylo-children>.phylo-item:before{content:"";position:absolute;left:-14px;top:17px;width:14px;border-top:2px solid #acd9c7}
+body:has(.featured) .phylo-backbone{display:inline-block;padding:7px 11px;background:#eff8f2;border:1px solid #d0e6d9;border-radius:7px;color:#52756b;font-weight:650;font-size:13px}
+body:has(.featured) .phylo-item>.map-group{display:inline-flex;min-width:90px;padding:8px 11px;gap:3px;box-shadow:none}
+body:has(.featured) .phylo-item>.map-group strong{font-size:17px}
 body:has(.featured) .workspace{display:block;min-height:0}
 body:has(.featured) .detail-panel{max-height:none;overflow:visible}
 .stats{background:#e6f4ed;color:#173b3e;border-top:1px solid #c8e3d4}
@@ -81,3 +101,4 @@ footer span:first-child{color:#157a67}
 @media(max-width:1050px){body:has(.featured) .hero{grid-template-columns:minmax(0,43%) minmax(0,57%)}body:has(.featured) .hero-person{width:125px;font-size:12px}body:has(.featured) .hero-person img{width:72px;height:72px}.hero-modern{width:65%}}
 @media(max-width:800px){body:has(.featured) .hero{display:block;min-height:0;padding:48px 24px 0}body:has(.featured) .hero-copy{max-width:650px;padding:0 0 16px}body:has(.featured) .hero-art{height:540px;max-width:690px;margin:auto}body:has(.featured) .hero h1{font-size:clamp(48px,8vw,72px)}.hero-globe{width:min(90%,560px)}.hero-modern{width:min(58%,390px)}.hero-node{bottom:4%}.hero-visual-note{bottom:2%}}
 @media(max-width:560px){body:has(.featured) .hero{padding:34px 18px 0}body:has(.featured) .hero h1{font-size:clamp(45px,12vw,61px)}body:has(.featured) .hero p{font-size:16px;line-height:1.6}body:has(.featured) .hero-art{height:430px;margin-top:15px}body:has(.featured) .hero-person{width:105px;padding:7px 4px;font-size:10px;border-radius:11px}body:has(.featured) .hero-person img{width:62px;height:62px}body:has(.featured) .hero-person span{max-width:98px}body:has(.featured) .hero-person small{font-size:10px}body:has(.featured) .hero-p1{left:0;top:16%}body:has(.featured) .hero-p2{right:0;top:10%}.hero-globe{width:95%;top:48%}.hero-modern{width:68%;max-height:86%;bottom:-18px}.hero-node{left:auto;right:0;bottom:4%;font-size:10px;padding:7px 9px}.hero-node strong{font-size:12px}.hero-visual-note{left:0;bottom:0;font-size:10px}.featured{padding-top:27px}}
+@media(max-width:560px){body:has(.featured) .phylo-tree{margin-left:10px;padding-left:8px}body:has(.featured) .map-scroll.vertical .map-root:after{left:10px}body:has(.featured) .phylo-tree>.phylo-item:before{left:-8px;width:8px}body:has(.featured) .phylo-children{margin-left:4px;padding-left:8px}body:has(.featured) .phylo-children>.phylo-item:before{left:-8px;width:8px}body:has(.featured) .phylo-item>.map-group{min-width:72px;padding:7px 8px}body:has(.featured) .phylo-item>.map-group small{font-size:10px}}

@@ -1,0 +1,43 @@
+// Compressed backbone: retain only the junctions leading to represented root groups.
+// Y: https://www.yfull.com/tree/CF/ and https://www.familytreedna.com/public/y-dna-haplotree
+// mtDNA: https://www.familytreedna.com/public/mt-dna-haplotree/L
+window.HAPLO_ROOT_PHYLOGENY={
+  Y:[
+    {name:'A',group:'A'},
+    {name:'BT',children:[{name:'CT',children:[
+      {name:'DE',children:[{name:'D',group:'D'},{name:'E',group:'E'}]},
+      {name:'CF',children:[{name:'F',children:[{name:'GHIJK',children:[
+        {name:'G',group:'G'},
+        {name:'HIJK',children:[
+          {name:'IJK',children:[
+            {name:'IJ',children:[{name:'I',group:'I'},{name:'J',group:'J'}]},
+            {name:'K',children:[
+              {name:'LT',children:[{name:'T',group:'T'}]},
+              {name:'K2',children:[
+                {name:'K2a',children:[{name:'NO',children:[{name:'N',group:'N'},{name:'O',group:'O'}]}]},
+                {name:'K2b',children:[{name:'P',children:[{name:'Q',group:'Q'},{name:'R',group:'R'}]}]}
+              ]}
+            ]}
+          ]}
+        ]}
+      ]}]}]}
+    ]}]}
+  ],
+  MT:[
+    {name:'L',group:'L',children:[{name:'L3',children:[
+      {name:'M',group:'M',children:[{name:'C',group:'C'}]},
+      {name:'N',children:[
+        {name:'A',group:'A'},
+        {name:'N1',children:[{name:'I',group:'I'}]},
+        {name:'W',group:'W'},
+        {name:'X',group:'X'},
+        {name:'R',group:'R',children:[
+          {name:'B',group:'B'},
+          {name:'R0',children:[{name:'HV',children:[{name:'H',group:'H'},{name:'V',group:'V'}]}]},
+          {name:'JT',children:[{name:'J',group:'J'},{name:'T',group:'T'}]},
+          {name:'U',children:[{name:'K',group:'K'}]}
+        ]}
+      ]}
+    ]}]}
+  ]
+};

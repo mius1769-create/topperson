@@ -22,7 +22,12 @@ function renderTree(){
 function renderMap(sorted){
   document.querySelector('#map-root').textContent=type==='Y'?(lang==='ru'?'Y-ДНК':'Y-DNA'):(lang==='ru'?'мтДНК':'mtDNA');
   const map=document.querySelector('#map-groups');map.replaceChildren();
-  for(const [group,people] of sorted){const n=people.length;const b=el('button','map-group'+(selected?.group===group?' active':''));b.type='button';b.append(el('strong','',group),el('small','',`${n} ${countWord(n,'records')}`));b.addEventListener('click',()=>{selected={group};renderTree()});map.append(b)}
+  const groups=new Map(sorted);
+  const groupButton=(group,people)=>{const n=people.length,b=el('button','map-group'+(selected?.group===group?' active':''));b.type='button';b.append(el('strong','',group),el('small','',`${n} ${countWord(n,'records')}`));b.addEventListener('click',()=>{selected={group};renderTree()});return b};
+  if(orientation==='vertical'){
+    const makeBranch=node=>{const children=(node.children||[]).map(makeBranch).filter(Boolean),people=groups.get(node.group);if(!people&&!children.length)return null;const item=el('li','phylo-item');item.append(people?groupButton(node.group,people):el('span','phylo-backbone',node.name));if(children.length){const list=el('ul','phylo-children');list.append(...children);item.append(list)}return item};
+    const tree=el('ul','phylo-tree');tree.append(...(window.HAPLO_ROOT_PHYLOGENY?.[type]||[]).map(makeBranch).filter(Boolean));map.append(tree);
+  }else for(const [group,people] of sorted)map.append(groupButton(group,people));
   if(!sorted.length)map.append(el('span','map-empty',T().noBranches));
   document.querySelector('#map-scroll').className='map-scroll '+orientation;
 }
