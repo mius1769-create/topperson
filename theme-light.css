@@ -46,6 +46,14 @@ body:has(.featured) .hero-p2{left:auto;right:0;top:11%}
 .featured-card{background:#fff;border-color:#d6e7dc;box-shadow:0 9px 25px #31574b0e}
 .featured-card:hover{background:#f2fbf6;border-color:#80c8ad}
 .featured-card small{color:#5d8077}
+body:has(.featured) .map-scroll.horizontal,body:has(.featured) .map-scroll.vertical{display:block;overflow:visible;padding:18px 4px 4px}
+body:has(.featured) .map-trunk{display:none}
+body:has(.featured) .map-groups,body:has(.featured) .map-scroll.vertical .map-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px;min-width:0;max-height:none;overflow:visible;border:0;padding:16px 0 0}
+body:has(.featured) .map-group,body:has(.featured) .map-scroll.vertical .map-group{width:auto;max-width:none;min-width:0}
+body:has(.featured) .map-group:before{display:none}
+body:has(.featured) .map-scroll.vertical .map-groups{grid-template-columns:1fr}
+body:has(.featured) .workspace{display:block;min-height:0}
+body:has(.featured) .detail-panel{max-height:none;overflow:visible}
 .stats{background:#e6f4ed;color:#173b3e;border-top:1px solid #c8e3d4}
 .stats>div:not(.stats-note){border-right-color:#c3dfd1}
 .stats strong{color:#197c69}
