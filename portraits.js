@@ -9,7 +9,7 @@ function generatedPortrait(record){
   return 'data:image/svg+xml;charset=UTF-8,'+encodeURIComponent(svg);
 }
 for(const r of window.HAPLO_RECORDS||[]){
-  if(r.source==='FTDNAStat'&&!r.photo){r.photoKind='none';continue}
+  if((r.source==='FTDNAStat'||r.noPhoto)&&!r.photo){r.photoKind='none';continue}
   r.fallbackPortrait=generatedPortrait(r);
   if(!r.photo){r.photo=r.fallbackPortrait;r.photoKind='illustration';}
   else r.photoKind='source';

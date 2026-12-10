@@ -4,6 +4,19 @@ import fs from 'node:fs';
 const people=JSON.parse(fs.readFileSync(new URL('../data/people.json',import.meta.url)));
 const translations=JSON.parse(fs.readFileSync(new URL('../data/translations.json',import.meta.url)));
 const supplemental=JSON.parse(fs.readFileSync(new URL('../data/ftdnastat-notables.json',import.meta.url))).records;
+const genopoisk=JSON.parse(fs.readFileSync(new URL('../data/genopoisk-public.json',import.meta.url)));
+
+test('public Genopoisk results keep source attribution and broad branches',()=>{
+ assert.deepEqual(genopoisk.records.map(x=>[x.person.id,x.person.branch]),[[301,'R1a'],[302,'J2a']]);
+ assert.equal(genopoisk.updates[224].person.branch,'G2a');
+ for(const {person,translation,biography} of genopoisk.records){
+  assert.equal(person.source,'Genopoisk');
+  assert.deepEqual(person.urls,['https://genopoisk.ru/']);
+  assert.ok(person.noPhoto&&translation.name);
+  assert.equal(biography.ru.length,2);
+  assert.equal(biography.en.length,2);
+ }
+});
 
 test('supplemental FTDNAStat people have distinct IDs, sources and bilingual profiles',()=>{
  assert.equal(supplemental.length,40);

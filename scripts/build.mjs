@@ -5,16 +5,19 @@ import {applyReview} from '../review-policy.js';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const originalPeople=JSON.parse(fs.readFileSync(path.join(root,'data/people.json'),'utf8'));
 const notable=JSON.parse(fs.readFileSync(path.join(root,'data/ftdnastat-notables.json'),'utf8')).records;
-const sourcePeople=[...originalPeople,...notable.map(entry=>entry.person)];
+const genopoisk=JSON.parse(fs.readFileSync(path.join(root,'data/genopoisk-public.json'),'utf8'));
+const sourcePeople=[...originalPeople,...notable.map(entry=>entry.person),...genopoisk.records.map(entry=>entry.person)];
 const review=JSON.parse(fs.readFileSync(path.join(root,'data/subclade-review.json'),'utf8'));
-const biographies={...JSON.parse(fs.readFileSync(path.join(root,'data/biographies.json'),'utf8')),...Object.fromEntries(notable.map(entry=>[entry.person.id,entry.biography]))};
+const biographies={...JSON.parse(fs.readFileSync(path.join(root,'data/biographies.json'),'utf8')),...Object.fromEntries(notable.map(entry=>[entry.person.id,entry.biography])),...Object.fromEntries(genopoisk.records.map(entry=>[entry.person.id,entry.biography])),...Object.fromEntries(Object.entries(genopoisk.updates).map(([id,entry])=>[id,entry.biography]))};
 const byId=new Map(review.records.map(r=>[r.id,r]));
 const people=sourcePeople.map(p=>{
- const reviewed=applyReview(p,byId.get(p.id));
+ const reviewed={...applyReview(p,byId.get(p.id)),...(genopoisk.updates[p.id]?.person||{})};
  return biographies[p.id]?{...reviewed,biography:biographies[p.id]}:reviewed;
 });
 const translations=JSON.parse(fs.readFileSync(path.join(root,'data/translations.json'),'utf8'));
 for(const entry of notable){translations.ru[entry.person.id]=entry.translation;translations.en[entry.person.id]={name:entry.person.name,knownFor:entry.person.knownFor,method:entry.person.method,sample:'',status:entry.person.status}}
+for(const entry of genopoisk.records){translations.ru[entry.person.id]=entry.translation;translations.en[entry.person.id]={name:entry.person.name,knownFor:entry.person.knownFor,method:entry.person.method,sample:'',status:entry.person.status}}
+for(const [id,entry] of Object.entries(genopoisk.updates)){translations.ru[id]={...translations.ru[id],...entry.translation};translations.en[id]={...translations.en[id],method:entry.person.method,sample:entry.person.sample,status:entry.person.status}}
 const photos=JSON.parse(fs.readFileSync(path.join(root,'data/photos.json'),'utf8'));
 const ids=new Set();
 for(const p of people){

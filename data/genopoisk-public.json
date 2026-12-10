@@ -1,0 +1,108 @@
+{
+  "sourceUrl": "https://genopoisk.ru/",
+  "checked": "2026-12-10",
+  "updates": {
+    "224": {
+      "person": {
+        "branch": "G2a",
+        "source": "Genopoisk",
+        "method": "public Genopoisk DNA result",
+        "sample": "",
+        "status": "reported by Genopoisk",
+        "urls": ["https://genopoisk.ru/"],
+        "reviewGrade": null,
+        "candidateBranch": null
+      },
+      "translation": {
+        "name": "Евгений Гришковец",
+        "knownFor": "писатель, драматург, режиссёр и актёр",
+        "method": "результат ДНК-теста опубликован Генопоиском",
+        "sample": "",
+        "status": "опубликовано Генопоиском"
+      },
+      "biography": {
+        "ru": [
+          "Евгений Гришковец — российский писатель, драматург, режиссёр и актёр.",
+          "Его моноспектакли и проза сделали его заметной фигурой современного российского театра и литературы."
+        ],
+        "en": [
+          "Eugene Grishkovets is a Russian writer, playwright, director and actor.",
+          "His solo stage performances and prose made him a prominent figure in contemporary Russian theatre and literature."
+        ],
+        "source": "https://ru.wikipedia.org/wiki/Гришковец,_Евгений_Валерьевич"
+      }
+    }
+  },
+  "records": [
+    {
+      "person": {
+        "id": 301,
+        "name": "Pavel Derevyanko",
+        "years": "1976–",
+        "knownFor": "Russian stage and screen actor",
+        "type": "Y",
+        "group": "R1a",
+        "branch": "R1a",
+        "method": "public Genopoisk DNA result",
+        "sample": "",
+        "status": "reported by Genopoisk",
+        "source": "Genopoisk",
+        "urls": ["https://genopoisk.ru/"],
+        "noPhoto": true
+      },
+      "translation": {
+        "name": "Павел Деревянко",
+        "knownFor": "российский актёр театра и кино",
+        "method": "результат ДНК-теста опубликован Генопоиском",
+        "sample": "",
+        "status": "опубликовано Генопоиском"
+      },
+      "biography": {
+        "ru": [
+          "Павел Деревянко — российский актёр театра, кино и телевидения.",
+          "Он известен ролями в российских фильмах и телесериалах, а также работой в театре."
+        ],
+        "en": [
+          "Pavel Derevyanko is a Russian stage, film and television actor.",
+          "He is known for roles in Russian films and television series as well as stage performances."
+        ],
+        "source": "https://ru.wikipedia.org/wiki/Деревянко,_Павел_Юрьевич"
+      }
+    },
+    {
+      "person": {
+        "id": 302,
+        "name": "Mikhail Kozhukhov",
+        "years": "1956–",
+        "knownFor": "Russian journalist, producer and travel presenter",
+        "type": "Y",
+        "group": "J2a",
+        "branch": "J2a",
+        "method": "public Genopoisk DNA result",
+        "sample": "",
+        "status": "reported by Genopoisk",
+        "source": "Genopoisk",
+        "urls": ["https://genopoisk.ru/"],
+        "noPhoto": true
+      },
+      "translation": {
+        "name": "Михаил Кожухов",
+        "knownFor": "российский журналист, продюсер и ведущий программ о путешествиях",
+        "method": "результат ДНК-теста опубликован Генопоиском",
+        "sample": "",
+        "status": "опубликовано Генопоиском"
+      },
+      "biography": {
+        "ru": [
+          "Михаил Кожухов — российский журналист, продюсер и телеведущий.",
+          "Широкую известность ему принесли программы о путешествиях, в том числе «В поисках приключений» и «Вокруг света»."
+        ],
+        "en": [
+          "Mikhail Kozhukhov is a Russian journalist, producer and television presenter.",
+          "He became widely known for travel programmes, including In Search of Adventure and Around the World."
+        ],
+        "source": "https://ru.wikipedia.org/wiki/Кожухов,_Михаил_Юрьевич"
+      }
+    }
+  ]
+}
