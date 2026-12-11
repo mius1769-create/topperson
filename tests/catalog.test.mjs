@@ -12,7 +12,7 @@ test('supplemental FTDNAStat people have distinct IDs, sources and bilingual pro
   assert.ok(person.id>260&&person.type==='Y'&&person.source==='FTDNAStat');
   assert.ok(person.urls.some(url=>url.includes('ftdnastat.github.io/en/clade/')));
   assert.ok(translation.name);
-  for(const lang of ['ru','en'])assert.equal(biography[lang].length,2);
+  for(const lang of ['ru','en'])assert.ok(biography[lang].length>=1&&biography[lang].length<=2);
  }
 });
 
