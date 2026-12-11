@@ -82,3 +82,6 @@
 .history-undated{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:12px 18px;font-size:12px;color:#5d746e}
 .history-provenance{border-top:1px solid #e1ece7;padding:10px 18px;display:flex;gap:9px;flex-wrap:wrap;font-size:11px;color:#6b8277}
 @media(max-width:640px){.history-group-head{padding:12px 10px}.history-group-title strong{font-size:18px}.history-metric strong{font-size:17px}.history-metric small{white-space:normal}.history-calendar{font-size:11px}.history-scroll{padding-top:8px}}
+
+/* Explicit content width keeps right-anchored labels from shrinking at the plot edge. */
+.history-node{width:max-content}.history-node-text{width:max-content;max-width:245px}.history-node-text strong{overflow-wrap:normal;word-break:normal}.history-user .history-node-text strong,.history-ancestor .history-node-text strong{white-space:nowrap}
