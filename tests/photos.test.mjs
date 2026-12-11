@@ -12,3 +12,11 @@ test('all bundled portraits exist and have safe local paths',()=>{
   if(p.local)assert.ok(fs.existsSync(path.join(root,p.local)),`bundled Wikimedia image ${id}`);
  }
 });
+
+test('new Wikimedia portraits retain attribution, license and existing local assets',()=>{
+ const additions=Object.entries(photos.commons).filter(([,p])=>/^assets\/commons-new-\d+\.jpg$/.test(p.local||''));
+ assert.ok(additions.length>=68);
+ for(const [id,p] of additions){assert.ok(p.artist&&p.attribution&&p.attributionEn&&p.credit&&p.license,`attribution ${id}`);assert.ok(fs.statSync(path.join(root,p.local)).size>1000);if(p.license.startsWith('CC BY')||p.license==='OGL 3')assert.ok(p.licenseUrl,`license URL ${id}`);}
+ assert.equal(photos.commons[165].local,photos.commons[70].local);
+ assert.equal(photos.commons[169].local,photos.commons[104].local);
+});
