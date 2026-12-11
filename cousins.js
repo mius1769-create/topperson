@@ -1,3 +1,4 @@
+import {loadTree,nodeAge,exactMatches,resolveAlias} from './ftdnastat-tree.js?v=1';
 import {snpFromInput,exactClade,parseCladePage,findCatalogKin,findBroadYKin,findMtKin,mtClade} from './cousins-core.js?v=tmrca-1';
 
 import {validAge,timelineGroups,ageInfo,lookupSnapshot,historicalYear,historyDate,historicalScale,lookupCatalogPath} from './timeline-core.js?v=era-2';
@@ -219,11 +220,37 @@ function addMapLink(matches){
  const a=el('a','kin-test-link',lang==='ru'?'Показать на карте ('+n+' из '+ids.length+') ↗':'Show on map ('+n+' of '+ids.length+') ↗');
  a.href='catalog.html?view=map&ids='+ids.join(',');results.prepend(a);
 }
+async function packageSearch(type,query,run){
+ const tree=await loadTree(type);let node=tree.resolve(query);
+ if(!node&&type==='Y')node=await resolveAlias(tree,query);
+ if(!node)return false;
+ if(run!==revision)return true;
+ const matches=exactMatches(tree,people,node);
+ document.getElementById('results-title').textContent=t().yourLine+': '+node.name;
+ document.getElementById('results-count').textContent=matches.length?t().found+': '+matches.length:'';
+ summary.hidden=false;
+ summary.append(el('strong','',t().chain+': '),el('span','',tree.path(node).map(n=>n.name).join(' → ')));
+ const age=nodeAge(node);
+ if(age)summary.append(el('small','',tr('TMRCA вашей ветви (Discover, BP 1950): ','Your branch TMRCA (Discover, BP 1950): ')+ageText(age)+(ageRange(age)?' · '+ageRange(age):'')));
+ const yfRange=ci=>Array.isArray(ci)&&ci.length===2?(' · '+tr('интервал: ','interval: ')+formatYears(Math.min(...ci))+'–'+formatYears(Math.max(...ci))+' '+t().years):'';
+ if(Number.isFinite(node.yf_tmrca))summary.append(el('small','',tr('TMRCA YFull: ','YFull TMRCA: ')+(node.tmrca_open?'> ':'')+formatYears(node.yf_tmrca)+' '+t().years+yfRange(node.yf_ci)));
+ if(Number.isFinite(node.formed))summary.append(el('small','',tr('Образование ветви YFull: ','YFull branch formation: ')+(node.formed_open?'> ':'')+formatYears(node.formed)+' '+t().years+yfRange(node.formed_ci)));
+ if(Number.isFinite(node.kits))summary.append(el('small','',tr('Тестов непосредственно на ветви: ','Tests directly on branch: ')+formatYears(node.kits)+(Number.isFinite(node.bigY)?' · Big Y: '+formatYears(node.bigY):'')));
+ const countries=Object.entries(node.countries||{}).filter(([k])=>k!=='Unknown Origin').sort((a,b)=>b[1]-a[1]).slice(0,5);
+ if(countries.length)summary.append(el('small','',tr('Страны тестов на ветви: ','Test countries on branch: ')+countries.map(([k,v])=>k+' '+formatYears(v)).join(' · ')));
+ const source=el('a','timeline-source','FTDNAStat · '+(tree.version||'data')+' ↗');source.href='https://ftdnastat.github.io/data/';source.target='_blank';source.rel='noopener noreferrer';summary.append(source);
+ status.textContent=matches.length?t().noPersonal:(type==='Y'?t().emptyY:t().emptyMt);
+ const entries=matches.map(match=>({match,info:ageInfo({age:nodeAge(match.sharedNode),updated:tree.version},match.sharedNode.name,'https://ftdnastat.github.io/data/')})); 
+ renderTimeline(entries,node.name);for(const entry of entries)results.append(renderMatch(entry.match,entry.info,node.name));addMapLink(matches);return true;
+}
 async function search(value){
  const run=++revision,query=String(value||'').trim();resetResults();
  const parsed=dnaType==='Y'?snpFromInput(query):mtClade(query);
  if(!parsed){status.textContent=dnaType==='Y'?t().invalidY:t().invalidMt;return}
  history.replaceState(null,'',`?type=${dnaType.toLowerCase()}&clade=${encodeURIComponent(dnaType==='Y'?parsed.input:parsed)}`);
+ status.textContent=t().loading;
+ try{if(await packageSearch(dnaType,dnaType==='Y'?parsed.input:parsed,run))return}catch{}
+ if(run!==revision)return;
  if(dnaType==='MT'){
   const found=findMtKin(people,parsed);document.getElementById('results-title').textContent=`${t().yourLine}: ${parsed}`;
   document.getElementById('results-count').textContent=found.matches.length?`${t().found}: ${found.matches.length}`:'';
