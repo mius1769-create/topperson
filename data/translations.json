@@ -1896,6 +1896,90 @@
       "method": "Прямой анализ древней ДНК",
       "sample": "Motala1",
       "status": "подтверждено"
+    },
+    "461": {
+      "name": "Цао Цао",
+      "knownFor": "китайский полководец, поэт и государственный деятель",
+      "method": "SNP-анализ останков, приписываемых родственнику по мужской линии, и сравнение с предполагаемыми потомками",
+      "sample": "",
+      "status": "поддерживается исследованием отцовской линии"
+    },
+    "462": {
+      "name": "Нурхаци",
+      "knownFor": "чжурчжэньский правитель, основатель государства Поздняя Цзинь",
+      "method": "Y-SNP и секвенирование Y-хромосомы представителей императорского рода",
+      "sample": "",
+      "status": "поддерживается исследованием отцовской линии"
+    },
+    "463": {
+      "name": "Династия Габсбургов",
+      "knownFor": "европейская монархическая династия",
+      "method": "По сведениям Arshba; принадлежность исторической линии независимо не подтверждена",
+      "sample": "",
+      "status": "сообщается в источнике; атрибуция не подтверждена"
+    },
+    "464": {
+      "name": "Аргуная Шервашидзе (Чачба)",
+      "knownFor": "представитель абхазского княжеского дома Шервашидзе",
+      "method": "По данным Arshba со ссылкой на грузинский ДНК-проект; историческая родословная независимо не подтверждена",
+      "sample": "",
+      "status": "сообщается в источнике; атрибуция не подтверждена"
+    },
+    "465": {
+      "name": "Вардан Дадиани",
+      "knownFor": "грузинский феодал и представитель княжеского рода Дадиани",
+      "method": "По данным Arshba со ссылкой на грузинский ДНК-проект; историческая родословная независимо не подтверждена",
+      "sample": "",
+      "status": "сообщается в источнике; атрибуция не подтверждена"
+    },
+    "466": {
+      "name": "Бежан Микадзе",
+      "knownFor": "представитель мегрельского княжеского рода Микадзе",
+      "method": "По данным Arshba со ссылкой на грузинский ДНК-проект; историческая родословная независимо не подтверждена",
+      "sample": "",
+      "status": "сообщается в источнике; атрибуция не подтверждена"
+    },
+    "467": {
+      "name": "Гела Геловани",
+      "knownFor": "представитель грузинского княжеского рода Геловани",
+      "method": "По данным Arshba со ссылкой на грузинский ДНК-проект; историческая родословная независимо не подтверждена",
+      "sample": "",
+      "status": "сообщается в источнике; атрибуция не подтверждена"
+    },
+    "468": {
+      "name": "Гамлет Ачба",
+      "knownFor": "представитель абхазского княжеского рода Ачба",
+      "method": "По данным Arshba со ссылкой на грузинский ДНК-проект; историческая родословная независимо не подтверждена",
+      "sample": "",
+      "status": "сообщается в источнике; атрибуция не подтверждена"
+    },
+    "469": {
+      "name": "Тлабган Кецба",
+      "knownFor": "историческая личность, связанная с местным преданием о возникновении Гала",
+      "method": "По данным Arshba со ссылкой на грузинский ДНК-проект; историческая родословная независимо не подтверждена",
+      "sample": "",
+      "status": "сообщается в источнике; атрибуция не подтверждена"
+    },
+    "470": {
+      "name": "Евстат Бибилури",
+      "knownFor": "представитель грузинского рода Бибилури",
+      "method": "По данным Arshba со ссылкой на грузинский ДНК-проект; историческая родословная независимо не подтверждена",
+      "sample": "",
+      "status": "сообщается в источнике; атрибуция не подтверждена"
+    },
+    "471": {
+      "name": "Ваче Донаури",
+      "knownFor": "представитель средневекового грузинского княжеского рода Донаури",
+      "method": "По данным Arshba со ссылкой на грузинский ДНК-проект; историческая родословная независимо не подтверждена",
+      "sample": "",
+      "status": "сообщается в источнике; атрибуция не подтверждена"
+    },
+    "472": {
+      "name": "Османская династия",
+      "knownFor": "династия султанов Османской империи",
+      "method": "По сведениям Arshba; принадлежность исторической линии независимо не подтверждена",
+      "sample": "",
+      "status": "сообщается в источнике; атрибуция не подтверждена"
     }
   },
   "en": {
@@ -2909,6 +2993,90 @@
       "method": "Direct ancient DNA analysis",
       "sample": "Motala1",
       "status": "confirmed"
+    },
+    "461": {
+      "name": "Cao Cao",
+      "knownFor": "Chinese military commander, poet and statesman",
+      "method": "SNP analysis of remains attributed to a paternal relative and comparison with claimed descendants",
+      "sample": "",
+      "status": "supported by research on paternal lineage"
+    },
+    "462": {
+      "name": "Nurhaci",
+      "knownFor": "Jurchen ruler and founder of the Later Jin state",
+      "method": "Y-SNP and whole-Y sequencing of members of the imperial lineage",
+      "sample": "",
+      "status": "supported by research on paternal lineage"
+    },
+    "463": {
+      "name": "House of Habsburg",
+      "knownFor": "European royal dynasty",
+      "method": "Reported paternal lineage in Arshba; historical attribution not independently verified",
+      "sample": "",
+      "status": "reported, unverified attribution"
+    },
+    "464": {
+      "name": "Argunaia Shervashidze",
+      "knownFor": "Member of the Abkhaz princely house of Shervashidze",
+      "method": "Reported by Arshba with reference to the Georgian DNA Project; historical pedigree not independently verified",
+      "sample": "",
+      "status": "reported, unverified attribution"
+    },
+    "465": {
+      "name": "Vardan Dadiani",
+      "knownFor": "Georgian nobleman of the Dadiani house",
+      "method": "Reported by Arshba with reference to the Georgian DNA Project; historical pedigree not independently verified",
+      "sample": "",
+      "status": "reported, unverified attribution"
+    },
+    "466": {
+      "name": "Bejan Mikadze",
+      "knownFor": "Member of the Mingrelian princely family of Mikadze",
+      "method": "Reported by Arshba with reference to the Georgian DNA Project; historical pedigree not independently verified",
+      "sample": "",
+      "status": "reported, unverified attribution"
+    },
+    "467": {
+      "name": "Gela Gelovani",
+      "knownFor": "Member of the Georgian princely family of Gelovani",
+      "method": "Reported by Arshba with reference to the Georgian DNA Project; historical pedigree not independently verified",
+      "sample": "",
+      "status": "reported, unverified attribution"
+    },
+    "468": {
+      "name": "Hamlet Achba",
+      "knownFor": "Member of the Abkhaz princely house of Achba",
+      "method": "Reported by Arshba with reference to the Georgian DNA Project; historical pedigree not independently verified",
+      "sample": "",
+      "status": "reported, unverified attribution"
+    },
+    "469": {
+      "name": "Tlabgan Ketsba",
+      "knownFor": "Historical figure associated with local traditions about the founding of Gal",
+      "method": "Reported by Arshba with reference to the Georgian DNA Project; historical pedigree not independently verified",
+      "sample": "",
+      "status": "reported, unverified attribution"
+    },
+    "470": {
+      "name": "Evstat Bibiluri",
+      "knownFor": "Member of the Georgian Bibiluri family",
+      "method": "Reported by Arshba with reference to the Georgian DNA Project; historical pedigree not independently verified",
+      "sample": "",
+      "status": "reported, unverified attribution"
+    },
+    "471": {
+      "name": "Vache Donauri",
+      "knownFor": "Member of the medieval Georgian princely house of Donauri",
+      "method": "Reported by Arshba with reference to the Georgian DNA Project; historical pedigree not independently verified",
+      "sample": "",
+      "status": "reported, unverified attribution"
+    },
+    "472": {
+      "name": "Ottoman dynasty",
+      "knownFor": "Dynasty of the Ottoman sultans",
+      "method": "Reported paternal lineage in Arshba; historical attribution not independently verified",
+      "sample": "",
+      "status": "reported, unverified attribution"
     }
   }
 }

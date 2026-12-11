@@ -6,7 +6,7 @@ window.HAPLO_ROOT_PHYLOGENY={
     {name:'A',group:'A'},
     {name:'BT',children:[{name:'CT',children:[
       {name:'DE',children:[{name:'D',group:'D'},{name:'E',group:'E'}]},
-      {name:'CF',children:[{name:'F',children:[{name:'GHIJK',children:[
+      {name:'CF',children:[{name:'C',group:'C'},{name:'F',children:[{name:'GHIJK',children:[
         {name:'G',group:'G'},
         {name:'HIJK',children:[{name:'H',group:'H'},
           {name:'IJK',children:[

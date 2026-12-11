@@ -4362,5 +4362,212 @@
     ],
     "reviewGrade": "A",
     "photo": ""
+  },
+  {
+    "id": 461,
+    "name": "Cao Cao",
+    "years": "155–220",
+    "knownFor": "Chinese military commander, poet and statesman",
+    "type": "Y",
+    "group": "O",
+    "branch": "O-F1462",
+    "method": "SNP analysis of remains attributed to a paternal relative and comparison with claimed descendants",
+    "sample": "",
+    "status": "supported by research on paternal lineage",
+    "source": "Scientific research",
+    "urls": [
+      "https://www.anthropol.ac.cn/EN/Y2016/V35/I04/617",
+      "https://pubmed.ncbi.nlm.nih.gov/22189622/",
+      "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
+    ],
+    "treeUrl": "https://discover.familytreedna.com/y-dna/O-F1462/tree"
+  },
+  {
+    "id": 462,
+    "name": "Nurhaci",
+    "years": "1559–1626",
+    "knownFor": "Jurchen ruler and founder of the Later Jin state",
+    "type": "Y",
+    "group": "C",
+    "branch": "C-F8951",
+    "method": "Y-SNP and whole-Y sequencing of members of the imperial lineage",
+    "sample": "",
+    "status": "supported by research on paternal lineage",
+    "source": "Scientific research",
+    "urls": [
+      "https://www.nature.com/articles/jhg201528",
+      "https://pubmed.ncbi.nlm.nih.gov/27853133/",
+      "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
+    ],
+    "treeUrl": "https://discover.familytreedna.com/y-dna/C-F8951/tree"
+  },
+  {
+    "id": 463,
+    "name": "House of Habsburg",
+    "years": "XI–XX вв.",
+    "knownFor": "European royal dynasty",
+    "type": "Y",
+    "group": "R1b",
+    "branch": "R-L2",
+    "method": "Reported paternal lineage in Arshba; historical attribution not independently verified",
+    "sample": "",
+    "status": "reported, unverified attribution",
+    "source": "Arshba",
+    "urls": [
+      "https://www.familytreedna.com/groups/habsburgfamilyproject/dna-results",
+      "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
+    ]
+  },
+  {
+    "id": 464,
+    "name": "Argunaia Shervashidze",
+    "years": "XIII в.",
+    "knownFor": "Member of the Abkhaz princely house of Shervashidze",
+    "type": "Y",
+    "group": "R1a",
+    "branch": "R-Z93",
+    "method": "Reported by Arshba with reference to the Georgian DNA Project; historical pedigree not independently verified",
+    "sample": "",
+    "status": "reported, unverified attribution",
+    "source": "Arshba",
+    "urls": [
+      "https://www.familytreedna.com/public/georgia?iframe=ydna-results-overview",
+      "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
+    ]
+  },
+  {
+    "id": 465,
+    "name": "Vardan Dadiani",
+    "years": "XII в.",
+    "knownFor": "Georgian nobleman of the Dadiani house",
+    "type": "Y",
+    "group": "G",
+    "branch": "G-M201",
+    "method": "Reported by Arshba with reference to the Georgian DNA Project; historical pedigree not independently verified",
+    "sample": "",
+    "status": "reported, unverified attribution",
+    "source": "Arshba",
+    "urls": [
+      "https://www.familytreedna.com/public/georgia?iframe=ydna-results-overview",
+      "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
+    ]
+  },
+  {
+    "id": 466,
+    "name": "Bejan Mikadze",
+    "years": "XVI в.",
+    "knownFor": "Member of the Mingrelian princely family of Mikadze",
+    "type": "Y",
+    "group": "G",
+    "branch": "G-M201",
+    "method": "Reported by Arshba with reference to the Georgian DNA Project; historical pedigree not independently verified",
+    "sample": "",
+    "status": "reported, unverified attribution",
+    "source": "Arshba",
+    "urls": [
+      "https://www.familytreedna.com/public/georgia?iframe=ydna-results-overview",
+      "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
+    ]
+  },
+  {
+    "id": 467,
+    "name": "Gela Gelovani",
+    "years": "XVII в.",
+    "knownFor": "Member of the Georgian princely family of Gelovani",
+    "type": "Y",
+    "group": "G",
+    "branch": "G-M201",
+    "method": "Reported by Arshba with reference to the Georgian DNA Project; historical pedigree not independently verified",
+    "sample": "",
+    "status": "reported, unverified attribution",
+    "source": "Arshba",
+    "urls": [
+      "https://www.familytreedna.com/public/georgia?iframe=ydna-results-overview",
+      "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
+    ]
+  },
+  {
+    "id": 468,
+    "name": "Hamlet Achba",
+    "years": "XVIII в.",
+    "knownFor": "Member of the Abkhaz princely house of Achba",
+    "type": "Y",
+    "group": "G2a",
+    "branch": "G-U1",
+    "method": "Reported by Arshba with reference to the Georgian DNA Project; historical pedigree not independently verified",
+    "sample": "",
+    "status": "reported, unverified attribution",
+    "source": "Arshba",
+    "urls": [
+      "https://www.familytreedna.com/public/georgia?iframe=ydna-results-overview",
+      "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
+    ]
+  },
+  {
+    "id": 469,
+    "name": "Tlabgan Ketsba",
+    "years": "XIX–XX вв.",
+    "knownFor": "Historical figure associated with local traditions about the founding of Gal",
+    "type": "Y",
+    "group": "G2a",
+    "branch": "G-PF3299",
+    "method": "Reported by Arshba with reference to the Georgian DNA Project; historical pedigree not independently verified",
+    "sample": "",
+    "status": "reported, unverified attribution",
+    "source": "Arshba",
+    "urls": [
+      "https://www.familytreedna.com/public/georgia?iframe=ydna-results-overview",
+      "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
+    ]
+  },
+  {
+    "id": 470,
+    "name": "Evstat Bibiluri",
+    "years": "XIX в.",
+    "knownFor": "Member of the Georgian Bibiluri family",
+    "type": "Y",
+    "group": "J1",
+    "branch": "J-CTS1460",
+    "method": "Reported by Arshba with reference to the Georgian DNA Project; historical pedigree not independently verified",
+    "sample": "",
+    "status": "reported, unverified attribution",
+    "source": "Arshba",
+    "urls": [
+      "https://www.familytreedna.com/public/georgia?iframe=ydna-results-overview",
+      "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
+    ]
+  },
+  {
+    "id": 471,
+    "name": "Vache Donauri",
+    "years": "IX в.",
+    "knownFor": "Member of the medieval Georgian princely house of Donauri",
+    "type": "Y",
+    "group": "I2",
+    "branch": "I-L596",
+    "method": "Reported by Arshba with reference to the Georgian DNA Project; historical pedigree not independently verified",
+    "sample": "",
+    "status": "reported, unverified attribution",
+    "source": "Arshba",
+    "urls": [
+      "https://www.familytreedna.com/public/georgia?iframe=ydna-results-overview",
+      "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
+    ]
+  },
+  {
+    "id": 472,
+    "name": "Ottoman dynasty",
+    "years": "1299–1924",
+    "knownFor": "Dynasty of the Ottoman sultans",
+    "type": "Y",
+    "group": "R1a",
+    "branch": "R-Z93",
+    "method": "Reported paternal lineage in Arshba; historical attribution not independently verified",
+    "sample": "",
+    "status": "reported, unverified attribution",
+    "source": "Arshba",
+    "urls": [
+      "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
+    ]
   }
 ]
