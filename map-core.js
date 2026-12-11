@@ -7,17 +7,17 @@ export function birthYear(years){
 }
 // Map legend is a broad grouping, never a change to the original DNA record.
 export function mapGroupName(p){
- if(p.type==='Y'){
-  if(/^G(?:[0-9].*)?$/.test(p.group))return 'G';
-  if(/^I2(?:[a-zA-Z0-9.].*)?$/.test(p.group))return 'I2';
- }
- return p.group;
+ if(p.type!=='Y')return p.group;
+ const group=String(p.group||'');
+ // Keep the two established R1 branches separate; all other Y lineages use their root letter.
+ if(/^R1[ab](?:[a-zA-Z0-9.].*)?$/.test(group))return group.slice(0,3);
+ return group.match(/^[A-Z]/)?.[0]||group;
 }
 export const groupKey=p=>p.type+':'+mapGroupName(p);
 export const groupLabel=k=>{const [type,group]=k.split(':');return (type==='MT'?'mtDNA':'Y-DNA')+' '+group};
 // Distinct fixed colors for every catalog group in each DNA mode.
 const colors={
- Y:{A:'#8e4b25',D:'#866326',E:'#a03b48',E1b1a:'#b85123',E1b1b:'#8e344f',G:'#247548',I:'#275b9b',I1:'#5361b5',I2:'#7646a3',J:'#946014',J1:'#b36a12',J2:'#845b42',N:'#34793c',O:'#506d26',Q:'#636575',Q1b:'#3a718c',R1a:'#b52843',R1b:'#185c82',T:'#6b4c85'},
+ Y:{A:'#8e4b25',D:'#866326',E:'#a03b48',G:'#247548',I:'#275b9b',J:'#946014',N:'#34793c',O:'#506d26',Q:'#636575',R1a:'#b52843',R1b:'#185c82',T:'#6b4c85'},
  MT:{A:'#a23b38',B:'#a95c17',C:'#84671b',H:'#146e56',I:'#307e83',J:'#255b9b',K:'#7152a1',L:'#8d376e',M:'#5e622b',R:'#b13d64',T:'#a05c42',V:'#356b36',W:'#5b687a',X:'#424a8a'}
 };
 export function groupColor(key){const [type,group]=key.split(':');return colors[type]?.[group]||'#475569'}

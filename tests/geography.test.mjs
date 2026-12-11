@@ -42,12 +42,20 @@ test('every group in each DNA type has its own fixed color and mixed clusters re
  assert.deepEqual(clusterGroups(items),[['Y:R1a',2],['Y:R1b',1]]);
 });
 
-test('map combines G descendants and I2 descendants without changing detailed records or mtDNA',()=>{
+test('map filters combine all parent and descendant Y groups without mutating detailed records',()=>{
  const y=group=>({type:'Y',group,branch:'original'});
  const loc={en:'Town, Country',ru:'Город, Страна',lat:10,lon:20};
- for(const group of ['G','G2','G2a','G2a2b']){const p=y(group);assert.equal(groupKey(p),'Y:G');assert.ok(matchesMap(p,loc,{group:'Y:G'}));assert.equal(p.group,group);assert.equal(p.branch,'original')}
- for(const group of ['I2','I2a','I2a1','I2a1a']){assert.equal(groupKey(y(group)),'Y:I2');assert.ok(matchesMap(y(group),loc,{group:'Y:I2'}))}
- assert.equal(groupKey(y('I1')),'Y:I1');assert.equal(groupKey(y('I')),'Y:I');assert.equal(groupKey(y('R1a')),'Y:R1a');
+ for(const [root,groups] of Object.entries({E:['E','E1b','E1b1a','E1b1b'],G:['G','G2','G2a','G2a2b'],I:['I','I1','I2','I2a','I2a1','I2a1a'],J:['J','J1','J2'],Q:['Q','Q1b']})){
+  for(const group of groups){const p=y(group);assert.equal(groupKey(p),'Y:'+root);assert.ok(matchesMap(p,loc,{group:'Y:'+root}));assert.equal(p.group,group);assert.equal(p.branch,'original')}
+  assert.deepEqual(clusterGroups(groups.map(group=>({p:y(group)}))),[['Y:'+root,groups.length]]);
+ }
+ assert.equal(groupKey(y('R1a')),'Y:R1a');assert.equal(groupKey(y('R1b')),'Y:R1b');
  assert.equal(mapGroupName({type:'MT',group:'G2'}),'G2');
- assert.deepEqual(clusterGroups(['G','G2','G2a'].map(group=>({p:y(group)}))),[['Y:G',3]]);
+});
+test('expanded map includes people without portraits and leaves unresolved places unpinned',()=>{
+ assert.ok(places.length>=244);
+ for(const id of [212,236,280])assert.ok(places.some(p=>p.id===id),String(id));
+ for(const id of [11,59,253,263,267,297,298])assert.ok(!places.some(p=>p.id===id),String(id));
+ const code=fs.readFileSync(new URL('../catalog.js',import.meta.url),'utf8');
+ assert.ok(code.includes('mapPersonCard(p,null)'));
 });
