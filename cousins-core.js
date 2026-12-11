@@ -58,9 +58,11 @@ export function findCatalogKin(people,userSnp,path,kinPaths={},maxSharedYears=50
   const recordPath=indexed?.reportedBranch===person.branch?indexed.path||[]:[];
   let common=null;
   if(path.length&&recordPath.length){
-   for(let i=0;i<Math.min(path.length,recordPath.length);i++){
-    if(path[i].snp!==recordPath[i].snp)break;
-    common={snp:path[i].snp,index:i,years:path[i].years};
+   // A source update may insert or omit intermediate nodes. Match an explicit
+   // shared named SNP, not merely an equal path-array position.
+   const known=new Set(recordPath.map(node=>node.snp));
+   for(let i=0;i<path.length;i++){
+    if(known.has(path[i].snp))common={snp:path[i].snp,index:i,years:path[i].years??null};
    }
   }else if(recordSnps(person.branch).includes(userSnp)){
    common={snp:userSnp,index:path.findIndex(x=>x.snp===userSnp),years:path.find(x=>x.snp===userSnp)?.years||null};
