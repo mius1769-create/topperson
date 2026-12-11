@@ -3,7 +3,8 @@ import {snpFromInput,exactClade,parseCladePage,findCatalogKin,findBroadYKin,find
 const base='https://ftdnastat.github.io';
 const people=window.HAPLO_DISPLAY_RECORDS||[];
 const translations=window.HAPLO_TRANSLATIONS||{ru:{},en:{}};
-const kinPathsPromise=fetch('data/kin-paths.json').then(r=>r.ok?r.json():{records:{}}).catch(()=>({records:{}}));
+const loadPaths=url=>fetch(url).then(r=>r.ok?r.json():{records:{}}).catch(()=>({records:{}}));
+const kinPathsPromise=Promise.all([loadPaths('data/kin-paths.json'),loadPaths('data/kin-anchors.json')]).then(([full,partial])=>({records:{...partial.records,...full.records}}));
 const form=document.querySelector('#subclade-form');
 const input=document.querySelector('#subclade-input');
 const status=document.querySelector('#result-status');
@@ -68,6 +69,7 @@ function renderMatch(match,ageInfo,userLine){
  const relation=el('div','kin-relationship');
  const yPrefix=match.person.branch.match(/^[A-Z]+(?=-)/)?.[0];
  relation.append(el('div','kin-user-line',`${t().yourLine}: ${userLine}`));
+ if(match.partial)relation.append(el('p','kin-method',lang==='ru'?'Подтверждённый общий узел; более близкий узел пока не установлен.':'Documented shared node; a closer node has not yet been established.'));
  relation.append(el('div','kin-common-line',`${match.broad?t().broadShared:t().shared}: ${dnaType==='Y'&&!match.broad&&yPrefix?`${yPrefix}-`:''}${match.shared}`));
  if(!match.broad){
   if(ageInfo?.age?.mean>0 && ['A','B','A/B'].includes(person.reviewGrade) && dnaType==='Y'){
@@ -88,6 +90,7 @@ function renderMatch(match,ageInfo,userLine){
   test.target='_blank';test.rel='noopener noreferrer';relation.append(test);
  }
  body.append(relation);
+ if(match.anchorSource){const a=el('a','',lang==='ru'?'Источник сопоставления ветви ↗':'Branch placement source ↗');a.href=match.anchorSource;a.target='_blank';a.rel='noopener noreferrer';relation.append(a)}
  if(person.method)body.append(el('p','kin-method',`${t().methodLabel}: ${translations[lang]?.[person.id]?.method||person.method}`));
  const links=el('div','kin-links'),profile=el('a','',t().open);profile.href=`tree.html?person=${person.id}`;links.append(profile);
  if(ageInfo?.url){const source=el('a','','FTDNAStat ↗');source.href=ageInfo.url;source.target='_blank';source.rel='noopener noreferrer';links.append(source)}
