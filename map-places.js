@@ -1,4 +1,4 @@
-// Birthplaces only, with approximate coordinates. Sources are biographical and geographical, not DNA evidence.
+ // Birthplaces only, with approximate coordinates. Sources are biographical and geographical, not DNA evidence.
 export const places=[
   {
     "id": 3,
@@ -32,6 +32,18 @@ export const places=[
     "en": "Brooklyn, USA",
     "source": "https://en.wikipedia.org/wiki/Al_Capone",
     "geoSource": "https://en.wikipedia.org/wiki/Brooklyn",
+    "precision": "locality",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 6,
+    "lat": 40.358244,
+    "lon": -74.666728,
+    "ru": "Принстон, США",
+    "en": "Princeton, USA",
+    "source": "https://morvenmuseum.squarespace.com/the-stocktons-as-enslavers",
+    "geoSource": "https://en.wikipedia.org/wiki/Princeton%2C_New_Jersey",
     "precision": "locality",
     "kind": "birth",
     "checked": "2026-12-11"
@@ -97,6 +109,18 @@ export const places=[
     "checked": "2026-12-11"
   },
   {
+    "id": 13,
+    "lat": 47.61444,
+    "lon": -122.15361,
+    "ru": "Белвью, США",
+    "en": "Bellevue, USA",
+    "source": "https://en.wikipedia.org/wiki/Layne_Staley",
+    "geoSource": "https://en.wikipedia.org/wiki/Bellevue%2C_Washington",
+    "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
     "id": 14,
     "lat": 34.05,
     "lon": -118.25,
@@ -105,6 +129,30 @@ export const places=[
     "source": "https://en.wikipedia.org/wiki/Jake_Gyllenhaal",
     "geoSource": "https://en.wikipedia.org/wiki/Los_Angeles",
     "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 19,
+    "lat": 38.15194,
+    "lon": -76.8395,
+    "ru": "Стратфорд-холл, США",
+    "en": "Stratford Hall, USA",
+    "source": "https://www.digitalhistory.uh.edu/disp_textbook.cfm?bioid=70&smtID=5",
+    "geoSource": "https://en.wikipedia.org/wiki/Stratford_Hall_%28plantation%29",
+    "precision": "estate",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 20,
+    "lat": 38.15194,
+    "lon": -76.8395,
+    "ru": "Стратфорд-холл, США",
+    "en": "Stratford Hall, USA",
+    "source": "https://en.wikipedia.org/wiki/Robert_E._Lee",
+    "geoSource": "https://en.wikipedia.org/wiki/Stratford_Hall_%28plantation%29",
+    "precision": "estate",
     "kind": "birth",
     "checked": "2026-12-11"
   },
@@ -165,6 +213,18 @@ export const places=[
     "source": "https://en.wikipedia.org/wiki/Chester_A._Arthur",
     "geoSource": "https://en.wikipedia.org/wiki/Fairfield%2C_Vermont",
     "precision": "locality",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 30,
+    "lat": 42.31222,
+    "lon": -85.20417,
+    "ru": "Батл-Крик, США",
+    "en": "Battle Creek, USA",
+    "source": "https://en.wikipedia.org/wiki/Will_Keith_Kellogg",
+    "geoSource": "https://en.wikipedia.org/wiki/Battle_Creek%2C_Michigan",
+    "precision": "city",
     "kind": "birth",
     "checked": "2026-12-11"
   },
@@ -337,6 +397,18 @@ export const places=[
     "checked": "2026-12-11"
   },
   {
+    "id": 49,
+    "lat": 37.817,
+    "lon": 120.733,
+    "ru": "Пэнлай, Китай",
+    "en": "Penglai, China",
+    "source": "https://en.wikipedia.org/wiki/Henry_Luce",
+    "geoSource": "https://en.wikipedia.org/wiki/Penglai%2C_Yantai",
+    "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
     "id": 50,
     "lat": 47.60389,
     "lon": -122.33,
@@ -345,6 +417,30 @@ export const places=[
     "source": "https://en.wikipedia.org/wiki/Bill_Gates",
     "geoSource": "https://en.wikipedia.org/wiki/Seattle",
     "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 51,
+    "lat": 44.9773,
+    "lon": -93.2654,
+    "ru": "Миннеаполис, США",
+    "en": "Minneapolis, USA",
+    "source": "https://en.wikipedia.org/wiki/Vince_Vaughn",
+    "geoSource": "https://en.wikipedia.org/wiki/Minneapolis_City_Hall",
+    "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 53,
+    "lat": 36.20429,
+    "lon": -82.65607,
+    "ru": "Место рождения Крокетта, Теннесси, США",
+    "en": "Crockett Birthplace, Tennessee, USA",
+    "source": "https://en.wikipedia.org/wiki/David_Crockett_Birthplace_State_Park",
+    "geoSource": "https://en.wikipedia.org/wiki/David_Crockett_Birthplace_State_Park",
+    "precision": "estate",
     "kind": "birth",
     "checked": "2026-12-11"
   },
@@ -361,6 +457,30 @@ export const places=[
     "checked": "2026-12-11"
   },
   {
+    "id": 56,
+    "lat": 48.8567,
+    "lon": 2.3522,
+    "ru": "Париж, Франция",
+    "en": "Paris, France",
+    "source": "https://en.wikipedia.org/wiki/Paris_during_the_Second_Empire",
+    "geoSource": "https://en.wikipedia.org/wiki/Paris",
+    "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 58,
+    "lat": 40.40167,
+    "lon": -81.03083,
+    "ru": "Нью-Рамли, США",
+    "en": "New Rumley, USA",
+    "source": "https://en.wikipedia.org/wiki/George_Armstrong_Custer",
+    "geoSource": "https://en.wikipedia.org/wiki/New_Rumley%2C_Ohio",
+    "precision": "locality",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
     "id": 60,
     "lat": 40.65,
     "lon": -73.95,
@@ -369,6 +489,18 @@ export const places=[
     "source": "https://en.wikipedia.org/wiki/Alan_Dershowitz",
     "geoSource": "https://en.wikipedia.org/wiki/Brooklyn",
     "precision": "locality",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 61,
+    "lat": 41.26056,
+    "lon": -96.01306,
+    "ru": "Омаха, США",
+    "en": "Omaha, USA",
+    "source": "https://en.wikipedia.org/wiki/Bennett_Greenspan",
+    "geoSource": "https://en.wikipedia.org/wiki/Geography_of_Omaha",
+    "precision": "city",
     "kind": "birth",
     "checked": "2026-12-11"
   },
@@ -481,6 +613,18 @@ export const places=[
     "checked": "2026-12-11"
   },
   {
+    "id": 72,
+    "lat": 40.7128,
+    "lon": -74.0061,
+    "ru": "Нью-Йорк, США",
+    "en": "New York City, USA",
+    "source": "https://en.wikipedia.org/wiki/Matt_Lauer",
+    "geoSource": "https://en.wikipedia.org/wiki/New_York_City",
+    "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
     "id": 73,
     "lat": 40.65,
     "lon": -73.95,
@@ -493,6 +637,18 @@ export const places=[
     "checked": "2026-12-11"
   },
   {
+    "id": 74,
+    "lat": 37.87,
+    "lon": -122.268,
+    "ru": "Беркли, США",
+    "en": "Berkeley, USA",
+    "source": "https://en.wikipedia.org/wiki/Ben_Affleck",
+    "geoSource": "https://en.wikipedia.org/wiki/Downtown_Berkeley%2C_Berkeley%2C_California",
+    "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
     "id": 75,
     "lat": 41.55139,
     "lon": -70.61528,
@@ -501,6 +657,42 @@ export const places=[
     "source": "https://en.wikipedia.org/wiki/Casey_Affleck",
     "geoSource": "https://en.wikipedia.org/wiki/Falmouth%2C_Massachusetts",
     "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 76,
+    "lat": 33.81833,
+    "lon": -118.03917,
+    "ru": "Сайпресс, США",
+    "en": "Cypress, USA",
+    "source": "https://en.wikipedia.org/wiki/John_Stamos",
+    "geoSource": "https://en.wikipedia.org/wiki/Cypress%2C_California",
+    "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 79,
+    "lat": 51.2378,
+    "lon": -2.9989,
+    "ru": "Бернем-он-Си, Великобритания",
+    "en": "Burnham-on-Sea, United Kingdom",
+    "source": "https://mathshistory.st-andrews.ac.uk/RS/pople_rs.pdf#page=3",
+    "geoSource": "https://en.wikipedia.org/wiki/Burnham-on-Sea",
+    "precision": "locality",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 82,
+    "lat": 39.355,
+    "lon": -94.35972,
+    "ru": "Керни, США",
+    "en": "Kearney, USA",
+    "source": "https://en.wikipedia.org/wiki/Jesse_James",
+    "geoSource": "https://en.wikipedia.org/wiki/Kearney%2C_Missouri",
+    "precision": "locality",
     "kind": "birth",
     "checked": "2026-12-11"
   },
@@ -577,6 +769,18 @@ export const places=[
     "checked": "2026-12-11"
   },
   {
+    "id": 92,
+    "lat": 40.7128,
+    "lon": -74.0061,
+    "ru": "Нью-Йорк, США",
+    "en": "New York City, USA",
+    "source": "https://en.wikipedia.org/wiki/Anderson_Cooper",
+    "geoSource": "https://en.wikipedia.org/wiki/New_York_City",
+    "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
     "id": 93,
     "lat": 44.5594611,
     "lon": 15.3086694,
@@ -585,6 +789,30 @@ export const places=[
     "source": "https://en.wikipedia.org/wiki/Nikola_Tesla",
     "geoSource": "https://en.wikipedia.org/wiki/Nikola_Tesla_Memorial_Center",
     "precision": "building",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 94,
+    "lat": 31.1975,
+    "lon": 29.8925,
+    "ru": "Александрия, Египет",
+    "en": "Alexandria, Egypt",
+    "source": "https://en.wikipedia.org/wiki/Rudolf_Hess",
+    "geoSource": "https://en.wikipedia.org/wiki/Alexandria",
+    "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 95,
+    "lat": 55.70389,
+    "lon": 13.195,
+    "ru": "Лунд, Швеция",
+    "en": "Lund, Sweden",
+    "source": "https://www.televisionacademy.com/bios/max-von-sydow",
+    "geoSource": "https://en.wikipedia.org/wiki/Lund",
+    "precision": "city",
     "kind": "birth",
     "checked": "2026-12-11"
   },
@@ -756,6 +984,30 @@ export const places=[
     "checked": "2026-12-11"
   },
   {
+    "id": 127,
+    "lat": 51.466,
+    "lon": -0.336,
+    "ru": "Айлворт, Великобритания",
+    "en": "Isleworth, United Kingdom",
+    "source": "https://en.wikipedia.org/wiki/David_Attenborough",
+    "geoSource": "https://en.wikipedia.org/wiki/Isleworth",
+    "precision": "locality",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 128,
+    "lat": 52.205,
+    "lon": 0.1225,
+    "ru": "Кембридж, Великобритания",
+    "en": "Cambridge, United Kingdom",
+    "source": "https://en.wikipedia.org/wiki/Richard_Attenborough",
+    "geoSource": "https://en.wikipedia.org/wiki/Cambridge",
+    "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
     "id": 129,
     "lat": 27.74278,
     "lon": -97.40194,
@@ -792,6 +1044,54 @@ export const places=[
     "checked": "2026-12-11"
   },
   {
+    "id": 133,
+    "lat": 48.2083,
+    "lon": 16.3725,
+    "ru": "Вена, Австрия",
+    "en": "Vienna, Austria",
+    "source": "https://en.wikipedia.org/wiki/Joseph_II",
+    "geoSource": "https://en.wikipedia.org/wiki/Vienna",
+    "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 134,
+    "lat": 48.2083,
+    "lon": 16.3725,
+    "ru": "Вена, Австрия",
+    "en": "Vienna, Austria",
+    "source": "https://en.wikipedia.org/wiki/Leopold_II%2C_Holy_Roman_Emperor",
+    "geoSource": "https://en.wikipedia.org/wiki/Vienna",
+    "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 135,
+    "lat": 48.2083,
+    "lon": 16.3725,
+    "ru": "Вена, Австрия",
+    "en": "Vienna, Austria",
+    "source": "https://en.wikipedia.org/wiki/Ferdinand_I_of_Austria",
+    "geoSource": "https://en.wikipedia.org/wiki/Vienna",
+    "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 136,
+    "lat": 52.52,
+    "lon": 13.405,
+    "ru": "Берлин, Германия",
+    "en": "Berlin, Germany",
+    "source": "https://en.wikipedia.org/wiki/Frederick_William_II_of_Prussia",
+    "geoSource": "https://en.wikipedia.org/wiki/Berlin",
+    "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
     "id": 137,
     "lat": 59.9375,
     "lon": 30.30861,
@@ -799,6 +1099,54 @@ export const places=[
     "en": "Saint Petersburg, Russia",
     "source": "https://en.wikipedia.org/wiki/Peter_II_of_Russia",
     "geoSource": "https://en.wikipedia.org/wiki/Saint_Petersburg",
+    "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 139,
+    "lat": 52.09306,
+    "lon": 4.34389,
+    "ru": "Гаага, Нидерланды",
+    "en": "The Hague, Netherlands",
+    "source": "https://en.wikipedia.org/wiki/William_I_of_the_Netherlands",
+    "geoSource": "https://en.wikipedia.org/wiki/Huis_ten_Bosch",
+    "precision": "building",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 140,
+    "lat": 45.07917,
+    "lon": 7.67611,
+    "ru": "Турин, Италия",
+    "en": "Turin, Italy",
+    "source": "https://en.wikipedia.org/wiki/Victor_Emmanuel_II",
+    "geoSource": "https://en.wikipedia.org/wiki/Turin",
+    "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 141,
+    "lat": 50.84667,
+    "lon": 4.3525,
+    "ru": "Брюссель, Бельгия",
+    "en": "Brussels, Belgium",
+    "source": "https://en.wikipedia.org/wiki/Leopold_II_of_Belgium",
+    "geoSource": "https://en.wikipedia.org/wiki/City_of_Brussels",
+    "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 145,
+    "lat": 46.95,
+    "lon": 6.833,
+    "ru": "Будри, Швейцария",
+    "en": "Boudry, Switzerland",
+    "source": "https://en.wikipedia.org/wiki/Jean-Paul_Marat",
+    "geoSource": "https://en.wikipedia.org/wiki/Boudry",
     "precision": "city",
     "kind": "birth",
     "checked": "2026-12-11"
@@ -852,6 +1200,42 @@ export const places=[
     "checked": "2026-12-11"
   },
   {
+    "id": 150,
+    "lat": 40.7128,
+    "lon": -74.0061,
+    "ru": "Нью-Йорк, США",
+    "en": "New York City, USA",
+    "source": "https://en.wikipedia.org/wiki/Susan_Sarandon",
+    "geoSource": "https://en.wikipedia.org/wiki/New_York_City",
+    "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 151,
+    "lat": 41.4992,
+    "lon": -81.6947,
+    "ru": "Кливленд, США",
+    "en": "Cleveland, USA",
+    "source": "https://en.wikipedia.org/wiki/Mehmet_Oz",
+    "geoSource": "https://en.wikipedia.org/wiki/Cleveland",
+    "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 155,
+    "lat": 38.895,
+    "lon": -77.03639,
+    "ru": "Вашингтон, США",
+    "en": "Washington, DC, USA",
+    "source": "https://en.wikipedia.org/wiki/Queen_Noor_of_Jordan",
+    "geoSource": "https://en.wikipedia.org/wiki/Geography_of_Washington%2C_D.C.",
+    "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
     "id": 156,
     "lat": 43.46333,
     "lon": 11.87833,
@@ -859,6 +1243,42 @@ export const places=[
     "en": "Arezzo, Italy",
     "source": "https://en.wikipedia.org/wiki/Petrarch",
     "geoSource": "https://en.wikipedia.org/wiki/Arezzo",
+    "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 158,
+    "lat": 49.44278,
+    "lon": 1.08861,
+    "ru": "Руан, Франция",
+    "en": "Rouen, France",
+    "source": "https://en.wikipedia.org/wiki/Edward_IV",
+    "geoSource": "https://en.wikipedia.org/wiki/Rouen",
+    "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 162,
+    "lat": 47.60389,
+    "lon": -122.33,
+    "ru": "Сиэтл, США",
+    "en": "Seattle, USA",
+    "source": "https://en.wikipedia.org/wiki/Mario_Batali",
+    "geoSource": "https://en.wikipedia.org/wiki/Seattle",
+    "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 163,
+    "lat": 20.67667,
+    "lon": -103.3475,
+    "ru": "Гвадалахара, Мексика",
+    "en": "Guadalajara, Mexico",
+    "source": "https://en.wikipedia.org/wiki/Ximena_Navarrete",
+    "geoSource": "https://en.wikipedia.org/wiki/Guadalajara",
     "precision": "city",
     "kind": "birth",
     "checked": "2026-12-11"
@@ -876,6 +1296,18 @@ export const places=[
     "checked": "2026-12-11"
   },
   {
+    "id": 166,
+    "lat": 40.76083,
+    "lon": -111.89111,
+    "ru": "Солт-Лейк-Сити, США",
+    "en": "Salt Lake City, USA",
+    "source": "https://en.wikipedia.org/wiki/J._Craig_Venter",
+    "geoSource": "https://en.wikipedia.org/wiki/Salt_Lake_City",
+    "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
     "id": 167,
     "lat": 40.715622,
     "lon": -74.364684,
@@ -883,6 +1315,18 @@ export const places=[
     "en": "Summit, USA",
     "source": "https://en.wikipedia.org/wiki/Meryl_Streep",
     "geoSource": "https://en.wikipedia.org/wiki/Summit%2C_New_Jersey",
+    "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 168,
+    "lat": 45.5,
+    "lon": -73.567,
+    "ru": "Монреаль, Канада",
+    "en": "Montreal, Canada",
+    "source": "https://en.wikipedia.org/wiki/Steven_Pinker",
+    "geoSource": "https://en.wikipedia.org/wiki/Urban_agglomeration_of_Montreal",
     "precision": "city",
     "kind": "birth",
     "checked": "2026-12-11"
@@ -896,6 +1340,54 @@ export const places=[
     "source": "https://en.wikipedia.org/wiki/Timeline_of_Brooklyn",
     "geoSource": "https://en.wikipedia.org/wiki/Brooklyn",
     "precision": "locality",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 170,
+    "lat": 38.880278,
+    "lon": -77.108333,
+    "ru": "Арлингтон, США",
+    "en": "Arlington, USA",
+    "source": "https://en.wikipedia.org/wiki/Katie_Couric",
+    "geoSource": "https://en.wikipedia.org/wiki/Arlington_County%2C_Virginia",
+    "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 171,
+    "lat": 38.895,
+    "lon": -77.03639,
+    "ru": "Вашингтон, США",
+    "en": "Washington, DC, USA",
+    "source": "https://en.wikipedia.org/wiki/Stephen_Colbert",
+    "geoSource": "https://en.wikipedia.org/wiki/Geography_of_Washington%2C_D.C.",
+    "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 172,
+    "lat": 29.9761,
+    "lon": -90.0783,
+    "ru": "Новый Орлеан, США",
+    "en": "New Orleans, USA",
+    "source": "https://en.wikipedia.org/wiki/Harry_Connick_Jr.",
+    "geoSource": "https://en.wikipedia.org/wiki/New_Orleans",
+    "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 173,
+    "lat": 40.7128,
+    "lon": -74.0061,
+    "ru": "Нью-Йорк, США",
+    "en": "New York City, USA",
+    "source": "https://en.wikipedia.org/wiki/Maggie_Gyllenhaal",
+    "geoSource": "https://en.wikipedia.org/wiki/New_York_City",
+    "precision": "city",
     "kind": "birth",
     "checked": "2026-12-11"
   },
@@ -948,6 +1440,30 @@ export const places=[
     "checked": "2026-12-11"
   },
   {
+    "id": 181,
+    "lat": 51.50722,
+    "lon": -0.1275,
+    "ru": "Лондон, Великобритания",
+    "en": "London, United Kingdom",
+    "source": "https://en.wikipedia.org/wiki/William%2C_Prince_of_Wales",
+    "geoSource": "https://en.wikipedia.org/wiki/London",
+    "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 182,
+    "lat": 51.50722,
+    "lon": -0.1275,
+    "ru": "Лондон, Великобритания",
+    "en": "London, United Kingdom",
+    "source": "https://en.wikipedia.org/wiki/Prince_Harry%2C_Duke_of_Sussex",
+    "geoSource": "https://en.wikipedia.org/wiki/London",
+    "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
     "id": 183,
     "lat": 47.78483,
     "lon": 18.97367,
@@ -968,6 +1484,162 @@ export const places=[
     "source": "https://en.wikipedia.org/wiki/Nicholas_II",
     "geoSource": "https://en.wikipedia.org/wiki/Alexander_Palace",
     "precision": "building",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 185,
+    "lat": 56.06892,
+    "lon": -3.46489,
+    "ru": "Данфермлин, Великобритания",
+    "en": "Dunfermline, United Kingdom",
+    "source": "https://en.wikipedia.org/wiki/Charles_I_of_England",
+    "geoSource": "https://en.wikipedia.org/wiki/Dunfermline_Palace",
+    "precision": "building",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 186,
+    "lat": 52.367,
+    "lon": 9.717,
+    "ru": "Ганновер, Германия",
+    "en": "Hanover, Germany",
+    "source": "https://en.wikipedia.org/wiki/George_I_of_Great_Britain",
+    "geoSource": "https://en.wikipedia.org/wiki/Hanover",
+    "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 187,
+    "lat": 51.50722,
+    "lon": -0.1275,
+    "ru": "Лондон, Великобритания",
+    "en": "London, United Kingdom",
+    "source": "https://en.wikipedia.org/wiki/George_III",
+    "geoSource": "https://en.wikipedia.org/wiki/London",
+    "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 190,
+    "lat": 50.733,
+    "lon": 8.283,
+    "ru": "Дилленбург, Германия",
+    "en": "Dillenburg, Germany",
+    "source": "https://en.wikipedia.org/wiki/Maurice%2C_Prince_of_Orange",
+    "geoSource": "https://en.wikipedia.org/wiki/Dillenburg",
+    "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 191,
+    "lat": 50.0825,
+    "lon": 8.24,
+    "ru": "Висбаден, Германия",
+    "en": "Wiesbaden, Germany",
+    "source": "https://en.wikipedia.org/wiki/William_IV_of_Luxembourg",
+    "geoSource": "https://en.wikipedia.org/wiki/Wiesbaden",
+    "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 193,
+    "lat": 55.935,
+    "lon": 12.3012,
+    "ru": "Замок Фредериксборг, Дания",
+    "en": "Frederiksborg Castle, Denmark",
+    "source": "https://en.wikipedia.org/wiki/Christian_IV_of_Denmark",
+    "geoSource": "https://en.wikipedia.org/wiki/Frederiksborg_Castle",
+    "precision": "building",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 194,
+    "lat": 55.67611,
+    "lon": 12.56833,
+    "ru": "Копенгаген, Дания",
+    "en": "Copenhagen, Denmark",
+    "source": "https://en.wikipedia.org/wiki/Christian_VIII",
+    "geoSource": "https://en.wikipedia.org/wiki/Copenhagen",
+    "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 195,
+    "lat": 55.67611,
+    "lon": 12.56833,
+    "ru": "Копенгаген, Дания",
+    "en": "Copenhagen, Denmark",
+    "source": "https://en.wikipedia.org/wiki/Frederick_VI_of_Denmark",
+    "geoSource": "https://en.wikipedia.org/wiki/Copenhagen",
+    "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 196,
+    "lat": 55.67611,
+    "lon": 12.56833,
+    "ru": "Копенгаген, Дания",
+    "en": "Copenhagen, Denmark",
+    "source": "https://en.wikipedia.org/wiki/Frederick_VIII_of_Denmark",
+    "geoSource": "https://en.wikipedia.org/wiki/Copenhagen",
+    "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 198,
+    "lat": 58.75306,
+    "lon": 17.00861,
+    "ru": "Нючёпинг, Швеция",
+    "en": "Nyköping, Sweden",
+    "source": "https://en.wikipedia.org/wiki/Charles_X_Gustav",
+    "geoSource": "https://en.wikipedia.org/wiki/Nyk%C3%B6ping",
+    "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 199,
+    "lat": 52.82737,
+    "lon": 0.51437,
+    "ru": "Сандрингем, Великобритания",
+    "en": "Sandringham, United Kingdom",
+    "source": "https://en.wikipedia.org/wiki/Olav_V",
+    "geoSource": "https://en.wikipedia.org/wiki/Sandringham%2C_Norfolk",
+    "precision": "locality",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 200,
+    "lat": 55.67611,
+    "lon": 12.56833,
+    "ru": "Копенгаген, Дания",
+    "en": "Copenhagen, Denmark",
+    "source": "https://en.wikipedia.org/wiki/George_I_of_Greece",
+    "geoSource": "https://en.wikipedia.org/wiki/Copenhagen",
+    "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 201,
+    "lat": 39.355,
+    "lon": -94.35972,
+    "ru": "Керни, США",
+    "en": "Kearney, USA",
+    "source": "https://en.wikipedia.org/wiki/Jesse_James",
+    "geoSource": "https://en.wikipedia.org/wiki/Kearney%2C_Missouri",
+    "precision": "locality",
     "kind": "birth",
     "checked": "2026-12-11"
   },
@@ -1128,6 +1800,42 @@ export const places=[
     "checked": "2026-12-11"
   },
   {
+    "id": 249,
+    "lat": 49.87222,
+    "lon": 8.65278,
+    "ru": "Дармштадт, Германия",
+    "en": "Darmstadt, Germany",
+    "source": "https://en.wikipedia.org/wiki/Alexandra_Feodorovna_%28Alix_of_Hesse%29",
+    "geoSource": "https://en.wikipedia.org/wiki/Darmstadt",
+    "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 250,
+    "lat": 59.88444,
+    "lon": 29.90889,
+    "ru": "Петергоф, Россия",
+    "en": "Peterhof, Russia",
+    "source": "https://en.wikipedia.org/wiki/Grand_Duchess_Maria_Nikolaevna_of_Russia",
+    "geoSource": "https://en.wikipedia.org/wiki/Peterhof_Palace",
+    "precision": "building",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 251,
+    "lat": 59.88444,
+    "lon": 29.90889,
+    "ru": "Петергоф, Россия",
+    "en": "Peterhof, Russia",
+    "source": "https://en.wikipedia.org/wiki/Alexei_Nikolaevich%2C_Tsarevich_of_Russia",
+    "geoSource": "https://en.wikipedia.org/wiki/Peterhof_Palace",
+    "precision": "building",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
     "id": 252,
     "lat": 52.526,
     "lon": -0.436,
@@ -1200,6 +1908,18 @@ export const places=[
     "checked": "2026-12-11"
   },
   {
+    "id": 291,
+    "lat": 43.77361,
+    "lon": -72.44389,
+    "ru": "Шарон, Вермонт, США",
+    "en": "Sharon, Vermont, USA",
+    "source": "https://history.churchofjesuschrist.org/chd/individual/joseph-smith-jr-1805?lang=eng",
+    "geoSource": "https://en.wikipedia.org/wiki/Sharon%2C_Vermont",
+    "precision": "locality",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
     "id": 292,
     "lat": 52.708,
     "lon": -2.754,
@@ -1208,6 +1928,18 @@ export const places=[
     "source": "https://en.wikipedia.org/wiki/Charles_Darwin",
     "geoSource": "https://en.wikipedia.org/wiki/Shrewsbury",
     "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 294,
+    "lat": 38.89417,
+    "lon": -84.23278,
+    "ru": "Пойнт-Плезант, Огайо, США",
+    "en": "Point Pleasant, Ohio, USA",
+    "source": "https://www.npshistory.com/publications/nhl/theme-studies/presidential-sites.pdf#page=157",
+    "geoSource": "https://en.wikipedia.org/wiki/Grant_Birthplace",
+    "precision": "building",
     "kind": "birth",
     "checked": "2026-12-11"
   },
