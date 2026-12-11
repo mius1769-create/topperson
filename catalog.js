@@ -100,7 +100,7 @@ function render(){const t=labels[lang],m=mapCopy[lang];document.documentElement.
  const unique=new Set(visibleRows.map(({loc})=>loc.lat+','+loc.lon)).size;
  $('count').textContent=(visibleRows.length?visibleRows.length+' '+m.records+' · '+unique+' '+m.locations:t.empty)+' · '+m.coverage+': '+modeRows().length+'/'+people.filter(p=>p.type===mapDna).length;
  drawLegend();
- if(window.L&&!map){map=L.map('world-map').setView([35,0],2);L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',maxZoom:19}).addTo(map);layer=L.layerGroup().addTo(map);map.on('zoomend',drawMarkers)}
+ if(window.L&&!map){map=L.map('world-map').setView([35,0],2);map.attributionControl.setPrefix('<a href="https://leafletjs.com/" title="Leaflet">Leaflet</a>');L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',maxZoom:19}).addTo(map);layer=L.layerGroup().addTo(map);map.on('zoomend',drawMarkers)}
  if(!layer)$('world-map').textContent=t.fallback;
  $('map-results-title').textContent=lang==='ru'?'Персоны на карте':'People on the map';$('map-results-count').textContent=visibleRows.length+' '+m.records;
  for(const {p,loc} of visibleRows)$('places').append(mapPersonCard(p,loc));
