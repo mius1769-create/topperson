@@ -1459,9 +1459,9 @@
     "210": {
       "name": "Томас Джефферсон",
       "knownFor": "3-й президент США",
-      "method": "патернальные потомки; позднее FTDNA/YFull",
-      "sample": "потомки по прямой мужской линии",
-      "status": "подтверждение через потомков"
+      "method": "боковая мужская линия семьи Джефферсонов; размещение Discover",
+      "sample": "родственники по мужской линии",
+      "status": "атрибуция по семейной линии"
     },
     "211": {
       "name": "Эдуард Колмановский",
@@ -2388,9 +2388,9 @@
     "210": {
       "name": "Thomas Jefferson",
       "knownFor": "3rd president of the United States",
-      "method": "paternal descendants; later FTDNA/YFull",
-      "sample": "descendants through the direct paternal line",
-      "status": "confirmed through descendants"
+      "method": "collateral male-line relatives; Discover placement",
+      "sample": "male-line relatives",
+      "status": "family-line attribution"
     },
     "211": {
       "method": "test of a paternal-line relative",
