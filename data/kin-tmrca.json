@@ -1,0 +1,4760 @@
+{
+  "retrieved": "2026-12-11",
+  "source": "FTDNAStat / FamilyTreeDNA Discover",
+  "pages": {
+    "clade/i-p109": {
+      "path": [
+        {
+          "name": "I-M170",
+          "url": "https://ftdnastat.github.io/en/clade/i-m170/",
+          "snp": "M170",
+          "years": 28000
+        },
+        {
+          "name": "I-M253",
+          "url": "https://ftdnastat.github.io/en/clade/i-m253/",
+          "snp": "M253",
+          "years": 20000
+        },
+        {
+          "name": "I-DF29",
+          "url": "https://ftdnastat.github.io/en/clade/i-df29/",
+          "snp": "DF29",
+          "years": 4500
+        },
+        {
+          "name": "I-L22",
+          "url": "https://ftdnastat.github.io/en/clade/i-l22/",
+          "snp": "L22",
+          "years": 3900
+        },
+        {
+          "name": "I-Z2338",
+          "url": "https://ftdnastat.github.io/en/clade/i-z2338/",
+          "snp": "Z2338",
+          "years": 3800
+        },
+        {
+          "name": "I-S25366",
+          "url": "https://ftdnastat.github.io/en/clade/i-s25366/",
+          "snp": "S25366",
+          "years": 3700
+        },
+        {
+          "name": "I-P109",
+          "url": null,
+          "snp": "P109",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 3589,
+        "low": 3119,
+        "high": 4129
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/g-l166": {
+      "path": [
+        {
+          "name": "G-M201",
+          "url": "https://ftdnastat.github.io/en/clade/g-m201/",
+          "snp": "M201",
+          "years": 28000
+        },
+        {
+          "name": "G-P15",
+          "url": "https://ftdnastat.github.io/en/clade/g-p15/",
+          "snp": "P15",
+          "years": 19000
+        },
+        {
+          "name": "G-L1259",
+          "url": "https://ftdnastat.github.io/en/clade/g-l1259/",
+          "snp": "L1259",
+          "years": 19000
+        },
+        {
+          "name": "G-L91",
+          "url": "https://ftdnastat.github.io/en/clade/g-l91/",
+          "snp": "L91",
+          "years": 13000
+        },
+        {
+          "name": "G-PF3178",
+          "url": "https://ftdnastat.github.io/en/clade/g-pf3178/",
+          "snp": "PF3178",
+          "years": 8100
+        },
+        {
+          "name": "G-L166",
+          "url": null,
+          "snp": "L166",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 6414,
+        "low": 5348,
+        "high": 7682
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/i-z58": {
+      "path": [
+        {
+          "name": "I-M170",
+          "url": "https://ftdnastat.github.io/en/clade/i-m170/",
+          "snp": "M170",
+          "years": 28000
+        },
+        {
+          "name": "I-M253",
+          "url": "https://ftdnastat.github.io/en/clade/i-m253/",
+          "snp": "M253",
+          "years": 20000
+        },
+        {
+          "name": "I-DF29",
+          "url": "https://ftdnastat.github.io/en/clade/i-df29/",
+          "snp": "DF29",
+          "years": 4500
+        },
+        {
+          "name": "I-Z58",
+          "url": null,
+          "snp": "Z58",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 4475,
+        "low": 3913,
+        "high": 5117
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/i-z2338": {
+      "path": [
+        {
+          "name": "I-M170",
+          "url": "https://ftdnastat.github.io/en/clade/i-m170/",
+          "snp": "M170",
+          "years": 28000
+        },
+        {
+          "name": "I-M253",
+          "url": "https://ftdnastat.github.io/en/clade/i-m253/",
+          "snp": "M253",
+          "years": 20000
+        },
+        {
+          "name": "I-DF29",
+          "url": "https://ftdnastat.github.io/en/clade/i-df29/",
+          "snp": "DF29",
+          "years": 4500
+        },
+        {
+          "name": "I-L22",
+          "url": "https://ftdnastat.github.io/en/clade/i-l22/",
+          "snp": "L22",
+          "years": 3900
+        },
+        {
+          "name": "I-Z2338",
+          "url": null,
+          "snp": "Z2338",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 3840,
+        "low": 3354,
+        "high": 4397
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/i-z59": {
+      "path": [
+        {
+          "name": "I-M170",
+          "url": "https://ftdnastat.github.io/en/clade/i-m170/",
+          "snp": "M170",
+          "years": 28000
+        },
+        {
+          "name": "I-M253",
+          "url": "https://ftdnastat.github.io/en/clade/i-m253/",
+          "snp": "M253",
+          "years": 20000
+        },
+        {
+          "name": "I-DF29",
+          "url": "https://ftdnastat.github.io/en/clade/i-df29/",
+          "snp": "DF29",
+          "years": 4500
+        },
+        {
+          "name": "I-Z58",
+          "url": "https://ftdnastat.github.io/en/clade/i-z58/",
+          "snp": "Z58",
+          "years": 4500
+        },
+        {
+          "name": "I-Z59",
+          "url": null,
+          "snp": "Z59",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 4326,
+        "low": 3781,
+        "high": 4950
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/i-l22": {
+      "path": [
+        {
+          "name": "I-M170",
+          "url": "https://ftdnastat.github.io/en/clade/i-m170/",
+          "snp": "M170",
+          "years": 28000
+        },
+        {
+          "name": "I-M253",
+          "url": "https://ftdnastat.github.io/en/clade/i-m253/",
+          "snp": "M253",
+          "years": 20000
+        },
+        {
+          "name": "I-DF29",
+          "url": "https://ftdnastat.github.io/en/clade/i-df29/",
+          "snp": "DF29",
+          "years": 4500
+        },
+        {
+          "name": "I-S6346",
+          "url": "https://ftdnastat.github.io/en/clade/i-s6346/",
+          "snp": "S6346",
+          "years": 4000
+        },
+        {
+          "name": "I-L22",
+          "url": null,
+          "snp": "L22",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 3933,
+        "low": 3437,
+        "high": 4501
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/i-s10891": {
+      "path": [
+        {
+          "name": "I-M170",
+          "url": "https://ftdnastat.github.io/en/clade/i-m170/",
+          "snp": "M170",
+          "years": 28000
+        },
+        {
+          "name": "I-M253",
+          "url": "https://ftdnastat.github.io/en/clade/i-m253/",
+          "snp": "M253",
+          "years": 20000
+        },
+        {
+          "name": "I-DF29",
+          "url": "https://ftdnastat.github.io/en/clade/i-df29/",
+          "snp": "DF29",
+          "years": 4500
+        },
+        {
+          "name": "I-L22",
+          "url": "https://ftdnastat.github.io/en/clade/i-l22/",
+          "snp": "L22",
+          "years": 3900
+        },
+        {
+          "name": "I-Z2338",
+          "url": "https://ftdnastat.github.io/en/clade/i-z2338/",
+          "snp": "Z2338",
+          "years": 3800
+        },
+        {
+          "name": "I-P109",
+          "url": "https://ftdnastat.github.io/en/clade/i-p109/",
+          "snp": "P109",
+          "years": 3600
+        },
+        {
+          "name": "I-S10891",
+          "url": null,
+          "snp": "S10891",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 3499,
+        "low": 3010,
+        "high": 4067
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/i-df29": {
+      "path": [
+        {
+          "name": "I-M170",
+          "url": "https://ftdnastat.github.io/en/clade/i-m170/",
+          "snp": "M170",
+          "years": 28000
+        },
+        {
+          "name": "I-M253",
+          "url": "https://ftdnastat.github.io/en/clade/i-m253/",
+          "snp": "M253",
+          "years": 20000
+        },
+        {
+          "name": "I-S63",
+          "url": "https://ftdnastat.github.io/en/clade/i-s63/",
+          "snp": "S63",
+          "years": 4500
+        },
+        {
+          "name": "I-DF29",
+          "url": null,
+          "snp": "DF29",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 4491,
+        "low": 3933,
+        "high": 5129
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/i-a6552": {
+      "path": [
+        {
+          "name": "I-M170",
+          "url": "https://ftdnastat.github.io/en/clade/i-m170/",
+          "snp": "M170",
+          "years": 28000
+        },
+        {
+          "name": "I-M253",
+          "url": "https://ftdnastat.github.io/en/clade/i-m253/",
+          "snp": "M253",
+          "years": 20000
+        },
+        {
+          "name": "I-DF29",
+          "url": "https://ftdnastat.github.io/en/clade/i-df29/",
+          "snp": "DF29",
+          "years": 4500
+        },
+        {
+          "name": "I-Z58",
+          "url": "https://ftdnastat.github.io/en/clade/i-z58/",
+          "snp": "Z58",
+          "years": 4500
+        },
+        {
+          "name": "I-A6591",
+          "url": "https://ftdnastat.github.io/en/clade/i-a6591/",
+          "snp": "A6591",
+          "years": 1900
+        },
+        {
+          "name": "I-A6552",
+          "url": null,
+          "snp": "A6552",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 1740,
+        "low": 1477,
+        "high": 2049
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/i-z141": {
+      "path": [
+        {
+          "name": "I-M170",
+          "url": "https://ftdnastat.github.io/en/clade/i-m170/",
+          "snp": "M170",
+          "years": 28000
+        },
+        {
+          "name": "I-M253",
+          "url": "https://ftdnastat.github.io/en/clade/i-m253/",
+          "snp": "M253",
+          "years": 20000
+        },
+        {
+          "name": "I-DF29",
+          "url": "https://ftdnastat.github.io/en/clade/i-df29/",
+          "snp": "DF29",
+          "years": 4500
+        },
+        {
+          "name": "I-Z58",
+          "url": "https://ftdnastat.github.io/en/clade/i-z58/",
+          "snp": "Z58",
+          "years": 4500
+        },
+        {
+          "name": "I-Z59",
+          "url": "https://ftdnastat.github.io/en/clade/i-z59/",
+          "snp": "Z59",
+          "years": 4300
+        },
+        {
+          "name": "I-Z140",
+          "url": "https://ftdnastat.github.io/en/clade/i-z140/",
+          "snp": "Z140",
+          "years": 4000
+        },
+        {
+          "name": "I-Z141",
+          "url": null,
+          "snp": "Z141",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 3912,
+        "low": 3409,
+        "high": 4488
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/i-z165": {
+      "path": [
+        {
+          "name": "I-M170",
+          "url": "https://ftdnastat.github.io/en/clade/i-m170/",
+          "snp": "M170",
+          "years": 28000
+        },
+        {
+          "name": "I-P215",
+          "url": "https://ftdnastat.github.io/en/clade/i-p215/",
+          "snp": "P215",
+          "years": 25000
+        },
+        {
+          "name": "I-M223",
+          "url": "https://ftdnastat.github.io/en/clade/i-m223/",
+          "snp": "M223",
+          "years": 17000
+        },
+        {
+          "name": "I-CTS616",
+          "url": "https://ftdnastat.github.io/en/clade/i-cts616/",
+          "snp": "CTS616",
+          "years": 12000
+        },
+        {
+          "name": "I-Z161",
+          "url": "https://ftdnastat.github.io/en/clade/i-z161/",
+          "snp": "Z161",
+          "years": 11000
+        },
+        {
+          "name": "I-Z165",
+          "url": null,
+          "snp": "Z165",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 4531,
+        "low": 3951,
+        "high": 5197
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/i-z140": {
+      "path": [
+        {
+          "name": "I-M170",
+          "url": "https://ftdnastat.github.io/en/clade/i-m170/",
+          "snp": "M170",
+          "years": 28000
+        },
+        {
+          "name": "I-M253",
+          "url": "https://ftdnastat.github.io/en/clade/i-m253/",
+          "snp": "M253",
+          "years": 20000
+        },
+        {
+          "name": "I-DF29",
+          "url": "https://ftdnastat.github.io/en/clade/i-df29/",
+          "snp": "DF29",
+          "years": 4500
+        },
+        {
+          "name": "I-Z58",
+          "url": "https://ftdnastat.github.io/en/clade/i-z58/",
+          "snp": "Z58",
+          "years": 4500
+        },
+        {
+          "name": "I-Z59",
+          "url": "https://ftdnastat.github.io/en/clade/i-z59/",
+          "snp": "Z59",
+          "years": 4300
+        },
+        {
+          "name": "I-Z60",
+          "url": "https://ftdnastat.github.io/en/clade/i-z60/",
+          "snp": "Z60",
+          "years": 4100
+        },
+        {
+          "name": "I-Z140",
+          "url": null,
+          "snp": "Z140",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 4009,
+        "low": 3494,
+        "high": 4599
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/i-cts6433": {
+      "path": [
+        {
+          "name": "I-M170",
+          "url": "https://ftdnastat.github.io/en/clade/i-m170/",
+          "snp": "M170",
+          "years": 28000
+        },
+        {
+          "name": "I-P215",
+          "url": "https://ftdnastat.github.io/en/clade/i-p215/",
+          "snp": "P215",
+          "years": 25000
+        },
+        {
+          "name": "I-M223",
+          "url": "https://ftdnastat.github.io/en/clade/i-m223/",
+          "snp": "M223",
+          "years": 17000
+        },
+        {
+          "name": "I-CTS616",
+          "url": "https://ftdnastat.github.io/en/clade/i-cts616/",
+          "snp": "CTS616",
+          "years": 12000
+        },
+        {
+          "name": "I-Z165",
+          "url": "https://ftdnastat.github.io/en/clade/i-z165/",
+          "snp": "Z165",
+          "years": 4500
+        },
+        {
+          "name": "I-CTS6433",
+          "url": null,
+          "snp": "CTS6433",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 4419,
+        "low": 3848,
+        "high": 5074
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/i-cts10228": {
+      "path": [
+        {
+          "name": "I-M170",
+          "url": "https://ftdnastat.github.io/en/clade/i-m170/",
+          "snp": "M170",
+          "years": 28000
+        },
+        {
+          "name": "I-P215",
+          "url": "https://ftdnastat.github.io/en/clade/i-p215/",
+          "snp": "P215",
+          "years": 25000
+        },
+        {
+          "name": "I-P37",
+          "url": "https://ftdnastat.github.io/en/clade/i-p37/",
+          "snp": "P37",
+          "years": 20000
+        },
+        {
+          "name": "I-L621",
+          "url": "https://ftdnastat.github.io/en/clade/i-l621/",
+          "snp": "L621",
+          "years": 12000
+        },
+        {
+          "name": "I-CTS4002",
+          "url": "https://ftdnastat.github.io/en/clade/i-cts4002/",
+          "snp": "CTS4002",
+          "years": 5600
+        },
+        {
+          "name": "I-CTS10228",
+          "url": null,
+          "snp": "CTS10228",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 3255,
+        "low": 2828,
+        "high": 3747
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/i-s6346": {
+      "path": [
+        {
+          "name": "I-M170",
+          "url": "https://ftdnastat.github.io/en/clade/i-m170/",
+          "snp": "M170",
+          "years": 28000
+        },
+        {
+          "name": "I-M253",
+          "url": "https://ftdnastat.github.io/en/clade/i-m253/",
+          "snp": "M253",
+          "years": 20000
+        },
+        {
+          "name": "I-DF29",
+          "url": "https://ftdnastat.github.io/en/clade/i-df29/",
+          "snp": "DF29",
+          "years": 4500
+        },
+        {
+          "name": "I-CTS6364",
+          "url": "https://ftdnastat.github.io/en/clade/i-cts6364/",
+          "snp": "CTS6364",
+          "years": 4200
+        },
+        {
+          "name": "I-S6346",
+          "url": null,
+          "snp": "S6346",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 4038,
+        "low": 3529,
+        "high": 4620
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/i-a14623": {
+      "path": [
+        {
+          "name": "I-M170",
+          "url": "https://ftdnastat.github.io/en/clade/i-m170/",
+          "snp": "M170",
+          "years": 28000
+        },
+        {
+          "name": "I-M253",
+          "url": "https://ftdnastat.github.io/en/clade/i-m253/",
+          "snp": "M253",
+          "years": 20000
+        },
+        {
+          "name": "I-DF29",
+          "url": "https://ftdnastat.github.io/en/clade/i-df29/",
+          "snp": "DF29",
+          "years": 4500
+        },
+        {
+          "name": "I-Z58",
+          "url": "https://ftdnastat.github.io/en/clade/i-z58/",
+          "snp": "Z58",
+          "years": 4500
+        },
+        {
+          "name": "I-A6552",
+          "url": "https://ftdnastat.github.io/en/clade/i-a6552/",
+          "snp": "A6552",
+          "years": 1700
+        },
+        {
+          "name": "I-A14623",
+          "url": null,
+          "snp": "A14623",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 1505,
+        "low": 1245,
+        "high": 1816
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/r-z282": {
+      "path": [
+        {
+          "name": "R-M207",
+          "url": "https://ftdnastat.github.io/en/clade/r-m207/",
+          "snp": "M207",
+          "years": 28000
+        },
+        {
+          "name": "R-M173",
+          "url": "https://ftdnastat.github.io/en/clade/r-m173/",
+          "snp": "M173",
+          "years": 22000
+        },
+        {
+          "name": "R-M420",
+          "url": "https://ftdnastat.github.io/en/clade/r-m420/",
+          "snp": "M420",
+          "years": 17000
+        },
+        {
+          "name": "R-M198",
+          "url": "https://ftdnastat.github.io/en/clade/r-m198/",
+          "snp": "M198",
+          "years": 8500
+        },
+        {
+          "name": "R-M417",
+          "url": "https://ftdnastat.github.io/en/clade/r-m417/",
+          "snp": "M417",
+          "years": 5300
+        },
+        {
+          "name": "R-PF6162",
+          "url": "https://ftdnastat.github.io/en/clade/r-pf6162/",
+          "snp": "PF6162",
+          "years": 5000
+        },
+        {
+          "name": "R-Z282",
+          "url": null,
+          "snp": "Z282",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 4750,
+        "low": 4157,
+        "high": 5429
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/r-yp327": {
+      "path": [
+        {
+          "name": "R-M207",
+          "url": "https://ftdnastat.github.io/en/clade/r-m207/",
+          "snp": "M207",
+          "years": 28000
+        },
+        {
+          "name": "R-M173",
+          "url": "https://ftdnastat.github.io/en/clade/r-m173/",
+          "snp": "M173",
+          "years": 22000
+        },
+        {
+          "name": "R-M420",
+          "url": "https://ftdnastat.github.io/en/clade/r-m420/",
+          "snp": "M420",
+          "years": 17000
+        },
+        {
+          "name": "R-M198",
+          "url": "https://ftdnastat.github.io/en/clade/r-m198/",
+          "snp": "M198",
+          "years": 8500
+        },
+        {
+          "name": "R-M417",
+          "url": "https://ftdnastat.github.io/en/clade/r-m417/",
+          "snp": "M417",
+          "years": 5300
+        },
+        {
+          "name": "R-Z282",
+          "url": "https://ftdnastat.github.io/en/clade/r-z282/",
+          "snp": "Z282",
+          "years": 4800
+        },
+        {
+          "name": "R-Z284",
+          "url": "https://ftdnastat.github.io/en/clade/r-z284/",
+          "snp": "Z284",
+          "years": 4200
+        },
+        {
+          "name": "R-S4458",
+          "url": "https://ftdnastat.github.io/en/clade/r-s4458/",
+          "snp": "S4458",
+          "years": 3800
+        },
+        {
+          "name": "R-YP330",
+          "url": "https://ftdnastat.github.io/en/clade/r-yp330/",
+          "snp": "YP330",
+          "years": 1500
+        },
+        {
+          "name": "R-YP327",
+          "url": null,
+          "snp": "YP327",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 1153,
+        "low": 980,
+        "high": 1355
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/i-z166": {
+      "path": [
+        {
+          "name": "I-M170",
+          "url": "https://ftdnastat.github.io/en/clade/i-m170/",
+          "snp": "M170",
+          "years": 28000
+        },
+        {
+          "name": "I-P215",
+          "url": "https://ftdnastat.github.io/en/clade/i-p215/",
+          "snp": "P215",
+          "years": 25000
+        },
+        {
+          "name": "I-M223",
+          "url": "https://ftdnastat.github.io/en/clade/i-m223/",
+          "snp": "M223",
+          "years": 17000
+        },
+        {
+          "name": "I-CTS616",
+          "url": "https://ftdnastat.github.io/en/clade/i-cts616/",
+          "snp": "CTS616",
+          "years": 12000
+        },
+        {
+          "name": "I-Z180",
+          "url": "https://ftdnastat.github.io/en/clade/i-z180/",
+          "snp": "Z180",
+          "years": 3200
+        },
+        {
+          "name": "I-Z166",
+          "url": null,
+          "snp": "Z166",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 3025,
+        "low": 2611,
+        "high": 3504
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/i-z190": {
+      "path": [
+        {
+          "name": "I-M170",
+          "url": "https://ftdnastat.github.io/en/clade/i-m170/",
+          "snp": "M170",
+          "years": 28000
+        },
+        {
+          "name": "I-P215",
+          "url": "https://ftdnastat.github.io/en/clade/i-p215/",
+          "snp": "P215",
+          "years": 25000
+        },
+        {
+          "name": "I-M223",
+          "url": "https://ftdnastat.github.io/en/clade/i-m223/",
+          "snp": "M223",
+          "years": 17000
+        },
+        {
+          "name": "I-CTS616",
+          "url": "https://ftdnastat.github.io/en/clade/i-cts616/",
+          "snp": "CTS616",
+          "years": 12000
+        },
+        {
+          "name": "I-Z166",
+          "url": "https://ftdnastat.github.io/en/clade/i-z166/",
+          "snp": "Z166",
+          "years": 3000
+        },
+        {
+          "name": "I-Z190",
+          "url": null,
+          "snp": "Z190",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 2824,
+        "low": 2413,
+        "high": 3304
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/r-z284": {
+      "path": [
+        {
+          "name": "R-M207",
+          "url": "https://ftdnastat.github.io/en/clade/r-m207/",
+          "snp": "M207",
+          "years": 28000
+        },
+        {
+          "name": "R-M173",
+          "url": "https://ftdnastat.github.io/en/clade/r-m173/",
+          "snp": "M173",
+          "years": 22000
+        },
+        {
+          "name": "R-M420",
+          "url": "https://ftdnastat.github.io/en/clade/r-m420/",
+          "snp": "M420",
+          "years": 17000
+        },
+        {
+          "name": "R-M198",
+          "url": "https://ftdnastat.github.io/en/clade/r-m198/",
+          "snp": "M198",
+          "years": 8500
+        },
+        {
+          "name": "R-M417",
+          "url": "https://ftdnastat.github.io/en/clade/r-m417/",
+          "snp": "M417",
+          "years": 5300
+        },
+        {
+          "name": "R-Z282",
+          "url": "https://ftdnastat.github.io/en/clade/r-z282/",
+          "snp": "Z282",
+          "years": 4800
+        },
+        {
+          "name": "R-Y2395",
+          "url": "https://ftdnastat.github.io/en/clade/r-y2395/",
+          "snp": "Y2395",
+          "years": 4700
+        },
+        {
+          "name": "R-Z284",
+          "url": null,
+          "snp": "Z284",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 4184,
+        "low": 3648,
+        "high": 4800
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/r-s4458": {
+      "path": [
+        {
+          "name": "R-M207",
+          "url": "https://ftdnastat.github.io/en/clade/r-m207/",
+          "snp": "M207",
+          "years": 28000
+        },
+        {
+          "name": "R-M173",
+          "url": "https://ftdnastat.github.io/en/clade/r-m173/",
+          "snp": "M173",
+          "years": 22000
+        },
+        {
+          "name": "R-M420",
+          "url": "https://ftdnastat.github.io/en/clade/r-m420/",
+          "snp": "M420",
+          "years": 17000
+        },
+        {
+          "name": "R-M198",
+          "url": "https://ftdnastat.github.io/en/clade/r-m198/",
+          "snp": "M198",
+          "years": 8500
+        },
+        {
+          "name": "R-M417",
+          "url": "https://ftdnastat.github.io/en/clade/r-m417/",
+          "snp": "M417",
+          "years": 5300
+        },
+        {
+          "name": "R-Z282",
+          "url": "https://ftdnastat.github.io/en/clade/r-z282/",
+          "snp": "Z282",
+          "years": 4800
+        },
+        {
+          "name": "R-Z284",
+          "url": "https://ftdnastat.github.io/en/clade/r-z284/",
+          "snp": "Z284",
+          "years": 4200
+        },
+        {
+          "name": "R-S4458",
+          "url": null,
+          "snp": "S4458",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 3785,
+        "low": 3293,
+        "high": 4351
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/i-l623": {
+      "path": [
+        {
+          "name": "I-M170",
+          "url": "https://ftdnastat.github.io/en/clade/i-m170/",
+          "snp": "M170",
+          "years": 28000
+        },
+        {
+          "name": "I-P215",
+          "url": "https://ftdnastat.github.io/en/clade/i-p215/",
+          "snp": "P215",
+          "years": 25000
+        },
+        {
+          "name": "I-M223",
+          "url": "https://ftdnastat.github.io/en/clade/i-m223/",
+          "snp": "M223",
+          "years": 17000
+        },
+        {
+          "name": "I-CTS616",
+          "url": "https://ftdnastat.github.io/en/clade/i-cts616/",
+          "snp": "CTS616",
+          "years": 12000
+        },
+        {
+          "name": "I-Z161",
+          "url": "https://ftdnastat.github.io/en/clade/i-z161/",
+          "snp": "Z161",
+          "years": 11000
+        },
+        {
+          "name": "I-L623",
+          "url": null,
+          "snp": "L623",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 4598,
+        "low": 3901,
+        "high": 5417
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/r-yp326": {
+      "path": [
+        {
+          "name": "R-M207",
+          "url": "https://ftdnastat.github.io/en/clade/r-m207/",
+          "snp": "M207",
+          "years": 28000
+        },
+        {
+          "name": "R-M173",
+          "url": "https://ftdnastat.github.io/en/clade/r-m173/",
+          "snp": "M173",
+          "years": 22000
+        },
+        {
+          "name": "R-M420",
+          "url": "https://ftdnastat.github.io/en/clade/r-m420/",
+          "snp": "M420",
+          "years": 17000
+        },
+        {
+          "name": "R-M198",
+          "url": "https://ftdnastat.github.io/en/clade/r-m198/",
+          "snp": "M198",
+          "years": 8500
+        },
+        {
+          "name": "R-M417",
+          "url": "https://ftdnastat.github.io/en/clade/r-m417/",
+          "snp": "M417",
+          "years": 5300
+        },
+        {
+          "name": "R-Z282",
+          "url": "https://ftdnastat.github.io/en/clade/r-z282/",
+          "snp": "Z282",
+          "years": 4800
+        },
+        {
+          "name": "R-Z284",
+          "url": "https://ftdnastat.github.io/en/clade/r-z284/",
+          "snp": "Z284",
+          "years": 4200
+        },
+        {
+          "name": "R-S4458",
+          "url": "https://ftdnastat.github.io/en/clade/r-s4458/",
+          "snp": "S4458",
+          "years": 3800
+        },
+        {
+          "name": "R-YP327",
+          "url": "https://ftdnastat.github.io/en/clade/r-yp327/",
+          "snp": "YP327",
+          "years": 1200
+        },
+        {
+          "name": "R-YP326",
+          "url": null,
+          "snp": "YP326",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 938,
+        "low": 793,
+        "high": 1108
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/r-z2125": {
+      "path": [
+        {
+          "name": "R-M207",
+          "url": "https://ftdnastat.github.io/en/clade/r-m207/",
+          "snp": "M207",
+          "years": 28000
+        },
+        {
+          "name": "R-M173",
+          "url": "https://ftdnastat.github.io/en/clade/r-m173/",
+          "snp": "M173",
+          "years": 22000
+        },
+        {
+          "name": "R-M420",
+          "url": "https://ftdnastat.github.io/en/clade/r-m420/",
+          "snp": "M420",
+          "years": 17000
+        },
+        {
+          "name": "R-M198",
+          "url": "https://ftdnastat.github.io/en/clade/r-m198/",
+          "snp": "M198",
+          "years": 8500
+        },
+        {
+          "name": "R-M417",
+          "url": "https://ftdnastat.github.io/en/clade/r-m417/",
+          "snp": "M417",
+          "years": 5300
+        },
+        {
+          "name": "R-Z93",
+          "url": "https://ftdnastat.github.io/en/clade/r-z93/",
+          "snp": "Z93",
+          "years": 4700
+        },
+        {
+          "name": "R-Z94",
+          "url": "https://ftdnastat.github.io/en/clade/r-z94/",
+          "snp": "Z94",
+          "years": 4600
+        },
+        {
+          "name": "R-Z2124",
+          "url": "https://ftdnastat.github.io/en/clade/r-z2124/",
+          "snp": "Z2124",
+          "years": 4500
+        },
+        {
+          "name": "R-Z2125",
+          "url": null,
+          "snp": "Z2125",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 4431,
+        "low": 3849,
+        "high": 5100
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/r-y5570": {
+      "path": [
+        {
+          "name": "R-M207",
+          "url": "https://ftdnastat.github.io/en/clade/r-m207/",
+          "snp": "M207",
+          "years": 28000
+        },
+        {
+          "name": "R-M173",
+          "url": "https://ftdnastat.github.io/en/clade/r-m173/",
+          "snp": "M173",
+          "years": 22000
+        },
+        {
+          "name": "R-M420",
+          "url": "https://ftdnastat.github.io/en/clade/r-m420/",
+          "snp": "M420",
+          "years": 17000
+        },
+        {
+          "name": "R-M198",
+          "url": "https://ftdnastat.github.io/en/clade/r-m198/",
+          "snp": "M198",
+          "years": 8500
+        },
+        {
+          "name": "R-M417",
+          "url": "https://ftdnastat.github.io/en/clade/r-m417/",
+          "snp": "M417",
+          "years": 5300
+        },
+        {
+          "name": "R-Z282",
+          "url": "https://ftdnastat.github.io/en/clade/r-z282/",
+          "snp": "Z282",
+          "years": 4800
+        },
+        {
+          "name": "R-Z280",
+          "url": "https://ftdnastat.github.io/en/clade/r-z280/",
+          "snp": "Z280",
+          "years": 4700
+        },
+        {
+          "name": "R-Z92",
+          "url": "https://ftdnastat.github.io/en/clade/r-z92/",
+          "snp": "Z92",
+          "years": 4200
+        },
+        {
+          "name": "R-YP575",
+          "url": "https://ftdnastat.github.io/en/clade/r-yp575/",
+          "snp": "YP575",
+          "years": 2200
+        },
+        {
+          "name": "R-Y5570",
+          "url": null,
+          "snp": "Y5570",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 2155,
+        "low": 1840,
+        "high": 2524
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/r-yp682": {
+      "path": [
+        {
+          "name": "R-M207",
+          "url": "https://ftdnastat.github.io/en/clade/r-m207/",
+          "snp": "M207",
+          "years": 28000
+        },
+        {
+          "name": "R-M173",
+          "url": "https://ftdnastat.github.io/en/clade/r-m173/",
+          "snp": "M173",
+          "years": 22000
+        },
+        {
+          "name": "R-M420",
+          "url": "https://ftdnastat.github.io/en/clade/r-m420/",
+          "snp": "M420",
+          "years": 17000
+        },
+        {
+          "name": "R-M198",
+          "url": "https://ftdnastat.github.io/en/clade/r-m198/",
+          "snp": "M198",
+          "years": 8500
+        },
+        {
+          "name": "R-M417",
+          "url": "https://ftdnastat.github.io/en/clade/r-m417/",
+          "snp": "M417",
+          "years": 5300
+        },
+        {
+          "name": "R-Z282",
+          "url": "https://ftdnastat.github.io/en/clade/r-z282/",
+          "snp": "Z282",
+          "years": 4800
+        },
+        {
+          "name": "R-Z280",
+          "url": "https://ftdnastat.github.io/en/clade/r-z280/",
+          "snp": "Z280",
+          "years": 4700
+        },
+        {
+          "name": "R-Z92",
+          "url": "https://ftdnastat.github.io/en/clade/r-z92/",
+          "snp": "Z92",
+          "years": 4200
+        },
+        {
+          "name": "R-Y5570",
+          "url": "https://ftdnastat.github.io/en/clade/r-y5570/",
+          "snp": "Y5570",
+          "years": 2200
+        },
+        {
+          "name": "R-YP682",
+          "url": null,
+          "snp": "YP682",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 1933,
+        "low": 1649,
+        "high": 2265
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/r-z94": {
+      "path": [
+        {
+          "name": "R-M207",
+          "url": "https://ftdnastat.github.io/en/clade/r-m207/",
+          "snp": "M207",
+          "years": 28000
+        },
+        {
+          "name": "R-M173",
+          "url": "https://ftdnastat.github.io/en/clade/r-m173/",
+          "snp": "M173",
+          "years": 22000
+        },
+        {
+          "name": "R-M420",
+          "url": "https://ftdnastat.github.io/en/clade/r-m420/",
+          "snp": "M420",
+          "years": 17000
+        },
+        {
+          "name": "R-M198",
+          "url": "https://ftdnastat.github.io/en/clade/r-m198/",
+          "snp": "M198",
+          "years": 8500
+        },
+        {
+          "name": "R-M417",
+          "url": "https://ftdnastat.github.io/en/clade/r-m417/",
+          "snp": "M417",
+          "years": 5300
+        },
+        {
+          "name": "R-Z93",
+          "url": "https://ftdnastat.github.io/en/clade/r-z93/",
+          "snp": "Z93",
+          "years": 4700
+        },
+        {
+          "name": "R-Z94",
+          "url": null,
+          "snp": "Z94",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 4552,
+        "low": 3969,
+        "high": 5219
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/r-z280": {
+      "path": [
+        {
+          "name": "R-M207",
+          "url": "https://ftdnastat.github.io/en/clade/r-m207/",
+          "snp": "M207",
+          "years": 28000
+        },
+        {
+          "name": "R-M173",
+          "url": "https://ftdnastat.github.io/en/clade/r-m173/",
+          "snp": "M173",
+          "years": 22000
+        },
+        {
+          "name": "R-M420",
+          "url": "https://ftdnastat.github.io/en/clade/r-m420/",
+          "snp": "M420",
+          "years": 17000
+        },
+        {
+          "name": "R-M198",
+          "url": "https://ftdnastat.github.io/en/clade/r-m198/",
+          "snp": "M198",
+          "years": 8500
+        },
+        {
+          "name": "R-M417",
+          "url": "https://ftdnastat.github.io/en/clade/r-m417/",
+          "snp": "M417",
+          "years": 5300
+        },
+        {
+          "name": "R-Z282",
+          "url": "https://ftdnastat.github.io/en/clade/r-z282/",
+          "snp": "Z282",
+          "years": 4800
+        },
+        {
+          "name": "R-Z280",
+          "url": null,
+          "snp": "Z280",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 4728,
+        "low": 4130,
+        "high": 5413
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/r-z92": {
+      "path": [
+        {
+          "name": "R-M207",
+          "url": "https://ftdnastat.github.io/en/clade/r-m207/",
+          "snp": "M207",
+          "years": 28000
+        },
+        {
+          "name": "R-M173",
+          "url": "https://ftdnastat.github.io/en/clade/r-m173/",
+          "snp": "M173",
+          "years": 22000
+        },
+        {
+          "name": "R-M420",
+          "url": "https://ftdnastat.github.io/en/clade/r-m420/",
+          "snp": "M420",
+          "years": 17000
+        },
+        {
+          "name": "R-M198",
+          "url": "https://ftdnastat.github.io/en/clade/r-m198/",
+          "snp": "M198",
+          "years": 8500
+        },
+        {
+          "name": "R-M417",
+          "url": "https://ftdnastat.github.io/en/clade/r-m417/",
+          "snp": "M417",
+          "years": 5300
+        },
+        {
+          "name": "R-Z282",
+          "url": "https://ftdnastat.github.io/en/clade/r-z282/",
+          "snp": "Z282",
+          "years": 4800
+        },
+        {
+          "name": "R-Z280",
+          "url": "https://ftdnastat.github.io/en/clade/r-z280/",
+          "snp": "Z280",
+          "years": 4700
+        },
+        {
+          "name": "R-Z92",
+          "url": null,
+          "snp": "Z92",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 4201,
+        "low": 3641,
+        "high": 4848
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/r-z2124": {
+      "path": [
+        {
+          "name": "R-M207",
+          "url": "https://ftdnastat.github.io/en/clade/r-m207/",
+          "snp": "M207",
+          "years": 28000
+        },
+        {
+          "name": "R-M173",
+          "url": "https://ftdnastat.github.io/en/clade/r-m173/",
+          "snp": "M173",
+          "years": 22000
+        },
+        {
+          "name": "R-M420",
+          "url": "https://ftdnastat.github.io/en/clade/r-m420/",
+          "snp": "M420",
+          "years": 17000
+        },
+        {
+          "name": "R-M198",
+          "url": "https://ftdnastat.github.io/en/clade/r-m198/",
+          "snp": "M198",
+          "years": 8500
+        },
+        {
+          "name": "R-M417",
+          "url": "https://ftdnastat.github.io/en/clade/r-m417/",
+          "snp": "M417",
+          "years": 5300
+        },
+        {
+          "name": "R-Z93",
+          "url": "https://ftdnastat.github.io/en/clade/r-z93/",
+          "snp": "Z93",
+          "years": 4700
+        },
+        {
+          "name": "R-Z94",
+          "url": "https://ftdnastat.github.io/en/clade/r-z94/",
+          "snp": "Z94",
+          "years": 4600
+        },
+        {
+          "name": "R-Z2124",
+          "url": null,
+          "snp": "Z2124",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 4526,
+        "low": 3941,
+        "high": 5198
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/r-z93": {
+      "path": [
+        {
+          "name": "R-M207",
+          "url": "https://ftdnastat.github.io/en/clade/r-m207/",
+          "snp": "M207",
+          "years": 28000
+        },
+        {
+          "name": "R-M173",
+          "url": "https://ftdnastat.github.io/en/clade/r-m173/",
+          "snp": "M173",
+          "years": 22000
+        },
+        {
+          "name": "R-M420",
+          "url": "https://ftdnastat.github.io/en/clade/r-m420/",
+          "snp": "M420",
+          "years": 17000
+        },
+        {
+          "name": "R-M198",
+          "url": "https://ftdnastat.github.io/en/clade/r-m198/",
+          "snp": "M198",
+          "years": 8500
+        },
+        {
+          "name": "R-M417",
+          "url": "https://ftdnastat.github.io/en/clade/r-m417/",
+          "snp": "M417",
+          "years": 5300
+        },
+        {
+          "name": "R-PF6162",
+          "url": "https://ftdnastat.github.io/en/clade/r-pf6162/",
+          "snp": "PF6162",
+          "years": 5000
+        },
+        {
+          "name": "R-Z93",
+          "url": null,
+          "snp": "Z93",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 4666,
+        "low": 4071,
+        "high": 5348
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/r-u106": {
+      "path": [
+        {
+          "name": "R-M207",
+          "url": "https://ftdnastat.github.io/en/clade/r-m207/",
+          "snp": "M207",
+          "years": 28000
+        },
+        {
+          "name": "R-M173",
+          "url": "https://ftdnastat.github.io/en/clade/r-m173/",
+          "snp": "M173",
+          "years": 22000
+        },
+        {
+          "name": "R-M343",
+          "url": "https://ftdnastat.github.io/en/clade/r-m343/",
+          "snp": "M343",
+          "years": 19000
+        },
+        {
+          "name": "R-M269",
+          "url": "https://ftdnastat.github.io/en/clade/r-m269/",
+          "snp": "M269",
+          "years": 6500
+        },
+        {
+          "name": "R-L23",
+          "url": "https://ftdnastat.github.io/en/clade/r-l23/",
+          "snp": "L23",
+          "years": 6400
+        },
+        {
+          "name": "R-L51",
+          "url": "https://ftdnastat.github.io/en/clade/r-l51/",
+          "snp": "L51",
+          "years": 6100
+        },
+        {
+          "name": "R-L151",
+          "url": "https://ftdnastat.github.io/en/clade/r-l151/",
+          "snp": "L151",
+          "years": 5000
+        },
+        {
+          "name": "R-U106",
+          "url": null,
+          "snp": "U106",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 4991,
+        "low": 4371,
+        "high": 5698
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/r-z304": {
+      "path": [
+        {
+          "name": "R-M207",
+          "url": "https://ftdnastat.github.io/en/clade/r-m207/",
+          "snp": "M207",
+          "years": 28000
+        },
+        {
+          "name": "R-M173",
+          "url": "https://ftdnastat.github.io/en/clade/r-m173/",
+          "snp": "M173",
+          "years": 22000
+        },
+        {
+          "name": "R-M343",
+          "url": "https://ftdnastat.github.io/en/clade/r-m343/",
+          "snp": "M343",
+          "years": 19000
+        },
+        {
+          "name": "R-M269",
+          "url": "https://ftdnastat.github.io/en/clade/r-m269/",
+          "snp": "M269",
+          "years": 6500
+        },
+        {
+          "name": "R-L23",
+          "url": "https://ftdnastat.github.io/en/clade/r-l23/",
+          "snp": "L23",
+          "years": 6400
+        },
+        {
+          "name": "R-L51",
+          "url": "https://ftdnastat.github.io/en/clade/r-l51/",
+          "snp": "L51",
+          "years": 6100
+        },
+        {
+          "name": "R-L151",
+          "url": "https://ftdnastat.github.io/en/clade/r-l151/",
+          "snp": "L151",
+          "years": 5000
+        },
+        {
+          "name": "R-U106",
+          "url": "https://ftdnastat.github.io/en/clade/r-u106/",
+          "snp": "U106",
+          "years": 5000
+        },
+        {
+          "name": "R-Z156",
+          "url": "https://ftdnastat.github.io/en/clade/r-z156/",
+          "snp": "Z156",
+          "years": 4600
+        },
+        {
+          "name": "R-Z307",
+          "url": "https://ftdnastat.github.io/en/clade/r-z307/",
+          "snp": "Z307",
+          "years": 4300
+        },
+        {
+          "name": "R-Z304",
+          "url": null,
+          "snp": "Z304",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 4184,
+        "low": 3648,
+        "high": 4798
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/e-m34": {
+      "path": [
+        {
+          "name": "E-M96",
+          "url": "https://ftdnastat.github.io/en/clade/e-m96/",
+          "snp": "M96",
+          "years": 52000
+        },
+        {
+          "name": "E-P147",
+          "url": "https://ftdnastat.github.io/en/clade/e-p147/",
+          "snp": "P147",
+          "years": 50000
+        },
+        {
+          "name": "E-M35",
+          "url": "https://ftdnastat.github.io/en/clade/e-m35/",
+          "snp": "M35",
+          "years": 25000
+        },
+        {
+          "name": "E-CTS10298",
+          "url": "https://ftdnastat.github.io/en/clade/e-cts10298/",
+          "snp": "CTS10298",
+          "years": 20000
+        },
+        {
+          "name": "E-M123",
+          "url": "https://ftdnastat.github.io/en/clade/e-m123/",
+          "snp": "M123",
+          "years": 18000
+        },
+        {
+          "name": "E-M34",
+          "url": null,
+          "snp": "M34",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 14978,
+        "low": 13107,
+        "high": 17116
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/r-df98": {
+      "path": [
+        {
+          "name": "R-M207",
+          "url": "https://ftdnastat.github.io/en/clade/r-m207/",
+          "snp": "M207",
+          "years": 28000
+        },
+        {
+          "name": "R-M173",
+          "url": "https://ftdnastat.github.io/en/clade/r-m173/",
+          "snp": "M173",
+          "years": 22000
+        },
+        {
+          "name": "R-M343",
+          "url": "https://ftdnastat.github.io/en/clade/r-m343/",
+          "snp": "M343",
+          "years": 19000
+        },
+        {
+          "name": "R-M269",
+          "url": "https://ftdnastat.github.io/en/clade/r-m269/",
+          "snp": "M269",
+          "years": 6500
+        },
+        {
+          "name": "R-L23",
+          "url": "https://ftdnastat.github.io/en/clade/r-l23/",
+          "snp": "L23",
+          "years": 6400
+        },
+        {
+          "name": "R-L51",
+          "url": "https://ftdnastat.github.io/en/clade/r-l51/",
+          "snp": "L51",
+          "years": 6100
+        },
+        {
+          "name": "R-L151",
+          "url": "https://ftdnastat.github.io/en/clade/r-l151/",
+          "snp": "L151",
+          "years": 5000
+        },
+        {
+          "name": "R-U106",
+          "url": "https://ftdnastat.github.io/en/clade/r-u106/",
+          "snp": "U106",
+          "years": 5000
+        },
+        {
+          "name": "R-Z156",
+          "url": "https://ftdnastat.github.io/en/clade/r-z156/",
+          "snp": "Z156",
+          "years": 4600
+        },
+        {
+          "name": "R-Z304",
+          "url": "https://ftdnastat.github.io/en/clade/r-z304/",
+          "snp": "Z304",
+          "years": 4200
+        },
+        {
+          "name": "R-DF98",
+          "url": null,
+          "snp": "DF98",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 4037,
+        "low": 3508,
+        "high": 4645
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/r-y934": {
+      "path": [
+        {
+          "name": "R-M207",
+          "url": "https://ftdnastat.github.io/en/clade/r-m207/",
+          "snp": "M207",
+          "years": 28000
+        },
+        {
+          "name": "R-M173",
+          "url": "https://ftdnastat.github.io/en/clade/r-m173/",
+          "snp": "M173",
+          "years": 22000
+        },
+        {
+          "name": "R-M420",
+          "url": "https://ftdnastat.github.io/en/clade/r-m420/",
+          "snp": "M420",
+          "years": 17000
+        },
+        {
+          "name": "R-M198",
+          "url": "https://ftdnastat.github.io/en/clade/r-m198/",
+          "snp": "M198",
+          "years": 8500
+        },
+        {
+          "name": "R-M417",
+          "url": "https://ftdnastat.github.io/en/clade/r-m417/",
+          "snp": "M417",
+          "years": 5300
+        },
+        {
+          "name": "R-Z93",
+          "url": "https://ftdnastat.github.io/en/clade/r-z93/",
+          "snp": "Z93",
+          "years": 4700
+        },
+        {
+          "name": "R-Z94",
+          "url": "https://ftdnastat.github.io/en/clade/r-z94/",
+          "snp": "Z94",
+          "years": 4600
+        },
+        {
+          "name": "R-Z2124",
+          "url": "https://ftdnastat.github.io/en/clade/r-z2124/",
+          "snp": "Z2124",
+          "years": 4500
+        },
+        {
+          "name": "R-Z2125",
+          "url": "https://ftdnastat.github.io/en/clade/r-z2125/",
+          "snp": "Z2125",
+          "years": 4400
+        },
+        {
+          "name": "R-Z2123",
+          "url": "https://ftdnastat.github.io/en/clade/r-z2123/",
+          "snp": "Z2123",
+          "years": 4300
+        },
+        {
+          "name": "R-Y934",
+          "url": null,
+          "snp": "Y934",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 4280,
+        "low": 3701,
+        "high": 4948
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/r-z156": {
+      "path": [
+        {
+          "name": "R-M207",
+          "url": "https://ftdnastat.github.io/en/clade/r-m207/",
+          "snp": "M207",
+          "years": 28000
+        },
+        {
+          "name": "R-M173",
+          "url": "https://ftdnastat.github.io/en/clade/r-m173/",
+          "snp": "M173",
+          "years": 22000
+        },
+        {
+          "name": "R-M343",
+          "url": "https://ftdnastat.github.io/en/clade/r-m343/",
+          "snp": "M343",
+          "years": 19000
+        },
+        {
+          "name": "R-M269",
+          "url": "https://ftdnastat.github.io/en/clade/r-m269/",
+          "snp": "M269",
+          "years": 6500
+        },
+        {
+          "name": "R-L23",
+          "url": "https://ftdnastat.github.io/en/clade/r-l23/",
+          "snp": "L23",
+          "years": 6400
+        },
+        {
+          "name": "R-L51",
+          "url": "https://ftdnastat.github.io/en/clade/r-l51/",
+          "snp": "L51",
+          "years": 6100
+        },
+        {
+          "name": "R-L151",
+          "url": "https://ftdnastat.github.io/en/clade/r-l151/",
+          "snp": "L151",
+          "years": 5000
+        },
+        {
+          "name": "R-U106",
+          "url": "https://ftdnastat.github.io/en/clade/r-u106/",
+          "snp": "U106",
+          "years": 5000
+        },
+        {
+          "name": "R-Z381",
+          "url": "https://ftdnastat.github.io/en/clade/r-z381/",
+          "snp": "Z381",
+          "years": 4700
+        },
+        {
+          "name": "R-Z156",
+          "url": null,
+          "snp": "Z156",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 4583,
+        "low": 4001,
+        "high": 5249
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/r-z2123": {
+      "path": [
+        {
+          "name": "R-M207",
+          "url": "https://ftdnastat.github.io/en/clade/r-m207/",
+          "snp": "M207",
+          "years": 28000
+        },
+        {
+          "name": "R-M173",
+          "url": "https://ftdnastat.github.io/en/clade/r-m173/",
+          "snp": "M173",
+          "years": 22000
+        },
+        {
+          "name": "R-M420",
+          "url": "https://ftdnastat.github.io/en/clade/r-m420/",
+          "snp": "M420",
+          "years": 17000
+        },
+        {
+          "name": "R-M198",
+          "url": "https://ftdnastat.github.io/en/clade/r-m198/",
+          "snp": "M198",
+          "years": 8500
+        },
+        {
+          "name": "R-M417",
+          "url": "https://ftdnastat.github.io/en/clade/r-m417/",
+          "snp": "M417",
+          "years": 5300
+        },
+        {
+          "name": "R-Z93",
+          "url": "https://ftdnastat.github.io/en/clade/r-z93/",
+          "snp": "Z93",
+          "years": 4700
+        },
+        {
+          "name": "R-Z94",
+          "url": "https://ftdnastat.github.io/en/clade/r-z94/",
+          "snp": "Z94",
+          "years": 4600
+        },
+        {
+          "name": "R-Z2124",
+          "url": "https://ftdnastat.github.io/en/clade/r-z2124/",
+          "snp": "Z2124",
+          "years": 4500
+        },
+        {
+          "name": "R-Z2125",
+          "url": "https://ftdnastat.github.io/en/clade/r-z2125/",
+          "snp": "Z2125",
+          "years": 4400
+        },
+        {
+          "name": "R-Z2123",
+          "url": null,
+          "snp": "Z2123",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 4308,
+        "low": 3733,
+        "high": 4971
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/r-l151": {
+      "path": [
+        {
+          "name": "R-M207",
+          "url": "https://ftdnastat.github.io/en/clade/r-m207/",
+          "snp": "M207",
+          "years": 28000
+        },
+        {
+          "name": "R-M173",
+          "url": "https://ftdnastat.github.io/en/clade/r-m173/",
+          "snp": "M173",
+          "years": 22000
+        },
+        {
+          "name": "R-M343",
+          "url": "https://ftdnastat.github.io/en/clade/r-m343/",
+          "snp": "M343",
+          "years": 19000
+        },
+        {
+          "name": "R-M269",
+          "url": "https://ftdnastat.github.io/en/clade/r-m269/",
+          "snp": "M269",
+          "years": 6500
+        },
+        {
+          "name": "R-L23",
+          "url": "https://ftdnastat.github.io/en/clade/r-l23/",
+          "snp": "L23",
+          "years": 6400
+        },
+        {
+          "name": "R-L51",
+          "url": "https://ftdnastat.github.io/en/clade/r-l51/",
+          "snp": "L51",
+          "years": 6100
+        },
+        {
+          "name": "R-L151",
+          "url": null,
+          "snp": "L151",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 5045,
+        "low": 4420,
+        "high": 5758
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/i-s63": {
+      "path": [
+        {
+          "name": "I-M170",
+          "url": "https://ftdnastat.github.io/en/clade/i-m170/",
+          "snp": "M170",
+          "years": 28000
+        },
+        {
+          "name": "I-M253",
+          "url": "https://ftdnastat.github.io/en/clade/i-m253/",
+          "snp": "M253",
+          "years": 20000
+        },
+        {
+          "name": "I-S63",
+          "url": null,
+          "snp": "S63",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 4540,
+        "low": 3976,
+        "high": 5184
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/r-l21": {
+      "path": [
+        {
+          "name": "R-M207",
+          "url": "https://ftdnastat.github.io/en/clade/r-m207/",
+          "snp": "M207",
+          "years": 28000
+        },
+        {
+          "name": "R-M173",
+          "url": "https://ftdnastat.github.io/en/clade/r-m173/",
+          "snp": "M173",
+          "years": 22000
+        },
+        {
+          "name": "R-M343",
+          "url": "https://ftdnastat.github.io/en/clade/r-m343/",
+          "snp": "M343",
+          "years": 19000
+        },
+        {
+          "name": "R-M269",
+          "url": "https://ftdnastat.github.io/en/clade/r-m269/",
+          "snp": "M269",
+          "years": 6500
+        },
+        {
+          "name": "R-L23",
+          "url": "https://ftdnastat.github.io/en/clade/r-l23/",
+          "snp": "L23",
+          "years": 6400
+        },
+        {
+          "name": "R-L51",
+          "url": "https://ftdnastat.github.io/en/clade/r-l51/",
+          "snp": "L51",
+          "years": 6100
+        },
+        {
+          "name": "R-L151",
+          "url": "https://ftdnastat.github.io/en/clade/r-l151/",
+          "snp": "L151",
+          "years": 5000
+        },
+        {
+          "name": "R-P312",
+          "url": "https://ftdnastat.github.io/en/clade/r-p312/",
+          "snp": "P312",
+          "years": 4900
+        },
+        {
+          "name": "R-L21",
+          "url": null,
+          "snp": "L21",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 4664,
+        "low": 4086,
+        "high": 5324
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/r-z2534": {
+      "path": [
+        {
+          "name": "R-M207",
+          "url": "https://ftdnastat.github.io/en/clade/r-m207/",
+          "snp": "M207",
+          "years": 28000
+        },
+        {
+          "name": "R-M173",
+          "url": "https://ftdnastat.github.io/en/clade/r-m173/",
+          "snp": "M173",
+          "years": 22000
+        },
+        {
+          "name": "R-M343",
+          "url": "https://ftdnastat.github.io/en/clade/r-m343/",
+          "snp": "M343",
+          "years": 19000
+        },
+        {
+          "name": "R-M269",
+          "url": "https://ftdnastat.github.io/en/clade/r-m269/",
+          "snp": "M269",
+          "years": 6500
+        },
+        {
+          "name": "R-L23",
+          "url": "https://ftdnastat.github.io/en/clade/r-l23/",
+          "snp": "L23",
+          "years": 6400
+        },
+        {
+          "name": "R-L51",
+          "url": "https://ftdnastat.github.io/en/clade/r-l51/",
+          "snp": "L51",
+          "years": 6100
+        },
+        {
+          "name": "R-L151",
+          "url": "https://ftdnastat.github.io/en/clade/r-l151/",
+          "snp": "L151",
+          "years": 5000
+        },
+        {
+          "name": "R-P312",
+          "url": "https://ftdnastat.github.io/en/clade/r-p312/",
+          "snp": "P312",
+          "years": 4900
+        },
+        {
+          "name": "R-L21",
+          "url": "https://ftdnastat.github.io/en/clade/r-l21/",
+          "snp": "L21",
+          "years": 4700
+        },
+        {
+          "name": "R-DF13",
+          "url": "https://ftdnastat.github.io/en/clade/r-df13/",
+          "snp": "DF13",
+          "years": 4600
+        },
+        {
+          "name": "R-Z253",
+          "url": "https://ftdnastat.github.io/en/clade/r-z253/",
+          "snp": "Z253",
+          "years": 4500
+        },
+        {
+          "name": "R-Z2534",
+          "url": null,
+          "snp": "Z2534",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 4388,
+        "low": 3824,
+        "high": 5035
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/r-df13": {
+      "path": [
+        {
+          "name": "R-M207",
+          "url": "https://ftdnastat.github.io/en/clade/r-m207/",
+          "snp": "M207",
+          "years": 28000
+        },
+        {
+          "name": "R-M173",
+          "url": "https://ftdnastat.github.io/en/clade/r-m173/",
+          "snp": "M173",
+          "years": 22000
+        },
+        {
+          "name": "R-M343",
+          "url": "https://ftdnastat.github.io/en/clade/r-m343/",
+          "snp": "M343",
+          "years": 19000
+        },
+        {
+          "name": "R-M269",
+          "url": "https://ftdnastat.github.io/en/clade/r-m269/",
+          "snp": "M269",
+          "years": 6500
+        },
+        {
+          "name": "R-L23",
+          "url": "https://ftdnastat.github.io/en/clade/r-l23/",
+          "snp": "L23",
+          "years": 6400
+        },
+        {
+          "name": "R-L51",
+          "url": "https://ftdnastat.github.io/en/clade/r-l51/",
+          "snp": "L51",
+          "years": 6100
+        },
+        {
+          "name": "R-L151",
+          "url": "https://ftdnastat.github.io/en/clade/r-l151/",
+          "snp": "L151",
+          "years": 5000
+        },
+        {
+          "name": "R-P312",
+          "url": "https://ftdnastat.github.io/en/clade/r-p312/",
+          "snp": "P312",
+          "years": 4900
+        },
+        {
+          "name": "R-L21",
+          "url": "https://ftdnastat.github.io/en/clade/r-l21/",
+          "snp": "L21",
+          "years": 4700
+        },
+        {
+          "name": "R-S552",
+          "url": "https://ftdnastat.github.io/en/clade/r-s552/",
+          "snp": "S552",
+          "years": 4600
+        },
+        {
+          "name": "R-DF13",
+          "url": null,
+          "snp": "DF13",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 4581,
+        "low": 4013,
+        "high": 5229
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/r-p312": {
+      "path": [
+        {
+          "name": "R-M207",
+          "url": "https://ftdnastat.github.io/en/clade/r-m207/",
+          "snp": "M207",
+          "years": 28000
+        },
+        {
+          "name": "R-M173",
+          "url": "https://ftdnastat.github.io/en/clade/r-m173/",
+          "snp": "M173",
+          "years": 22000
+        },
+        {
+          "name": "R-M343",
+          "url": "https://ftdnastat.github.io/en/clade/r-m343/",
+          "snp": "M343",
+          "years": 19000
+        },
+        {
+          "name": "R-M269",
+          "url": "https://ftdnastat.github.io/en/clade/r-m269/",
+          "snp": "M269",
+          "years": 6500
+        },
+        {
+          "name": "R-L23",
+          "url": "https://ftdnastat.github.io/en/clade/r-l23/",
+          "snp": "L23",
+          "years": 6400
+        },
+        {
+          "name": "R-L51",
+          "url": "https://ftdnastat.github.io/en/clade/r-l51/",
+          "snp": "L51",
+          "years": 6100
+        },
+        {
+          "name": "R-L151",
+          "url": "https://ftdnastat.github.io/en/clade/r-l151/",
+          "snp": "L151",
+          "years": 5000
+        },
+        {
+          "name": "R-P312",
+          "url": null,
+          "snp": "P312",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 4860,
+        "low": 4258,
+        "high": 5548
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/i-z180": {
+      "path": [
+        {
+          "name": "I-M170",
+          "url": "https://ftdnastat.github.io/en/clade/i-m170/",
+          "snp": "M170",
+          "years": 28000
+        },
+        {
+          "name": "I-P215",
+          "url": "https://ftdnastat.github.io/en/clade/i-p215/",
+          "snp": "P215",
+          "years": 25000
+        },
+        {
+          "name": "I-M223",
+          "url": "https://ftdnastat.github.io/en/clade/i-m223/",
+          "snp": "M223",
+          "years": 17000
+        },
+        {
+          "name": "I-CTS616",
+          "url": "https://ftdnastat.github.io/en/clade/i-cts616/",
+          "snp": "CTS616",
+          "years": 12000
+        },
+        {
+          "name": "I-Z185",
+          "url": "https://ftdnastat.github.io/en/clade/i-z185/",
+          "snp": "Z185",
+          "years": 3200
+        },
+        {
+          "name": "I-Z180",
+          "url": null,
+          "snp": "Z180",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 3153,
+        "low": 2724,
+        "high": 3649
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/r-z253": {
+      "path": [
+        {
+          "name": "R-M207",
+          "url": "https://ftdnastat.github.io/en/clade/r-m207/",
+          "snp": "M207",
+          "years": 28000
+        },
+        {
+          "name": "R-M173",
+          "url": "https://ftdnastat.github.io/en/clade/r-m173/",
+          "snp": "M173",
+          "years": 22000
+        },
+        {
+          "name": "R-M343",
+          "url": "https://ftdnastat.github.io/en/clade/r-m343/",
+          "snp": "M343",
+          "years": 19000
+        },
+        {
+          "name": "R-M269",
+          "url": "https://ftdnastat.github.io/en/clade/r-m269/",
+          "snp": "M269",
+          "years": 6500
+        },
+        {
+          "name": "R-L23",
+          "url": "https://ftdnastat.github.io/en/clade/r-l23/",
+          "snp": "L23",
+          "years": 6400
+        },
+        {
+          "name": "R-L51",
+          "url": "https://ftdnastat.github.io/en/clade/r-l51/",
+          "snp": "L51",
+          "years": 6100
+        },
+        {
+          "name": "R-L151",
+          "url": "https://ftdnastat.github.io/en/clade/r-l151/",
+          "snp": "L151",
+          "years": 5000
+        },
+        {
+          "name": "R-P312",
+          "url": "https://ftdnastat.github.io/en/clade/r-p312/",
+          "snp": "P312",
+          "years": 4900
+        },
+        {
+          "name": "R-L21",
+          "url": "https://ftdnastat.github.io/en/clade/r-l21/",
+          "snp": "L21",
+          "years": 4700
+        },
+        {
+          "name": "R-DF13",
+          "url": "https://ftdnastat.github.io/en/clade/r-df13/",
+          "snp": "DF13",
+          "years": 4600
+        },
+        {
+          "name": "R-ZZ10_1",
+          "url": "https://ftdnastat.github.io/en/clade/r-zz10-1/",
+          "snp": "ZZ10_1",
+          "years": 4500
+        },
+        {
+          "name": "R-Z253",
+          "url": null,
+          "snp": "Z253",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 4455,
+        "low": 3889,
+        "high": 5103
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/r-dc782": {
+      "path": [
+        {
+          "name": "R-M207",
+          "url": "https://ftdnastat.github.io/en/clade/r-m207/",
+          "snp": "M207",
+          "years": 28000
+        },
+        {
+          "name": "R-M173",
+          "url": "https://ftdnastat.github.io/en/clade/r-m173/",
+          "snp": "M173",
+          "years": 22000
+        },
+        {
+          "name": "R-M343",
+          "url": "https://ftdnastat.github.io/en/clade/r-m343/",
+          "snp": "M343",
+          "years": 19000
+        },
+        {
+          "name": "R-M269",
+          "url": "https://ftdnastat.github.io/en/clade/r-m269/",
+          "snp": "M269",
+          "years": 6500
+        },
+        {
+          "name": "R-L23",
+          "url": "https://ftdnastat.github.io/en/clade/r-l23/",
+          "snp": "L23",
+          "years": 6400
+        },
+        {
+          "name": "R-L51",
+          "url": "https://ftdnastat.github.io/en/clade/r-l51/",
+          "snp": "L51",
+          "years": 6100
+        },
+        {
+          "name": "R-L151",
+          "url": "https://ftdnastat.github.io/en/clade/r-l151/",
+          "snp": "L151",
+          "years": 5000
+        },
+        {
+          "name": "R-P312",
+          "url": "https://ftdnastat.github.io/en/clade/r-p312/",
+          "snp": "P312",
+          "years": 4900
+        },
+        {
+          "name": "R-L21",
+          "url": "https://ftdnastat.github.io/en/clade/r-l21/",
+          "snp": "L21",
+          "years": 4700
+        },
+        {
+          "name": "R-DF13",
+          "url": "https://ftdnastat.github.io/en/clade/r-df13/",
+          "snp": "DF13",
+          "years": 4600
+        },
+        {
+          "name": "R-Z253",
+          "url": "https://ftdnastat.github.io/en/clade/r-z253/",
+          "snp": "Z253",
+          "years": 4500
+        },
+        {
+          "name": "R-Z2534",
+          "url": "https://ftdnastat.github.io/en/clade/r-z2534/",
+          "snp": "Z2534",
+          "years": 4400
+        },
+        {
+          "name": "R-ZZ34_1",
+          "url": "https://ftdnastat.github.io/en/clade/r-zz34-1/",
+          "snp": "ZZ34_1",
+          "years": 1200
+        },
+        {
+          "name": "R-DC782",
+          "url": null,
+          "snp": "DC782",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 1130,
+        "low": 935,
+        "high": 1364
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/r-m269": {
+      "path": [
+        {
+          "name": "R-M207",
+          "url": "https://ftdnastat.github.io/en/clade/r-m207/",
+          "snp": "M207",
+          "years": 28000
+        },
+        {
+          "name": "R-M173",
+          "url": "https://ftdnastat.github.io/en/clade/r-m173/",
+          "snp": "M173",
+          "years": 22000
+        },
+        {
+          "name": "R-M343",
+          "url": "https://ftdnastat.github.io/en/clade/r-m343/",
+          "snp": "M343",
+          "years": 19000
+        },
+        {
+          "name": "R-P297",
+          "url": "https://ftdnastat.github.io/en/clade/r-p297/",
+          "snp": "P297",
+          "years": 15000
+        },
+        {
+          "name": "R-M269",
+          "url": null,
+          "snp": "M269",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 6483,
+        "low": 5682,
+        "high": 7397
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/i-l161": {
+      "path": [
+        {
+          "name": "I-M170",
+          "url": "https://ftdnastat.github.io/en/clade/i-m170/",
+          "snp": "M170",
+          "years": 28000
+        },
+        {
+          "name": "I-P215",
+          "url": "https://ftdnastat.github.io/en/clade/i-p215/",
+          "snp": "P215",
+          "years": 25000
+        },
+        {
+          "name": "I-P37",
+          "url": "https://ftdnastat.github.io/en/clade/i-p37/",
+          "snp": "P37",
+          "years": 20000
+        },
+        {
+          "name": "I-CTS5375",
+          "url": "https://ftdnastat.github.io/en/clade/i-cts5375/",
+          "snp": "CTS5375",
+          "years": 13000
+        },
+        {
+          "name": "I-L161",
+          "url": null,
+          "snp": "L161",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 10911,
+        "low": 9497,
+        "high": 12536
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/g-z6554": {
+      "path": [
+        {
+          "name": "G-M201",
+          "url": "https://ftdnastat.github.io/en/clade/g-m201/",
+          "snp": "M201",
+          "years": 28000
+        },
+        {
+          "name": "G-P15",
+          "url": "https://ftdnastat.github.io/en/clade/g-p15/",
+          "snp": "P15",
+          "years": 19000
+        },
+        {
+          "name": "G-Z6552",
+          "url": "https://ftdnastat.github.io/en/clade/g-z6552/",
+          "snp": "Z6552",
+          "years": 18000
+        },
+        {
+          "name": "G-Z6554",
+          "url": null,
+          "snp": "Z6554",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 9832,
+        "low": 8536,
+        "high": 11324
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/g-l156": {
+      "path": [
+        {
+          "name": "G-M201",
+          "url": "https://ftdnastat.github.io/en/clade/g-m201/",
+          "snp": "M201",
+          "years": 28000
+        },
+        {
+          "name": "G-L156",
+          "url": null,
+          "snp": "L156",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 22110,
+        "low": 19369,
+        "high": 25238
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/j-pf4678": {
+      "path": [
+        {
+          "name": "J-M304",
+          "url": "https://ftdnastat.github.io/en/clade/j-m304/",
+          "snp": "M304",
+          "years": 30000
+        },
+        {
+          "name": "J-M267",
+          "url": "https://ftdnastat.github.io/en/clade/j-m267/",
+          "snp": "M267",
+          "years": 19000
+        },
+        {
+          "name": "J-L620",
+          "url": "https://ftdnastat.github.io/en/clade/j-l620/",
+          "snp": "L620",
+          "years": 15000
+        },
+        {
+          "name": "J-P58",
+          "url": "https://ftdnastat.github.io/en/clade/j-p58/",
+          "snp": "P58",
+          "years": 9800
+        },
+        {
+          "name": "J-CTS9721",
+          "url": "https://ftdnastat.github.io/en/clade/j-cts9721/",
+          "snp": "CTS9721",
+          "years": 9600
+        },
+        {
+          "name": "J-PF4678",
+          "url": null,
+          "snp": "PF4678",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 8680,
+        "low": 7605,
+        "high": 9906
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/i-z382": {
+      "path": [
+        {
+          "name": "I-M170",
+          "url": "https://ftdnastat.github.io/en/clade/i-m170/",
+          "snp": "M170",
+          "years": 28000
+        },
+        {
+          "name": "I-M253",
+          "url": "https://ftdnastat.github.io/en/clade/i-m253/",
+          "snp": "M253",
+          "years": 20000
+        },
+        {
+          "name": "I-DF29",
+          "url": "https://ftdnastat.github.io/en/clade/i-df29/",
+          "snp": "DF29",
+          "years": 4500
+        },
+        {
+          "name": "I-Z58",
+          "url": "https://ftdnastat.github.io/en/clade/i-z58/",
+          "snp": "Z58",
+          "years": 4500
+        },
+        {
+          "name": "I-Z59",
+          "url": "https://ftdnastat.github.io/en/clade/i-z59/",
+          "snp": "Z59",
+          "years": 4300
+        },
+        {
+          "name": "I-Z2040",
+          "url": "https://ftdnastat.github.io/en/clade/i-z2040/",
+          "snp": "Z2040",
+          "years": 4000
+        },
+        {
+          "name": "I-Z382",
+          "url": null,
+          "snp": "Z382",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 3965,
+        "low": 3438,
+        "high": 4574
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/j-l283": {
+      "path": [
+        {
+          "name": "J-M304",
+          "url": "https://ftdnastat.github.io/en/clade/j-m304/",
+          "snp": "M304",
+          "years": 30000
+        },
+        {
+          "name": "J-M172",
+          "url": "https://ftdnastat.github.io/en/clade/j-m172/",
+          "snp": "M172",
+          "years": 28000
+        },
+        {
+          "name": "J-M102",
+          "url": "https://ftdnastat.github.io/en/clade/j-m102/",
+          "snp": "M102",
+          "years": 16000
+        },
+        {
+          "name": "J-M241",
+          "url": "https://ftdnastat.github.io/en/clade/j-m241/",
+          "snp": "M241",
+          "years": 9500
+        },
+        {
+          "name": "J-L283",
+          "url": null,
+          "snp": "L283",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 5912,
+        "low": 5145,
+        "high": 6792
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/r-l1029": {
+      "path": [
+        {
+          "name": "R-M207",
+          "url": "https://ftdnastat.github.io/en/clade/r-m207/",
+          "snp": "M207",
+          "years": 28000
+        },
+        {
+          "name": "R-M173",
+          "url": "https://ftdnastat.github.io/en/clade/r-m173/",
+          "snp": "M173",
+          "years": 22000
+        },
+        {
+          "name": "R-M420",
+          "url": "https://ftdnastat.github.io/en/clade/r-m420/",
+          "snp": "M420",
+          "years": 17000
+        },
+        {
+          "name": "R-M198",
+          "url": "https://ftdnastat.github.io/en/clade/r-m198/",
+          "snp": "M198",
+          "years": 8500
+        },
+        {
+          "name": "R-M417",
+          "url": "https://ftdnastat.github.io/en/clade/r-m417/",
+          "snp": "M417",
+          "years": 5300
+        },
+        {
+          "name": "R-Z282",
+          "url": "https://ftdnastat.github.io/en/clade/r-z282/",
+          "snp": "Z282",
+          "years": 4800
+        },
+        {
+          "name": "R-M458",
+          "url": "https://ftdnastat.github.io/en/clade/r-m458/",
+          "snp": "M458",
+          "years": 4300
+        },
+        {
+          "name": "R-CTS11962",
+          "url": "https://ftdnastat.github.io/en/clade/r-cts11962/",
+          "snp": "CTS11962",
+          "years": 3100
+        },
+        {
+          "name": "R-L1029",
+          "url": null,
+          "snp": "L1029",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 2351,
+        "low": 2036,
+        "high": 2714
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/t-cts6507": {
+      "path": [
+        {
+          "name": "T-M184",
+          "url": "https://ftdnastat.github.io/en/clade/t-m184/",
+          "snp": "M184",
+          "years": 28000
+        },
+        {
+          "name": "T-P77",
+          "url": "https://ftdnastat.github.io/en/clade/t-p77/",
+          "snp": "P77",
+          "years": 5400
+        },
+        {
+          "name": "T-Z711",
+          "url": "https://ftdnastat.github.io/en/clade/t-z711/",
+          "snp": "Z711",
+          "years": 4400
+        },
+        {
+          "name": "T-CTS6507",
+          "url": null,
+          "snp": "CTS6507",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 4208,
+        "low": 3648,
+        "high": 4853
+      },
+      "updated": "2026-12-11"
+    },
+    "mt-clade/a": {
+      "path": [
+        {
+          "name": "L3",
+          "url": "https://ftdnastat.github.io/en/mt-clade/l3/",
+          "snp": "L3",
+          "years": 66000
+        },
+        {
+          "name": "N",
+          "url": "https://ftdnastat.github.io/en/mt-clade/n/",
+          "snp": "N",
+          "years": 59000
+        },
+        {
+          "name": "A",
+          "url": null,
+          "snp": "A",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 20000,
+        "low": 18000,
+        "high": 21000
+      },
+      "updated": "2026-12-11"
+    },
+    "mt-clade/c": {
+      "path": [
+        {
+          "name": "L3",
+          "url": "https://ftdnastat.github.io/en/mt-clade/l3/",
+          "snp": "L3",
+          "years": 66000
+        },
+        {
+          "name": "M",
+          "url": "https://ftdnastat.github.io/en/mt-clade/m/",
+          "snp": "M",
+          "years": 53000
+        },
+        {
+          "name": "CZ",
+          "url": "https://ftdnastat.github.io/en/mt-clade/cz/",
+          "snp": "CZ",
+          "years": 40000
+        },
+        {
+          "name": "C",
+          "url": null,
+          "snp": "C",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 27000,
+        "low": 24000,
+        "high": 30000
+      },
+      "updated": "2026-12-11"
+    },
+    "mt-clade/a2": {
+      "path": [
+        {
+          "name": "L3",
+          "url": "https://ftdnastat.github.io/en/mt-clade/l3/",
+          "snp": "L3",
+          "years": 66000
+        },
+        {
+          "name": "N",
+          "url": "https://ftdnastat.github.io/en/mt-clade/n/",
+          "snp": "N",
+          "years": 59000
+        },
+        {
+          "name": "A",
+          "url": "https://ftdnastat.github.io/en/mt-clade/a/",
+          "snp": "A",
+          "years": 20000
+        },
+        {
+          "name": "A2",
+          "url": null,
+          "snp": "A2",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 17000,
+        "low": 16000,
+        "high": 19000
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/t-z19859": {
+      "path": [
+        {
+          "name": "T-M184",
+          "url": "https://ftdnastat.github.io/en/clade/t-m184/",
+          "snp": "M184",
+          "years": 28000
+        },
+        {
+          "name": "T-M70",
+          "url": "https://ftdnastat.github.io/en/clade/t-m70/",
+          "snp": "M70",
+          "years": 17000
+        },
+        {
+          "name": "T-Z19859",
+          "url": null,
+          "snp": "Z19859",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 16390,
+        "low": 14336,
+        "high": 18738
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/e-v13": {
+      "path": [
+        {
+          "name": "E-M96",
+          "url": "https://ftdnastat.github.io/en/clade/e-m96/",
+          "snp": "M96",
+          "years": 52000
+        },
+        {
+          "name": "E-P147",
+          "url": "https://ftdnastat.github.io/en/clade/e-p147/",
+          "snp": "P147",
+          "years": 50000
+        },
+        {
+          "name": "E-M35",
+          "url": "https://ftdnastat.github.io/en/clade/e-m35/",
+          "snp": "M35",
+          "years": 25000
+        },
+        {
+          "name": "E-M78",
+          "url": "https://ftdnastat.github.io/en/clade/e-m78/",
+          "snp": "M78",
+          "years": 15000
+        },
+        {
+          "name": "E-Z1919",
+          "url": "https://ftdnastat.github.io/en/clade/e-z1919/",
+          "snp": "Z1919",
+          "years": 13000
+        },
+        {
+          "name": "E-V13",
+          "url": null,
+          "snp": "V13",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 5197,
+        "low": 4538,
+        "high": 5951
+      },
+      "updated": "2026-12-11"
+    },
+    "mt-clade/h2a": {
+      "path": [
+        {
+          "name": "L3",
+          "url": "https://ftdnastat.github.io/en/mt-clade/l3/",
+          "snp": "L3",
+          "years": 66000
+        },
+        {
+          "name": "N",
+          "url": "https://ftdnastat.github.io/en/mt-clade/n/",
+          "snp": "N",
+          "years": 59000
+        },
+        {
+          "name": "R",
+          "url": "https://ftdnastat.github.io/en/mt-clade/r/",
+          "snp": "R",
+          "years": 58000
+        },
+        {
+          "name": "R0",
+          "url": "https://ftdnastat.github.io/en/mt-clade/r0/",
+          "snp": "R0",
+          "years": 39000
+        },
+        {
+          "name": "HV",
+          "url": "https://ftdnastat.github.io/en/mt-clade/hv/",
+          "snp": "HV",
+          "years": 13000
+        },
+        {
+          "name": "H",
+          "url": "https://ftdnastat.github.io/en/mt-clade/h/",
+          "snp": "H",
+          "years": 11000
+        },
+        {
+          "name": "H2",
+          "url": "https://ftdnastat.github.io/en/mt-clade/h2/",
+          "snp": "H2",
+          "years": 9300
+        },
+        {
+          "name": "H2a",
+          "url": null,
+          "snp": "H2A",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 8000,
+        "low": 7400,
+        "high": 8700
+      },
+      "updated": "2026-12-11"
+    },
+    "mt-clade/i2": {
+      "path": [
+        {
+          "name": "L3",
+          "url": "https://ftdnastat.github.io/en/mt-clade/l3/",
+          "snp": "L3",
+          "years": 66000
+        },
+        {
+          "name": "N",
+          "url": "https://ftdnastat.github.io/en/mt-clade/n/",
+          "snp": "N",
+          "years": 59000
+        },
+        {
+          "name": "N1",
+          "url": "https://ftdnastat.github.io/en/mt-clade/n1/",
+          "snp": "N1",
+          "years": 51000
+        },
+        {
+          "name": "N1a",
+          "url": "https://ftdnastat.github.io/en/mt-clade/n1a/",
+          "snp": "N1A",
+          "years": 45000
+        },
+        {
+          "name": "N1a1",
+          "url": "https://ftdnastat.github.io/en/mt-clade/n1a1/",
+          "snp": "N1A1",
+          "years": 40000
+        },
+        {
+          "name": "I",
+          "url": "https://ftdnastat.github.io/en/mt-clade/i/",
+          "snp": "I",
+          "years": 17000
+        },
+        {
+          "name": "I2",
+          "url": null,
+          "snp": "I2",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 5100,
+        "low": 4700,
+        "high": 5500
+      },
+      "updated": "2026-12-11"
+    },
+    "mt-clade/h": {
+      "path": [
+        {
+          "name": "L3",
+          "url": "https://ftdnastat.github.io/en/mt-clade/l3/",
+          "snp": "L3",
+          "years": 66000
+        },
+        {
+          "name": "N",
+          "url": "https://ftdnastat.github.io/en/mt-clade/n/",
+          "snp": "N",
+          "years": 59000
+        },
+        {
+          "name": "R",
+          "url": "https://ftdnastat.github.io/en/mt-clade/r/",
+          "snp": "R",
+          "years": 58000
+        },
+        {
+          "name": "R0",
+          "url": "https://ftdnastat.github.io/en/mt-clade/r0/",
+          "snp": "R0",
+          "years": 39000
+        },
+        {
+          "name": "HV",
+          "url": "https://ftdnastat.github.io/en/mt-clade/hv/",
+          "snp": "HV",
+          "years": 13000
+        },
+        {
+          "name": "H",
+          "url": null,
+          "snp": "H",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 11000,
+        "low": 9300,
+        "high": 11000
+      },
+      "updated": "2026-12-11"
+    },
+    "mt-clade/i": {
+      "path": [
+        {
+          "name": "L3",
+          "url": "https://ftdnastat.github.io/en/mt-clade/l3/",
+          "snp": "L3",
+          "years": 66000
+        },
+        {
+          "name": "N",
+          "url": "https://ftdnastat.github.io/en/mt-clade/n/",
+          "snp": "N",
+          "years": 59000
+        },
+        {
+          "name": "N1",
+          "url": "https://ftdnastat.github.io/en/mt-clade/n1/",
+          "snp": "N1",
+          "years": 51000
+        },
+        {
+          "name": "N1a",
+          "url": "https://ftdnastat.github.io/en/mt-clade/n1a/",
+          "snp": "N1A",
+          "years": 45000
+        },
+        {
+          "name": "N1a1",
+          "url": "https://ftdnastat.github.io/en/mt-clade/n1a1/",
+          "snp": "N1A1",
+          "years": 40000
+        },
+        {
+          "name": "I",
+          "url": null,
+          "snp": "I",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 17000,
+        "low": 16000,
+        "high": 18000
+      },
+      "updated": "2026-12-11"
+    },
+    "mt-clade/h27": {
+      "path": [
+        {
+          "name": "L3",
+          "url": "https://ftdnastat.github.io/en/mt-clade/l3/",
+          "snp": "L3",
+          "years": 66000
+        },
+        {
+          "name": "N",
+          "url": "https://ftdnastat.github.io/en/mt-clade/n/",
+          "snp": "N",
+          "years": 59000
+        },
+        {
+          "name": "R",
+          "url": "https://ftdnastat.github.io/en/mt-clade/r/",
+          "snp": "R",
+          "years": 58000
+        },
+        {
+          "name": "R0",
+          "url": "https://ftdnastat.github.io/en/mt-clade/r0/",
+          "snp": "R0",
+          "years": 39000
+        },
+        {
+          "name": "HV",
+          "url": "https://ftdnastat.github.io/en/mt-clade/hv/",
+          "snp": "HV",
+          "years": 13000
+        },
+        {
+          "name": "H",
+          "url": "https://ftdnastat.github.io/en/mt-clade/h/",
+          "snp": "H",
+          "years": 11000
+        },
+        {
+          "name": "H27",
+          "url": null,
+          "snp": "H27",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 4200,
+        "low": 3800,
+        "high": 4600
+      },
+      "updated": "2026-12-11"
+    },
+    "mt-clade/h3": {
+      "path": [
+        {
+          "name": "L3",
+          "url": "https://ftdnastat.github.io/en/mt-clade/l3/",
+          "snp": "L3",
+          "years": 66000
+        },
+        {
+          "name": "N",
+          "url": "https://ftdnastat.github.io/en/mt-clade/n/",
+          "snp": "N",
+          "years": 59000
+        },
+        {
+          "name": "R",
+          "url": "https://ftdnastat.github.io/en/mt-clade/r/",
+          "snp": "R",
+          "years": 58000
+        },
+        {
+          "name": "R0",
+          "url": "https://ftdnastat.github.io/en/mt-clade/r0/",
+          "snp": "R0",
+          "years": 39000
+        },
+        {
+          "name": "HV",
+          "url": "https://ftdnastat.github.io/en/mt-clade/hv/",
+          "snp": "HV",
+          "years": 13000
+        },
+        {
+          "name": "H",
+          "url": "https://ftdnastat.github.io/en/mt-clade/h/",
+          "snp": "H",
+          "years": 11000
+        },
+        {
+          "name": "H3",
+          "url": null,
+          "snp": "H3",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 6700,
+        "low": 6700,
+        "high": 6800
+      },
+      "updated": "2026-12-11"
+    },
+    "mt-clade/h3s": {
+      "path": [
+        {
+          "name": "L3",
+          "url": "https://ftdnastat.github.io/en/mt-clade/l3/",
+          "snp": "L3",
+          "years": 66000
+        },
+        {
+          "name": "N",
+          "url": "https://ftdnastat.github.io/en/mt-clade/n/",
+          "snp": "N",
+          "years": 59000
+        },
+        {
+          "name": "R",
+          "url": "https://ftdnastat.github.io/en/mt-clade/r/",
+          "snp": "R",
+          "years": 58000
+        },
+        {
+          "name": "R0",
+          "url": "https://ftdnastat.github.io/en/mt-clade/r0/",
+          "snp": "R0",
+          "years": 39000
+        },
+        {
+          "name": "HV",
+          "url": "https://ftdnastat.github.io/en/mt-clade/hv/",
+          "snp": "HV",
+          "years": 13000
+        },
+        {
+          "name": "H",
+          "url": "https://ftdnastat.github.io/en/mt-clade/h/",
+          "snp": "H",
+          "years": 11000
+        },
+        {
+          "name": "H3",
+          "url": "https://ftdnastat.github.io/en/mt-clade/h3/",
+          "snp": "H3",
+          "years": 6700
+        },
+        {
+          "name": "H3s",
+          "url": null,
+          "snp": "H3S",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 3700,
+        "low": 3000,
+        "high": 4500
+      },
+      "updated": "2026-12-11"
+    },
+    "mt-clade/j1c": {
+      "path": [
+        {
+          "name": "L3",
+          "url": "https://ftdnastat.github.io/en/mt-clade/l3/",
+          "snp": "L3",
+          "years": 66000
+        },
+        {
+          "name": "N",
+          "url": "https://ftdnastat.github.io/en/mt-clade/n/",
+          "snp": "N",
+          "years": 59000
+        },
+        {
+          "name": "R",
+          "url": "https://ftdnastat.github.io/en/mt-clade/r/",
+          "snp": "R",
+          "years": 58000
+        },
+        {
+          "name": "JT",
+          "url": "https://ftdnastat.github.io/en/mt-clade/jt/",
+          "snp": "JT",
+          "years": 50000
+        },
+        {
+          "name": "J",
+          "url": "https://ftdnastat.github.io/en/mt-clade/j/",
+          "snp": "J",
+          "years": 35000
+        },
+        {
+          "name": "J1",
+          "url": "https://ftdnastat.github.io/en/mt-clade/j1/",
+          "snp": "J1",
+          "years": 28000
+        },
+        {
+          "name": "J1c",
+          "url": null,
+          "snp": "J1C",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 13000,
+        "low": 12000,
+        "high": 14000
+      },
+      "updated": "2026-12-11"
+    },
+    "mt-clade/k2a": {
+      "path": [
+        {
+          "name": "L3",
+          "url": "https://ftdnastat.github.io/en/mt-clade/l3/",
+          "snp": "L3",
+          "years": 66000
+        },
+        {
+          "name": "N",
+          "url": "https://ftdnastat.github.io/en/mt-clade/n/",
+          "snp": "N",
+          "years": 59000
+        },
+        {
+          "name": "R",
+          "url": "https://ftdnastat.github.io/en/mt-clade/r/",
+          "snp": "R",
+          "years": 58000
+        },
+        {
+          "name": "U",
+          "url": "https://ftdnastat.github.io/en/mt-clade/u/",
+          "snp": "U",
+          "years": 51000
+        },
+        {
+          "name": "U8",
+          "url": "https://ftdnastat.github.io/en/mt-clade/u8/",
+          "snp": "U8",
+          "years": 47000
+        },
+        {
+          "name": "U8b",
+          "url": "https://ftdnastat.github.io/en/mt-clade/u8b/",
+          "snp": "U8B",
+          "years": 39000
+        },
+        {
+          "name": "K",
+          "url": "https://ftdnastat.github.io/en/mt-clade/k/",
+          "snp": "K",
+          "years": 29000
+        },
+        {
+          "name": "K2",
+          "url": "https://ftdnastat.github.io/en/mt-clade/k2/",
+          "snp": "K2",
+          "years": 24000
+        },
+        {
+          "name": "K2a",
+          "url": null,
+          "snp": "K2A",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 14000,
+        "low": 12000,
+        "high": 16000
+      },
+      "updated": "2026-12-11"
+    },
+    "mt-clade/j": {
+      "path": [
+        {
+          "name": "L3",
+          "url": "https://ftdnastat.github.io/en/mt-clade/l3/",
+          "snp": "L3",
+          "years": 66000
+        },
+        {
+          "name": "N",
+          "url": "https://ftdnastat.github.io/en/mt-clade/n/",
+          "snp": "N",
+          "years": 59000
+        },
+        {
+          "name": "R",
+          "url": "https://ftdnastat.github.io/en/mt-clade/r/",
+          "snp": "R",
+          "years": 58000
+        },
+        {
+          "name": "JT",
+          "url": "https://ftdnastat.github.io/en/mt-clade/jt/",
+          "snp": "JT",
+          "years": 50000
+        },
+        {
+          "name": "J",
+          "url": null,
+          "snp": "J",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 35000,
+        "low": 32000,
+        "high": 39000
+      },
+      "updated": "2026-12-11"
+    },
+    "mt-clade/k1a": {
+      "path": [
+        {
+          "name": "L3",
+          "url": "https://ftdnastat.github.io/en/mt-clade/l3/",
+          "snp": "L3",
+          "years": 66000
+        },
+        {
+          "name": "N",
+          "url": "https://ftdnastat.github.io/en/mt-clade/n/",
+          "snp": "N",
+          "years": 59000
+        },
+        {
+          "name": "R",
+          "url": "https://ftdnastat.github.io/en/mt-clade/r/",
+          "snp": "R",
+          "years": 58000
+        },
+        {
+          "name": "U",
+          "url": "https://ftdnastat.github.io/en/mt-clade/u/",
+          "snp": "U",
+          "years": 51000
+        },
+        {
+          "name": "U8",
+          "url": "https://ftdnastat.github.io/en/mt-clade/u8/",
+          "snp": "U8",
+          "years": 47000
+        },
+        {
+          "name": "U8b",
+          "url": "https://ftdnastat.github.io/en/mt-clade/u8b/",
+          "snp": "U8B",
+          "years": 39000
+        },
+        {
+          "name": "K",
+          "url": "https://ftdnastat.github.io/en/mt-clade/k/",
+          "snp": "K",
+          "years": 29000
+        },
+        {
+          "name": "K1",
+          "url": "https://ftdnastat.github.io/en/mt-clade/k1/",
+          "snp": "K1",
+          "years": 24000
+        },
+        {
+          "name": "K1a",
+          "url": null,
+          "snp": "K1A",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 11000,
+        "low": 11000,
+        "high": 11000
+      },
+      "updated": "2026-12-11"
+    },
+    "mt-clade/j2": {
+      "path": [
+        {
+          "name": "L3",
+          "url": "https://ftdnastat.github.io/en/mt-clade/l3/",
+          "snp": "L3",
+          "years": 66000
+        },
+        {
+          "name": "N",
+          "url": "https://ftdnastat.github.io/en/mt-clade/n/",
+          "snp": "N",
+          "years": 59000
+        },
+        {
+          "name": "R",
+          "url": "https://ftdnastat.github.io/en/mt-clade/r/",
+          "snp": "R",
+          "years": 58000
+        },
+        {
+          "name": "JT",
+          "url": "https://ftdnastat.github.io/en/mt-clade/jt/",
+          "snp": "JT",
+          "years": 50000
+        },
+        {
+          "name": "J",
+          "url": "https://ftdnastat.github.io/en/mt-clade/j/",
+          "snp": "J",
+          "years": 35000
+        },
+        {
+          "name": "J2",
+          "url": null,
+          "snp": "J2",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 30000,
+        "low": 27000,
+        "high": 33000
+      },
+      "updated": "2026-12-11"
+    },
+    "mt-clade/j1b": {
+      "path": [
+        {
+          "name": "L3",
+          "url": "https://ftdnastat.github.io/en/mt-clade/l3/",
+          "snp": "L3",
+          "years": 66000
+        },
+        {
+          "name": "N",
+          "url": "https://ftdnastat.github.io/en/mt-clade/n/",
+          "snp": "N",
+          "years": 59000
+        },
+        {
+          "name": "R",
+          "url": "https://ftdnastat.github.io/en/mt-clade/r/",
+          "snp": "R",
+          "years": 58000
+        },
+        {
+          "name": "JT",
+          "url": "https://ftdnastat.github.io/en/mt-clade/jt/",
+          "snp": "JT",
+          "years": 50000
+        },
+        {
+          "name": "J",
+          "url": "https://ftdnastat.github.io/en/mt-clade/j/",
+          "snp": "J",
+          "years": 35000
+        },
+        {
+          "name": "J1",
+          "url": "https://ftdnastat.github.io/en/mt-clade/j1/",
+          "snp": "J1",
+          "years": 28000
+        },
+        {
+          "name": "J1b",
+          "url": null,
+          "snp": "J1B",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 19000,
+        "low": 18000,
+        "high": 21000
+      },
+      "updated": "2026-12-11"
+    },
+    "mt-clade/k": {
+      "path": [
+        {
+          "name": "L3",
+          "url": "https://ftdnastat.github.io/en/mt-clade/l3/",
+          "snp": "L3",
+          "years": 66000
+        },
+        {
+          "name": "N",
+          "url": "https://ftdnastat.github.io/en/mt-clade/n/",
+          "snp": "N",
+          "years": 59000
+        },
+        {
+          "name": "R",
+          "url": "https://ftdnastat.github.io/en/mt-clade/r/",
+          "snp": "R",
+          "years": 58000
+        },
+        {
+          "name": "U",
+          "url": "https://ftdnastat.github.io/en/mt-clade/u/",
+          "snp": "U",
+          "years": 51000
+        },
+        {
+          "name": "U8",
+          "url": "https://ftdnastat.github.io/en/mt-clade/u8/",
+          "snp": "U8",
+          "years": 47000
+        },
+        {
+          "name": "U8b",
+          "url": "https://ftdnastat.github.io/en/mt-clade/u8b/",
+          "snp": "U8B",
+          "years": 39000
+        },
+        {
+          "name": "K",
+          "url": null,
+          "snp": "K",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 29000,
+        "low": 26000,
+        "high": 33000
+      },
+      "updated": "2026-12-11"
+    },
+    "mt-clade/l3f": {
+      "path": [
+        {
+          "name": "L3",
+          "url": "https://ftdnastat.github.io/en/mt-clade/l3/",
+          "snp": "L3",
+          "years": 66000
+        },
+        {
+          "name": "L3f",
+          "url": null,
+          "snp": "L3F",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 51000,
+        "low": 46000,
+        "high": 57000
+      },
+      "updated": "2026-12-11"
+    },
+    "mt-clade/k1b": {
+      "path": [
+        {
+          "name": "L3",
+          "url": "https://ftdnastat.github.io/en/mt-clade/l3/",
+          "snp": "L3",
+          "years": 66000
+        },
+        {
+          "name": "N",
+          "url": "https://ftdnastat.github.io/en/mt-clade/n/",
+          "snp": "N",
+          "years": 59000
+        },
+        {
+          "name": "R",
+          "url": "https://ftdnastat.github.io/en/mt-clade/r/",
+          "snp": "R",
+          "years": 58000
+        },
+        {
+          "name": "U",
+          "url": "https://ftdnastat.github.io/en/mt-clade/u/",
+          "snp": "U",
+          "years": 51000
+        },
+        {
+          "name": "U8",
+          "url": "https://ftdnastat.github.io/en/mt-clade/u8/",
+          "snp": "U8",
+          "years": 47000
+        },
+        {
+          "name": "U8b",
+          "url": "https://ftdnastat.github.io/en/mt-clade/u8b/",
+          "snp": "U8B",
+          "years": 39000
+        },
+        {
+          "name": "K",
+          "url": "https://ftdnastat.github.io/en/mt-clade/k/",
+          "snp": "K",
+          "years": 29000
+        },
+        {
+          "name": "K1",
+          "url": "https://ftdnastat.github.io/en/mt-clade/k1/",
+          "snp": "K1",
+          "years": 24000
+        },
+        {
+          "name": "K1b",
+          "url": null,
+          "snp": "K1B",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 23000,
+        "low": 21000,
+        "high": 25000
+      },
+      "updated": "2026-12-11"
+    },
+    "mt-clade/m1a": {
+      "path": [
+        {
+          "name": "L3",
+          "url": "https://ftdnastat.github.io/en/mt-clade/l3/",
+          "snp": "L3",
+          "years": 66000
+        },
+        {
+          "name": "M",
+          "url": "https://ftdnastat.github.io/en/mt-clade/m/",
+          "snp": "M",
+          "years": 53000
+        },
+        {
+          "name": "M1",
+          "url": "https://ftdnastat.github.io/en/mt-clade/m1/",
+          "snp": "M1",
+          "years": 26000
+        },
+        {
+          "name": "M1a",
+          "url": null,
+          "snp": "M1A",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 19000,
+        "low": 18000,
+        "high": 21000
+      },
+      "updated": "2026-12-11"
+    },
+    "mt-clade/r": {
+      "path": [
+        {
+          "name": "L3",
+          "url": "https://ftdnastat.github.io/en/mt-clade/l3/",
+          "snp": "L3",
+          "years": 66000
+        },
+        {
+          "name": "N",
+          "url": "https://ftdnastat.github.io/en/mt-clade/n/",
+          "snp": "N",
+          "years": 59000
+        },
+        {
+          "name": "R",
+          "url": null,
+          "snp": "R",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 58000,
+        "low": 54000,
+        "high": 63000
+      },
+      "updated": "2026-12-11"
+    },
+    "mt-clade/l0d": {
+      "path": [
+        {
+          "name": "L0",
+          "url": "https://ftdnastat.github.io/en/mt-clade/l0/",
+          "snp": "L0",
+          "years": 116000
+        },
+        {
+          "name": "L0d",
+          "url": null,
+          "snp": "L0D",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 84000,
+        "low": 74000,
+        "high": 94000
+      },
+      "updated": "2026-12-11"
+    },
+    "mt-clade/m": {
+      "path": [
+        {
+          "name": "L3",
+          "url": "https://ftdnastat.github.io/en/mt-clade/l3/",
+          "snp": "L3",
+          "years": 66000
+        },
+        {
+          "name": "M",
+          "url": null,
+          "snp": "M",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 53000,
+        "low": 49000,
+        "high": 57000
+      },
+      "updated": "2026-12-11"
+    },
+    "mt-clade/w": {
+      "path": [
+        {
+          "name": "L3",
+          "url": "https://ftdnastat.github.io/en/mt-clade/l3/",
+          "snp": "L3",
+          "years": 66000
+        },
+        {
+          "name": "N",
+          "url": "https://ftdnastat.github.io/en/mt-clade/n/",
+          "snp": "N",
+          "years": 59000
+        },
+        {
+          "name": "W",
+          "url": null,
+          "snp": "W",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 12000,
+        "low": 11000,
+        "high": 12000
+      },
+      "updated": "2026-12-11"
+    },
+    "mt-clade/t2a": {
+      "path": [
+        {
+          "name": "L3",
+          "url": "https://ftdnastat.github.io/en/mt-clade/l3/",
+          "snp": "L3",
+          "years": 66000
+        },
+        {
+          "name": "N",
+          "url": "https://ftdnastat.github.io/en/mt-clade/n/",
+          "snp": "N",
+          "years": 59000
+        },
+        {
+          "name": "R",
+          "url": "https://ftdnastat.github.io/en/mt-clade/r/",
+          "snp": "R",
+          "years": 58000
+        },
+        {
+          "name": "JT",
+          "url": "https://ftdnastat.github.io/en/mt-clade/jt/",
+          "snp": "JT",
+          "years": 50000
+        },
+        {
+          "name": "T",
+          "url": "https://ftdnastat.github.io/en/mt-clade/t/",
+          "snp": "T",
+          "years": 20000
+        },
+        {
+          "name": "T2",
+          "url": "https://ftdnastat.github.io/en/mt-clade/t2/",
+          "snp": "T2",
+          "years": 15000
+        },
+        {
+          "name": "T2a",
+          "url": null,
+          "snp": "T2A",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 12000,
+        "low": 11000,
+        "high": 13000
+      },
+      "updated": "2026-12-11"
+    },
+    "mt-clade/v": {
+      "path": [
+        {
+          "name": "L3",
+          "url": "https://ftdnastat.github.io/en/mt-clade/l3/",
+          "snp": "L3",
+          "years": 66000
+        },
+        {
+          "name": "N",
+          "url": "https://ftdnastat.github.io/en/mt-clade/n/",
+          "snp": "N",
+          "years": 59000
+        },
+        {
+          "name": "R",
+          "url": "https://ftdnastat.github.io/en/mt-clade/r/",
+          "snp": "R",
+          "years": 58000
+        },
+        {
+          "name": "R0",
+          "url": "https://ftdnastat.github.io/en/mt-clade/r0/",
+          "snp": "R0",
+          "years": 39000
+        },
+        {
+          "name": "HV",
+          "url": "https://ftdnastat.github.io/en/mt-clade/hv/",
+          "snp": "HV",
+          "years": 13000
+        },
+        {
+          "name": "HV0",
+          "url": "https://ftdnastat.github.io/en/mt-clade/hv0/",
+          "snp": "HV0",
+          "years": 9200
+        },
+        {
+          "name": "HV0a",
+          "url": "https://ftdnastat.github.io/en/mt-clade/hv0a/",
+          "snp": "HV0A",
+          "years": 7800
+        },
+        {
+          "name": "V",
+          "url": null,
+          "snp": "V",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 7500,
+        "low": 7400,
+        "high": 7500
+      },
+      "updated": "2026-12-11"
+    },
+    "mt-clade/t2f": {
+      "path": [
+        {
+          "name": "L3",
+          "url": "https://ftdnastat.github.io/en/mt-clade/l3/",
+          "snp": "L3",
+          "years": 66000
+        },
+        {
+          "name": "N",
+          "url": "https://ftdnastat.github.io/en/mt-clade/n/",
+          "snp": "N",
+          "years": 59000
+        },
+        {
+          "name": "R",
+          "url": "https://ftdnastat.github.io/en/mt-clade/r/",
+          "snp": "R",
+          "years": 58000
+        },
+        {
+          "name": "JT",
+          "url": "https://ftdnastat.github.io/en/mt-clade/jt/",
+          "snp": "JT",
+          "years": 50000
+        },
+        {
+          "name": "T",
+          "url": "https://ftdnastat.github.io/en/mt-clade/t/",
+          "snp": "T",
+          "years": 20000
+        },
+        {
+          "name": "T2",
+          "url": "https://ftdnastat.github.io/en/mt-clade/t2/",
+          "snp": "T2",
+          "years": 15000
+        },
+        {
+          "name": "T2f",
+          "url": null,
+          "snp": "T2F",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 11000,
+        "low": 9400,
+        "high": 11000
+      },
+      "updated": "2026-12-11"
+    },
+    "mt-clade/t2b": {
+      "path": [
+        {
+          "name": "L3",
+          "url": "https://ftdnastat.github.io/en/mt-clade/l3/",
+          "snp": "L3",
+          "years": 66000
+        },
+        {
+          "name": "N",
+          "url": "https://ftdnastat.github.io/en/mt-clade/n/",
+          "snp": "N",
+          "years": 59000
+        },
+        {
+          "name": "R",
+          "url": "https://ftdnastat.github.io/en/mt-clade/r/",
+          "snp": "R",
+          "years": 58000
+        },
+        {
+          "name": "JT",
+          "url": "https://ftdnastat.github.io/en/mt-clade/jt/",
+          "snp": "JT",
+          "years": 50000
+        },
+        {
+          "name": "T",
+          "url": "https://ftdnastat.github.io/en/mt-clade/t/",
+          "snp": "T",
+          "years": 20000
+        },
+        {
+          "name": "T2",
+          "url": "https://ftdnastat.github.io/en/mt-clade/t2/",
+          "snp": "T2",
+          "years": 15000
+        },
+        {
+          "name": "T2b",
+          "url": null,
+          "snp": "T2B",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 8500,
+        "low": 6800,
+        "high": 11000
+      },
+      "updated": "2026-12-11"
+    },
+    "mt-clade/t": {
+      "path": [
+        {
+          "name": "L3",
+          "url": "https://ftdnastat.github.io/en/mt-clade/l3/",
+          "snp": "L3",
+          "years": 66000
+        },
+        {
+          "name": "N",
+          "url": "https://ftdnastat.github.io/en/mt-clade/n/",
+          "snp": "N",
+          "years": 59000
+        },
+        {
+          "name": "R",
+          "url": "https://ftdnastat.github.io/en/mt-clade/r/",
+          "snp": "R",
+          "years": 58000
+        },
+        {
+          "name": "JT",
+          "url": "https://ftdnastat.github.io/en/mt-clade/jt/",
+          "snp": "JT",
+          "years": 50000
+        },
+        {
+          "name": "T",
+          "url": null,
+          "snp": "T",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 20000,
+        "low": 17000,
+        "high": 23000
+      },
+      "updated": "2026-12-11"
+    },
+    "mt-clade/w6": {
+      "path": [
+        {
+          "name": "L3",
+          "url": "https://ftdnastat.github.io/en/mt-clade/l3/",
+          "snp": "L3",
+          "years": 66000
+        },
+        {
+          "name": "N",
+          "url": "https://ftdnastat.github.io/en/mt-clade/n/",
+          "snp": "N",
+          "years": 59000
+        },
+        {
+          "name": "W",
+          "url": "https://ftdnastat.github.io/en/mt-clade/w/",
+          "snp": "W",
+          "years": 12000
+        },
+        {
+          "name": "W-C194T",
+          "url": "https://ftdnastat.github.io/en/mt-clade/w-c194t/",
+          "snp": "C194T",
+          "years": 12000
+        },
+        {
+          "name": "W6",
+          "url": null,
+          "snp": "W6",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 11000,
+        "low": 11000,
+        "high": 12000
+      },
+      "updated": "2026-12-11"
+    },
+    "mt-clade/h1a": {
+      "path": [
+        {
+          "name": "L3",
+          "url": "https://ftdnastat.github.io/en/mt-clade/l3/",
+          "snp": "L3",
+          "years": 66000
+        },
+        {
+          "name": "N",
+          "url": "https://ftdnastat.github.io/en/mt-clade/n/",
+          "snp": "N",
+          "years": 59000
+        },
+        {
+          "name": "R",
+          "url": "https://ftdnastat.github.io/en/mt-clade/r/",
+          "snp": "R",
+          "years": 58000
+        },
+        {
+          "name": "R0",
+          "url": "https://ftdnastat.github.io/en/mt-clade/r0/",
+          "snp": "R0",
+          "years": 39000
+        },
+        {
+          "name": "HV",
+          "url": "https://ftdnastat.github.io/en/mt-clade/hv/",
+          "snp": "HV",
+          "years": 13000
+        },
+        {
+          "name": "H",
+          "url": "https://ftdnastat.github.io/en/mt-clade/h/",
+          "snp": "H",
+          "years": 11000
+        },
+        {
+          "name": "H1",
+          "url": "https://ftdnastat.github.io/en/mt-clade/h1/",
+          "snp": "H1",
+          "years": 7900
+        },
+        {
+          "name": "H1a",
+          "url": null,
+          "snp": "H1A",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 4800,
+        "low": 4200,
+        "high": 5400
+      },
+      "updated": "2026-12-11"
+    },
+    "mt-clade/k1": {
+      "path": [
+        {
+          "name": "L3",
+          "url": "https://ftdnastat.github.io/en/mt-clade/l3/",
+          "snp": "L3",
+          "years": 66000
+        },
+        {
+          "name": "N",
+          "url": "https://ftdnastat.github.io/en/mt-clade/n/",
+          "snp": "N",
+          "years": 59000
+        },
+        {
+          "name": "R",
+          "url": "https://ftdnastat.github.io/en/mt-clade/r/",
+          "snp": "R",
+          "years": 58000
+        },
+        {
+          "name": "U",
+          "url": "https://ftdnastat.github.io/en/mt-clade/u/",
+          "snp": "U",
+          "years": 51000
+        },
+        {
+          "name": "U8",
+          "url": "https://ftdnastat.github.io/en/mt-clade/u8/",
+          "snp": "U8",
+          "years": 47000
+        },
+        {
+          "name": "U8b",
+          "url": "https://ftdnastat.github.io/en/mt-clade/u8b/",
+          "snp": "U8B",
+          "years": 39000
+        },
+        {
+          "name": "K",
+          "url": "https://ftdnastat.github.io/en/mt-clade/k/",
+          "snp": "K",
+          "years": 29000
+        },
+        {
+          "name": "K1",
+          "url": null,
+          "snp": "K1",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 24000,
+        "low": 21000,
+        "high": 26000
+      },
+      "updated": "2026-12-11"
+    },
+    "mt-clade/x": {
+      "path": [
+        {
+          "name": "L3",
+          "url": "https://ftdnastat.github.io/en/mt-clade/l3/",
+          "snp": "L3",
+          "years": 66000
+        },
+        {
+          "name": "N",
+          "url": "https://ftdnastat.github.io/en/mt-clade/n/",
+          "snp": "N",
+          "years": 59000
+        },
+        {
+          "name": "X",
+          "url": null,
+          "snp": "X",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 29000,
+        "low": 26000,
+        "high": 32000
+      },
+      "updated": "2026-12-11"
+    },
+    "mt-clade/h5a": {
+      "path": [
+        {
+          "name": "L3",
+          "url": "https://ftdnastat.github.io/en/mt-clade/l3/",
+          "snp": "L3",
+          "years": 66000
+        },
+        {
+          "name": "N",
+          "url": "https://ftdnastat.github.io/en/mt-clade/n/",
+          "snp": "N",
+          "years": 59000
+        },
+        {
+          "name": "R",
+          "url": "https://ftdnastat.github.io/en/mt-clade/r/",
+          "snp": "R",
+          "years": 58000
+        },
+        {
+          "name": "R0",
+          "url": "https://ftdnastat.github.io/en/mt-clade/r0/",
+          "snp": "R0",
+          "years": 39000
+        },
+        {
+          "name": "HV",
+          "url": "https://ftdnastat.github.io/en/mt-clade/hv/",
+          "snp": "HV",
+          "years": 13000
+        },
+        {
+          "name": "H",
+          "url": "https://ftdnastat.github.io/en/mt-clade/h/",
+          "snp": "H",
+          "years": 11000
+        },
+        {
+          "name": "H5",
+          "url": "https://ftdnastat.github.io/en/mt-clade/h5/",
+          "snp": "H5",
+          "years": 8400
+        },
+        {
+          "name": "H5a",
+          "url": null,
+          "snp": "H5A",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 7700,
+        "low": 7100,
+        "high": 8300
+      },
+      "updated": "2026-12-11"
+    },
+    "clade/r-y1392": {
+      "path": [
+        {
+          "name": "R-M207",
+          "url": "https://ftdnastat.github.io/en/clade/r-m207/",
+          "snp": "M207",
+          "years": 28000
+        },
+        {
+          "name": "R-M173",
+          "url": "https://ftdnastat.github.io/en/clade/r-m173/",
+          "snp": "M173",
+          "years": 22000
+        },
+        {
+          "name": "R-M420",
+          "url": "https://ftdnastat.github.io/en/clade/r-m420/",
+          "snp": "M420",
+          "years": 17000
+        },
+        {
+          "name": "R-M198",
+          "url": "https://ftdnastat.github.io/en/clade/r-m198/",
+          "snp": "M198",
+          "years": 8500
+        },
+        {
+          "name": "R-M417",
+          "url": "https://ftdnastat.github.io/en/clade/r-m417/",
+          "snp": "M417",
+          "years": 5300
+        },
+        {
+          "name": "R-Z282",
+          "url": "https://ftdnastat.github.io/en/clade/r-z282/",
+          "snp": "Z282",
+          "years": 4800
+        },
+        {
+          "name": "R-Z280",
+          "url": "https://ftdnastat.github.io/en/clade/r-z280/",
+          "snp": "Z280",
+          "years": 4700
+        },
+        {
+          "name": "R-CTS1211",
+          "url": "https://ftdnastat.github.io/en/clade/r-cts1211/",
+          "snp": "CTS1211",
+          "years": 4400
+        },
+        {
+          "name": "R-Y2898",
+          "url": "https://ftdnastat.github.io/en/clade/r-y2898/",
+          "snp": "Y2898",
+          "years": 3700
+        },
+        {
+          "name": "R-Y1392",
+          "url": null,
+          "snp": "Y1392",
+          "years": null
+        }
+      ],
+      "age": {
+        "mean": 2290,
+        "low": 1975,
+        "high": 2655
+      },
+      "updated": "2026-12-11",
+      "aliases": [
+        "R-Y2902"
+      ],
+      "aliasSource": "https://ftdnastat.github.io/en/clade/r-y1392/"
+    }
+  }
+}
