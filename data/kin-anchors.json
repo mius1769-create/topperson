@@ -1,0 +1,73 @@
+{
+  "retrieved": "2026-12-11",
+  "status": "partial; no complete phylogenetic path; based on indexed source excerpts",
+  "records": {
+    "3": {
+      "reportedBranch": "G-P287",
+      "anchor": "G-L156",
+      "source": "https://ftdnastat.github.io/en/clade/g-l156/",
+      "kind": "cross-tree match",
+      "note": "King et al. 2014 directly established G-P287; FTDNAStat maps YFull G-P287 to G-L156. Discover listing uses G-L89, not a proven physical synonym of P287.",
+      "primary": "https://doi.org/10.1038/ncomms6631"
+    },
+    "4": {
+      "reportedBranch": "G-FGC595",
+      "anchor": "G-Z6554",
+      "source": "https://ftdnastat.github.io/en/clade/g-z6554/",
+      "kind": "SNP block",
+      "note": "ISOGG associates Stalin with FGC595/Z6553; FTDNAStat lists FGC595 in G-Z6554 SNP block. Not a claim that the SNPs are physically identical.",
+      "primary": "https://isogg.org/tree/ISOGG_HapgrpG.html"
+    },
+    "27": {
+      "reportedBranch": "I-FTC22908",
+      "anchor": "I-Z382",
+      "source": "https://ftdnastat.github.io/en/clade/i-z382/",
+      "kind": "notable descendant placement",
+      "note": "Notable carriers lists Leo Tolstoy as I-FTC22908. Intermediate SNPs not established."
+    },
+    "44": {
+      "reportedBranch": "I-A9877",
+      "anchor": "I-L161",
+      "source": "https://ftdnastat.github.io/en/clade/i-l161/",
+      "kind": "notable descendant placement",
+      "note": "Notable carriers lists James Monroe as I-A9877. Individual test basis not independently inspected."
+    },
+    "62": {
+      "reportedBranch": "J-BY161126",
+      "anchor": "J-PF4678",
+      "source": "https://ftdnastat.github.io/en/clade/j-pf4678/",
+      "kind": "notable descendant placement",
+      "note": "Notable carriers lists Noah Webster as J-BY161126. Individual test basis not independently inspected."
+    },
+    "78": {
+      "reportedBranch": "J-FT381313",
+      "anchor": "J-L283",
+      "source": "https://ftdnastat.github.io/en/clade/j-l283/",
+      "kind": "notable descendant placement",
+      "note": "Notable carriers lists Worden. More granular indexed pages give inconsistent paths; use conservative anchor J-L283."
+    },
+    "110": {
+      "reportedBranch": "E-COR1",
+      "anchor": "E-V13",
+      "source": "https://ftdnastat.github.io/en/clade/e-v13/",
+      "kind": "notable descendant placement",
+      "note": "Notable carriers lists Hunyadi family E-COR1; son and grandson were sequenced, publication reports BY4281 and BY4330. Intermediate path and COR1 assignment from aggregator, not directly tested in Matthias.",
+      "primary": "https://doi.org/10.1016/j.heliyon.2022.e11731"
+    },
+    "210": {
+      "reportedBranch": "T-FT78438",
+      "anchor": "T-Z19859",
+      "source": "https://ftdnastat.github.io/en/clade/t-z19859/",
+      "kind": "notable descendant placement",
+      "note": "Notable carriers lists Jefferson. King et al. 2007 reports former K2 (T) in collateral male-line relatives, not direct descendants or FT78438.",
+      "primary": "https://doi.org/10.1002/ajpa.20557"
+    },
+    "213": {
+      "reportedBranch": "T-FT364053",
+      "anchor": "T-CTS6507",
+      "source": "https://ftdnastat.github.io/en/clade/t-cts6507/",
+      "kind": "notable descendant placement",
+      "note": "Notable carriers lists House of Khalifa. Conservative ancestor chosen from indexed T-Y8852 and T-Y8425 paths; exact lineage/test basis not independently inspected."
+    }
+  }
+}
