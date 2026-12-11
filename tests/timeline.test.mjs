@@ -1,7 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {validAge,timelineGroups,scaleFor,ageInfo,lookupSnapshot} from '../timeline-core.js';
+import {validAge,timelineGroups,scaleFor,ageInfo,lookupSnapshot,historicalYear,historyDate,historicalScale} from '../timeline-core.js';
 import {findCatalogKin,snpFromInput} from '../cousins-core.js';
 const snapshot=JSON.parse(fs.readFileSync(new URL('../data/kin-tmrca.json',import.meta.url),'utf8'));
 test('missing or malformed age never becomes a date; valid estimates preserve their interval',()=>{
@@ -36,4 +36,20 @@ test('insertion of intermediate phylogenetic nodes does not hide a proven shared
 test('rounded path ages never invent an uncertainty interval',()=>{
  const info=ageInfo(null,'R-Z282','https://ftdnastat.github.io/en/clade/r-z282/',4800);
  assert.equal(info.rounded,true);assert.equal(info.age.low,null);assert.equal(info.age.high,null);
+});
+
+test('historical chronology preserves years and interval boundaries',()=>{
+ assert.equal(historicalYear(4750),-2800);
+ assert.equal(historyDate('1799–1837'),1799);
+ assert.equal(historyDate('c. 3300–3250 BCE'),-3299);
+ assert.equal(historyDate('b. 1948'),1948);
+ assert.equal(historyDate('1755/1757–1804'),null);
+ assert.equal(historyDate('168?–1751'),null);
+ assert.equal(historyDate('d. c. 1153 BCE'),null);
+ assert.equal(historyDate('19th c.'),null);
+ const s=historicalScale([{age:{mean:4750,high:5429}}],2026);
+ assert.equal(s.position(s.from),0);assert.equal(s.position(2026),1);
+ assert.ok(s.position(-2800)<s.position(1800));
+ assert.ok(Math.abs(s.bands.reduce((a,b)=>a+b.width,0)-1)<1e-10);
+ for(const b of s.bands)assert.ok(Math.abs(s.position(b.start)-b.left)<1e-10);
 });

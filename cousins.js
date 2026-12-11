@@ -1,6 +1,6 @@
 import {snpFromInput,exactClade,parseCladePage,findCatalogKin,findBroadYKin,findMtKin,mtClade} from './cousins-core.js?v=tmrca-1';
 
-import {validAge,timelineGroups,scaleFor,ageInfo,lookupSnapshot} from './timeline-core.js?v=tmrca-1';
+import {validAge,timelineGroups,ageInfo,lookupSnapshot,historicalYear,historyDate,historicalScale} from './timeline-core.js?v=era-1';
 import {places} from './map-places.js';
 const mapIds=new Set(places.map(p=>p.id));
 const base='https://ftdnastat.github.io';
@@ -65,6 +65,79 @@ function ageRange(age){return age.low!==null&&age.high!==null?tr('Диапазо
 function ageProvenance(info){
  return [info.rounded?tr('Округлённая оценка из пути дерева','Rounded estimate from tree path'):tr('Оценка FTDNA Discover','FTDNA Discover estimate'),info.snapshot?tr('сохранённые данные','saved data'):null,info.updated].filter(Boolean).join(' · ');
 }
+function calendarLabel(year){
+ const y=Math.round(year);return formatYears(y<=0?1-y:y)+(y<=0?tr(' до н. э.',' BCE'):tr(' н. э.',' CE'));
+}
+function svgShape(tag,attrs){
+ const node=document.createElementNS('http://www.w3.org/2000/svg',tag);
+ for(const [key,value] of Object.entries(attrs))node.setAttribute(key,value);return node;
+}
+function epochChart(group,scale,userLine){
+ const section=el('section','history-group'),head=el('div','history-group-head');
+ const title=el('div','history-group-title');
+ title.append(el('span','history-kicker',tr('ОБЩИЙ УЗЕЛ','SHARED NODE')),el('strong','',group.name),el('span','history-calendar','≈ '+calendarLabel(historicalYear(group.age.mean))));
+ const metric=el('div','history-metric');
+ metric.append(el('strong','',ageText(group.age)));
+ const interval=ageRange(group.age);if(interval)metric.append(el('small','',interval));
+ head.append(title,metric);section.append(head);
+ const scroller=el('div','history-scroll');scroller.tabIndex=0;
+ scroller.setAttribute('aria-label',tr('Историческая шкала, прокрутка по горизонтали','Historical timeline, horizontal scrolling'));
+ const canvas=el('div','history-canvas'),axis=el('div','history-axis'),ribbon=el('div','history-ribbon');
+ const xp=y=>4+92*scale.position(y);
+ for(const band of scale.bands){
+  const block=el('div','history-era',band[lang==='ru'?'ru':'en']);block.style.background=band.color;
+  block.style.flexBasis=(band.width*100)+'%';block.title=calendarLabel(band.start)+' — '+calendarLabel(band.end);ribbon.append(block);
+ }
+ for(const year of [scale.from,...scale.bands.slice(1).map(b=>b.start),scale.to]){
+  const tick=el('span','history-tick',calendarLabel(year));tick.style.left=xp(year)+'%';axis.append(tick);
+ }
+ canvas.append(axis,ribbon);
+ const ancestor=historicalYear(group.age.mean),dated=[],undated=[];
+ for(const person of group.people){const date=historyDate(person.years);
+  if(date!==null&&date>=ancestor&&date<=scale.to)dated.push({person,date});else undated.push(person);
+ }
+ dated.sort((a,b)=>a.date-b.date||label(a.person).localeCompare(label(b.person)));
+ const h=174+dated.length*66,plot=el('div','history-plot');plot.style.height=h+'px';
+ const svg=svgShape('svg',{viewBox:'0 0 1000 '+h,preserveAspectRatio:'none','aria-hidden':'true'});
+ const px=y=>xp(y)*10;
+ for(const band of scale.bands){
+  svg.append(svgShape('rect',{x:px(band.start),y:0,width:px(band.end)-px(band.start),height:h,fill:band.wash}));
+  svg.append(svgShape('line',{x1:px(band.start),x2:px(band.start),y1:0,y2:h,stroke:band.color,'stroke-opacity':'.18','stroke-dasharray':'3 5'}));
+ }
+ svg.append(svgShape('line',{x1:px(scale.to),x2:px(scale.to),y1:0,y2:h,stroke:'#24745d','stroke-opacity':'.3'}));
+ const ax=px(ancestor),ay=49;
+ if(group.age.low!==null){
+  const l=px(historicalYear(group.age.high)),r=px(historicalYear(group.age.low));
+  svg.append(svgShape('line',{x1:l,x2:r,y1:ay,y2:ay,stroke:'#b98635','stroke-width':12,'stroke-opacity':'.28','stroke-linecap':'round'}));
+  for(const x of [l,r])svg.append(svgShape('line',{x1:x,x2:x,y1:ay-6,y2:ay+6,stroke:'#a9782b','stroke-width':1.5}));
+ }
+ function branch(year,y,color){
+  const x=px(year),d=x-ax;
+  svg.append(svgShape('path',{d:'M '+ax+' '+ay+' C '+(ax+d*.46)+' '+ay+' '+(ax+d*.57)+' '+y+' '+x+' '+y,fill:'none',stroke:color,'stroke-width':2.8,'stroke-linecap':'round','vector-effect':'non-scaling-stroke'}));
+ }
+ branch(scale.to,116,'#16847f');
+ for(const [i,p] of dated.entries())branch(p.date,174+i*66,'#78869f');
+ plot.append(svg);
+ function node(year,y,kind,title,sub,person){
+  const marker=el(person?'a':'div','history-node '+kind+(xp(year)>62?' history-left':''));
+  marker.style.left=xp(year)+'%';marker.style.top=y+'px';
+  const dot=el('span','history-dot');
+  if(person?.photo){const img=el('img');img.src=person.photo;img.alt='';img.loading='lazy';img.onerror=()=>{img.remove();dot.textContent=label(person).slice(0,1)};dot.append(img)}
+  else dot.textContent=kind==='history-ancestor'?'✦':kind==='history-user'?'Y':label(person).slice(0,1);
+  if(kind==='history-user')dot.textContent=dnaType==='Y'?'Y':'mt';
+  const textBox=el('span','history-node-text');textBox.append(el('strong','',title),el('small','',sub));marker.append(dot,textBox);
+  if(person)marker.href='#kin-person-'+person.id;plot.append(marker);
+ }
+ node(ancestor,ay,'history-ancestor',group.name,tr('Общий предок · ','Shared ancestor · ')+'≈ '+calendarLabel(ancestor));
+ node(scale.to,116,'history-user',userLine,tr('Ваша линия · сегодня','Your lineage · today'));
+ for(const [i,p] of dated.entries())node(p.date,174+i*66,'history-person',label(p.person),years(p.person)||calendarLabel(p.date),p.person);
+ canvas.append(plot);scroller.append(canvas);section.append(scroller);
+ if(undated.length){
+  const extra=el('div','history-undated');extra.append(el('span','',tr('Без однозначной даты на шкале:','Without an unambiguous date on the timeline:')));
+  for(const p of undated){const a=el('a','timeline-person',label(p));a.href='#kin-person-'+p.id;extra.append(a)}section.append(extra);
+ }
+ const provenance=el('div','history-provenance',ageProvenance(group));const source=sourceLink(group);if(source)provenance.append(source);section.append(provenance);return section;
+}
 function renderTimeline(entries,userLine){
  timeline.replaceChildren();timeline.hidden=true;
  const groups=timelineGroups(entries);
@@ -74,32 +147,17 @@ function renderTimeline(entries,userLine){
  const title=el('div');title.append(el('div','timeline-eyebrow',tr('ВАША ГЕНЕТИЧЕСКАЯ ИСТОРИЯ','YOUR GENETIC HISTORY')),el('h3','',tr('Возраст общих предков','Shared ancestor ages')));
  head.append(title,el('span','timeline-user',userLine));timeline.append(head);
  if(!groups.length){timeline.append(el('p','timeline-empty',tr('Для найденных общих узлов опубликованные оценки возраста пока недоступны. Сравнение без выдуманных дат.','Published age estimates for the shared nodes are unavailable. No dates have been invented.')));return}
- timeline.append(el('p','timeline-intro',tr('Чем правее точка, тем ближе к нашему времени жил общий предок носителей этой ветви. Люди с одним общим узлом сгруппированы.','The farther right a point, the more recently the shared ancestor of the branch carriers lived. People with the same shared node are grouped.')));
- const legend=el('div','timeline-legend');
- const point=el('span','timeline-legend-point');point.append(el('i'),el('span','',tr('Оценка TMRCA','TMRCA estimate')));
- const range=el('span','timeline-legend-range');range.append(el('i'),el('span','',tr('Опубликованный диапазон','Published range')));legend.append(point,range);timeline.append(legend);
- const {limit,ticks}=scaleFor(groups),chart=el('div','timeline-chart'),axis=el('div','timeline-axis');
- const tickLabels=el('div','timeline-ticks');
- for(const tick of ticks){const x=el('span','',tick===0?tr('Сегодня','Today'):formatYears(tick));x.style.left=(100*(1-tick/limit))+'%';tickLabels.append(x)}
- axis.append(el('span','timeline-axis-label',tr('Лет назад','Years ago')),tickLabels);chart.append(axis);
- for(const group of groups){
-  const row=el('div','timeline-row'),labelBox=el('div','timeline-label');
-  labelBox.append(el('strong','',group.name),el('span','timeline-age',ageText(group.age)));
-  const interval=ageRange(group.age);if(interval)labelBox.append(el('small','',interval));
-  const graph=el('div','timeline-track');graph.setAttribute('role','img');graph.setAttribute('aria-label',group.name+' — '+ageText(group.age)+(interval?' · '+interval:''));
-  for(const tick of ticks){const grid=el('i','timeline-gridline');grid.style.left=(100*(1-tick/limit))+'%';graph.append(grid)}
-  if(group.age.low!==null){const bar=el('span','timeline-interval');bar.style.left=(100*(1-group.age.high/limit))+'%';bar.style.width=(100*(group.age.high-group.age.low)/limit)+'%';graph.append(bar)}
-  const dot=el('span','timeline-dot');dot.style.left=(100*(1-group.age.mean/limit))+'%';graph.append(dot);
-  row.append(labelBox,graph);
-  const names=el('div','timeline-people');
-  for(const person of group.people){const a=el('a','timeline-person',label(person));a.href='#kin-person-'+person.id;names.append(a)}
-  const provenance=el('div','timeline-provenance',ageProvenance(group));const source=sourceLink(group);if(source)provenance.append(source);
-  row.append(names,provenance);chart.append(row)
+ timeline.append(el('p','timeline-intro',tr('От общего генетического узла — через исторические эпохи к известным людям и вашей линии.','From the shared genetic node through historical eras to notable people and your lineage.')));
+ const legend=el('div','history-legend');
+ for(const [cls,ru,en] of [['ancestor','Общий предок','Shared ancestor'],['range','Диапазон TMRCA','TMRCA range'],['user','Ваша линия','Your lineage'],['person','Известная персона','Notable person']]){
+  const item=el('span');item.append(el('i','history-key-'+cls),el('span','',tr(ru,en)));legend.append(item);
  }
- timeline.append(chart);
+ timeline.append(legend);
+ const scale=historicalScale(groups);
+ for(const group of groups)timeline.append(epochChart(group,scale,userLine));
  const missing=entries.filter(x=>!x.match.broad&&!validAge(x.info?.age)).length;
  if(missing)timeline.append(el('p','timeline-empty',tr('Без подтверждённой датировки: ','Without a confirmed age: ')+missing));
- timeline.append(el('p','timeline-note',tr('TMRCA — статистический возраст общего узла, а не установленная дата личного предка пары.','TMRCA is the statistical age of the shared node, not an established date for the personal ancestor of a pair.')));
+ timeline.append(el('p','timeline-note',tr('Эпохи условны (ориентир — Европа и Западная Евразия); ширина эпох адаптивная, шкала нелинейная. Календарная дата узла приблизительно пересчитана от 1950 г. (BP). Даты персон — из каталога, не обязательно даты рождения. Ветви показывают связь с общим узлом, а не документированное родословное дерево. TMRCA — статистическая оценка, не точная дата личного предка пары.','Era boundaries are illustrative (Europe and western Eurasia); era widths are adaptive and the scale is nonlinear. Node dates are approximately converted using 1950 CE (BP). Person dates come from the catalog and are not necessarily birth dates. Branches show a shared node, not a documented genealogy. TMRCA is a statistical estimate, not the exact date of a pair’s personal ancestor.')));
 }
 function renderMatch(match,ageInfo,userLine){
  const person=match.person,card=el('article','kin-card');
