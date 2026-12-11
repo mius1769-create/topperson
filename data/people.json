@@ -4146,5 +4146,221 @@
     "urls": [
       "https://forum.molgen.org/index.php?topic=5323.0"
     ]
+  },
+  {
+    "id": 301,
+    "name": "Cheddar Man",
+    "years": "c. 8300 BCE",
+    "knownFor": "Mesolithic individual from Gough’s Cave, England",
+    "type": "MT",
+    "group": "U",
+    "branch": "U5b1",
+    "method": "direct ancient DNA analysis",
+    "sample": "I6767",
+    "status": "confirmed",
+    "source": "Natural History Museum",
+    "urls": [
+      "https://www.nhm.ac.uk/our-science/research/projects/human-adaptation-diet-disease/cheddar-man-faq.html"
+    ],
+    "reviewGrade": "A",
+    "photo": ""
+  },
+  {
+    "id": 302,
+    "name": "Loschbour Man",
+    "years": "c. 6100 BCE",
+    "knownFor": "Mesolithic hunter-gatherer from Luxembourg",
+    "type": "MT",
+    "group": "U",
+    "branch": "U5b1a",
+    "method": "direct ancient DNA analysis",
+    "sample": "Loschbour",
+    "status": "confirmed",
+    "source": "Fu et al. 2016",
+    "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4943878/"
+    ],
+    "reviewGrade": "A",
+    "photo": ""
+  },
+  {
+    "id": 303,
+    "name": "La Braña 1",
+    "years": "c. 5800 BCE",
+    "knownFor": "Mesolithic hunter-gatherer from Spain",
+    "type": "MT",
+    "group": "U",
+    "branch": "U5b2c1",
+    "method": "direct ancient DNA analysis",
+    "sample": "LaBrana1",
+    "status": "confirmed",
+    "source": "Fu et al. 2016",
+    "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4943878/"
+    ],
+    "reviewGrade": "A",
+    "photo": ""
+  },
+  {
+    "id": 304,
+    "name": "Young Man of Byrsa",
+    "years": "6th c. BCE",
+    "knownFor": "Phoenician burial at Carthage",
+    "type": "MT",
+    "group": "U",
+    "branch": "U5b2c1",
+    "method": "direct ancient DNA analysis",
+    "sample": "Byrsa",
+    "status": "confirmed",
+    "source": "Matisoo-Smith et al. 2016",
+    "urls": [
+      "https://doi.org/10.1371/journal.pone.0155046"
+    ],
+    "reviewGrade": "A",
+    "photo": ""
+  },
+  {
+    "id": 305,
+    "name": "Djehutynakht tomb mummy",
+    "years": "c. 2000 BCE",
+    "knownFor": "Mummified male head from tomb 10A, Deir el-Bersha; personal identity uncertain",
+    "type": "MT",
+    "group": "U",
+    "branch": "U5b2b",
+    "method": "direct ancient DNA analysis",
+    "sample": "Djehutynakht",
+    "status": "confirmed",
+    "source": "Loreille et al. 2018",
+    "urls": [
+      "https://www.mdpi.com/2073-4425/9/3/135"
+    ],
+    "reviewGrade": "A",
+    "photo": ""
+  },
+  {
+    "id": 306,
+    "name": "Kostenki 14",
+    "years": "c. 35000 BCE",
+    "knownFor": "Upper Paleolithic individual from Kostenki, Russia",
+    "type": "MT",
+    "group": "U",
+    "branch": "U2",
+    "method": "direct ancient DNA analysis",
+    "sample": "Kostenki14",
+    "status": "confirmed",
+    "source": "Fu et al. 2016",
+    "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4943878/"
+    ],
+    "reviewGrade": "A",
+    "photo": ""
+  },
+  {
+    "id": 307,
+    "name": "Peștera Muierii 2",
+    "years": "c. 31300 BCE",
+    "knownFor": "Upper Paleolithic individual from Romania",
+    "type": "MT",
+    "group": "U",
+    "branch": "U6",
+    "method": "direct ancient DNA analysis",
+    "sample": "Muierii2",
+    "status": "confirmed",
+    "source": "Fu et al. 2016",
+    "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4943878/"
+    ],
+    "reviewGrade": "A",
+    "photo": ""
+  },
+  {
+    "id": 308,
+    "name": "Sunghir 1",
+    "years": "c. 31000 BCE",
+    "knownFor": "Upper Paleolithic adult burial near Vladimir, Russia",
+    "type": "MT",
+    "group": "U",
+    "branch": "U8c",
+    "method": "direct ancient DNA analysis",
+    "sample": "SI",
+    "status": "confirmed",
+    "source": "Sikora et al. 2017",
+    "urls": [
+      "https://doi.org/10.1126/science.aao1807"
+    ],
+    "reviewGrade": "A",
+    "photo": ""
+  },
+  {
+    "id": 309,
+    "name": "Sunghir 2",
+    "years": "c. 32600 BCE",
+    "knownFor": "Upper Paleolithic individual from the double burial at Sunghir",
+    "type": "MT",
+    "group": "U",
+    "branch": "U2",
+    "method": "direct ancient DNA analysis",
+    "sample": "SII",
+    "status": "confirmed",
+    "source": "Sikora et al. 2017",
+    "urls": [
+      "https://doi.org/10.1126/science.aao1807"
+    ],
+    "reviewGrade": "A",
+    "photo": ""
+  },
+  {
+    "id": 310,
+    "name": "Samara hunter-gatherer",
+    "years": "5600–5555 BCE",
+    "knownFor": "Mesolithic individual from the Sok River, Russia",
+    "type": "MT",
+    "group": "U",
+    "branch": "U5a1d",
+    "method": "direct ancient DNA analysis",
+    "sample": "I0124",
+    "status": "confirmed",
+    "source": "Haak et al. 2015",
+    "urls": [
+      "https://reich.hms.harvard.edu/sites/reich.hms.harvard.edu/files/inline-files/nature14317.pdf"
+    ],
+    "reviewGrade": "A",
+    "photo": ""
+  },
+  {
+    "id": 311,
+    "name": "Motala 4",
+    "years": "c. 5600 BCE",
+    "knownFor": "Mesolithic individual from Motala, Sweden",
+    "type": "MT",
+    "group": "U",
+    "branch": "U5a2d",
+    "method": "direct ancient DNA analysis",
+    "sample": "Motala4",
+    "status": "confirmed",
+    "source": "Lazaridis et al. 2014",
+    "urls": [
+      "https://doi.org/10.1038/nature13673"
+    ],
+    "reviewGrade": "A",
+    "photo": ""
+  },
+  {
+    "id": 312,
+    "name": "Motala 1",
+    "years": "c. 5700 BCE",
+    "knownFor": "Mesolithic individual from Motala, Sweden",
+    "type": "MT",
+    "group": "U",
+    "branch": "U5a1",
+    "method": "direct ancient DNA analysis",
+    "sample": "Motala1",
+    "status": "confirmed",
+    "source": "Lazaridis et al. 2014",
+    "urls": [
+      "https://doi.org/10.1038/nature13673"
+    ],
+    "reviewGrade": "A",
+    "photo": ""
   }
 ]

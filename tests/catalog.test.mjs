@@ -17,7 +17,7 @@ test('supplemental FTDNAStat people have distinct IDs, sources and bilingual pro
 });
 
 test('every person has an ID, evidence URL and both language views',()=>{
- assert.equal(people.length,259);
+ assert.equal(people.length,271);
  assert.equal(new Set(people.map(p=>p.id)).size,people.length);
  for(const p of people){
   assert.ok(['Y','MT'].includes(p.type),`type ${p.id}`);
@@ -29,9 +29,9 @@ test('every person has an ID, evidence URL and both language views',()=>{
  }
 });
 
-test('Y-DNA and mtDNA totals match the imported workbook',()=>{
+test('Y-DNA and mtDNA totals include verified additions',()=>{
  assert.equal(people.filter(p=>p.type==='Y').length,167);
- assert.equal(people.filter(p=>p.type==='MT').length,92);
+ assert.equal(people.filter(p=>p.type==='MT').length,104);
 });
 
 test('tree links are restricted to YFull and FTDNA Discover',()=>{
@@ -53,4 +53,11 @@ test('Lermontov attribution cites the resolved FTDNA subclade and lineage caveat
 test('English names stay aligned with source IDs around the mtDNA entries',()=>{
  for(const [id,name] of [[176,'Condoleezza Rice'],[177,'Malcolm Gladwell'],[178,'Nakht-Ankh']])
   assert.equal(translations.en[id].name,name);
+});
+
+test('verified U maternal records cover U5a, U5b, U2, U6 and U8',()=>{
+ const rows=people.filter(p=>p.type==='MT'&&p.group==='U');
+ assert.equal(rows.length,12);
+ for(const prefix of ['U5a','U5b','U2','U6','U8'])assert.ok(rows.some(p=>p.branch.startsWith(prefix)));
+ assert.ok(rows.every(p=>p.reviewGrade==='A'&&p.urls.length));
 });

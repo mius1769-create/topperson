@@ -35,7 +35,7 @@ window.HAPLO_ROOT_PHYLOGENY={
           {name:'B',group:'B'},
           {name:'R0',children:[{name:'HV',children:[{name:'H',group:'H'},{name:'V',group:'V'}]}]},
           {name:'JT',children:[{name:'J',group:'J'},{name:'T',group:'T'}]},
-          {name:'U',children:[{name:'K',group:'K'}]}
+          {name:'U',group:'U',children:[{name:'K',group:'K'}]}
         ]}
       ]}
     ]}]}

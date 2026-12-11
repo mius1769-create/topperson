@@ -1812,6 +1812,90 @@
       "method": "упоминание в MolGen со ссылкой на Eupedia",
       "sample": "внешний источник",
       "status": "сообщено как внешняя атрибуция"
+    },
+    "301": {
+      "name": "Чеддерский человек",
+      "knownFor": "Мезолитический житель Британии, найденный в пещере Гофа.",
+      "method": "Прямой анализ древней ДНК",
+      "sample": "I6767",
+      "status": "подтверждено"
+    },
+    "302": {
+      "name": "Лошбурский человек",
+      "knownFor": "Мезолитический охотник-собиратель из Люксембурга.",
+      "method": "Прямой анализ древней ДНК",
+      "sample": "Loschbour",
+      "status": "подтверждено"
+    },
+    "303": {
+      "name": "Человек из Ла-Браньи",
+      "knownFor": "Мезолитический охотник-собиратель из Испании.",
+      "method": "Прямой анализ древней ДНК",
+      "sample": "LaBrana1",
+      "status": "подтверждено"
+    },
+    "304": {
+      "name": "Юноша из Бирсы",
+      "knownFor": "Финикийское погребение в Карфагене; исследован полный митогеном.",
+      "method": "Прямой анализ древней ДНК",
+      "sample": "Byrsa",
+      "status": "подтверждено"
+    },
+    "305": {
+      "name": "Мумия из гробницы Джехутин ахта",
+      "knownFor": "Мумифицированная мужская голова из гробницы 10A в Дейр-эль-Берше; точная личность не установлена.",
+      "method": "Прямой анализ древней ДНК",
+      "sample": "Djehutynakht",
+      "status": "подтверждено"
+    },
+    "306": {
+      "name": "Костёнки 14 (Маркина гора)",
+      "knownFor": "Верхнепалеолитический человек со стоянки Маркина гора под Воронежем.",
+      "method": "Прямой анализ древней ДНК",
+      "sample": "Kostenki14",
+      "status": "подтверждено"
+    },
+    "307": {
+      "name": "Человек из пещеры Муерий 2",
+      "knownFor": "Верхнепалеолитическая находка из Румынии.",
+      "method": "Прямой анализ древней ДНК",
+      "sample": "Muierii2",
+      "status": "подтверждено"
+    },
+    "308": {
+      "name": "Сунгирь 1",
+      "knownFor": "Верхнепалеолитическое погребение взрослого человека под Владимиром.",
+      "method": "Прямой анализ древней ДНК",
+      "sample": "SI",
+      "status": "подтверждено"
+    },
+    "309": {
+      "name": "Сунгирь 2",
+      "knownFor": "Образец из двойного верхнепалеолитического погребения на Сунгире.",
+      "method": "Прямой анализ древней ДНК",
+      "sample": "SII",
+      "status": "подтверждено"
+    },
+    "310": {
+      "name": "Самарский охотник-собиратель",
+      "knownFor": "Мезолитический человек с реки Сок, Самарская область.",
+      "method": "Прямой анализ древней ДНК",
+      "sample": "I0124",
+      "status": "подтверждено"
+    },
+    "311": {
+      "name": "Мутала 4",
+      "knownFor": "Мезолитическая находка из Муталы, Швеция.",
+      "method": "Прямой анализ древней ДНК",
+      "sample": "Motala4",
+      "status": "подтверждено"
+    },
+    "312": {
+      "name": "Мутала 1",
+      "knownFor": "Мезолитическая находка из Муталы, Швеция.",
+      "method": "Прямой анализ древней ДНК",
+      "sample": "Motala1",
+      "status": "подтверждено"
     }
   },
   "en": {
@@ -2741,6 +2825,90 @@
       "method": "mention in MolGen with reference to Eupedia",
       "sample": "external source",
       "status": "reported as external attribution"
+    },
+    "301": {
+      "name": "Cheddar Man",
+      "knownFor": "Mesolithic individual from Gough’s Cave, England",
+      "method": "Direct ancient DNA analysis",
+      "sample": "I6767",
+      "status": "confirmed"
+    },
+    "302": {
+      "name": "Loschbour Man",
+      "knownFor": "Mesolithic hunter-gatherer from Luxembourg",
+      "method": "Direct ancient DNA analysis",
+      "sample": "Loschbour",
+      "status": "confirmed"
+    },
+    "303": {
+      "name": "La Braña 1",
+      "knownFor": "Mesolithic hunter-gatherer from Spain",
+      "method": "Direct ancient DNA analysis",
+      "sample": "LaBrana1",
+      "status": "confirmed"
+    },
+    "304": {
+      "name": "Young Man of Byrsa",
+      "knownFor": "Phoenician burial at Carthage",
+      "method": "Direct ancient DNA analysis",
+      "sample": "Byrsa",
+      "status": "confirmed"
+    },
+    "305": {
+      "name": "Djehutynakht tomb mummy",
+      "knownFor": "Mummified male head from tomb 10A, Deir el-Bersha; personal identity uncertain",
+      "method": "Direct ancient DNA analysis",
+      "sample": "Djehutynakht",
+      "status": "confirmed"
+    },
+    "306": {
+      "name": "Kostenki 14",
+      "knownFor": "Upper Paleolithic individual from Kostenki, Russia",
+      "method": "Direct ancient DNA analysis",
+      "sample": "Kostenki14",
+      "status": "confirmed"
+    },
+    "307": {
+      "name": "Peștera Muierii 2",
+      "knownFor": "Upper Paleolithic individual from Romania",
+      "method": "Direct ancient DNA analysis",
+      "sample": "Muierii2",
+      "status": "confirmed"
+    },
+    "308": {
+      "name": "Sunghir 1",
+      "knownFor": "Upper Paleolithic adult burial near Vladimir, Russia",
+      "method": "Direct ancient DNA analysis",
+      "sample": "SI",
+      "status": "confirmed"
+    },
+    "309": {
+      "name": "Sunghir 2",
+      "knownFor": "Upper Paleolithic individual from the double burial at Sunghir",
+      "method": "Direct ancient DNA analysis",
+      "sample": "SII",
+      "status": "confirmed"
+    },
+    "310": {
+      "name": "Samara hunter-gatherer",
+      "knownFor": "Mesolithic individual from the Sok River, Russia",
+      "method": "Direct ancient DNA analysis",
+      "sample": "I0124",
+      "status": "confirmed"
+    },
+    "311": {
+      "name": "Motala 4",
+      "knownFor": "Mesolithic individual from Motala, Sweden",
+      "method": "Direct ancient DNA analysis",
+      "sample": "Motala4",
+      "status": "confirmed"
+    },
+    "312": {
+      "name": "Motala 1",
+      "knownFor": "Mesolithic individual from Motala, Sweden",
+      "method": "Direct ancient DNA analysis",
+      "sample": "Motala1",
+      "status": "confirmed"
     }
   }
 }
