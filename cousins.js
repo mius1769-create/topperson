@@ -69,7 +69,7 @@ function renderMatch(match,ageInfo,userLine){
  const relation=el('div','kin-relationship');
  const yPrefix=match.person.branch.match(/^[A-Z]+(?=-)/)?.[0];
  relation.append(el('div','kin-user-line',`${t().yourLine}: ${userLine}`));
- if(match.partial)relation.append(el('p','kin-method',lang==='ru'?'Подтверждённый общий узел; более близкий узел пока не установлен.':'Documented shared node; a closer node has not yet been established.'));
+ if(match.partial)relation.append(el('p','kin-method',lang==='ru'?'Общий узел по опубликованному размещению; более близкий узел пока не установлен.':'Shared node according to published placement; a closer node has not yet been established.'));
  relation.append(el('div','kin-common-line',`${match.broad?t().broadShared:t().shared}: ${dnaType==='Y'&&!match.broad&&yPrefix?`${yPrefix}-`:''}${match.shared}`));
  if(!match.broad){
   if(ageInfo?.age?.mean>0 && ['A','B','A/B'].includes(person.reviewGrade) && dnaType==='Y'){
