@@ -21,7 +21,7 @@ test('clustering preserves every record including coinciding coordinates and sep
 test('disputed and withheld IDs never appear on the geographical map',()=>{for(const id of [24,120,123,125,126,239,240,241])assert.ok(!places.some(p=>p.id===id));assert.ok(places.length>=100)});
 
 
-import {mapDnaMode,clusterGroups} from '../map-core.js';
+import {mapDnaMode,clusterGroups,mapGroupName} from '../map-core.js';
 test('exclusive DNA map modes preserve the correct lineage selection and default to Y',()=>{
  const rows=[{id:1,type:'Y'},{id:2,type:'MT'}];
  assert.equal(mapDnaMode(null,rows),'Y');
@@ -40,4 +40,14 @@ test('every group in each DNA type has its own fixed color and mixed clusters re
  }
  const items=[{p:{type:'Y',group:'R1a'}},{p:{type:'Y',group:'R1b'}},{p:{type:'Y',group:'R1a'}}];
  assert.deepEqual(clusterGroups(items),[['Y:R1a',2],['Y:R1b',1]]);
+});
+
+test('map combines G descendants and I2 descendants without changing detailed records or mtDNA',()=>{
+ const y=group=>({type:'Y',group,branch:'original'});
+ const loc={en:'Town, Country',ru:'Город, Страна',lat:10,lon:20};
+ for(const group of ['G','G2','G2a','G2a2b']){const p=y(group);assert.equal(groupKey(p),'Y:G');assert.ok(matchesMap(p,loc,{group:'Y:G'}));assert.equal(p.group,group);assert.equal(p.branch,'original')}
+ for(const group of ['I2','I2a','I2a1','I2a1a']){assert.equal(groupKey(y(group)),'Y:I2');assert.ok(matchesMap(y(group),loc,{group:'Y:I2'}))}
+ assert.equal(groupKey(y('I1')),'Y:I1');assert.equal(groupKey(y('I')),'Y:I');assert.equal(groupKey(y('R1a')),'Y:R1a');
+ assert.equal(mapGroupName({type:'MT',group:'G2'}),'G2');
+ assert.deepEqual(clusterGroups(['G','G2','G2a'].map(group=>({p:y(group)}))),[['Y:G',3]]);
 });
