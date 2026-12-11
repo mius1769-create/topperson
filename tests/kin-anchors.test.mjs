@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {findCatalogKin} from '../cousins-core.js';
+const p={id:1,type:'Y',branch:'I-FT1',reviewGrade:'B'};
+const data={1:{reportedBranch:'I-FT1',anchor:'I-Z382',source:'https://example.org/source'}};
+const path=[{name:'I-M170',snp:'M170',years:28000},{name:'I-Z382',snp:'Z382',years:3500},{name:'I-FT2',snp:'FT2',years:500}];
+test('partial anchor returns only documented common node',()=>{const r=findCatalogKin([p],'FT2',path,data);assert.equal(r.length,1);assert.equal(r[0].shared,'Z382');assert.equal(r[0].partial,true)});
+test('anchor does not match a homonymous SNP in a different branch',()=>{assert.equal(findCatalogKin([p],'FT2',[{name:'R-Z382',snp:'Z382',years:3500}],data).length,0)});
+test('stale branch anchor not used after changed attribution',()=>{assert.equal(findCatalogKin([{...p,branch:'I-FT3'}],'FT2',path,data).length,0)});
+test('excluded record is not reinstated by an anchor',()=>{assert.equal(findCatalogKin([{...p,reviewGrade:'D'}],'FT2',path,data).length,0)});

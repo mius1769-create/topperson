@@ -65,7 +65,12 @@ export function findCatalogKin(people,userSnp,path,kinPaths={},maxSharedYears=50
   }else if(recordSnps(person.branch).includes(userSnp)){
    common={snp:userSnp,index:path.findIndex(x=>x.snp===userSnp),years:path.find(x=>x.snp===userSnp)?.years||null};
   }
-  if(common&&(common.years===null||common.years<=maxSharedYears))candidates.push({person,shared:common.snp,depth:common.index,exact:common.snp===userSnp,sharedYears:common.years});
+  // A reviewed anchor is not a complete path: only show the proven shared node.
+  if(!common&&indexed?.reportedBranch===person.branch&&indexed.anchor&&path.length){
+   const i=path.findIndex(n=>String(n.name||'').toUpperCase()===indexed.anchor.toUpperCase());
+   if(i>=0)common={snp:path[i].snp,index:i,years:path[i].years??null,partial:true};
+  }
+  if(common&&(common.years===null||common.years<=maxSharedYears))candidates.push({person,shared:common.snp,depth:common.index,exact:common.snp===userSnp,sharedYears:common.years,...(common.partial?{partial:true,anchorSource:indexed.source}:{})});
  }
  return candidates.sort((a,b)=>b.depth-a.depth||a.person.id-b.person.id);
 }

@@ -35,6 +35,7 @@ export function applyReview(person,review){
   next.candidateBranch=branch&&branch!==person.group?branch:null;
   delete next.treeUrl;
  }
+ if(review.methodOverride)next.method=review.methodOverride;
  if(person.id===225&&promoted)next.group='R1b';
  return next;
 }

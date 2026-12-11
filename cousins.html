@@ -9,11 +9,11 @@
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="cousins.css">
   <link rel="stylesheet" href="theme-light.css">
-</head>
+<link rel="stylesheet" href="history-nav.css"></head>
 <body class="cousins-page">
   <header class="tree-top">
     <a class="tree-brand" href="index.html">✳ <span id="brand">Линии истории</span></a>
-    <nav><a href="index.html" id="home-link">Главная</a><a href="tree.html" id="tree-link">Древо</a><strong id="cousins-link">Ваш субклад</strong><a href="index.html?add=1" id="add-link">Добавить персону</a></nav>
+    <nav class="history-nav" aria-label="Основная навигация"><a href="cousins.html" data-nav="mine" id="cousins-link">Моя линия</a><a href="tree.html" data-nav="tree" id="tree-link">Древо</a><a href="catalog.html" data-nav="people">Персоны</a><a href="catalog.html?view=map" data-nav="map">Карта</a><a href="catalog.html?view=collections" data-nav="collections">Коллекции</a><a href="index.html?add=1" data-nav="add" id="add-link">Добавить персону</a><span hidden id="home-link"></span></nav>
     <div class="tree-language" role="group" aria-label="Language"><button type="button" data-lang="ru" class="active">RU</button><span>/</span><button type="button" data-lang="en">EN</button></div>
   </header>
   <main class="cousins-shell">
@@ -38,5 +38,5 @@
     <section class="method-note"><h2 id="method-title">Как читать результат</h2><p id="method-body">В выдачу входят только записи с проверенной атрибуцией уровня A, B или A/B и восстановленным путём по FTDNAStat. Сравнивается ближайший общий узел двух ветвей, включая соседние линии. Дата относится к узлу, а не к паре людей.</p><p id="method-source">Источник датировок: <a href="https://ftdnastat.github.io/en/about/how/" target="_blank" rel="noopener noreferrer">ftdnastat</a>, данные <a href="https://discover.familytreedna.com/" target="_blank" rel="noopener noreferrer">FamilyTreeDNA Discover</a>. FTDNAStat: CC BY 4.0.</p></section>
   </main>
   <script src="data.js"></script><script src="display-records.js"></script><script src="photos.js"></script><script src="portraits.js"></script><script src="translations.js"></script><script type="module" src="cousins.js"></script>
-</body>
+<script src="history-nav.js"></script></body>
 </html>

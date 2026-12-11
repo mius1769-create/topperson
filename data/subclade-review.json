@@ -30,9 +30,10 @@
       "originalBranch": "probably G2a3",
       "suggestedBranch": "G-P287 (G2; Discover: G-L89)",
       "grade": "A",
-      "verdict": "P287 подтверждён PCR; G2a3 не доказан, L89 — более широкая ветвь в Discover.",
+      "verdict": "P287 подтверждён PCR; G2a3 не доказан, L89 — более широкая ветвь в Discover. Повторная проверка 11.12.2026: King et al. (2014) напрямую установили G-P287 по останкам. Discover через FTDNAStat указывает G-L89; сопоставление G-P287 с G-L156 приведено FTDNAStat. Не считать P287 и L89 физическими синонимами.",
       "urls": [
         "https://doi.org/10.1038/ncomms6631",
+        "https://ftdnastat.github.io/en/clade/g-l156/",
         "https://ftdnastat.github.io/en/clade/g-m201/"
       ]
     },
@@ -188,8 +189,9 @@
       "originalBranch": "—",
       "suggestedBranch": "R-U106 (кандидат)",
       "grade": "D",
-      "verdict": "Конфликт с утверждением I1: обсуждение конкретной линии John Jackson (1715–1801) указывает R-U106; нужен SNP и родословная. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
+      "verdict": "Конфликт с утверждением I1: обсуждение конкретной линии John Jackson (1715–1801) указывает R-U106; нужен SNP и родословная. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено. Повторная проверка 11.12.2026: Eupedia: I1; форум Eupedia: R-U106 через John Jackson. Нет проверенной родословной и генотипа связанного тестируемого. Оставить D.",
       "urls": [
+        "https://www.eupedia.com/europe/Haplogroup_I1_Y-DNA.shtml",
         "https://www.eupedia.com/forum/threads/y-dna-haplogroups-of-prominent-leaders-of-the-american-civil-war.40869/",
         "https://www.familytreedna.com/groups/jackson/about/results"
       ],
@@ -219,8 +221,9 @@
       "originalBranch": "—",
       "suggestedBranch": "I-FTC22908",
       "grade": "B",
-      "verdict": "Родственные образцы; сообщение Genotek о генетическом исследовании Толстых; совпадает с Discover.",
+      "verdict": "Родственные образцы; сообщение Genotek о генетическом исследовании Толстых; совпадает с Discover. Повторная проверка 11.12.2026: FTDNAStat воспроизводит Leo Tolstoy — I-FTC22908 в Notable carriers под I-Z382. Промежуточный путь и первичный протокол SNP не установлены.",
       "urls": [
+        "https://ftdnastat.github.io/en/clade/i-z382/",
         "https://ftdnastat.github.io/en/clade/i-m253/",
         "https://www.osnmedia.ru/obshhestvo/analiz-genov-podtverdil-chto-lev-tolstoj-i-aleksej-tolstoj-rodstvenniki/"
       ]
@@ -644,8 +647,9 @@
       "originalBranch": "BY161126",
       "suggestedBranch": "J-BY161126",
       "grade": "B",
-      "verdict": "Ошибка имени: источник описывает Ноа Уэбстера-младшего (Noah Webster Jr., 1758–1843), не Ноа Гарднера. Исправить ФИО.",
+      "verdict": "Ошибка имени: источник описывает Ноа Уэбстера-младшего (Noah Webster Jr., 1758–1843), не Ноа Гарднера. Исправить ФИО. Повторная проверка 11.12.2026: FTDNAStat воспроизводит Noah Webster — J-BY161126 под J-PF4678. Первичная родословная и протокол SNP независимо не проверены.",
       "urls": [
+        "https://ftdnastat.github.io/en/clade/j-pf4678/",
         "https://ftdnastat.github.io/en/clade/j-m304/",
         "https://mail.eupedia.com/europe/Haplogroup_J1_Y-DNA.shtml"
       ]
@@ -1124,8 +1128,9 @@
       "originalBranch": "E-Z830",
       "suggestedBranch": "E-Z830 (спорная атрибуция)",
       "grade": "D",
-      "verdict": "ПОНИЗИТЬ ДОСТОВЕРНОСТЬ. ISOGG Wiki прямо отмечает спорность: не опубликована проверяемая патрилинейная цепочка от протестированного родственника до Эйнштейна. Не публиковать как факт.",
+      "verdict": "ПОНИЗИТЬ ДОСТОВЕРНОСТЬ. ISOGG Wiki прямо отмечает спорность: не опубликована проверяемая патрилинейная цепочка от протестированного родственника до Эйнштейна. Не публиковать как факт. Повторная проверка 11.12.2026: Eupedia: E-Z830 у заявленного потомка общего предка; ISOGG относит вывод к спорным. Оставить D.",
       "urls": [
+        "https://www.isogg.org/wiki/Famous_DNA%3AContested_DNA_Results",
         "https://www.eupedia.com/genetics/famous_y-dna_by_haplogroup.shtml"
       ],
       "recheck": {
@@ -1142,8 +1147,9 @@
       "originalBranch": "Y161794 / M81 branch",
       "suggestedBranch": "E-Y161794 (кандидат)",
       "grade": "D",
-      "verdict": "Только тест однофамильца Kafka из Чехии; документальное доказательство родства не найдено. Не публиковать как факт. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
+      "verdict": "Только тест однофамильца Kafka из Чехии; документальное доказательство родства не найдено. Не публиковать как факт. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено. Повторная проверка 11.12.2026: Eupedia прямо указывает однофамильца Kafka из Чехии. Связь с писателем не доказана. Оставить D.",
       "urls": [
+        "https://www.eupedia.com/europe/Haplogroup_E1b1b_Y-DNA.shtml",
         "https://eupedia.com/europe/Haplogroup_E1b1b_Y-DNA.shtml"
       ],
       "recheck": {
@@ -1160,8 +1166,9 @@
       "originalBranch": "E1b1b1",
       "suggestedBranch": "не установлено; E-M35 (гипотеза)",
       "grade": "D",
-      "verdict": "Исключить: опубликованное научное возражение к идентификации останков отмечает отсутствие опубликованного сопоставления Y-STR, статистики и подробного метода.",
+      "verdict": "Исключить: опубликованное научное возражение к идентификации останков отмечает отсутствие опубликованного сопоставления Y-STR, статистики и подробного метода. Повторная проверка 11.12.2026: E1b1b1 по Eupedia; научное возражение к идентификации останков указывает отсутствие необходимых методов и статистики. Оставить D.",
       "urls": [
+        "https://iris.unito.it/handle/2318/1730241",
         "https://iris.unito.it/retrieve/handle/2318/1730241/585579/Caravaggio%20Rebuttal%20final%20draft.pdf",
         "https://dienekes.blogspot.com/2010/06/y-chromosome-of-caravaggio.html"
       ],
@@ -1470,11 +1477,15 @@
       "originalBranch": "T-BY78550; вероятно T-Y284718",
       "suggestedBranch": "T-FT78438",
       "grade": "B",
-      "verdict": "Discover + Big Y-700 в проекте Jefferson; заменяет прежние T-Y6671 и конкурирующие варианты.",
+      "verdict": "Discover + Big Y-700 в проекте Jefferson; заменяет прежние T-Y6671 и конкурирующие варианты. Повторная проверка 11.12.2026: King et al. (2007) описывают K2 (современная T) по боковой мужской линии семьи Джефферсонов. FT78438 — размещение Discover, воспроизведённое FTDNAStat под T-Z19859; не первичный результат статьи 2007 года.",
       "urls": [
+        "https://doi.org/10.1002/ajpa.20557",
+        "https://ftdnastat.github.io/en/clade/t-z19859/",
+        "https://discover.familytreedna.com/y-dna/T-FT78438/notable",
         "https://ftdnastat.github.io/en/clade/t-m70/",
         "https://www.familytreedna.com/public/jefferson?iframe=ydna-results-overview"
-      ]
+      ],
+      "methodOverride": "collateral male-line relatives; modern Discover placement"
     },
     {
       "id": 211,
@@ -1501,8 +1512,10 @@
       "originalBranch": "T-FT189973 / T-BY28249",
       "suggestedBranch": "T-FT364053",
       "grade": "B",
-      "verdict": "Современное размещение House of Khalifa в Discover.",
+      "verdict": "Современное размещение House of Khalifa в Discover. Повторная проверка 11.12.2026: FTDNAStat воспроизводит House of Khalifa — T-FT364053 под T-CTS6507. Индивидуальное основание и промежуточный путь не проверены.",
       "urls": [
+        "https://ftdnastat.github.io/en/clade/t-cts6507/",
+        "https://discover.familytreedna.com/y-dna/T-FT364053/notable",
         "https://ftdnastat.github.io/en/clade/t-m70/"
       ]
     },
@@ -1637,8 +1650,9 @@
       "originalBranch": "Q1b1a (предположение о связи)",
       "suggestedBranch": "не установлено; Q1b1a — гипотеза",
       "grade": "D",
-      "verdict": "Нет подтверждённой связи с тестируемым родственником; не использовать как установленную. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
+      "verdict": "Нет подтверждённой связи с тестируемым родственником; не использовать как установленную. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено. Повторная проверка 11.12.2026: MolGen уточняет Q-BY61803 для носителя фамилии Magalhães, а не для доказанного родственника мореплавателя. Оставить D.",
       "urls": [
+        "https://forum.molgen.org/index.php?topic=3221.30",
         "https://forum.molgen.org/index.php?topic=3221.0"
       ],
       "recheck": {
@@ -1655,7 +1669,7 @@
       "originalBranch": "D-P99 (предположение)",
       "suggestedBranch": "не установлено; D-P99 — гипотеза",
       "grade": "D",
-      "verdict": "Популяционная/родословная гипотеза; без подтверждённых SNP самой персоны или документированных родственников. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
+      "verdict": "Популяционная/родословная гипотеза; без подтверждённых SNP самой персоны или документированных родственников. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено. Повторная проверка 11.12.2026: D-P99 — гипотеза без найденного первичного генетического доказательства. Исходная ссылка MolGen не подтверждена повторным поиском. Оставить D.",
       "urls": [
         "https://forum.molgen.org/index.php?topic=11854.15"
       ],
@@ -1673,7 +1687,7 @@
       "originalBranch": "D-P99 (предположение)",
       "suggestedBranch": "не установлено; D-P99 — гипотеза",
       "grade": "D",
-      "verdict": "Популяционная/родословная гипотеза; без подтверждённых SNP самой персоны или документированных родственников. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено.",
+      "verdict": "Популяционная/родословная гипотеза; без подтверждённых SNP самой персоны или документированных родственников. Повторный поиск: независимого источника, доказывающего более глубокий SNP для этой персоны, не найдено. Повторная проверка 11.12.2026: D-P99 — гипотеза без найденного первичного генетического доказательства. Исходная ссылка MolGen не подтверждена повторным поиском. Оставить D.",
       "urls": [
         "https://forum.molgen.org/index.php?topic=11854.15"
       ],
@@ -1763,8 +1777,10 @@
       "originalBranch": "G2a1a",
       "suggestedBranch": "G-FGC595 (YFull G-Z6553)",
       "grade": "B",
-      "verdict": "Тест внука по отцу; ISOGG прямо связывает FGC595 со Сталиным.",
+      "verdict": "Тест внука по отцу; ISOGG прямо связывает FGC595 со Сталиным. Повторная проверка 11.12.2026: ISOGG связывает Сталина с FGC595/Z6553; FTDNAStat включает FGC595 в блок G-Z6554. Первичный протокол теста родственника не найден.",
       "urls": [
+        "https://isogg.org/tree/ISOGG_HapgrpG.html",
+        "https://ftdnastat.github.io/en/clade/g-z6554/",
         "https://isogg.org/tree/2017/ISOGG_HapgrpG17.html",
         "https://www.theytree.com/en/treeintro/G-FGC595"
       ]
@@ -1884,8 +1900,9 @@
       "originalBranch": "L161.1 branch",
       "suggestedBranch": "I-A9877",
       "grade": "B",
-      "verdict": "Размещение James Monroe в Discover.",
+      "verdict": "Размещение James Monroe в Discover. Повторная проверка 11.12.2026: FTDNAStat воспроизводит James Monroe — I-A9877 в Notable carriers под I-L161. Документальный путь от тестируемого к Монро независимо не проверен.",
       "urls": [
+        "https://ftdnastat.github.io/en/clade/i-l161/",
         "https://ftdnastat.github.io/en/clade/i-m170/"
       ]
     },
@@ -2023,8 +2040,9 @@
       "originalBranch": "J2b2",
       "suggestedBranch": "J-FT381313",
       "grade": "B",
-      "verdict": "Современное размещение Discover, John Lorimer Worden.",
+      "verdict": "Современное размещение Discover, John Lorimer Worden. Повторная проверка 11.12.2026: FTDNAStat воспроизводит John Lorimer Worden — J-FT381313 под J-L283. Более глубокие индексированные страницы требуют согласования; полный путь не восстановлен.",
       "urls": [
+        "https://ftdnastat.github.io/en/clade/j-l283/",
         "https://ftdnastat.github.io/en/clade/j-m304/"
       ]
     },
@@ -2150,9 +2168,10 @@
       "originalBranch": "same Hunyadi E-V13 lineage",
       "suggestedBranch": "E-COR1",
       "grade": "B",
-      "verdict": "WGS сына и внука Матьяша; семейная ветвь E-COR1 в Discover.",
+      "verdict": "WGS сына и внука Матьяша; семейная ветвь E-COR1 в Discover. Повторная проверка 11.12.2026: Neparáczki et al. (2022) секвенировали сына и внука Матьяша, выявив BY4281/BY4330. FTDNAStat воспроизводит Hunyadi family — E-COR1 под E-V13. Сам Матьяш не тестировался; точный COR1 по агрегатору.",
       "urls": [
         "https://doi.org/10.1016/j.heliyon.2022.e11731",
+        "https://ftdnastat.github.io/en/clade/e-v13/",
         "https://ftdnastat.github.io/en/clade/e-m96/"
       ]
     },
@@ -2211,8 +2230,9 @@
       "originalBranch": "E1b1b",
       "suggestedBranch": "E-M215 (кандидат); точный SNP не опубликован",
       "grade": "D",
-      "verdict": "В отличие от старой версии, в 2025 исследователи Aarhus University сообщили об анализе ДНК крови с дивана в бункере (Channel 4). Но доступного первичного SNP-отчёта о гаплогруппе нет. E1b1b из публикации 2010 остаётся косвенным утверждением.",
+      "verdict": "В отличие от старой версии, в 2025 исследователи Aarhus University сообщили об анализе ДНК крови с дивана в бункере (Channel 4). Но доступного первичного SNP-отчёта о гаплогруппе нет. E1b1b из публикации 2010 остаётся косвенным утверждением. Повторная проверка 11.12.2026: Aarhus University сообщал об анализе генома в ноябре 2025; в доступном сообщении подтверждённый Y-SNP не указан. Оставить D.",
       "urls": [
+        "https://forensic.au.dk/display/artikel/professor-from-aarhus-university-reveals-new-findings-in-adolf-hitlers-dna",
         "https://www.eupedia.com/genetics/famous_y-dna_by_haplogroup.shtml"
       ],
       "recheck": {
