@@ -3024,6 +3024,44 @@
         "stage": "Новая проверка",
         "sourceNote": "Источник 1; Источник 2; Доп. источник 1; Доп. источник 2"
       }
+    },
+    {
+      "id": 7,
+      "name": "Ричард Стоктон (сенатор)",
+      "type": "Y",
+      "originalBranch": "L497 > Z1816 > FGC809 > Z39863",
+      "suggestedBranch": "G-Z39863; G-Z45487 / G-Z45498 (проверить линии)",
+      "grade": "B/C",
+      "verdict": "Потомок подписанта Декларации по мужской линии; точный SNP зависит от подтверждения этой родословной и генетической атрибуции её предка. Проект показывает разных предков Richard Stockton и разные ветви, включая G-Z45498 Big Y-500 у линии 1675–1741 из Bunbury; нельзя автоматически переносить их SNP на подписанта Декларации. Z39863 сохранить как кандидат.",
+      "urls": [
+        "https://www.familytreedna.com/groups/stockton/about/background",
+        "https://www.eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml"
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "G-Z39863",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Источник 2; Доп. источник 1; Доп. источник 2"
+      }
+    },
+    {
+      "id": 8,
+      "name": "Роберт Ф. Стоктон",
+      "type": "Y",
+      "originalBranch": "L497 > Z1816 > FGC809 > Z39863",
+      "suggestedBranch": "G-Z39863; G-Z45487 / G-Z45498 (проверить линии)",
+      "grade": "B/C",
+      "verdict": "Потомок подписанта Декларации по мужской линии; точный SNP зависит от подтверждения этой родословной и генетической атрибуции её предка. Проект показывает разных предков Richard Stockton и разные ветви, включая G-Z45498 Big Y-500 у линии 1675–1741 из Bunbury; нельзя автоматически переносить их SNP на подписанта Декларации. Z39863 сохранить как кандидат.",
+      "urls": [
+        "https://www.familytreedna.com/groups/stockton/about/background",
+        "https://www.eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml"
+      ],
+      "recheck": {
+        "date": "2026-12-07",
+        "inputCandidate": "G-Z39863",
+        "stage": "Новая проверка",
+        "sourceNote": "Источник 1; Источник 2; Доп. источник 1; Доп. источник 2"
+      }
     }
   ],
   "recheck": {

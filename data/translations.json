@@ -162,11 +162,11 @@
       "status": "косвенный вывод"
     },
     "25": {
-      "name": "Лудвиг ван Бетховен",
+      "name": "Людвиг ван Бетховен",
       "knownFor": "композитор",
-      "method": "генетический анализ",
-      "sample": "",
-      "status": "сообщается в источнике"
+      "method": "Полногеномное секвенирование идентифицированных прядей волос",
+      "sample": "волосы",
+      "status": "поддерживается прямым исследованием"
     },
     "26": {
       "name": "Сэмюэл Морс",
@@ -1741,14 +1741,14 @@
       "knownFor": "великая княжна",
       "method": "исторические останки",
       "sample": "собственные останки",
-      "status": "подтверждено"
+      "status": "уточнение по дереву YFull"
     },
     "251": {
       "name": "Алексей Николаевич",
       "knownFor": "цесаревич, сын Николая II",
       "method": "исторические останки",
       "sample": "собственные останки",
-      "status": "подтверждено"
+      "status": "уточнение по дереву YFull"
     },
     "252": {
       "name": "Ричард III",
@@ -2838,14 +2838,14 @@
       "knownFor": "great princess",
       "method": "historical remains",
       "sample": "own remains",
-      "status": "confirmed"
+      "status": "reported phylogenetic refinement"
     },
     "251": {
       "name": "Alexei Nikolaevich",
       "knownFor": "tsarevich, son of Nicholas II",
       "method": "historical remains",
       "sample": "own remains",
-      "status": "confirmed"
+      "status": "reported phylogenetic refinement"
     },
     "252": {
       "name": "Richard III",

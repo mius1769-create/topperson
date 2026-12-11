@@ -8,9 +8,9 @@ const byId=new Map(review.records.map(r=>[r.id,r]));
 const reviewed=people.map(p=>applyReview(p,byId.get(p.id)));
 const get=id=>reviewed.find(p=>p.id===id);
 
-test('all 173 feedback rows map to one original record and preserve provenance',()=>{
- assert.equal(review.records.length,173);
- assert.equal(byId.size,173);
+test('all 175 feedback rows map to one original record and preserve provenance',()=>{
+ assert.equal(review.records.length,175);
+ assert.equal(byId.size,175);
  for(const r of review.records){
   const p=get(r.id);
   assert.equal(p.originalBranch,r.originalBranch);

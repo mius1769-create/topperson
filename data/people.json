@@ -374,14 +374,17 @@
     "knownFor": "Composer",
     "type": "Y",
     "group": "I1",
-    "branch": "Z138",
-    "method": "genetic analysis",
-    "sample": "",
-    "status": "reported",
-    "source": "Eupedia",
+    "branch": "I-FT396000",
+    "method": "Whole-genome sequencing of authenticated hair locks",
+    "sample": "hair",
+    "status": "supported by direct analysis",
+    "source": "Scientific research",
     "urls": [
-      "https://eupedia.com/genetics/famous_y-dna_by_haplogroup.shtml"
-    ]
+      "https://pubmed.ncbi.nlm.nih.gov/36958333/",
+      "https://doi.org/10.1016/j.cub.2023.02.041",
+      "https://ftdnastat.github.io/en/clade/i-m170/#notable"
+    ],
+    "treeUrl": "https://discover.familytreedna.com/y-dna/I-FT396000/tree"
   },
   {
     "id": 26,
@@ -3978,10 +3981,10 @@
     "knownFor": "великая княжна",
     "type": "MT",
     "group": "H",
-    "branch": "H1af2 (YFull-ветвь)",
+    "branch": "H1af2",
     "method": "исторические останки",
     "sample": "собственные останки",
-    "status": "подтверждено",
+    "status": "reported phylogenetic refinement",
     "source": "MolGen",
     "urls": [
       "https://forum.molgen.org/index.php?topic=15368.15"
@@ -3994,10 +3997,10 @@
     "knownFor": "цесаревич, сын Николая II",
     "type": "MT",
     "group": "H",
-    "branch": "H1af2 (YFull-ветвь)",
+    "branch": "H1af2",
     "method": "исторические останки",
     "sample": "собственные останки",
-    "status": "подтверждено",
+    "status": "reported phylogenetic refinement",
     "source": "MolGen",
     "urls": [
       "https://forum.molgen.org/index.php?topic=15368.15"
