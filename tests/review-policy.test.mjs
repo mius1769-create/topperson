@@ -43,9 +43,9 @@ test('confirmed branches replace old claims while candidates do not become tree 
  assert.equal(cleanSuggestedBranch('не установлено; Q1b1a — гипотеза'),null);
 });
 
-test('D cases are absent from the built public data',()=>{
+test('D cases and owner-withheld records are absent from the built public data',()=>{
  const bundle=fs.readFileSync(new URL('../data.js',import.meta.url),'utf8');
- for(const id of [24,120,123,125,126,239,240,241])assert.doesNotMatch(bundle,new RegExp('"id":'+id+'[,}]'));
+ for(const id of [24,120,123,125,126,236,239,240,241])assert.doesNotMatch(bundle,new RegExp('"id":'+id+'[,}]'));
 });
 
 test('2026 recheck retains all 145 reviewed IDs and source provenance',()=>{
