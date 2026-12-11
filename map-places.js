@@ -2359,18 +2359,6 @@ export const places = [
     "geoSource": "https://www.geonames.org/616742"
   },
   {
-    "id": 236,
-    "en": "Beacon, New York, USA",
-    "ru": "Бикон, Нью-Йорк, США",
-    "lat": 41.5,
-    "lon": -73.97,
-    "precision": "locality",
-    "source": "https://www.nui.ie/college/docs/citations/2010/nuim/DonofrioN.pdf#page=1",
-    "kind": "birth",
-    "checked": "2026-12-11",
-    "geoSource": "https://www.getty.edu/vow/TGNFullDisplay?english=Y&find=&nation=&place=nation&subjectid=2067986"
-  },
-  {
     "id": 237,
     "en": "Santa Monica, California, USA",
     "ru": "Санта-Моника, Калифорния, США",

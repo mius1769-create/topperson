@@ -18,7 +18,7 @@ export function applyReview(person,review){
   reviewSuggested:review.suggestedBranch,
   reviewUrls:review.urls,
   urls:[...new Set([...review.urls,...person.urls])],
-  unpublished:review.grade==='D'
+  unpublished:person.unpublished===true||review.grade==='D'
  };
  if(review.grade==='A/B'){
   next.branch=directAnchors.get(person.id)||person.group;

@@ -3757,7 +3757,9 @@
     "source": "MolGen",
     "urls": [
       "https://forum.molgen.org/index.php?topic=849.0"
-    ]
+    ],
+    "unpublished": true,
+    "exclusionReason": "Исключён владельцем проекта 2026-12-11: личность и генетическая атрибуция не подтверждены."
   },
   {
     "id": 237,

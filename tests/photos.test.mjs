@@ -20,3 +20,8 @@ test('new Wikimedia portraits retain attribution, license and existing local ass
  assert.equal(photos.commons[165].local,photos.commons[70].local);
  assert.equal(photos.commons[169].local,photos.commons[104].local);
 });
+
+test('owner-supplied images distinguish memorials, attributed portraits and reconstructions',()=>{
+ for(const id of [11,253,263,297,298]){assert.equal(photos.local[id],`assets/manual-${id}.webp`);assert.ok(photos.manual[id].noteRu&&photos.manual[id].note);assert.ok(photos.manual[id].publicationAuthorized);}
+ assert.match(photos.manual[11].noteRu,/не портрет/);assert.match(photos.manual[297].noteRu,/не подтверждена/);assert.match(photos.manual[298].noteRu,/реконструкция/);assert.ok(!photos.local[280]&&!photos.commons[280]);
+});

@@ -1696,6 +1696,7 @@
     "4": "assets/user-4.jpg",
     "5": "assets/user-5.jpg",
     "6": "assets/user-6.jpg",
+    "11": "assets/manual-11.webp",
     "14": "assets/user-14.jpg",
     "15": "assets/user-15.jpg",
     "21": "assets/user-21.jpg",
@@ -1808,12 +1809,16 @@
     "248": "assets/user-248.jpg",
     "249": "assets/user-249.jpg",
     "252": "assets/user-252.jpg",
+    "253": "assets/manual-253.webp",
     "254": "assets/user-254.jpg",
     "255": "assets/local-032.jpg",
     "257": "assets/user-257.jpg",
     "258": "assets/user-258.jpg",
     "259": "assets/local-034.jpg",
-    "260": "assets/local-024.jpg"
+    "260": "assets/local-024.jpg",
+    "263": "assets/manual-263.webp",
+    "297": "assets/manual-297.webp",
+    "298": "assets/manual-298.webp"
   },
   "manual": {
     "2": {
@@ -1843,6 +1848,15 @@
       "publicationAuthorized": true,
       "original": "Ричард Стоктон_1730–1781.jpg",
       "match": "Qwen + name check"
+    },
+    "11": {
+      "attribution": "Надгробная плита Филипа Хаммана; не портрет. Изображение предоставлено владельцем проекта.",
+      "attributionEn": "Phillip Hamman gravestone; not a portrait. Image provided by the project owner.",
+      "noteRu": "Надгробная плита Филипа Хаммана; не портрет.",
+      "note": "Phillip Hamman gravestone; not a portrait.",
+      "publicationAuthorized": true,
+      "original": "image(20261211-111928).webp",
+      "match": "owner-supplied; historical image type labeled"
     },
     "14": {
       "attribution": "Изображение предоставлено владельцем проекта",
@@ -2551,6 +2565,15 @@
       "original": "MT/J/Ричард 3.png",
       "match": "name score >= 0.70"
     },
+    "253": {
+      "attribution": "Фото, предоставленное владельцем проекта; первоначальный источник не уточнён. Изображение предоставлено владельцем проекта.",
+      "attributionEn": "Photo provided by the project owner; original source not established. Image provided by the project owner.",
+      "noteRu": "Фото, предоставленное владельцем проекта; первоначальный источник не уточнён.",
+      "note": "Photo provided by the project owner; original source not established.",
+      "publicationAuthorized": true,
+      "original": "image(20261211-112339).webp",
+      "match": "owner-supplied; historical image type labeled"
+    },
     "254": {
       "attribution": "Изображение предоставлено владельцем проекта",
       "attributionEn": "Image provided by the project owner",
@@ -2571,6 +2594,34 @@
       "publicationAuthorized": true,
       "original": "MT/K/Эци охотник собиратель.png",
       "match": "reviewed alias"
+    },
+    "263": {
+      "attribution": "Предполагаемое изображение Ричарда Уоррена; атрибуция не подтверждена. Изображение предоставлено владельцем проекта.",
+      "attributionEn": "Attributed depiction of Richard Warren; identification unconfirmed. Image provided by the project owner.",
+      "noteRu": "Предполагаемое изображение Ричарда Уоррена; атрибуция не подтверждена.",
+      "note": "Attributed depiction of Richard Warren; identification unconfirmed.",
+      "publicationAuthorized": true,
+      "original": "image(20261211-112400).webp",
+      "match": "owner-supplied; historical image type labeled"
+    },
+    "297": {
+      "attribution": "Предполагаемый портрет Майлза Стэндиша; подлинность атрибуции не подтверждена. Изображение предоставлено владельцем проекта.",
+      "attributionEn": "Purported portrait of Myles Standish; authenticity unconfirmed. Image provided by the project owner.",
+      "noteRu": "Предполагаемый портрет Майлза Стэндиша; подлинность атрибуции не подтверждена.",
+      "note": "Purported portrait of Myles Standish; authenticity unconfirmed.",
+      "publicationAuthorized": true,
+      "original": "image(20261211-112541).webp",
+      "match": "owner-supplied; historical image type labeled",
+      "reference": "https://commons.wikimedia.org/wiki/File:Myles_Standish.jpg"
+    },
+    "298": {
+      "attribution": "Современная реконструкция облика; не прижизненный портрет Джона Олдена. Изображение предоставлено владельцем проекта.",
+      "attributionEn": "Modern reconstruction of appearance; not a lifetime portrait of John Alden. Image provided by the project owner.",
+      "noteRu": "Современная реконструкция облика; не прижизненный портрет Джона Олдена.",
+      "note": "Modern reconstruction of appearance; not a lifetime portrait of John Alden.",
+      "publicationAuthorized": true,
+      "original": "image(20261211-112610).webp",
+      "match": "owner-supplied; historical image type labeled"
     }
   }
 }

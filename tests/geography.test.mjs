@@ -53,9 +53,9 @@ test('map filters combine all parent and descendant Y groups without mutating de
  assert.equal(mapGroupName({type:'MT',group:'G2'}),'G2');
 });
 test('expanded map includes people without portraits and leaves unresolved places unpinned',()=>{
- assert.ok(places.length>=244);
- for(const id of [212,236,280])assert.ok(places.some(p=>p.id===id),String(id));
- for(const id of [11,59,253,263,267,297,298])assert.ok(!places.some(p=>p.id===id),String(id));
+ assert.ok(places.length>=243);
+ for(const id of [212,280])assert.ok(places.some(p=>p.id===id),String(id));
+ for(const id of [11,59,236,253,263,267,297,298])assert.ok(!places.some(p=>p.id===id),String(id));
  const code=fs.readFileSync(new URL('../catalog.js',import.meta.url),'utf8');
  assert.ok(code.includes('mapPersonCard(p,null)'));
 });
