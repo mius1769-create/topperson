@@ -6,8 +6,8 @@ const translations=JSON.parse(fs.readFileSync(new URL('../data/translations.json
 const supplemental=JSON.parse(fs.readFileSync(new URL('../data/ftdnastat-notables.json',import.meta.url))).records;
 
 test('supplemental FTDNAStat people have distinct IDs, sources and bilingual profiles',()=>{
- assert.equal(supplemental.length,40);
- assert.equal(new Set(supplemental.map(x=>x.person.id)).size,40);
+ assert.equal(supplemental.length,188);
+ assert.equal(new Set(supplemental.map(x=>x.person.id)).size,188);
  for(const {person,translation,biography} of supplemental){
   assert.ok(person.id>260&&person.type==='Y'&&person.source==='FTDNAStat');
   assert.ok(person.urls.some(url=>url.includes('ftdnastat.github.io/en/clade/')));

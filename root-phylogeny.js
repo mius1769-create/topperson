@@ -8,11 +8,11 @@ window.HAPLO_ROOT_PHYLOGENY={
       {name:'DE',children:[{name:'D',group:'D'},{name:'E',group:'E'}]},
       {name:'CF',children:[{name:'F',children:[{name:'GHIJK',children:[
         {name:'G',group:'G'},
-        {name:'HIJK',children:[
+        {name:'HIJK',children:[{name:'H',group:'H'},
           {name:'IJK',children:[
             {name:'IJ',children:[{name:'I',group:'I'},{name:'J',group:'J'}]},
             {name:'K',children:[
-              {name:'LT',children:[{name:'T',group:'T'}]},
+              {name:'LT',children:[{name:'L',group:'L'},{name:'T',group:'T'}]},
               {name:'K2',children:[
                 {name:'K2a',children:[{name:'NO',children:[{name:'N',group:'N'},{name:'O',group:'O'}]}]},
                 {name:'K2b',children:[{name:'P',children:[{name:'Q',group:'Q'},{name:'R',group:'R'}]}]}

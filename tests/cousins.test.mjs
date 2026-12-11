@@ -32,7 +32,7 @@ test('catalog snapshot returns reviewed R-Z282 neighbors for R-L1029',()=>{
  vm.runInNewContext(fs.readFileSync(new URL('../display-records.js',import.meta.url),'utf8'),context);
  const paths=JSON.parse(fs.readFileSync(new URL('../data/kin-paths.json',import.meta.url))).records;
  const path=['M207','M173','M420','M198','M417','Z282','M458','CTS11962','L1029'].map((snp,i)=>({snp,years:[28000,22000,17000,8500,5300,4800,4300,3100,null][i]}));
- assert.deepEqual(findCatalogKin(context.window.HAPLO_DISPLAY_RECORDS,'L1029',path,paths).map(x=>[x.person.id,x.shared]),[[89,'Z282'],[97,'Z282']]);
+ assert.deepEqual(findCatalogKin(context.window.HAPLO_DISPLAY_RECORDS,'L1029',path,paths).map(x=>[x.person.id,x.shared]),[[89,'Z282'],[97,'Z282'],[340,'Z282'],[361,'Z282'],[367,'Z282'],[399,'Z282'],[405,'Z282'],[417,'Z282']]);
 });
 
 test('mtDNA query falls back to the nearest represented ancestor',()=>{
