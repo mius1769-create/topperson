@@ -3,8 +3,8 @@ const view=new URLSearchParams(location.search).get('view');
 const mapMode=view==='map';
 // Keep old collection bookmarks working by showing the people catalog.
 if(view==='collections'){const url=new URL(location.href);url.searchParams.delete('view');history.replaceState(null,'',url);}
-import {places} from './map-places.js?v=map-design-2';
-import {birthYear,groupKey,groupColor,countryKey,countryName,matchesMap,clusterPoints,mapDnaMode,clusterGroups} from './map-core.js?v=map-design-2';
+import {places} from './map-places.js?v=map-design-3';
+import {birthYear,groupKey,groupColor,countryKey,countryName,matchesMap,clusterPoints,mapDnaMode,clusterGroups,mapGroupName} from './map-core.js?v=map-design-3';
 const labels={ru:{home:'Главная',mine:'Моя линия',tree:'Древо',people:'Персоны',map:'Карта',all:'Все известные личности',science:'Учёные',russia:'Россия и российская история',politics:'Политики',arts:'Творческие люди',history:'Исторические личности',other:'Другие',title:'Коллекции персон',mapTitle:'Карта известных людей',intro:'Найдите персону по профессии, имени или генетической ветви.',mapIntro:'Места рождения по опубликованным биографиям; координаты приблизительные.',note:'Коллекции предварительно составлены по описаниям каталога; одна персона может входить в несколько коллекций. Генетическая атрибуция различается по достоверности.',mapNote:'На карте показаны только персоны с установленным местом рождения. Координаты приблизительны; генетическая атрибуция имеет отдельный уровень достоверности.',search:'Имя или субклад',source:'Источник места рождения',empty:'Нет записей по фильтру',count:'Записей',fallback:'Карта недоступна, смотрите список мест.'},en:{home:'Home',mine:'My lineage',tree:'Tree',people:'People',map:'Map',all:'All notable people',science:'Scientists',russia:'Russia and Russian history',politics:'Politicians',arts:'Arts and culture',history:'Historical figures',other:'Other',title:'People collections',mapTitle:'Notable people map',intro:'Explore by occupation, name or genetic branch.',mapIntro:'Birthplaces from published biographies; approximate coordinates.',note:'Preliminary collections based on catalog descriptions; people can belong to several collections. Genetic attribution has varying evidence levels.',mapNote:'Only people with documented birthplaces are mapped. Coordinates are approximate; genetic attribution has a separate evidence grade.',search:'Name or subclade',source:'Birthplace source',empty:'No matching records',count:'Records',fallback:'Map unavailable; see the list of places.'}};
 let lang=localStorage.getItem('haplo-lang')==='en'?'en':'ru',category=(['science','russia','politics','arts','history','other'].includes(new URLSearchParams(location.search).get('category'))?new URLSearchParams(location.search).get('category'):'all'),map,layer,initialMap=true,visibleRows=[];
 const locById=new Map(places.map(x=>[x.id,x]));
@@ -48,7 +48,7 @@ function drawLegend(){
   const b=el('button',key.split(':')[1]);b.type='button';b.style.setProperty('--group-color',groupColor(key));b.setAttribute('aria-pressed',String(key===mapGroup));b.setAttribute('aria-label',m.group+' '+key.split(':')[1]);if(mapGroup&&mapGroup!==key)b.classList.add('is-muted');b.onclick=()=>{mapGroup=mapGroup===key?'':key;render()};legend.append(b);
  }
 }
-function groupChip(p){const chip=el('span',p.group);chip.className='map-group-chip';chip.style.setProperty('--group-color',groupColor(groupKey(p)));return chip}
+function groupChip(p){const chip=el('span',mapGroupName(p));chip.className='map-group-chip';chip.style.setProperty('--group-color',groupColor(groupKey(p)));return chip}
 function locationIcon(){const icon=document.createElementNS('http://www.w3.org/2000/svg','svg');icon.setAttribute('viewBox','0 0 24 24');icon.setAttribute('aria-hidden','true');const path=document.createElementNS(icon.namespaceURI,'path');path.setAttribute('d','M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z M15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z');icon.append(path);return icon}
 function focusPerson(p,loc){
  if(!map)return;pendingFocus=p.id;map.setView([loc.lat,loc.lon],Math.max(7,map.getZoom()),{animate:false});if(pendingFocus!==null)drawMarkers();$('world-map').scrollIntoView({behavior:'smooth',block:'center'});
@@ -59,7 +59,7 @@ function mapPersonCard(p,loc){
  if(p.photo&&p.photoKind!=='illustration'){const img=el('img');img.src=p.photo;img.alt=v.name;img.loading='lazy';img.onerror=()=>img.remove();portrait.append(img)}
  const info=el('div');info.className='map-person-info';const name=el('h3');name.append(profileLink(p,v.name));const years=el('small',p.years||m.unknown);years.className='map-person-years';const role=el('p',v.knownFor||'');role.className='map-person-role';info.append(name,years,role);top.append(portrait,info);
  const place=el('div');place.className='map-person-place';place.append(locationIcon(),el('span',loc[lang]));
- const dna=el('div');dna.className='map-person-genetics';const branch=el('span',p.branch||p.group);branch.className='map-person-branch';dna.append(groupChip(p),branch);
+ const dna=el('div');dna.className='map-person-genetics';const branch=el('span',p.group!==mapGroupName(p)&&p.branch&&p.branch!==p.group?p.group+' · '+p.branch:p.branch||p.group);branch.className='map-person-branch';dna.append(groupChip(p),branch);
  const evidence=el('small',window.HAPLO_REVIEW_STATUS?.(p.reviewGrade,lang)||v.status||'');evidence.className='map-person-evidence';
  const actions=el('div');actions.className='map-person-actions';const open=profileLink(p,lang==='ru'?'Подробнее →':'Profile →');open.className='map-profile-button';actions.append(open);
  if(map){const focus=el('button',lang==='ru'?'На карте':'On map');focus.type='button';focus.onclick=()=>focusPerson(p,loc);actions.append(focus)}
