@@ -1980,6 +1980,489 @@
       "method": "По сведениям Arshba; принадлежность исторической линии независимо не подтверждена",
       "sample": "",
       "status": "сообщается в источнике; атрибуция не подтверждена"
+    },
+    "473": {
+      "name": "Мария Сербская",
+      "knownFor": "сербская княжна, супруга Конрада II Зноемского",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "474": {
+      "name": "Урош II",
+      "knownFor": "великий жупан Рашки",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "475": {
+      "name": "Белош",
+      "knownFor": "сербский князь, палатин Венгрии и бан Хорватии",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "476": {
+      "name": "Деса",
+      "knownFor": "великий жупан Сербии",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "477": {
+      "name": "Елена Сербская",
+      "knownFor": "королева Венгрии, супруга Белы II",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "478": {
+      "name": "Елена Зноемская",
+      "knownFor": "княгиня Польши, супруга Казимира Справедливого",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "479": {
+      "name": "Конрад II Ота",
+      "knownFor": "князь Чехии из династии Пржемысловичей",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "480": {
+      "name": "Конрад I Мазовецкий",
+      "knownFor": "князь Мазовии и верховный князь Польши",
+      "method": "Анализ останков с предполагаемой исторической идентификацией",
+      "sample": "PIAST05",
+      "status": "Вероятная идентификация"
+    },
+    "481": {
+      "name": "Лешек Белый",
+      "knownFor": "верховный князь Польши",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "482": {
+      "name": "Геза II",
+      "knownFor": "король Венгрии из династии Арпадов",
+      "method": "Анализ останков с предполагаемой исторической идентификацией",
+      "sample": "HU52",
+      "status": "Вероятная идентификация"
+    },
+    "483": {
+      "name": "Ласло II",
+      "knownFor": "король Венгрии",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "484": {
+      "name": "Иштван IV",
+      "knownFor": "король Венгрии",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "485": {
+      "name": "Елизавета Венгерская",
+      "knownFor": "супруга польского князя Мешко III Старого",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "486": {
+      "name": "Одон Великопольский",
+      "knownFor": "князь Познани из династии Пястов",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "487": {
+      "name": "Евфросиния Мстиславна",
+      "knownFor": "киевская княжна, королева Венгрии",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "488": {
+      "name": "Анна Антиохийская",
+      "knownFor": "королева Венгрии, супруга Белы III",
+      "method": "Анализ идентифицированных останков",
+      "sample": "HUAA",
+      "status": "Подтверждено анализом останков"
+    },
+    "489": {
+      "name": "Бела III",
+      "knownFor": "король Венгрии",
+      "method": "Анализ идентифицированных останков",
+      "sample": "HU3B",
+      "status": "Подтверждено анализом останков"
+    },
+    "490": {
+      "name": "Иштван III",
+      "knownFor": "король Венгрии",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "491": {
+      "name": "Андраш II",
+      "knownFor": "король Венгрии, участник Пятого крестового похода",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "492": {
+      "name": "Имре",
+      "knownFor": "король Венгрии",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "493": {
+      "name": "Констанция Венгерская",
+      "knownFor": "королева Чехии, супруга Пржемысла Отакара I",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "494": {
+      "name": "Вацлав I",
+      "knownFor": "король Чехии",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "495": {
+      "name": "Владислав Моравский",
+      "knownFor": "маркграф Моравии",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "496": {
+      "name": "Пржемысл Моравский",
+      "knownFor": "маркграф Моравии",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "497": {
+      "name": "Агнесса Чешская",
+      "knownFor": "чешская принцесса и основательница монастыря",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "498": {
+      "name": "Анна Чешская",
+      "knownFor": "супруга Генриха II Набожного, княгиня Силезии",
+      "method": "Анализ идентифицированных останков",
+      "sample": "PIAST18",
+      "status": "Подтверждено анализом останков"
+    },
+    "499": {
+      "name": "Елизавета Вроцлавская",
+      "knownFor": "супруга великопольского князя Пшемысла I",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "500": {
+      "name": "Болеслав II Рогатка",
+      "knownFor": "князь Силезии и Легницы",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "501": {
+      "name": "Генрих III Белый",
+      "knownFor": "князь Вроцлава",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "502": {
+      "name": "Конрад I Глогувский",
+      "knownFor": "князь Глогува",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "503": {
+      "name": "Владислав Зальцбургский",
+      "knownFor": "архиепископ Зальцбурга",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "504": {
+      "name": "Констанция Вроцлавская",
+      "knownFor": "супруга Казимира I Куявского",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "505": {
+      "name": "Лешек Чёрный",
+      "knownFor": "верховный князь Польши",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "506": {
+      "name": "Земомысл Иновроцлавский",
+      "knownFor": "князь Иновроцлава",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "507": {
+      "name": "Пшемысл II",
+      "knownFor": "король Польши",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "508": {
+      "name": "Мария Ласкарина",
+      "knownFor": "византийская принцесса, королева Венгрии",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "509": {
+      "name": "Констанция Венгерская (†1287)",
+      "knownFor": "венгерская принцесса из династии Арпадов",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "510": {
+      "name": "Кинга Польская",
+      "knownFor": "венгерская принцесса, княгиня Кракова",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "511": {
+      "name": "Анна Венгерская (†1270)",
+      "knownFor": "венгерская принцесса из династии Арпадов",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "512": {
+      "name": "Маргарита Венгерская",
+      "knownFor": "венгерская принцесса, доминиканская монахиня",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "513": {
+      "name": "Иштван V",
+      "knownFor": "король Венгрии",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "514": {
+      "name": "Иоланда Венгерская",
+      "knownFor": "венгерская принцесса, супруга Болеслава Набожного",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "515": {
+      "name": "Ядвига Калишская",
+      "knownFor": "королева Польши, супруга Владислава Локетека",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "516": {
+      "name": "Болеслав III Расточитель",
+      "knownFor": "князь Легницы и Бжега",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "517": {
+      "name": "Генрих VI Добрый",
+      "knownFor": "князь Вроцлава",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "518": {
+      "name": "Кунигунда Ростиславна",
+      "knownFor": "королева Чехии, супруга Пржемысла Отакара II",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "519": {
+      "name": "Грифина",
+      "knownFor": "княгиня Польши из рода Рюриковичей",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "520": {
+      "name": "Агнесса Чешская (†1296)",
+      "knownFor": "супруга герцога Рудольфа II Австрийского",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "521": {
+      "name": "Вацлав II",
+      "knownFor": "король Чехии и Польши",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "522": {
+      "name": "Вацлав Плоцкий",
+      "knownFor": "князь Плоцка",
+      "method": "Анализ останков с предполагаемой исторической идентификацией",
+      "sample": "PIAST11",
+      "status": "Вероятная идентификация"
+    },
+    "523": {
+      "name": "Евфросиния Мазовецкая",
+      "knownFor": "супруга Владислава Освенцимского",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "524": {
+      "name": "Ян I Схоластик",
+      "knownFor": "князь Освенцима",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "525": {
+      "name": "Иоганн Паррицида",
+      "knownFor": "герцог из рода Габсбургов",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "526": {
+      "name": "Кунигунда Польская",
+      "knownFor": "супруга Бернарда Свидницкого",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "527": {
+      "name": "Казимир III Великий",
+      "knownFor": "король Польши",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "528": {
+      "name": "Лайош I Великий",
+      "knownFor": "король Венгрии и Польши",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "529": {
+      "name": "Андрей Венгерский",
+      "knownFor": "герцог Калабрии",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "530": {
+      "name": "Иштван Анжуйский",
+      "knownFor": "герцог Славонии",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "531": {
+      "name": "Болько II Малый",
+      "knownFor": "князь Свидницы",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "532": {
+      "name": "Владислав Опольчик",
+      "knownFor": "князь Ополе",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "533": {
+      "name": "Болько III Опольский",
+      "knownFor": "князь Ополе",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "534": {
+      "name": "Анна (супруга Даниила Галицкого)",
+      "knownFor": "княгиня, супруга Даниила Романовича",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "535": {
+      "name": "Ираклий Данилович",
+      "knownFor": "сын Даниила Галицкого",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "536": {
+      "name": "Роман Данилович",
+      "knownFor": "князь из рода Романовичей",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "537": {
+      "name": "Переяслава Даниловна",
+      "knownFor": "супруга Земовита I Мазовецкого",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "538": {
+      "name": "Шварн Данилович",
+      "knownFor": "великий князь литовский",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "539": {
+      "name": "Лев Данилович",
+      "knownFor": "князь Галицкий",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "540": {
+      "name": "Конрад II Мазовецкий",
+      "knownFor": "князь Мазовии",
+      "method": "Научная реконструкция прямой материнской линии",
+      "sample": "",
+      "status": "По материнской линии"
+    },
+    "541": {
+      "name": "Болеслав II Мазовецкий",
+      "knownFor": "князь Мазовии",
+      "method": "Анализ останков с предполагаемой исторической идентификацией",
+      "sample": "PIAST06",
+      "status": "Вероятная идентификация"
     }
   },
   "en": {
@@ -3077,6 +3560,489 @@
       "method": "Reported paternal lineage in Arshba; historical attribution not independently verified",
       "sample": "",
       "status": "reported, unverified attribution"
+    },
+    "473": {
+      "name": "Marija of Serbia",
+      "knownFor": "Serbian princess and wife of Conrad II of Znojmo",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "474": {
+      "name": "Uroš II",
+      "knownFor": "Grand Prince of Serbia",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "475": {
+      "name": "Beloš",
+      "knownFor": "Serbian prince, palatine of Hungary and ban of Croatia",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "476": {
+      "name": "Desa",
+      "knownFor": "Grand Prince of Serbia",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "477": {
+      "name": "Helen of Serbia",
+      "knownFor": "Queen of Hungary and wife of Béla II",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "478": {
+      "name": "Helen of Znojmo",
+      "knownFor": "Polish duchess and wife of Casimir the Just",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "479": {
+      "name": "Conrad II Otto",
+      "knownFor": "Duke of Bohemia of the Přemyslid dynasty",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "480": {
+      "name": "Konrad I Mazowiecki",
+      "knownFor": "Duke of Masovia and high duke of Poland",
+      "method": "Analysis of remains with proposed historical identification",
+      "sample": "PIAST05",
+      "status": "probable"
+    },
+    "481": {
+      "name": "Leszek Biały",
+      "knownFor": "High Duke of Poland",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "482": {
+      "name": "Géza II",
+      "knownFor": "King of Hungary of the Árpád dynasty",
+      "method": "Analysis of remains with proposed historical identification",
+      "sample": "HU52",
+      "status": "probable"
+    },
+    "483": {
+      "name": "Ladislaus II",
+      "knownFor": "King of Hungary",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "484": {
+      "name": "Stephen IV",
+      "knownFor": "King of Hungary",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "485": {
+      "name": "Elizabeth (1154)",
+      "knownFor": "Wife of Polish duke Mieszko III the Old",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "486": {
+      "name": "Odon",
+      "knownFor": "Duke of Poznań of the Piast dynasty",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "487": {
+      "name": "Euphrosyne of Kiev",
+      "knownFor": "Princess of Kyiv and queen of Hungary",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "488": {
+      "name": "Anna of Antioch",
+      "knownFor": "Queen of Hungary and wife of Béla III",
+      "method": "Analysis of identified remains",
+      "sample": "HUAA",
+      "status": "confirmed"
+    },
+    "489": {
+      "name": "Béla III",
+      "knownFor": "King of Hungary",
+      "method": "Analysis of identified remains",
+      "sample": "HU3B",
+      "status": "confirmed"
+    },
+    "490": {
+      "name": "Stephen III",
+      "knownFor": "King of Hungary",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "491": {
+      "name": "Andrew II",
+      "knownFor": "King of Hungary and participant in the Fifth Crusade",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "492": {
+      "name": "Emeric",
+      "knownFor": "King of Hungary",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "493": {
+      "name": "Constance (1240)",
+      "knownFor": "Queen of Bohemia and wife of Ottokar I",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "494": {
+      "name": "Wenceslaus I",
+      "knownFor": "King of Bohemia",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "495": {
+      "name": "Vladislaus",
+      "knownFor": "Margrave of Moravia",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "496": {
+      "name": "Přemysl",
+      "knownFor": "Margrave of Moravia",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "497": {
+      "name": "Agnes (1282)",
+      "knownFor": "Bohemian princess and monastery founder",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "498": {
+      "name": "Anne of Bohemia",
+      "knownFor": "Duchess of Silesia and wife of Henry II the Pious",
+      "method": "Analysis of identified remains",
+      "sample": "PIAST18",
+      "status": "confirmed"
+    },
+    "499": {
+      "name": "Elżbieta",
+      "knownFor": "Wife of Przemysł I of Greater Poland",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "500": {
+      "name": "Bolesław II Rogatka",
+      "knownFor": "Duke of Silesia and Legnica",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "501": {
+      "name": "Henryk III Biały",
+      "knownFor": "Duke of Wrocław",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "502": {
+      "name": "Konrad I (1273/1274)",
+      "knownFor": "Duke of Głogów",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "503": {
+      "name": "Władysław (1270)",
+      "knownFor": "Archbishop of Salzburg",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "504": {
+      "name": "Konstancja",
+      "knownFor": "Wife of Casimir I of Kuyavia",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "505": {
+      "name": "Leszek Czarny",
+      "knownFor": "High Duke of Poland",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "506": {
+      "name": "Ziemomysł",
+      "knownFor": "Duke of Inowrocław",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "507": {
+      "name": "Przemysł II",
+      "knownFor": "King of Poland",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "508": {
+      "name": "Maria Laskarina",
+      "knownFor": "Byzantine princess and queen of Hungary",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "509": {
+      "name": "Constance (1287)",
+      "knownFor": "Hungarian princess of the Árpád dynasty",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "510": {
+      "name": "Kinga",
+      "knownFor": "Hungarian princess and duchess of Kraków",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "511": {
+      "name": "Anna (1270)",
+      "knownFor": "Hungarian princess of the Árpád dynasty",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "512": {
+      "name": "Margaret (1271)",
+      "knownFor": "Hungarian princess and Dominican nun",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "513": {
+      "name": "Stephen (1272)",
+      "knownFor": "King of Hungary",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "514": {
+      "name": "Yolanda",
+      "knownFor": "Hungarian princess and wife of Bolesław the Pious",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "515": {
+      "name": "Jadwiga",
+      "knownFor": "Queen of Poland and wife of Władysław Łokietek",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "516": {
+      "name": "Bolesław III",
+      "knownFor": "Duke of Legnica and Brzeg",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "517": {
+      "name": "Henryk VI",
+      "knownFor": "Duke of Wrocław",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "518": {
+      "name": "Kunigunde",
+      "knownFor": "Queen of Bohemia and wife of Ottokar II",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "519": {
+      "name": "Gryfina",
+      "knownFor": "Polish duchess of the Rurik dynasty",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "520": {
+      "name": "Agnes (1296)",
+      "knownFor": "Wife of Duke Rudolf II of Austria",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "521": {
+      "name": "Wenceslaus II",
+      "knownFor": "King of Bohemia and Poland",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "522": {
+      "name": "Wacław",
+      "knownFor": "Duke of Płock",
+      "method": "Analysis of remains with proposed historical identification",
+      "sample": "PIAST11",
+      "status": "probable"
+    },
+    "523": {
+      "name": "Eufrozyna",
+      "knownFor": "Wife of Władysław of Oświęcim",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "524": {
+      "name": "Jan I Scholastyk",
+      "knownFor": "Duke of Oświęcim",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "525": {
+      "name": "John Parricida",
+      "knownFor": "Duke of the House of Habsburg",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "526": {
+      "name": "Kunegunda",
+      "knownFor": "Wife of Bernard of Świdnica",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "527": {
+      "name": "Kazimierz III Wielki",
+      "knownFor": "King of Poland",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "528": {
+      "name": "Louis the Great",
+      "knownFor": "King of Hungary and Poland",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "529": {
+      "name": "Andrew (1345)",
+      "knownFor": "Duke of Calabria",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "530": {
+      "name": "Stephen (1354)",
+      "knownFor": "Duke of Slavonia",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "531": {
+      "name": "Bolko II (1368)",
+      "knownFor": "Duke of Świdnica",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "532": {
+      "name": "Władysław (1401)",
+      "knownFor": "Duke of Opole",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "533": {
+      "name": "Bolko III",
+      "knownFor": "Duke of Opole",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "534": {
+      "name": "Anna (1241-1245)",
+      "knownFor": "Princess and wife of Daniel of Galicia",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "535": {
+      "name": "Iraklii",
+      "knownFor": "Son of Daniel of Galicia",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "536": {
+      "name": "Roman",
+      "knownFor": "Prince of the Romanovichi line",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "537": {
+      "name": "Pereyaslava",
+      "knownFor": "Wife of Siemowit I of Masovia",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "538": {
+      "name": "Shvarn",
+      "knownFor": "Grand Duke of Lithuania",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "539": {
+      "name": "Leo I of Galicia",
+      "knownFor": "Prince of Galicia",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "540": {
+      "name": "Konrad II",
+      "knownFor": "Duke of Masovia",
+      "method": "Scientific genealogical reconstruction of the maternal line",
+      "sample": "",
+      "status": "inferred"
+    },
+    "541": {
+      "name": "Bolesław II (1313)",
+      "knownFor": "Duke of Masovia",
+      "method": "Analysis of remains with proposed historical identification",
+      "sample": "PIAST06",
+      "status": "probable"
     }
   }
 }

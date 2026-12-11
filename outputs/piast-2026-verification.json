@@ -1,0 +1,424 @@
+{
+  "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+  "supplement": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx",
+  "checks": [
+    "Two separate downloads; identical SHA-256 8b6be150780c67d1be98dd4a9368e46d5a2b3ecb0193b16dc71f7ad57bdc4973",
+    "Individual row matched in both copies; article interpretation checked against text and figure 5"
+  ],
+  "records": [
+    {
+      "id": 473,
+      "row": 2,
+      "sourceName": "Marija of Serbia",
+      "branch": "T2b2b1"
+    },
+    {
+      "id": 474,
+      "row": 3,
+      "sourceName": "Uroš II",
+      "branch": "T2b2b1"
+    },
+    {
+      "id": 475,
+      "row": 4,
+      "sourceName": "Beloš",
+      "branch": "T2b2b1"
+    },
+    {
+      "id": 476,
+      "row": 5,
+      "sourceName": "Desa",
+      "branch": "T2b2b1"
+    },
+    {
+      "id": 477,
+      "row": 6,
+      "sourceName": "Helen of Serbia",
+      "branch": "T2b2b1"
+    },
+    {
+      "id": 478,
+      "row": 7,
+      "sourceName": "Helen of Znojmo",
+      "branch": "T2b2b1"
+    },
+    {
+      "id": 479,
+      "row": 8,
+      "sourceName": "Conrad II Otto",
+      "branch": "T2b2b1"
+    },
+    {
+      "id": 480,
+      "row": 10,
+      "sourceName": "Konrad I Mazowiecki",
+      "branch": "T2b2b1"
+    },
+    {
+      "id": 481,
+      "row": 11,
+      "sourceName": "Leszek Biały",
+      "branch": "T2b2b1"
+    },
+    {
+      "id": 482,
+      "row": 16,
+      "sourceName": "Géza II",
+      "branch": "T2b2b1"
+    },
+    {
+      "id": 483,
+      "row": 17,
+      "sourceName": "Ladislaus II",
+      "branch": "T2b2b1"
+    },
+    {
+      "id": 484,
+      "row": 18,
+      "sourceName": "Stephen IV",
+      "branch": "T2b2b1"
+    },
+    {
+      "id": 485,
+      "row": 21,
+      "sourceName": "Elizabeth",
+      "branch": "T2b2b1"
+    },
+    {
+      "id": 486,
+      "row": 22,
+      "sourceName": "Odon",
+      "branch": "T2b2b1"
+    },
+    {
+      "id": 487,
+      "row": 27,
+      "sourceName": "Euphrosyne of Kiev",
+      "branch": "H1b"
+    },
+    {
+      "id": 488,
+      "row": 28,
+      "sourceName": "Anna of Antioch",
+      "branch": "H7b1"
+    },
+    {
+      "id": 489,
+      "row": 29,
+      "sourceName": "Béla III",
+      "branch": "H1b"
+    },
+    {
+      "id": 490,
+      "row": 30,
+      "sourceName": "Stephen III",
+      "branch": "H1b"
+    },
+    {
+      "id": 491,
+      "row": 33,
+      "sourceName": "Andrew II",
+      "branch": "H7b1"
+    },
+    {
+      "id": 492,
+      "row": 34,
+      "sourceName": "Emeric",
+      "branch": "H7b1"
+    },
+    {
+      "id": 493,
+      "row": 38,
+      "sourceName": "Constance",
+      "branch": "H7b1"
+    },
+    {
+      "id": 494,
+      "row": 42,
+      "sourceName": "Wenceslaus I",
+      "branch": "H7b1"
+    },
+    {
+      "id": 495,
+      "row": 43,
+      "sourceName": "Vladislaus",
+      "branch": "H7b1"
+    },
+    {
+      "id": 496,
+      "row": 44,
+      "sourceName": "Přemysl",
+      "branch": "H7b1"
+    },
+    {
+      "id": 497,
+      "row": 46,
+      "sourceName": "Agnes",
+      "branch": "H7b1"
+    },
+    {
+      "id": 498,
+      "row": 47,
+      "sourceName": "Anne of Bohemia",
+      "branch": "H7b1"
+    },
+    {
+      "id": 499,
+      "row": 48,
+      "sourceName": "Elżbieta",
+      "branch": "H7b1"
+    },
+    {
+      "id": 500,
+      "row": 50,
+      "sourceName": "Bolesław II Rogatka",
+      "branch": "H7b1"
+    },
+    {
+      "id": 501,
+      "row": 52,
+      "sourceName": "Henryk III Biały",
+      "branch": "H7b1"
+    },
+    {
+      "id": 502,
+      "row": 53,
+      "sourceName": "Konrad I",
+      "branch": "H7b1"
+    },
+    {
+      "id": 503,
+      "row": 55,
+      "sourceName": "Władysław",
+      "branch": "H7b1"
+    },
+    {
+      "id": 504,
+      "row": 57,
+      "sourceName": "Konstancja",
+      "branch": "H7b1"
+    },
+    {
+      "id": 505,
+      "row": 58,
+      "sourceName": "Leszek Czarny",
+      "branch": "H7b1"
+    },
+    {
+      "id": 506,
+      "row": 59,
+      "sourceName": "Ziemomysł",
+      "branch": "H7b1"
+    },
+    {
+      "id": 507,
+      "row": 63,
+      "sourceName": "Przemysł II",
+      "branch": "H7b1"
+    },
+    {
+      "id": 508,
+      "row": 65,
+      "sourceName": "Maria Laskarina",
+      "branch": "B4b1a3a"
+    },
+    {
+      "id": 509,
+      "row": 66,
+      "sourceName": "Constance",
+      "branch": "B4b1a3a"
+    },
+    {
+      "id": 510,
+      "row": 67,
+      "sourceName": "Kinga",
+      "branch": "B4b1a3a"
+    },
+    {
+      "id": 511,
+      "row": 69,
+      "sourceName": "Anna",
+      "branch": "B4b1a3a"
+    },
+    {
+      "id": 512,
+      "row": 70,
+      "sourceName": "Margaret",
+      "branch": "B4b1a3a"
+    },
+    {
+      "id": 513,
+      "row": 71,
+      "sourceName": "Stephen",
+      "branch": "B4b1a3a"
+    },
+    {
+      "id": 514,
+      "row": 72,
+      "sourceName": "Yolanda",
+      "branch": "B4b1a3a"
+    },
+    {
+      "id": 515,
+      "row": 74,
+      "sourceName": "Jadwiga",
+      "branch": "B4b1a3a"
+    },
+    {
+      "id": 516,
+      "row": 76,
+      "sourceName": "Bolesław III",
+      "branch": "B4b1a3a"
+    },
+    {
+      "id": 517,
+      "row": 77,
+      "sourceName": "Henryk VI",
+      "branch": "B4b1a3a"
+    },
+    {
+      "id": 518,
+      "row": 85,
+      "sourceName": "Kunigunde",
+      "branch": "B4b1a3a"
+    },
+    {
+      "id": 519,
+      "row": 87,
+      "sourceName": "Gryfina",
+      "branch": "B4b1a3a"
+    },
+    {
+      "id": 520,
+      "row": 89,
+      "sourceName": "Agnes",
+      "branch": "B4b1a3a"
+    },
+    {
+      "id": 521,
+      "row": 90,
+      "sourceName": "Wenceslaus II",
+      "branch": "B4b1a3a"
+    },
+    {
+      "id": 522,
+      "row": 92,
+      "sourceName": "Wacław",
+      "branch": "B4b1a3a"
+    },
+    {
+      "id": 523,
+      "row": 93,
+      "sourceName": "Eufrozyna",
+      "branch": "B4b1a3a"
+    },
+    {
+      "id": 524,
+      "row": 94,
+      "sourceName": "Jan I Scholastyk",
+      "branch": "B4b1a3a"
+    },
+    {
+      "id": 525,
+      "row": 96,
+      "sourceName": "John Parricida",
+      "branch": "B4b1a3a"
+    },
+    {
+      "id": 526,
+      "row": 97,
+      "sourceName": "Kunegunda",
+      "branch": "B4b1a3a"
+    },
+    {
+      "id": 527,
+      "row": 100,
+      "sourceName": "Kazimierz III Wielki",
+      "branch": "B4b1a3a"
+    },
+    {
+      "id": 528,
+      "row": 105,
+      "sourceName": "Louis the Great",
+      "branch": "B4b1a3a"
+    },
+    {
+      "id": 529,
+      "row": 106,
+      "sourceName": "Andrew",
+      "branch": "B4b1a3a"
+    },
+    {
+      "id": 530,
+      "row": 107,
+      "sourceName": "Stephen",
+      "branch": "B4b1a3a"
+    },
+    {
+      "id": 531,
+      "row": 108,
+      "sourceName": "Bolko II",
+      "branch": "B4b1a3a"
+    },
+    {
+      "id": 532,
+      "row": 112,
+      "sourceName": "Władysław",
+      "branch": "B4b1a3a"
+    },
+    {
+      "id": 533,
+      "row": 113,
+      "sourceName": "Bolko III",
+      "branch": "B4b1a3a"
+    },
+    {
+      "id": 534,
+      "row": 119,
+      "sourceName": "Anna",
+      "branch": "H3s"
+    },
+    {
+      "id": 535,
+      "row": 120,
+      "sourceName": "Iraklii",
+      "branch": "H3s"
+    },
+    {
+      "id": 536,
+      "row": 121,
+      "sourceName": "Roman",
+      "branch": "H3s"
+    },
+    {
+      "id": 537,
+      "row": 122,
+      "sourceName": "Pereyaslava",
+      "branch": "H3s"
+    },
+    {
+      "id": 538,
+      "row": 123,
+      "sourceName": "Shvarn",
+      "branch": "H3s"
+    },
+    {
+      "id": 539,
+      "row": 125,
+      "sourceName": "Leo I of Galicia",
+      "branch": "H3s"
+    },
+    {
+      "id": 540,
+      "row": 126,
+      "sourceName": "Konrad II",
+      "branch": "H3s"
+    },
+    {
+      "id": 541,
+      "row": 127,
+      "sourceName": "Bolesław II",
+      "branch": "H3s"
+    }
+  ]
+}
