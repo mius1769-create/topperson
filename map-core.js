@@ -7,8 +7,21 @@ export function birthYear(years){
 }
 export const groupKey=p=>p.type+':'+p.group;
 export const groupLabel=k=>{const [type,group]=k.split(':');return (type==='MT'?'mtDNA':'Y-DNA')+' '+group};
-const palette=['#176b9b','#7b3fa0','#a55718','#166c52','#b13d4c','#555aa8','#8b6222','#336a8f','#398241','#a83c86','#6f6574','#527f81'];
-export function groupColor(key){let n=0;for(const c of key)n=(n*31+c.charCodeAt(0))>>>0;return palette[n%palette.length]}
+// Distinct fixed colors for every catalog group in each DNA mode.
+const colors={
+ Y:{A:'#8e4b25',D:'#866326',E:'#a03b48',E1b1a:'#b85123',E1b1b:'#8e344f',G:'#247548',G2:'#397e74',G2a:'#007b83',I:'#275b9b',I1:'#5361b5',I2:'#7646a3',I2a1a:'#a34d99',J:'#946014',J1:'#b36a12',J2:'#845b42',N:'#34793c',O:'#506d26',Q:'#636575',Q1b:'#3a718c',R1a:'#b52843',R1b:'#185c82',T:'#6b4c85'},
+ MT:{A:'#a23b38',B:'#a95c17',C:'#84671b',H:'#146e56',I:'#307e83',J:'#255b9b',K:'#7152a1',L:'#8d376e',M:'#5e622b',R:'#b13d64',T:'#a05c42',V:'#356b36',W:'#5b687a',X:'#424a8a'}
+};
+export function groupColor(key){const [type,group]=key.split(':');return colors[type]?.[group]||'#475569'}
+export function mapDnaMode(requested,records,ids=null){
+ if(requested==='Y'||requested==='MT')return requested;
+ return ids&&records.some(p=>ids.has(p.id)&&p.type==='MT')&&!records.some(p=>ids.has(p.id)&&p.type==='Y')?'MT':'Y';
+}
+export function clusterGroups(items){
+ const counts=new Map();
+ for(const {p} of items){const key=groupKey(p);counts.set(key,(counts.get(key)||0)+1)}
+ return [...counts].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]));
+}
 export const countryKey=loc=>loc.en.split(',').at(-1).trim();
 export function countryName(loc,lang){return loc[lang].split(',').at(-1).trim()}
 export function matchesMap(p,loc,{country='',group='',until=Infinity,ids=null}={}){
@@ -20,3 +33,4 @@ export function clusterPoints(rows,project,cell=48){
  for(const row of rows){const xy=project(row.loc);const key=Math.floor(xy.x/cell)+':'+Math.floor(xy.y/cell);if(!bins.has(key))bins.set(key,[]);bins.get(key).push(row)}
  return [...bins.values()].map(items=>({items,lat:items.reduce((s,x)=>s+x.loc.lat,0)/items.length,lon:items.reduce((s,x)=>s+x.loc.lon,0)/items.length}));
 }
+

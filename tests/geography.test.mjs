@@ -19,3 +19,25 @@ test('clustering preserves every record including coinciding coordinates and sep
  assert.equal(clusters.length,2);assert.deepEqual(clusters.map(c=>c.items.map(x=>x.p.id)),[[1,2],[3]]);assert.equal(clusters[0].lat,1);
 });
 test('disputed and withheld IDs never appear on the geographical map',()=>{for(const id of [24,120,123,125,126,239,240,241])assert.ok(!places.some(p=>p.id===id));assert.ok(places.length>=100)});
+
+
+import {mapDnaMode,clusterGroups} from '../map-core.js';
+test('exclusive DNA map modes preserve the correct lineage selection and default to Y',()=>{
+ const rows=[{id:1,type:'Y'},{id:2,type:'MT'}];
+ assert.equal(mapDnaMode(null,rows),'Y');
+ assert.equal(mapDnaMode(null,rows,new Set([2])),'MT');
+ assert.equal(mapDnaMode(null,rows,new Set([1,2])),'Y');
+ assert.equal(mapDnaMode('MT',rows),'MT');
+ assert.equal(mapDnaMode('Y',rows,new Set([2])),'Y');
+});
+test('every group in each DNA type has its own fixed color and mixed clusters retain group counts',()=>{
+ const c={window:{}};for(const p of ['data.js','display-records.js'])vm.runInNewContext(fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'),c);
+ for(const type of ['Y','MT']){
+  const keys=[...new Set(c.window.HAPLO_DISPLAY_RECORDS.filter(p=>p.type===type).map(groupKey))];
+  const colors=keys.map(groupColor);
+  assert.equal(new Set(colors).size,keys.length);
+  assert.ok(colors.every(col=>col!=='#475569'));
+ }
+ const items=[{p:{type:'Y',group:'R1a'}},{p:{type:'Y',group:'R1b'}},{p:{type:'Y',group:'R1a'}}];
+ assert.deepEqual(clusterGroups(items),[['Y:R1a',2],['Y:R1b',1]]);
+});
