@@ -57,18 +57,18 @@ function mapPersonCard(p,loc){
  const v=localized(p),m=mapCopy[lang],t=labels[lang],card=el('article');card.className='map-person-card';card.dataset.personId=p.id;
  const top=el('div');top.className='map-person-top';const portrait=el('div',v.name.split(/\s+/).slice(0,2).map(x=>x[0]).join(''));portrait.className='map-portrait';
  if(p.photo&&p.photoKind!=='illustration'){const img=el('img');img.src=p.photo;img.alt=v.name;img.loading='lazy';img.onerror=()=>img.remove();portrait.append(img)}
- const info=el('div');info.className='map-person-info';const name=el('h3');name.append(profileLink(p,v.name));const years=el('small',p.years||m.unknown);years.className='map-person-years';const role=el('p',v.knownFor||'');role.className='map-person-role';info.append(name,years,role);top.append(portrait,info);
+ const info=el('div');info.className='map-person-info';const name=el('h3');name.append(profileLink(p,v.name));const years=el('small',p.years||m.unknown);years.className='map-person-years';const role=el('p',v.knownFor||'');role.className='map-person-role';info.append(name,years,role);if(p.photoNote){const note=el('small',lang==='ru'?p.photoNoteRu:p.photoNote);note.className='map-person-evidence';info.append(note)}top.append(portrait,info);
  const place=el('div');place.className='map-person-place';place.append(locationIcon(),el('span',loc[lang]));
  const dna=el('div');dna.className='map-person-genetics';const branch=el('span',p.group!==mapGroupName(p)&&p.branch&&p.branch!==p.group?p.group+' · '+p.branch:p.branch||p.group);branch.className='map-person-branch';dna.append(groupChip(p),branch);
  const evidence=el('small',window.HAPLO_REVIEW_STATUS?.(p.reviewGrade,lang)||v.status||'');evidence.className='map-person-evidence';
  const actions=el('div');actions.className='map-person-actions';const open=profileLink(p,lang==='ru'?'Подробнее →':'Profile →');open.className='map-profile-button';actions.append(open);
  if(map){const focus=el('button',lang==='ru'?'На карте':'On map');focus.type='button';focus.onclick=()=>focusPerson(p,loc);actions.append(focus)}
  const sources=el('div');sources.className='map-person-sources';sources.append(sourceLink(loc.source,lang==='ru'?'Источник места рождения ↗':'Birthplace source ↗'));if(loc.geoSource)sources.append(sourceLink(loc.geoSource,m.geoSource+' ↗'));
- card.append(top,place,dna,evidence,actions,sources);return card;
+ if(p.photoCredit&&p.photoAttribution){const credit=sourceLink(p.photoCredit,lang==='ru'?'Изображение ↗':'Image credit ↗');credit.title=lang==='ru'?p.photoAttribution:p.photoAttributionEn;sources.append(credit)}card.append(top,place,dna,evidence,actions,sources);return card;
 }
 function personPopup(p,loc){const v=localized(p),m=mapCopy[lang],t=labels[lang],article=el('article');
  if(p.photo&&p.photoKind!=='illustration'){const img=el('img');img.src=p.photo;img.alt='';img.loading='lazy';img.onerror=()=>img.remove();article.append(img)}
- article.append(el('strong',v.name),el('p',p.years||m.unknown),el('p',loc[lang]),el('p',p.group+' · '+p.branch),el('p',window.HAPLO_REVIEW_STATUS?.(p.reviewGrade,lang)||v.status||''),profileLink(p,m.profile),sourceLink(loc.source,t.source));if(loc.geoSource)article.append(sourceLink(loc.geoSource,m.geoSource));return article
+ article.append(el('strong',v.name),el('p',p.years||m.unknown),el('p',loc[lang]),el('p',p.group+' · '+p.branch),el('p',window.HAPLO_REVIEW_STATUS?.(p.reviewGrade,lang)||v.status||''),profileLink(p,m.profile),sourceLink(loc.source,t.source));if(loc.geoSource)article.append(sourceLink(loc.geoSource,m.geoSource));if(p.photoNote)article.append(el('small',lang==='ru'?p.photoNoteRu:p.photoNote));if(p.photoCredit&&p.photoAttribution){const credit=sourceLink(p.photoCredit,lang==='ru'?'Изображение ↗':'Image credit ↗');credit.title=lang==='ru'?p.photoAttribution:p.photoAttributionEn;article.append(credit)}return article
 }
 function drawMarkers(){if(!layer)return;layer.clearLayers();markerById.clear();const m=mapCopy[lang];
  const clusters=clusterPoints(visibleRows,loc=>map.project([loc.lat,loc.lon],map.getZoom()),68);
