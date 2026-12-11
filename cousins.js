@@ -59,8 +59,8 @@ function renderMatch(match,ageInfo,userLine){
  const person=match.person,card=el('article','kin-card');
  card.tabIndex=0;
  card.setAttribute('aria-label',`${t().open}: ${label(person)}`);
- card.addEventListener('click',event=>{if(event.target.closest('a'))return;location.href=`tree.html?person=${person.id}`});
- card.addEventListener('keydown',event=>{if(event.key==='Enter'&&!event.target.closest('a'))location.href=`tree.html?person=${person.id}`});
+ card.addEventListener('click',event=>{if(event.target.closest('a,details,summary,button'))return;location.href=`tree.html?person=${person.id}`});
+ card.addEventListener('keydown',event=>{if(event.key==='Enter'&&!event.target.closest('a,details,summary,button'))location.href=`tree.html?person=${person.id}`});
  const photo=person.photo?el('img','kin-photo'):el('span','kin-photo kin-initial',label(person).slice(0,1));
  if(person.photo){photo.src=person.photo;photo.alt='';photo.loading='lazy';photo.onerror=()=>{photo.onerror=null;photo.src=person.fallbackPortrait}}
  const body=el('div','kin-body'),head=el('div','kin-title');head.append(el('h3','',label(person)),el('span','kin-years',years(person)));body.append(head);
@@ -70,6 +70,18 @@ function renderMatch(match,ageInfo,userLine){
  relation.append(el('div','kin-user-line',`${t().yourLine}: ${userLine}`));
  relation.append(el('div','kin-common-line',`${match.broad?t().broadShared:t().shared}: ${dnaType==='Y'&&!match.broad&&yPrefix?`${yPrefix}-`:''}${match.shared}`));
  if(!match.broad){
+  if(ageInfo?.age?.mean>0 && ['A','B','A/B'].includes(person.reviewGrade) && dnaType==='Y'){
+   const details=el('details','kin-timeline'),heading=el('summary','',lang==='ru'?'Шкала времени общего узла':'Shared-node timeline');details.append(heading);
+   const age=ageInfo.age,now=new Date().getFullYear(),fmt=n=>n<=0?Math.abs(n-1)+' '+(lang==='ru'?'до н.э.':'BCE'):String(n);
+   const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 360 110');svg.setAttribute('width','100%');svg.setAttribute('role','img');svg.setAttribute('aria-label',ancestorText(age,match.shared));
+   function draw(tag,attrs,value){const n=document.createElementNS(svg.namespaceURI,tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,String(v));if(value)n.textContent=value;svg.append(n)}
+   const span=Math.max(age.high||age.mean,age.mean,1),x=v=>18+324*(1-v/span);
+   draw('line',{x1:18,y1:54,x2:342,y2:54,stroke:'currentColor',opacity:.4});
+   if(Number.isFinite(age.low)&&Number.isFinite(age.high)&&age.high>=age.low&&age.low>=0)draw('rect',{x:x(age.high),y:43,width:Math.max(1,x(age.low)-x(age.high)),height:22,rx:4,fill:'#159c85',opacity:.25});
+   draw('circle',{cx:x(age.mean),cy:54,r:5,fill:'#159c85'});draw('text',{x:x(age.mean),y:29,'text-anchor':x(age.mean)<65?'start':x(age.mean)>295?'end':'middle','font-size':11,fill:'currentColor'},match.shared);
+   draw('text',{x:18,y:84,'font-size':10,fill:'currentColor'},fmt(now-span));draw('text',{x:342,y:84,'text-anchor':'end','font-size':10,fill:'currentColor'},String(now));
+   details.append(svg,el('small','',lang==='ru'?'Показан возраст узла и опубликованный диапазон; индивидуальные ветви и даты жизни не восстановлены.':'Shared-node age and published range; individual paths and lifetimes are not reconstructed.'));relation.append(details);
+  }
   relation.append(el('div','kin-tmrca',ancestorText(ageInfo?.age,`${dnaType==='Y'&&yPrefix?`${yPrefix}-`:''}${match.shared}`)));
   const test=el('a','kin-test-link',lang==='ru'?'Уточнить по ДНК-тесту ↗':'Refine with a DNA test ↗');
   test.href=dnaType==='Y'?'https://genopoisk.ru/strelka':'https://genopoisk.ru/fullmt';
