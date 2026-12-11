@@ -1,5 +1,7 @@
 import {snpFromInput,exactClade,parseCladePage,findCatalogKin,findBroadYKin,findMtKin,mtClade} from './cousins-core.js';
 
+import {places} from './map-places.js';
+const mapIds=new Set(places.map(p=>p.id));
 const base='https://ftdnastat.github.io';
 const people=window.HAPLO_DISPLAY_RECORDS||[];
 const translations=window.HAPLO_TRANSLATIONS||{ru:{},en:{}};
@@ -97,6 +99,12 @@ function renderMatch(match,ageInfo,userLine){
  body.append(links);card.append(photo,body);return card;
 }
 function resetResults(){results.replaceChildren();summary.hidden=true;summary.replaceChildren();document.getElementById('results-count').textContent='';status.textContent=''}
+function addMapLink(matches){
+ const ids=[...new Set(matches.map(m=>m.person.id))],n=ids.filter(id=>mapIds.has(id)).length;
+ if(!n)return;
+ const a=el('a','kin-test-link',lang==='ru'?'Показать на карте ('+n+' из '+ids.length+') ↗':'Show on map ('+n+' of '+ids.length+') ↗');
+ a.href='catalog.html?view=map&ids='+ids.join(',');results.prepend(a);
+}
 async function search(value){
  const run=++revision,query=String(value||'').trim();resetResults();
  const parsed=dnaType==='Y'?snpFromInput(query):mtClade(query);
@@ -112,6 +120,7 @@ async function search(value){
   if(run!==revision)return;
   status.textContent=t().mtResult;
   for(const match of found.matches)results.append(renderMatch({...match,shared:found.shared},mtPage?{age:mtPage.age,url:mtUrl}:null,parsed));
+  addMapLink(found.matches);
   return;
  }
  status.textContent=t().loading;let page=null,sourceIssue=null;
@@ -129,6 +138,7 @@ async function search(value){
  const ages=new Map();for(const match of reviewed){const crumb=page?.path?.find(x=>x.snp===match.shared);if(!crumb)continue;const slug=crumb.url?.split('/').filter(Boolean).at(-1)||page.slug;if(!ages.has(match.shared))ages.set(match.shared,slug===page.slug?Promise.resolve(page):cladePage(slug).catch(()=>null))}
  const resolved=new Map(await Promise.all([...ages].map(async ([s,p])=>[s,await p])));if(run!==revision)return;
  for(const match of matches){const data=resolved.get(match.shared),crumb=page?.path?.find(x=>x.snp===match.shared);results.append(renderMatch(match,data?{age:data.age,url:crumb?.url||urlFor(page.slug)}:null,parsed.input))}
+ addMapLink(matches);
 }
 form.addEventListener('submit',event=>{event.preventDefault();search(input.value)});
 document.querySelectorAll('[data-example]').forEach(button=>button.addEventListener('click',()=>{input.value=button.dataset.example;search(input.value)}));
