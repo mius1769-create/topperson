@@ -1,5 +1,6 @@
 const people=window.HAPLO_DISPLAY_RECORDS||[], translations=window.HAPLO_TRANSLATIONS||{};
-const mapMode=new URLSearchParams(location.search).get('view')==='map';
+const view=new URLSearchParams(location.search).get('view');
+const mapMode=view==='map',collectionsMode=view==='collections';
 const places=[
 {id:3,lat:52.526,lon:-0.436,ru:'Фотерингей, Англия',en:'Fotheringhay, England',source:'https://richardiii.net/ricardian-places/fotheringhay/'},
 {id:97,lat:55.7558,lon:37.6176,ru:'Москва, Россия',en:'Moscow, Russia',source:'https://www.metopera.org/learn/education/pushkin-timeline/'}
@@ -16,7 +17,10 @@ if(/politic|president|prime minister|senator|legislator|statesman|government|п�
 if(/actor|actress|singer|musician|composer|writer|poet|artist|director|novelist|painter|performer|акт[её]р|актрис|пев|музыкант|композитор|писател|поэт|художник|режисс[её]р/iu.test(v))t.push('arts');
 if(/king|queen|emperor|empress|dynasty|pharaoh|monarch|medieval|ancient|корол|император|цариц|царь|династи|фараон|средневеков|древн/iu.test(v))t.push('history');
 return t.length?t:['other']}
-function render(){const t=labels[lang];document.documentElement.lang=lang;document.querySelectorAll('[data-t]').forEach(n=>n.textContent=t[n.dataset.t]);$('switch-lang').textContent=lang==='ru'?'EN':'RU';$('page-title').textContent=mapMode?t.mapTitle:t.title;$('intro').textContent=mapMode?t.mapIntro:t.intro;$('filter').placeholder=t.search;$('note').textContent=t.note;$('map-note').textContent=t.mapNote;
+function render(){const t=labels[lang];document.documentElement.lang=lang;document.querySelectorAll('[data-t]').forEach(n=>n.textContent=t[n.dataset.t]);$('switch-lang').textContent=lang==='ru'?'EN':'RU';$('page-title').textContent=mapMode?t.mapTitle:collectionsMode?t.title:(lang==='ru'?'Известные личности':'Notable people');$('intro').textContent=mapMode?t.mapIntro:t.intro;$('filter').placeholder=t.search;$('note').textContent=t.note;$('map-note').textContent=t.mapNote;
+$('search-filters').hidden=collectionsMode;
+$('categories').hidden=collectionsMode;
+if(collectionsMode){$('categories').replaceChildren();$('map-panel').hidden=true;$('grid').hidden=false;$('grid').replaceChildren();$('count').textContent='';for(const k of ['all','science','russia','politics','arts','history','other']){const a=el('a');a.className='catalog-profile';a.href='catalog.html'+(k==='all'?'':'?category='+k);a.append(el('h3',t[k]),el('p',t.count+': '+people.filter(p=>k==='all'||tags(p).includes(k)).length));$('grid').append(a)}return}
 $('categories').replaceChildren();for(const k of ['all','science','russia','politics','arts','history','other']){const b=el('button',t[k]);b.type='button';b.setAttribute('aria-pressed',String(category===k));b.onclick=()=>{category=k;render()};$('categories').append(b)}
 const q=$('filter').value.toLowerCase().trim(),dna=$('dna').value;
 const rows=people.filter(p=>(!dna||p.type===dna)&&(category==='all'||tags(p).includes(category))&&[p.name,p.branch,p.group,translations.ru?.[p.id]?.name,translations.en?.[p.id]?.name].some(s=>String(s||'').toLowerCase().includes(q)));
