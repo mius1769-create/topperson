@@ -53,3 +53,15 @@ test('historical chronology preserves years and interval boundaries',()=>{
  assert.ok(Math.abs(s.bands.reduce((a,b)=>a+b.width,0)-1)<1e-10);
  for(const b of s.bands)assert.ok(Math.abs(s.position(b.start)-b.left)<1e-10);
 });
+
+test('catalog fallback resolves documented ancestors outside the age snapshot without inventing descendant paths',async()=>{
+ const {lookupCatalogPath}=await import('../timeline-core.js');
+ const records={1:{path:[{name:'R-M198',snp:'M198',years:14000},{name:'R-Z280',snp:'Z280',years:4800}]}};
+ const p=lookupCatalogPath(records,snpFromInput('R-M198'));
+ assert.equal(p.slug,'r-m198');
+ assert.equal(p.path.length,1);
+ assert.equal(p.path[0].years,14000);
+ assert.equal(p.age,null);
+ assert.equal(lookupCatalogPath(records,snpFromInput('I-M198')),null);
+ assert.equal(lookupCatalogPath(records,snpFromInput('R-XYZ999')),null);
+});

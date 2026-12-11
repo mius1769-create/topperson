@@ -71,3 +71,17 @@ export function historicalScale(groups,now=new Date().getFullYear()){
  }
  return {from,to:now,bands,position};
 }
+
+// A catalog breadcrumb is evidence for its own node and ancestors, not for unlisted descendants.
+export function lookupCatalogPath(records,requested){
+ const hits=new Map();
+ for(const record of Object.values(records||{})){
+  const path=record.path||[];
+  const i=path.findIndex(node=>node.snp===requested.snp&&(!requested.prefix||node.name.split('-')[0][0]===requested.prefix[0]));
+  if(i<0)continue;
+  const node=path[i],slug=node.name.toLowerCase();
+  const prior=hits.get(slug);
+  if(!prior||(!prior.path.at(-1).years&&node.years))hits.set(slug,{slug,path:path.slice(0,i+1),age:null,snapshot:true});
+ }
+ return hits.size===1?[...hits.values()][0]:null;
+}
