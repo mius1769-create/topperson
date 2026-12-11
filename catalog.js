@@ -3,9 +3,9 @@ const view=new URLSearchParams(location.search).get('view');
 const mapMode=view==='map';
 // Keep old collection bookmarks working by showing the people catalog.
 if(view==='collections'){const url=new URL(location.href);url.searchParams.delete('view');history.replaceState(null,'',url);}
-import {places} from './map-places.js?v=map-design-3';
-import {birthYear,groupKey,groupColor,countryKey,countryName,matchesMap,clusterPoints,mapDnaMode,clusterGroups,mapGroupName} from './map-core.js?v=map-design-3';
-const labels={ru:{home:'Главная',mine:'Моя линия',tree:'Древо',people:'Персоны',map:'Карта',all:'Все известные личности',science:'Учёные',russia:'Россия и российская история',politics:'Политики',arts:'Творческие люди',history:'Исторические личности',other:'Другие',title:'Коллекции персон',mapTitle:'Карта известных людей',intro:'Найдите персону по профессии, имени или генетической ветви.',mapIntro:'Места рождения по опубликованным биографиям; координаты приблизительные.',note:'Коллекции предварительно составлены по описаниям каталога; одна персона может входить в несколько коллекций. Генетическая атрибуция различается по достоверности.',mapNote:'На карте показаны только персоны с установленным местом рождения. Координаты приблизительны; генетическая атрибуция имеет отдельный уровень достоверности.',search:'Имя или субклад',source:'Источник места рождения',empty:'Нет записей по фильтру',count:'Записей',fallback:'Карта недоступна, смотрите список мест.'},en:{home:'Home',mine:'My lineage',tree:'Tree',people:'People',map:'Map',all:'All notable people',science:'Scientists',russia:'Russia and Russian history',politics:'Politicians',arts:'Arts and culture',history:'Historical figures',other:'Other',title:'People collections',mapTitle:'Notable people map',intro:'Explore by occupation, name or genetic branch.',mapIntro:'Birthplaces from published biographies; approximate coordinates.',note:'Preliminary collections based on catalog descriptions; people can belong to several collections. Genetic attribution has varying evidence levels.',mapNote:'Only people with documented birthplaces are mapped. Coordinates are approximate; genetic attribution has a separate evidence grade.',search:'Name or subclade',source:'Birthplace source',empty:'No matching records',count:'Records',fallback:'Map unavailable; see the list of places.'}};
+import {places} from './map-places.js?v=map-coverage-5';
+import {birthYear,groupKey,groupColor,countryKey,countryName,matchesMap,clusterPoints,mapDnaMode,clusterGroups,mapGroupName} from './map-core.js?v=map-coverage-5';
+const labels={ru:{home:'Главная',mine:'Моя линия',tree:'Древо',people:'Персоны',map:'Карта',all:'Все известные личности',science:'Учёные',russia:'Россия и российская история',politics:'Политики',arts:'Творческие люди',history:'Исторические личности',other:'Другие',title:'Коллекции персон',mapTitle:'Карта известных людей',intro:'Найдите персону по профессии, имени или генетической ветви.',mapIntro:'Места рождения по опубликованным биографиям; координаты приблизительные.',note:'Коллекции предварительно составлены по описаниям каталога; одна персона может входить в несколько коллекций. Генетическая атрибуция различается по достоверности.',mapNote:'На карте показаны персоны с установленным или явно отмеченным вероятным местом рождения. Координаты приблизительны; генетическая атрибуция имеет отдельный уровень достоверности.',search:'Имя или субклад',source:'Источник места рождения',empty:'Нет записей по фильтру',count:'Записей',fallback:'Карта недоступна, смотрите список мест.'},en:{home:'Home',mine:'My lineage',tree:'Tree',people:'People',map:'Map',all:'All notable people',science:'Scientists',russia:'Russia and Russian history',politics:'Politicians',arts:'Arts and culture',history:'Historical figures',other:'Other',title:'People collections',mapTitle:'Notable people map',intro:'Explore by occupation, name or genetic branch.',mapIntro:'Birthplaces from published biographies; approximate coordinates.',note:'Preliminary collections based on catalog descriptions; people can belong to several collections. Genetic attribution has varying evidence levels.',mapNote:'People with documented or explicitly marked probable birthplaces are mapped. Coordinates are approximate; genetic attribution has a separate evidence grade.',search:'Name or subclade',source:'Birthplace source',empty:'No matching records',count:'Records',fallback:'Map unavailable; see the list of places.'}};
 let lang=localStorage.getItem('haplo-lang')==='en'?'en':'ru',category=(['science','russia','politics','arts','history','other'].includes(new URLSearchParams(location.search).get('category'))?new URLSearchParams(location.search).get('category'):'all'),map,layer,initialMap=true,visibleRows=[];
 const locById=new Map(places.map(x=>[x.id,x]));
 const idsParam=new URLSearchParams(location.search).get('ids');
@@ -44,7 +44,7 @@ function drawLegend(){
  const legend=$('map-legend'),m=mapCopy[lang];legend.replaceChildren();
  const title=el('span',m.group+':');title.className='legend-title';legend.append(title);
  const all=el('button',lang==='ru'?'Все':'All');all.className='legend-all';all.type='button';all.setAttribute('aria-pressed',String(!mapGroup));all.onclick=()=>{mapGroup='';render()};legend.append(all);
- for(const key of [...new Set(modeRows().map(groupKey))].sort()){
+ for(const key of [...new Set(people.filter(p=>p.type===mapDna).map(groupKey))].sort()){
   const b=el('button',key.split(':')[1]);b.type='button';b.style.setProperty('--group-color',groupColor(key));b.setAttribute('aria-pressed',String(key===mapGroup));b.setAttribute('aria-label',m.group+' '+key.split(':')[1]);if(mapGroup&&mapGroup!==key)b.classList.add('is-muted');b.onclick=()=>{mapGroup=mapGroup===key?'':key;render()};legend.append(b);
  }
 }
@@ -58,12 +58,12 @@ function mapPersonCard(p,loc){
  const top=el('div');top.className='map-person-top';const portrait=el('div',v.name.split(/\s+/).slice(0,2).map(x=>x[0]).join(''));portrait.className='map-portrait';
  if(p.photo&&p.photoKind!=='illustration'){const img=el('img');img.src=p.photo;img.alt=v.name;img.loading='lazy';img.onerror=()=>img.remove();portrait.append(img)}
  const info=el('div');info.className='map-person-info';const name=el('h3');name.append(profileLink(p,v.name));const years=el('small',p.years||m.unknown);years.className='map-person-years';const role=el('p',v.knownFor||'');role.className='map-person-role';info.append(name,years,role);if(p.photoNote){const note=el('small',lang==='ru'?p.photoNoteRu:p.photoNote);note.className='map-person-evidence';info.append(note)}top.append(portrait,info);
- const place=el('div');place.className='map-person-place';place.append(locationIcon(),el('span',loc[lang]));
+ const place=el('div');place.className='map-person-place';place.append(locationIcon(),el('span',loc?loc[lang]:(lang==='ru'?'Место рождения уточняется':'Birthplace not yet confirmed')));
  const dna=el('div');dna.className='map-person-genetics';const branch=el('span',p.group!==mapGroupName(p)&&p.branch&&p.branch!==p.group?p.group+' · '+p.branch:p.branch||p.group);branch.className='map-person-branch';dna.append(groupChip(p),branch);
  const evidence=el('small',window.HAPLO_REVIEW_STATUS?.(p.reviewGrade,lang)||v.status||'');evidence.className='map-person-evidence';
  const actions=el('div');actions.className='map-person-actions';const open=profileLink(p,lang==='ru'?'Подробнее →':'Profile →');open.className='map-profile-button';actions.append(open);
- if(map){const focus=el('button',lang==='ru'?'На карте':'On map');focus.type='button';focus.onclick=()=>focusPerson(p,loc);actions.append(focus)}
- const sources=el('div');sources.className='map-person-sources';sources.append(sourceLink(loc.source,lang==='ru'?'Источник места рождения ↗':'Birthplace source ↗'));if(loc.geoSource)sources.append(sourceLink(loc.geoSource,m.geoSource+' ↗'));
+ if(map&&loc){const focus=el('button',lang==='ru'?'На карте':'On map');focus.type='button';focus.onclick=()=>focusPerson(p,loc);actions.append(focus)}
+ const sources=el('div');sources.className='map-person-sources';if(loc)sources.append(sourceLink(loc.source,lang==='ru'?'Источник места рождения ↗':'Birthplace source ↗'));if(loc?.geoSource)sources.append(sourceLink(loc.geoSource,m.geoSource+' ↗'));
  if(p.photoCredit&&p.photoAttribution){const credit=sourceLink(p.photoCredit,lang==='ru'?'Изображение ↗':'Image credit ↗');credit.title=lang==='ru'?p.photoAttribution:p.photoAttributionEn;sources.append(credit)}card.append(top,place,dna,evidence,actions,sources);return card;
 }
 function personPopup(p,loc){const v=localized(p),m=mapCopy[lang],t=labels[lang],article=el('article');
@@ -92,7 +92,7 @@ function render(){const t=labels[lang],m=mapCopy[lang];document.documentElement.
  mapControls();
  const q=$('filter').value.toLowerCase().trim(),dna=mapMode?mapDna:$('dna').value;
  const rows=people.filter(p=>(!dna||p.type===dna)&&(category==='all'||tags(p).includes(category))&&[p.name,p.branch,p.group,translations.ru?.[p.id]?.name,translations.en?.[p.id]?.name].some(s=>String(s||'').toLowerCase().includes(q)));
- $('map-panel').hidden=!mapMode;$('grid').hidden=mapMode;$('grid').replaceChildren();$('places').replaceChildren();
+ $('map-panel').hidden=!mapMode;$('grid').hidden=mapMode;$('grid').replaceChildren();$('places').replaceChildren();$('unmapped-places').replaceChildren();$('unmapped-section').hidden=true;
  if(mapMode){
  const until=Number($('birth-to').value)===maxYear?Infinity:Number($('birth-to').value);
  const opts={country:$('country').value,group:mapGroup,until,ids:kinIds};
@@ -105,6 +105,12 @@ function render(){const t=labels[lang],m=mapCopy[lang];document.documentElement.
  $('map-results-title').textContent=lang==='ru'?'Персоны на карте':'People on the map';$('map-results-count').textContent=visibleRows.length+' '+m.records;
  for(const {p,loc} of visibleRows)$('places').append(mapPersonCard(p,loc));
  if(!visibleRows.length){const empty=el('p',t.empty);empty.className='map-empty';$('places').append(empty)}
+ const unmapped=rows.filter(p=>!locById.has(p.id)&&!opts.country&&(!opts.group||groupKey(p)===opts.group)&&(!opts.ids||opts.ids.has(p.id))&&(until===Infinity||(birthYear(p.years)!==null&&birthYear(p.years)<=until)));
+ $('unmapped-section').hidden=!unmapped.length;
+ $('unmapped-title').textContent=lang==='ru'?'Место рождения уточняется':'Birthplace not yet confirmed';
+ $('unmapped-count').textContent=unmapped.length+' '+m.records;
+ $('unmapped-note').textContent=lang==='ru'?'Эти персоны есть в каталоге, но пока не имеют достаточно точных данных для точки на карте.':'These people are in the catalog but do not yet have sufficiently precise birthplace data for map markers.';
+ for(const p of unmapped)$('unmapped-places').append(mapPersonCard(p,null));
 
  if(layer&&initialMap&&visibleRows.length){map.fitBounds(visibleRows.map(({loc})=>[loc.lat,loc.lon]),{padding:[35,35],maxZoom:5});initialMap=false}drawMarkers();return}
  $('count').textContent=rows.length?t.count+': '+rows.length:t.empty;

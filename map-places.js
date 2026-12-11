@@ -1,5 +1,5 @@
- // Birthplaces only, with approximate coordinates. Sources are biographical and geographical, not DNA evidence.
-export const places=[
+// Birthplaces (including explicitly labeled probable places), with approximate coordinates. Sources are biographical and geographical, not DNA evidence.
+export const places = [
   {
     "id": 3,
     "lat": 52.526,
@@ -133,6 +133,30 @@ export const places=[
     "checked": "2026-12-11"
   },
   {
+    "id": 15,
+    "en": "Bjälbo, Sweden",
+    "ru": "Бьельбу, Швеция",
+    "lat": 58.37207,
+    "lon": 15.00513,
+    "source": "https://snl.no/Birger_Jarl_av_Bj%C3%A4lbo",
+    "geoSource": "https://uddautflykter.se/guide/ostergotland/mjolby/birger-jarl-stenen-bjalbo-kyrka/",
+    "precision": "locality",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 17,
+    "en": "Torigni-sur-Vire, France",
+    "ru": "Ториньи-сюр-Вир, Франция",
+    "lat": 49.03,
+    "lon": -0.98,
+    "precision": "locality",
+    "source": "https://en.wikipedia.org/wiki/Jacques_I_of_Monaco",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://fr.wikipedia.org/wiki/Torigni-sur-Vire"
+  },
+  {
     "id": 19,
     "lat": 38.15194,
     "lon": -76.8395,
@@ -157,6 +181,18 @@ export const places=[
     "checked": "2026-12-11"
   },
   {
+    "id": 21,
+    "en": "Carskerdo near Ceres, United Kingdom",
+    "ru": "Карскердо близ Сереса, Великобритания",
+    "lat": 56.29382,
+    "lon": -2.97357,
+    "precision": "locality",
+    "source": "https://www.archives.gov/founding-docs/founding-fathers-pennsylvania?trk=public_post_comment-text",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://mapcarta.com/W524379547"
+  },
+  {
     "id": 22,
     "lat": 17.14306,
     "lon": -62.62694,
@@ -167,6 +203,18 @@ export const places=[
     "precision": "city",
     "kind": "birth",
     "checked": "2026-12-11"
+  },
+  {
+    "id": 23,
+    "en": "Waxhaws region (exact site disputed), USA",
+    "ru": "Область Уоксхос (точное место спорно), США",
+    "lat": 34.83,
+    "lon": -80.75,
+    "precision": "region",
+    "source": "https://obamawhitehouse.archives.gov/about/presidents/andrewjackson",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://en.wikipedia.org/wiki/Waxhaws"
   },
   {
     "id": 25,
@@ -217,6 +265,18 @@ export const places=[
     "checked": "2026-12-11"
   },
   {
+    "id": 29,
+    "en": "Tyrone Township, Michigan, USA",
+    "ru": "Тауншип Тайрон, Мичиган, США",
+    "lat": 42.74278,
+    "lon": -83.75417,
+    "precision": "locality",
+    "source": "https://academic.oup.com/american-national-biography/reference/63042/reference-article-abstract/570443384",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://en.wikipedia.org/wiki/Tyrone_Township%2C_Livingston_County%2C_Michigan"
+  },
+  {
     "id": 30,
     "lat": 42.31222,
     "lon": -85.20417,
@@ -227,6 +287,18 @@ export const places=[
     "precision": "city",
     "kind": "birth",
     "checked": "2026-12-11"
+  },
+  {
+    "id": 31,
+    "en": "Potsdam, New York, USA",
+    "ru": "Потсдам, Нью-Йорк, США",
+    "lat": 44.67,
+    "lon": -74.98,
+    "precision": "locality",
+    "source": "https://history.state.gov/departmenthistory/people/kellogg-frank-billings",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/search/names/2391082"
   },
   {
     "id": 32,
@@ -253,6 +325,17 @@ export const places=[
     "checked": "2026-12-11"
   },
   {
+    "id": 34,
+    "en": "Near Byrdstown, Tennessee, USA",
+    "ru": "Окрестности Бёрдстауна, Теннесси, США",
+    "lat": 36.57,
+    "lon": -85.13,
+    "precision": "locality",
+    "source": "https://history.house.gov/People/Detail/15445?ret=True",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
     "id": 35,
     "lat": 43.5299,
     "lon": -72.7388,
@@ -263,6 +346,18 @@ export const places=[
     "precision": "locality",
     "kind": "birth",
     "checked": "2026-12-11"
+  },
+  {
+    "id": 36,
+    "en": "Uniontown, Pennsylvania, USA",
+    "ru": "Юнионтаун, Пенсильвания, США",
+    "lat": 39.9,
+    "lon": -79.72444,
+    "precision": "locality",
+    "source": "https://home.nps.gov/people/george-c-marshall.htm",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://en.wikipedia.org/wiki/Uniontown%2C_Pennsylvania"
   },
   {
     "id": 37,
@@ -361,6 +456,18 @@ export const places=[
     "checked": "2026-12-11"
   },
   {
+    "id": 45,
+    "en": "Pamūšis, Lithuania",
+    "ru": "Памушис, Литва",
+    "lat": 56.09275,
+    "lon": 23.66188,
+    "precision": "locality",
+    "source": "https://www.napoleon.org/en/history-of-the-two-empires/biographies/barclay-de-tolly-michael-andreas-prince/",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://www.geonames.org/596148"
+  },
+  {
     "id": 46,
     "lat": 51.52861,
     "lon": 11.54667,
@@ -433,6 +540,18 @@ export const places=[
     "checked": "2026-12-11"
   },
   {
+    "id": 52,
+    "en": "Islandeady, Ireland",
+    "ru": "Айлендэди, Ирландия",
+    "lat": 53.86312,
+    "lon": -9.41255,
+    "precision": "locality",
+    "source": "https://www.mayo-ireland.ie/en/about-mayo/people/enda-kenny.html",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://placenames.ie/places/1774/islandeady/"
+  },
+  {
     "id": 53,
     "lat": 36.20429,
     "lon": -82.65607,
@@ -443,6 +562,18 @@ export const places=[
     "precision": "estate",
     "kind": "birth",
     "checked": "2026-12-11"
+  },
+  {
+    "id": 54,
+    "en": "Charles City County, Virginia, USA",
+    "ru": "Округ Чарльз-Сити, Виргиния, США",
+    "lat": 37.35,
+    "lon": -77.05,
+    "precision": "region",
+    "source": "https://ballotpedia.org/John_Tyler_%28U.S._president%29",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://en.wikipedia.org/wiki/Charles_City_County%2C_Virginia"
   },
   {
     "id": 55,
@@ -467,6 +598,18 @@ export const places=[
     "precision": "city",
     "kind": "birth",
     "checked": "2026-12-11"
+  },
+  {
+    "id": 57,
+    "en": "Raleigh, North Carolina, USA",
+    "ru": "Роли, Северная Каролина, США",
+    "lat": 35.78,
+    "lon": -78.64,
+    "precision": "locality",
+    "source": "https://www.nps.gov/people/andrew-johnson.htm",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://coordlab.app/cities/raleigh/"
   },
   {
     "id": 58,
@@ -549,6 +692,18 @@ export const places=[
     "source": "https://en.wikipedia.org/wiki/Milorad_Dodik",
     "geoSource": "https://en.wikipedia.org/wiki/Banja_Luka",
     "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 66,
+    "en": "Langton by Wragby (probable), United Kingdom",
+    "ru": "Лэнгтон-бай-Рэгби (предположительно), Великобритания",
+    "lat": 53.2775,
+    "lon": -0.28083,
+    "source": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/580952694?login=false",
+    "geoSource": "https://www.britishplacenames.uk/langton-by-wragby-lincolnshire-tf147769",
+    "precision": "probable",
     "kind": "birth",
     "checked": "2026-12-11"
   },
@@ -673,6 +828,18 @@ export const places=[
     "checked": "2026-12-11"
   },
   {
+    "id": 78,
+    "en": "Mount Pleasant, New York, USA",
+    "ru": "Маунт-Плезант, Нью-Йорк, США",
+    "lat": 41.1,
+    "lon": -73.79,
+    "precision": "locality",
+    "source": "https://en.wikipedia.org/wiki/John_Lorimer_Worden",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/search/names/979244"
+  },
+  {
     "id": 79,
     "lat": 51.2378,
     "lon": -2.9989,
@@ -683,6 +850,30 @@ export const places=[
     "precision": "locality",
     "kind": "birth",
     "checked": "2026-12-11"
+  },
+  {
+    "id": 80,
+    "en": "Kotka, Finland",
+    "ru": "Котка (Роченсальм), Финляндия",
+    "lat": 60.47,
+    "lon": 26.95,
+    "precision": "locality",
+    "source": "https://en.wikipedia.org/wiki/Alexander_Mozhaysky",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://www.geonames.org/650946"
+  },
+  {
+    "id": 81,
+    "en": "Kimborovo, Smolensk Oblast, Russia",
+    "ru": "Кимборово, Смоленская область, Россия",
+    "lat": 54.50806,
+    "lon": 32.3622,
+    "precision": "locality",
+    "source": "https://en.wikipedia.org/wiki/Nikolay_Przhevalsky",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://mapcarta.com/13443006"
   },
   {
     "id": 82,
@@ -743,6 +934,30 @@ export const places=[
     "precision": "city",
     "kind": "birth",
     "checked": "2026-12-11"
+  },
+  {
+    "id": 87,
+    "en": "Saratov, Russia",
+    "ru": "Саратов, Россия",
+    "lat": 51.54048,
+    "lon": 45.9901,
+    "precision": "locality",
+    "source": "https://en.wikipedia.org/wiki/Yevgeny_Mironov_%28actor%29",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://www.geonames.org/498677/saratov.html"
+  },
+  {
+    "id": 88,
+    "en": "Tavistock, United Kingdom",
+    "ru": "Тависток, Великобритания",
+    "lat": 50.55,
+    "lon": -4.15,
+    "precision": "locality",
+    "source": "https://www.nps.gov/people/sirfrancisdrake.htm?ya_src=serp300",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://www.geonames.org/2636174"
   },
   {
     "id": 90,
@@ -852,6 +1067,18 @@ export const places=[
     "checked": "2026-12-11"
   },
   {
+    "id": 100,
+    "en": "Nesvizh, Belarus",
+    "ru": "Несвиж, Беларусь",
+    "lat": 53.22,
+    "lon": 26.68,
+    "precision": "locality",
+    "source": "https://en.wikipedia.org/wiki/Miko%C5%82aj_Radziwi%C5%82%C5%82_the_Red",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://www.geodatos.net/en/coordinates/belarus/nyasvizh"
+  },
+  {
     "id": 102,
     "lat": 40.7128,
     "lon": -74.0061,
@@ -900,6 +1127,29 @@ export const places=[
     "checked": "2026-12-11"
   },
   {
+    "id": 108,
+    "en": "Budapest (Buda), Hungary",
+    "ru": "Буда (Будапешт), Венгрия",
+    "lat": 47.5,
+    "lon": 19.04,
+    "precision": "locality",
+    "source": "https://en.wikipedia.org/wiki/John_Corvinus",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 109,
+    "en": "Bihać, Bosnia and Herzegovina",
+    "ru": "Бихач, Босния и Герцеговина",
+    "lat": 44.82,
+    "lon": 15.87,
+    "precision": "locality",
+    "source": "https://en.wikipedia.org/wiki/Christopher_Corvinus",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://fzs.ba/wp-content/uploads/2025/07/Federacija-u-brojkama-2025.pdf#page=17"
+  },
+  {
     "id": 110,
     "lat": 46.7694,
     "lon": 23.59,
@@ -910,6 +1160,18 @@ export const places=[
     "precision": "city",
     "kind": "birth",
     "checked": "2026-12-11"
+  },
+  {
+    "id": 112,
+    "en": "Abbeville, South Carolina, USA",
+    "ru": "Аббевилл, Южная Каролина, США",
+    "lat": 34.18,
+    "lon": -82.38,
+    "precision": "locality",
+    "source": "https://academic.oup.com/american-national-biography/reference/63042/reference-article-abstract/570766360",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://en.wikipedia.org/wiki/Abbeville%2C_South_Carolina"
   },
   {
     "id": 114,
@@ -934,6 +1196,29 @@ export const places=[
     "precision": "city",
     "kind": "birth",
     "checked": "2026-12-11"
+  },
+  {
+    "id": 116,
+    "en": "Near Johnson City, Texas, USA",
+    "ru": "Окрестности Джонсон-Сити, Техас, США",
+    "lat": 30.28,
+    "lon": -98.4,
+    "precision": "locality",
+    "source": "https://home.nps.gov/people/lyndon-baines-johnson.htm",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 118,
+    "en": "Folkestone, United Kingdom",
+    "ru": "Фолкстон, Великобритания",
+    "lat": 51.08,
+    "lon": 1.17,
+    "precision": "locality",
+    "source": "https://en.wikipedia.org/wiki/William_Harvey",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://digital.library.unt.edu/explore/locations/p12554/"
   },
   {
     "id": 119,
@@ -1044,6 +1329,18 @@ export const places=[
     "checked": "2026-12-11"
   },
   {
+    "id": 132,
+    "en": "Oettingen in Bayern, Germany",
+    "ru": "Эттинген, Германия",
+    "lat": 48.95,
+    "lon": 10.583,
+    "precision": "locality",
+    "source": "https://en.wikipedia.org/wiki/Princess_Christine_Louise_of_Oettingen-Oettingen",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://en.wikipedia.org/wiki/Oettingen_in_Bayern"
+  },
+  {
     "id": 133,
     "lat": 48.2083,
     "lon": 16.3725,
@@ -1136,6 +1433,17 @@ export const places=[
     "source": "https://en.wikipedia.org/wiki/Leopold_II_of_Belgium",
     "geoSource": "https://en.wikipedia.org/wiki/City_of_Brussels",
     "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 144,
+    "en": "Budapest (Buda), Hungary",
+    "ru": "Буда (Будапешт), Венгрия",
+    "lat": 47.5,
+    "lon": 19.04,
+    "precision": "locality",
+    "source": "https://en.wikipedia.org/wiki/Anna_of_Bohemia_and_Hungary",
     "kind": "birth",
     "checked": "2026-12-11"
   },
@@ -1258,6 +1566,30 @@ export const places=[
     "precision": "city",
     "kind": "birth",
     "checked": "2026-12-11"
+  },
+  {
+    "id": 160,
+    "en": "New York City, USA",
+    "ru": "Нью-Йорк, США",
+    "lat": 40.7128,
+    "lon": -74.0061,
+    "precision": "locality",
+    "source": "https://en.wikipedia.org/wiki/Esther_Wojcicki",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://en.wikipedia.org/wiki/New_York_City"
+  },
+  {
+    "id": 161,
+    "en": "Palo Alto, California, USA",
+    "ru": "Пало-Альто, Калифорния, США",
+    "lat": 37.44,
+    "lon": -122.14,
+    "precision": "locality",
+    "source": "https://en.wikipedia.org/wiki/Anne_Wojcicki",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/277572"
   },
   {
     "id": 162,
@@ -1428,6 +1760,18 @@ export const places=[
     "checked": "2026-12-11"
   },
   {
+    "id": 177,
+    "en": "Fareham, United Kingdom",
+    "ru": "Фархэм, Великобритания",
+    "lat": 50.85,
+    "lon": -1.18,
+    "precision": "locality",
+    "source": "https://en.wikipedia.org/wiki/Malcolm_Gladwell",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://www.geonames.org/2649692/fareham.html"
+  },
+  {
     "id": 180,
     "lat": 52.82737,
     "lon": 0.51437,
@@ -1524,6 +1868,18 @@ export const places=[
     "checked": "2026-12-11"
   },
   {
+    "id": 188,
+    "en": "London, United Kingdom",
+    "ru": "Лондон, Великобритания",
+    "lat": 51.50722,
+    "lon": -0.1275,
+    "precision": "city",
+    "source": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/580490779",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://en.wikipedia.org/wiki/London"
+  },
+  {
     "id": 190,
     "lat": 50.733,
     "lon": 8.283,
@@ -1546,6 +1902,18 @@ export const places=[
     "precision": "city",
     "kind": "birth",
     "checked": "2026-12-11"
+  },
+  {
+    "id": 192,
+    "en": "Trieste, Italy",
+    "ru": "Триест, Италия",
+    "lat": 45.65,
+    "lon": 13.77,
+    "precision": "locality",
+    "source": "https://en.wikipedia.org/wiki/Prince_Napol%C3%A9on-J%C3%A9r%C3%B4me_Bonaparte",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://ungegn.un.org/dashboard/cities/details?id=1553"
   },
   {
     "id": 193,
@@ -1596,6 +1964,18 @@ export const places=[
     "checked": "2026-12-11"
   },
   {
+    "id": 197,
+    "en": "Stockholm, Sweden",
+    "ru": "Стокгольм, Швеция",
+    "lat": 59.33,
+    "lon": 18.07,
+    "precision": "locality",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/d/d8/A_history_of_Sweden_from_the_earliest_times_to_the_present_day_%28IA_cu31924071200814%29.pdf#page=327",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://ungegn.un.org/dashboard/cities/details?id=139"
+  },
+  {
     "id": 198,
     "lat": 58.75306,
     "lon": 17.00861,
@@ -1644,6 +2024,30 @@ export const places=[
     "checked": "2026-12-11"
   },
   {
+    "id": 202,
+    "en": "Keyser, West Virginia, USA",
+    "ru": "Кейзер, Западная Виргиния, США",
+    "lat": 39.44,
+    "lon": -78.97,
+    "precision": "locality",
+    "source": "https://en.wikipedia.org/wiki/Henry_Louis_Gates_Jr.",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://en.wikipedia.org/wiki/Keyser%2C_West_Virginia"
+  },
+  {
+    "id": 203,
+    "en": "Aden, Yemen",
+    "ru": "Аден, Йемен",
+    "lat": 12.8,
+    "lon": 45.03,
+    "precision": "locality",
+    "source": "https://en.wikipedia.org/wiki/Eddie_Izzard",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://www.geonames.org/415189/aden.html"
+  },
+  {
     "id": 204,
     "lat": 42.36028,
     "lon": -71.05778,
@@ -1668,6 +2072,18 @@ export const places=[
     "checked": "2026-12-11"
   },
   {
+    "id": 206,
+    "en": "Jersey City, New Jersey, USA",
+    "ru": "Джерси-Сити, Нью-Джерси, США",
+    "lat": 40.72,
+    "lon": -74.08,
+    "precision": "locality",
+    "source": "https://en.wikipedia.org/wiki/Martha_Stewart",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/882278"
+  },
+  {
     "id": 207,
     "lat": 37.5311,
     "lon": -85.7375,
@@ -1678,6 +2094,18 @@ export const places=[
     "precision": "estate",
     "kind": "birth",
     "checked": "2026-12-11"
+  },
+  {
+    "id": 208,
+    "en": "Athens, Greece",
+    "ru": "Афины, Греция",
+    "lat": 37.98,
+    "lon": 23.73,
+    "precision": "locality",
+    "source": "https://ru.wikipedia.org/wiki/%D0%A2%D0%BE%D0%BC%D0%BC%D0%B8_%D0%9B%D0%B8",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://ungegn.un.org/dashboard/cities/details?id=77"
   },
   {
     "id": 209,
@@ -1704,6 +2132,42 @@ export const places=[
     "checked": "2026-12-11"
   },
   {
+    "id": 211,
+    "en": "Mogilev, Belarus",
+    "ru": "Могилёв, Беларусь",
+    "lat": 53.9,
+    "lon": 30.33,
+    "precision": "locality",
+    "source": "https://en.wikipedia.org/wiki/Eduard_Kolmanovsky",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://geographic.org/geographic_names/name.php?c=belarus&fid=737&uni=-2715461"
+  },
+  {
+    "id": 212,
+    "en": "Moscow, Russia",
+    "ru": "Москва, Россия",
+    "lat": 55.7558,
+    "lon": 37.6176,
+    "precision": "locality",
+    "source": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BB%D0%BC%D0%B0%D0%BD%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%2C_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%90%D0%B1%D1%80%D0%B0%D0%BC%D0%BE%D0%B2%D0%B8%D1%87",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://en.wikipedia.org/wiki/Moscow"
+  },
+  {
+    "id": 214,
+    "en": "New Haven, Connecticut, USA",
+    "ru": "Нью-Хейвен, Коннектикут, США",
+    "lat": 41.31,
+    "lon": -72.92,
+    "precision": "locality",
+    "source": "https://ru.wikipedia.org/wiki/%D0%A6%D0%B8%D0%BC%D0%BC%D0%B5%D1%80%2C_%D0%9A%D0%B0%D1%80%D0%BB_%28%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%29",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://www.geodatos.net/en/coordinates/united-states/new-haven"
+  },
+  {
     "id": 215,
     "lat": 43.7034,
     "lon": 7.2663,
@@ -1728,6 +2192,29 @@ export const places=[
     "checked": "2026-12-11"
   },
   {
+    "id": 217,
+    "en": "Budapest, Hungary",
+    "ru": "Будапешт, Венгрия",
+    "lat": 47.5,
+    "lon": 19.04,
+    "precision": "locality",
+    "source": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D0%BC%D0%B0%D0%BD%2C_%D0%A2%D0%B5%D0%BE%D0%B4%D0%BE%D1%80_%D1%84%D0%BE%D0%BD",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 219,
+    "en": "Medun, Montenegro",
+    "ru": "Медун, Черногория",
+    "lat": 42.47,
+    "lon": 19.36,
+    "precision": "locality",
+    "source": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D1%8F%D0%BD%D0%BE%D0%B2%2C_%D0%9C%D0%B0%D1%80%D0%BA%D0%BE",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://www.geonames.org/3195304/medun.html"
+  },
+  {
     "id": 220,
     "lat": 56.94889,
     "lon": 24.10639,
@@ -1740,6 +2227,54 @@ export const places=[
     "checked": "2026-12-11"
   },
   {
+    "id": 221,
+    "en": "Moscow, Russia",
+    "ru": "Москва, Россия",
+    "lat": 55.7558,
+    "lon": 37.6176,
+    "precision": "locality",
+    "source": "https://en.wikipedia.org/wiki/Aharon_Dolgopolsky",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://en.wikipedia.org/wiki/Moscow"
+  },
+  {
+    "id": 222,
+    "en": "Arraba, Israel",
+    "ru": "Арраба, Израиль",
+    "lat": 32.85,
+    "lon": 35.34,
+    "precision": "locality",
+    "source": "https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D1%85%D0%B8%D1%80_%D0%B0%D0%BB%D1%8C-%D0%A3%D0%BC%D0%B0%D1%80_%D0%B0%D0%B7-%D0%97%D0%B5%D0%B9%D0%B4%D0%B0%D0%BD%D0%B8",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://en.wikipedia.org/wiki/Arraba%2C_Israel"
+  },
+  {
+    "id": 223,
+    "en": "Mer, Loir-et-Cher, France",
+    "ru": "Мер, Луар и Шер, Франция",
+    "lat": 47.7075,
+    "lon": 1.50278,
+    "source": "https://huguenotsociety.org.za/wp-content/uploads/2021/03/huguenot_family_list-1.pdf#page=10",
+    "geoSource": "https://catalogue.bnf.fr/ark%3A/12148/cb15259410t",
+    "precision": "locality",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 224,
+    "en": "Kemerovo, Russia",
+    "ru": "Кемерово, Россия",
+    "lat": 55.35,
+    "lon": 86.09,
+    "precision": "locality",
+    "source": "https://en.wikipedia.org/wiki/Yevgeni_Grishkovetz",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://ungegn.un.org/dashboard/cities/details?id=1598"
+  },
+  {
     "id": 225,
     "lat": 48.8047,
     "lon": 2.1203,
@@ -1750,6 +2285,114 @@ export const places=[
     "precision": "building",
     "kind": "birth",
     "checked": "2026-12-11"
+  },
+  {
+    "id": 226,
+    "en": "Saint Petersburg, Russia",
+    "ru": "Санкт-Петербург (Ленинград), Россия",
+    "lat": 59.9375,
+    "lon": 30.30861,
+    "precision": "locality",
+    "source": "https://antropogenez.ru/author/4/p/3/",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://en.wikipedia.org/wiki/Saint_Petersburg"
+  },
+  {
+    "id": 230,
+    "en": "Moscow, Russia",
+    "ru": "Москва, Россия",
+    "lat": 55.7558,
+    "lon": 37.6176,
+    "precision": "locality",
+    "source": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B8%D1%82%D0%BE%D0%B2%2C_%D0%95%D0%B3%D0%BE%D1%80_%D0%98%D0%BB%D1%8C%D0%B8%D1%87",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://en.wikipedia.org/wiki/Moscow"
+  },
+  {
+    "id": 231,
+    "en": "Makarovka, Altai Krai, Russia",
+    "ru": "Макаровка, Алтайский край, Россия",
+    "lat": 52.283,
+    "lon": 79.417,
+    "precision": "locality",
+    "source": "https://www.domkino.tv/persons/3116",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://en.wikipedia.org/wiki/Makarovka%2C_Altai_Krai"
+  },
+  {
+    "id": 233,
+    "en": "Šibenik, Croatia",
+    "ru": "Шибеник, Хорватия",
+    "lat": 43.73417,
+    "lon": 15.89444,
+    "precision": "locality",
+    "source": "https://ru.wikipedia.org/wiki/%D0%92%D1%80%D0%B0%D0%BD%D1%87%D0%B8%D1%87%2C_%D0%90%D0%BD%D1%82%D1%83%D0%BD",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://en.wikipedia.org/wiki/%C5%A0ibenik"
+  },
+  {
+    "id": 234,
+    "en": "Šibenik, Croatia",
+    "ru": "Шибеник, Хорватия",
+    "lat": 43.73417,
+    "lon": 15.89444,
+    "precision": "locality",
+    "source": "https://ru.wikipedia.org/wiki/%D0%92%D1%80%D0%B0%D0%BD%D1%87%D0%B8%D1%87%2C_%D0%A4%D0%B0%D1%83%D1%81%D1%82",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://en.wikipedia.org/wiki/%C5%A0ibenik"
+  },
+  {
+    "id": 235,
+    "en": "Dsegh, Armenia",
+    "ru": "Дсех, Армения",
+    "lat": 40.96,
+    "lon": 44.65,
+    "precision": "locality",
+    "source": "https://haygirk.nla.am/upload/1941-/haygrakanutyun_1974.pdf#page=236",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://www.geonames.org/616742"
+  },
+  {
+    "id": 236,
+    "en": "Beacon, New York, USA",
+    "ru": "Бикон, Нью-Йорк, США",
+    "lat": 41.5,
+    "lon": -73.97,
+    "precision": "locality",
+    "source": "https://www.nui.ie/college/docs/citations/2010/nuim/DonofrioN.pdf#page=1",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://www.getty.edu/vow/TGNFullDisplay?english=Y&find=&nation=&place=nation&subjectid=2067986"
+  },
+  {
+    "id": 237,
+    "en": "Santa Monica, California, USA",
+    "ru": "Санта-Моника, Калифорния, США",
+    "lat": 34.02,
+    "lon": -118.49,
+    "precision": "locality",
+    "source": "https://en.wikipedia.org/wiki/Robert_Trujillo",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://www.laalmanac.com/SantaMonica/index.php"
+  },
+  {
+    "id": 242,
+    "en": "Rozhdestvenskoye, Novgorod Oblast, Russia",
+    "ru": "Рождественское, Новгородская область, Россия",
+    "lat": 58.32167,
+    "lon": 33.52417,
+    "precision": "locality",
+    "source": "https://library.mikluho-maclay.ru/wp-content/uploads/2021/06/ekspediczii-treh-vekov-28.06.pdf#page=9",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://regionum.ru/novgorodskaya-oblast/okulovskiy-rayon/yazykovo/"
   },
   {
     "id": 243,
@@ -1872,6 +2515,149 @@ export const places=[
     "checked": "2026-12-11"
   },
   {
+    "id": 261,
+    "en": "Kyoto, Japan",
+    "ru": "Киото, Япония",
+    "lat": 35.02,
+    "lon": 135.76,
+    "source": "https://entities.oclc.org/worldcat/entity/E39PBJpJ9RVjXy6r6cYQfVFBT3.html",
+    "geoSource": "https://www.geonames.org/1857910/kyoto.html",
+    "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 262,
+    "en": "Okazaki (Iga-chō), Japan",
+    "ru": "Окадзаки (Ига-тё), Япония",
+    "lat": 34.96,
+    "lon": 137.17,
+    "precision": "locality",
+    "source": "https://en.wikipedia.org/wiki/Hattori_Hanz%C5%8D",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://www.geodatos.net/en/coordinates/japan/okazaki"
+  },
+  {
+    "id": 264,
+    "en": "Near Lucan (probable), Ireland",
+    "ru": "Окрестности Лукана (предположительно), Ирландия",
+    "lat": 53.3567,
+    "lon": -6.4502,
+    "source": "https://www.limerick.ie/sites/default/files/media/documents/2020-04/lmhe-booklet-2019-proof.pdf#page=2",
+    "geoSource": "https://mymap.ie/dublin/lucan/about",
+    "precision": "probable",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 265,
+    "en": "Fayetteville, North Carolina, USA",
+    "ru": "Фейетвилл, Северная Каролина, США",
+    "lat": 35.05,
+    "lon": -78.88,
+    "precision": "locality",
+    "source": "https://www.govinfo.gov/content/pkg/CREC-2009-02-26/pdf/CREC-2009-02-26.pdf#page=86",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://en.wikipedia.org/wiki/Fayetteville%2C_North_Carolina"
+  },
+  {
+    "id": 266,
+    "en": "Scrooby (probable), United Kingdom",
+    "ru": "Скруби (предположительно), Великобритания",
+    "lat": 53.41047,
+    "lon": -1.02061,
+    "source": "https://www.nottinghamshire.gov.uk/media/2898304/william-brewster-commemorative-booklet-2020.pdf#page=4",
+    "geoSource": "https://mapcarta.com/17622336",
+    "precision": "probable",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 268,
+    "en": "Austerfield, United Kingdom",
+    "ru": "Остерфилд, Великобритания",
+    "lat": 53.44,
+    "lon": -1.01,
+    "precision": "locality",
+    "source": "https://academic.oup.com/american-national-biography/reference/63042/reference-article-abstract/570904966",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://www.geonames.org/7291235/austerfield.html"
+  },
+  {
+    "id": 269,
+    "en": "Stockholm, Sweden",
+    "ru": "Стокгольм, Швеция",
+    "lat": 59.33,
+    "lon": 18.07,
+    "precision": "locality",
+    "source": "https://www.tekniskamuseet.se/en/learn-more/swedish-inventors/emanuel-swedenborg/",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://ungegn.un.org/dashboard/cities/details?id=139"
+  },
+  {
+    "id": 270,
+    "en": "Byberry, Philadelphia, USA",
+    "ru": "Байберри, Филадельфия, США",
+    "lat": 40.1,
+    "lon": -75,
+    "precision": "locality",
+    "source": "https://academic.oup.com/american-national-biography/reference/63042/reference-article-abstract/570548949",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 271,
+    "en": "Wythe County, Virginia, USA",
+    "ru": "Округ Уит, Виргиния, США",
+    "lat": 36.95,
+    "lon": -81.08,
+    "precision": "region",
+    "source": "https://en.wikipedia.org/wiki/Stephen_F._Austin",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://en.wikipedia.org/wiki/Wythe_County%2C_Virginia"
+  },
+  {
+    "id": 272,
+    "en": "Boston, USA",
+    "ru": "Бостон, США",
+    "lat": 42.36028,
+    "lon": -71.05778,
+    "precision": "locality",
+    "source": "https://en.wikipedia.org/wiki/Oliver_Winchester",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://en.wikipedia.org/wiki/Boston"
+  },
+  {
+    "id": 273,
+    "en": "Ørsta, Norway",
+    "ru": "Эрста, Норвегия",
+    "lat": 62.2,
+    "lon": 6.13,
+    "precision": "locality",
+    "source": "https://en.wikipedia.org/wiki/Ivar_Aasen",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://www.geodatos.net/en/coordinates/norway/orsta"
+  },
+  {
+    "id": 274,
+    "en": "Palojoki, Finland",
+    "ru": "Палойоки, Финляндия",
+    "lat": 60.4223,
+    "lon": 24.865,
+    "precision": "locality",
+    "source": "https://museo-opas.fi/en/the-birthplace-of-aleksis-kivi/",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://museo-opas.fi/en/the-birthplace-of-aleksis-kivi/"
+  },
+  {
     "id": 275,
     "lat": 39.49306,
     "lon": -91.79056,
@@ -1882,6 +2668,89 @@ export const places=[
     "precision": "locality",
     "kind": "birth",
     "checked": "2026-12-11"
+  },
+  {
+    "id": 276,
+    "en": "Troy Grove, Illinois, USA",
+    "ru": "Трой-Гров, Иллинойс, США",
+    "lat": 41.49932,
+    "lon": -89.01986,
+    "precision": "locality",
+    "source": "https://en.wikipedia.org/wiki/Wild_Bill_Hickok",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/2806574"
+  },
+  {
+    "id": 277,
+    "en": "Ridley, Pennsylvania, USA",
+    "ru": "Ридли, Пенсильвания, США",
+    "lat": 39.88,
+    "lon": -75.33,
+    "precision": "locality",
+    "source": "https://en.wikipedia.org/wiki/John_Morton_%28American_politician%29",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 278,
+    "en": "Sammatti, Finland",
+    "ru": "Самматти, Финляндия",
+    "lat": 60.32,
+    "lon": 23.82,
+    "precision": "locality",
+    "source": "https://en.wikipedia.org/wiki/Elias_L%C3%B6nnrot",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://www.geonames.org/637835/sammatti.html"
+  },
+  {
+    "id": 279,
+    "en": "Wola Okrzejska, Poland",
+    "ru": "Воля-Окшейска, Польша",
+    "lat": 51.75,
+    "lon": 22.133,
+    "precision": "locality",
+    "source": "https://www.pap.pl/en/news/news%2C289418%2Cpolands-noble-laureate-literature-born-171-yrs-ago.html",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://en.wikipedia.org/wiki/Wola_Okrzejska"
+  },
+  {
+    "id": 280,
+    "en": "Al-Uyaynah, Saudi Arabia",
+    "ru": "Эль-Уяйна, Саудовская Аравия",
+    "lat": 24.9074,
+    "lon": 46.3846,
+    "precision": "locality",
+    "source": "https://centipedia.org/articles/muhammad-ibn-abd-al-wahhab",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://www.geonames.org/108787/al-uyaynah.html"
+  },
+  {
+    "id": 281,
+    "en": "Killaloe, Ireland",
+    "ru": "Киллало, Ирландия",
+    "lat": 52.81,
+    "lon": -8.44,
+    "precision": "locality",
+    "source": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/579677653",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://entities.oclc.org/worldcat/entity/E39PBJdCv83h3XdMb8yFXGxxDq.html"
+  },
+  {
+    "id": 284,
+    "en": "Boston, USA",
+    "ru": "Бостон, США",
+    "lat": 42.36028,
+    "lon": -71.05778,
+    "precision": "locality",
+    "source": "https://home.nps.gov/people/samuel-adams.htm",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://en.wikipedia.org/wiki/Boston"
   },
   {
     "id": 285,
@@ -1896,6 +2765,30 @@ export const places=[
     "checked": "2026-12-11"
   },
   {
+    "id": 286,
+    "en": "Oley Valley, Pennsylvania, USA",
+    "ru": "Долина Оли, Пенсильвания, США",
+    "lat": 40.39,
+    "lon": -75.79,
+    "precision": "region",
+    "source": "https://en.wikipedia.org/wiki/Daniel_Boone",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1198264"
+  },
+  {
+    "id": 287,
+    "en": "Braintree, Massachusetts, USA",
+    "ru": "Брейнтри, Массачусетс, США",
+    "lat": 42.22,
+    "lon": -71,
+    "precision": "locality",
+    "source": "https://www.whitehouse.gov/founding-fathers/",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://www.geonames.org/7257540/braintree.html"
+  },
+  {
     "id": 288,
     "lat": 55.43278,
     "lon": -4.635,
@@ -1906,6 +2799,30 @@ export const places=[
     "precision": "building",
     "kind": "birth",
     "checked": "2026-12-11"
+  },
+  {
+    "id": 289,
+    "en": "Kinderhook, New York, USA",
+    "ru": "Киндерхук, Нью-Йорк, США",
+    "lat": 42.4,
+    "lon": -73.7,
+    "precision": "locality",
+    "source": "https://2001-2009.state.gov/secretary/former/40895.htm",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/954619"
+  },
+  {
+    "id": 290,
+    "en": "New York City, USA",
+    "ru": "Нью-Йорк, США",
+    "lat": 40.7128,
+    "lon": -74.0061,
+    "precision": "locality",
+    "source": "https://en.wikipedia.org/wiki/Washington_Irving",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://en.wikipedia.org/wiki/New_York_City"
   },
   {
     "id": 291,
@@ -1932,6 +2849,18 @@ export const places=[
     "checked": "2026-12-11"
   },
   {
+    "id": 293,
+    "en": "Hynčice, Czechia",
+    "ru": "Гинчице, Чехия",
+    "lat": 49.61889,
+    "lon": 17.83528,
+    "precision": "locality",
+    "source": "https://fn.bmj.com/content/fetalneonatal/88/6/F537.full.pdf#page=1",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://en.wikipedia.org/wiki/Hyn%C4%8Dice_%28Vra%C5%BEn%C3%A9%29"
+  },
+  {
     "id": 294,
     "lat": 38.89417,
     "lon": -84.23278,
@@ -1952,6 +2881,41 @@ export const places=[
     "source": "https://en.wikipedia.org/wiki/Thomas_Edison",
     "geoSource": "https://en.wikipedia.org/wiki/Thomas_Alva_Edison_Birthplace",
     "precision": "building",
+    "kind": "birth",
+    "checked": "2026-12-11"
+  },
+  {
+    "id": 296,
+    "en": "Svartskär, Dalarna, Sweden",
+    "ru": "Свартшер, Даларна, Швеция",
+    "lat": 60.552401,
+    "lon": 15.83329,
+    "precision": "locality",
+    "source": "https://en.wikipedia.org/wiki/Georg_Stiernhielm",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://www.rotter.se/premium/svenska-ortnamn?orderby=namn&ordering=ASC&start=332400"
+  },
+  {
+    "id": 299,
+    "en": "Little Tallassee area near Wetumpka, Alabama, USA",
+    "ru": "Район Литл-Талласси близ Уэтампки, Алабама, США",
+    "lat": 32.60036,
+    "lon": -86.20772,
+    "precision": "region",
+    "source": "https://www.georgiaencyclopedia.org/articles/history-archaeology/alexander-mcgillivray-ca-1750-1793",
+    "kind": "birth",
+    "checked": "2026-12-11",
+    "geoSource": "https://openroadguide.com/marker/mcgillivray-plantation"
+  },
+  {
+    "id": 300,
+    "en": "Tosa District, Kōchi Prefecture, Japan",
+    "ru": "Уезд Тоса, Коти, Япония",
+    "lat": 33.50476,
+    "lon": 133.44475,
+    "precision": "region",
+    "source": "https://en.wikipedia.org/wiki/Fukuoka_Takachika",
     "kind": "birth",
     "checked": "2026-12-11"
   }
