@@ -3754,7 +3754,10 @@
     "557": "top/557.webp",
     "561": "top/561.webp",
     "599": "top/599.webp",
-    "610": "top/610.webp"
+    "610": "top/610.webp",
+    "654": "assets/manual-654.webp",
+    "655": "assets/manual-655.webp",
+    "657": "assets/manual-657.webp"
   },
   "manual": {
     "2": {
@@ -4854,6 +4857,27 @@
       "note": "Artistic reconstruction: exact appearance unknown",
       "original": "top/610.webp",
       "match": "catalog ID"
+    },
+    "654": {
+      "attribution": "Фото предоставлено редакцией Генопоиска",
+      "attributionEn": "Photograph supplied by Genopoisk",
+      "noteRu": "Фото предоставлено редакцией проекта",
+      "note": "Photograph supplied by project curator",
+      "publicationAuthorized": true
+    },
+    "655": {
+      "attribution": "Фото предоставлено редакцией Генопоиска",
+      "attributionEn": "Photograph supplied by Genopoisk",
+      "noteRu": "Фото предоставлено редакцией проекта",
+      "note": "Photograph supplied by project curator",
+      "publicationAuthorized": true
+    },
+    "657": {
+      "attribution": "Фото предоставлено редакцией Генопоиска",
+      "attributionEn": "Photograph supplied by Genopoisk",
+      "noteRu": "Фото предоставлено редакцией проекта",
+      "note": "Photograph supplied by project curator",
+      "publicationAuthorized": true
     }
   }
 }
