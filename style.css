@@ -58,3 +58,5 @@ body:has(.featured) .nav-add,.nav-add{background:#75dfc5;border:2px solid #a2f2d
 
 /* Consistent uncropped portrait frames. */
 .portrait{width:76px;height:95px}.featured-card img{width:96px;height:120px}.hero-person img{border-radius:8px!important;border:1px solid #d5ded9!important;box-shadow:none!important}
+
+.gp-brand-logo{width:36px;height:36px;object-fit:contain;flex:0 0 36px;vertical-align:middle;border:0;background:transparent}.tree-brand,.person-nav .brand{display:inline-flex;align-items:center;gap:8px}.tree-brand:first-letter{color:inherit}@media(max-width:560px){.gp-brand-logo{width:29px;height:29px;flex-basis:29px}}

@@ -32,6 +32,10 @@ const publicPeople=people.filter(p=>!p.unpublished);
 fs.writeFileSync(path.join(root,'data.js'),'window.HAPLO_SOURCE_COUNT='+sourcePeople.length+';\nwindow.HAPLO_RECORDS='+JSON.stringify(publicPeople)+';\n');
 fs.writeFileSync(path.join(root,'translations.js'),'window.HAPLO_TRANSLATIONS='+JSON.stringify(translations)+';\n');
 fs.writeFileSync(path.join(root,'photos.js'),'const PHOTOS='+JSON.stringify(photos)+';\nfor(const r of window.HAPLO_RECORDS||[]){if(PHOTOS.commons[r.id]){r.photo=PHOTOS.commons[r.id].local||PHOTOS.commons[r.id].url;r.photoCredit=PHOTOS.commons[r.id].credit;r.photoLicense=PHOTOS.commons[r.id].license;r.photoSource="Wikimedia Commons";r.photoAttribution=PHOTOS.commons[r.id].attribution;r.photoAttributionEn=PHOTOS.commons[r.id].attributionEn;r.photoLicenseUrl=PHOTOS.commons[r.id].licenseUrl;r.photoNote=PHOTOS.commons[r.id].note;r.photoNoteRu=PHOTOS.commons[r.id].noteRu}if(PHOTOS.local[r.id]){r.photo=PHOTOS.local[r.id];r.photoCredit=null;r.photoLicense=null;r.photoSource="Project archive"}if(PHOTOS.manual?.[r.id]){r.photoAttribution=PHOTOS.manual[r.id].attribution;r.photoAttributionEn=PHOTOS.manual[r.id].attributionEn;r.photoNote=PHOTOS.manual[r.id].note||r.photoNote;r.photoNoteRu=PHOTOS.manual[r.id].noteRu||r.photoNoteRu}}\n');
+// Static homepage alternatives always use the same portrait registry as the catalog.
+const homeFile=path.join(root,'index.html');
+const home=fs.readFileSync(homeFile,'utf8').replace(/(data-person-id="(\d+)"[^>]*><img src=")[^"]+(")/g,(match,lead,id,tail)=>{const src=photos.local[id]||photos.commons[id]?.local||photos.commons[id]?.url;return src?lead+src+tail:match;});
+fs.writeFileSync(homeFile,home);
 console.log(`Built ${publicPeople.length} public records; ${people.length-publicPeople.length} withheld`);
 
 await import('./build-person-pages.mjs');
