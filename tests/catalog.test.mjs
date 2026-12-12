@@ -17,7 +17,7 @@ test('supplemental FTDNAStat people have distinct IDs, sources and bilingual pro
 });
 
 test('every person has an ID, evidence URL and both language views',()=>{
- assert.equal(people.length,458);
+ assert.equal(people.length,461);
  assert.equal(new Set(people.map(p=>p.id)).size,people.length);
  for(const p of people){
   assert.ok(['Y','MT'].includes(p.type),`type ${p.id}`);
@@ -30,7 +30,7 @@ test('every person has an ID, evidence URL and both language views',()=>{
 });
 
 test('Y-DNA and mtDNA totals include verified additions',()=>{
- assert.equal(people.filter(p=>p.type==='Y').length,284);
+ assert.equal(people.filter(p=>p.type==='Y').length,287);
  assert.equal(people.filter(p=>p.type==='MT').length,174);
 });
 

@@ -7579,5 +7579,53 @@
     "urls": [
       "https://www.biorxiv.org/content/10.64898/2026.01.06.697880v1.full.pdf"
     ]
+  },
+  {
+    "id": 648,
+    "name": "Mika Häkkinen",
+    "years": "1968–",
+    "knownFor": "Formula One racing driver",
+    "type": "Y",
+    "group": "N",
+    "branch": "N-CTS3103",
+    "method": "reported Big Y test of paternal cousin; relationship supplied by curator",
+    "sample": "",
+    "status": "reported",
+    "source": "Curator attribution",
+    "urls": [
+      "https://www.familytreedna.com/public/Hakkinen?iframe=ydna-results-overview"
+    ]
+  },
+  {
+    "id": 649,
+    "name": "Adlan Varaev",
+    "years": "1962–2016",
+    "knownFor": "freestyle wrestler",
+    "type": "Y",
+    "group": "J2",
+    "branch": "J-M172",
+    "method": "local project test of son, reported by curator",
+    "sample": "",
+    "status": "reported",
+    "source": "Curator attribution",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=849.0"
+    ]
+  },
+  {
+    "id": 650,
+    "name": "Alexander Vinokurov",
+    "years": "1970–",
+    "knownFor": "entrepreneur and media investor",
+    "type": "Y",
+    "group": "I2",
+    "branch": "I2a2a1b",
+    "method": "personal test at Academy of DNA Genealogy, reported by curator",
+    "sample": "",
+    "status": "reported",
+    "source": "Curator attribution",
+    "urls": [
+      "https://dna-academy.ru/"
+    ]
   }
 ]
