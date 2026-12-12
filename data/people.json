@@ -4563,14 +4563,14 @@
     "years": "1299–1924",
     "knownFor": "Dynasty of the Ottoman sultans",
     "type": "Y",
-    "group": "R1a",
-    "branch": "R-Z93",
-    "method": "Reported paternal lineage in Arshba; historical attribution not independently verified",
+    "group": "J2",
+    "branch": "J-L581",
+    "method": "WGS of documented male-line descendant; 2022 ESHG abstract P19.061.A",
     "sample": "",
-    "status": "reported, unverified attribution",
-    "source": "Arshba",
+    "status": "reported",
+    "source": "European Journal of Human Genetics",
     "urls": [
-      "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
+      "https://www.nature.com/articles/s41431-021-01026-1"
     ]
   },
   {
@@ -6090,6 +6090,486 @@
     "source": "TopDNK",
     "urls": [
       "https://topdnk.ru/catalog/yakovlev/"
+    ]
+  },
+  {
+    "id": 555,
+    "name": "German Artamonov",
+    "years": "1966–",
+    "knownFor": "historian",
+    "type": "Y",
+    "group": "R1a",
+    "branch": "R-YP569",
+    "method": "published attribution; exact test modality not independently verified",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/artamonov/"
+    ]
+  },
+  {
+    "id": 556,
+    "name": "Anatoly Asaul",
+    "years": "1948–",
+    "knownFor": "economist",
+    "type": "Y",
+    "group": "I2",
+    "branch": "I-PH908",
+    "method": "published attribution; exact test modality not independently verified",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/asaul/"
+    ]
+  },
+  {
+    "id": 557,
+    "name": "Bay-Soltan son of Yunus",
+    "years": "d. 1902",
+    "knownFor": "healer and diarist",
+    "type": "Y",
+    "group": "J1",
+    "branch": "J-FTC22925",
+    "method": "published attribution; exact test modality not independently verified",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/bajsoltan/"
+    ]
+  },
+  {
+    "id": 558,
+    "name": "Alexander Bashirov",
+    "years": "1955–",
+    "knownFor": "actor and film director",
+    "type": "Y",
+    "group": "R1a",
+    "branch": "R-YP569",
+    "method": "published attribution; exact test modality not independently verified",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/bashirov/"
+    ]
+  },
+  {
+    "id": 559,
+    "name": "Grigory Bazlov",
+    "years": "1970–",
+    "knownFor": "ethnographer",
+    "type": "Y",
+    "group": "R1a",
+    "branch": "R-YP234",
+    "method": "published attribution; exact test modality not independently verified",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/bazlov/"
+    ]
+  },
+  {
+    "id": 560,
+    "name": "Pavel Brychkov",
+    "years": "1950–",
+    "knownFor": "writer",
+    "type": "Y",
+    "group": "I2",
+    "branch": "I-Y4882",
+    "method": "published attribution; exact test modality not independently verified",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/brychkov/"
+    ]
+  },
+  {
+    "id": 561,
+    "name": "Fyodor Goverdovsky",
+    "years": "c. 1430",
+    "knownFor": "Ryazan bishop’s boyar",
+    "type": "Y",
+    "group": "T",
+    "branch": "T-L131",
+    "method": "published attribution; exact test modality not independently verified",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/goverdovskij/"
+    ]
+  },
+  {
+    "id": 562,
+    "name": "Georgy Khizha",
+    "years": "1938–",
+    "knownFor": "statesman",
+    "type": "Y",
+    "group": "J1",
+    "branch": "J-FGC37479",
+    "method": "published attribution; exact test modality not independently verified",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/khizha/"
+    ]
+  },
+  {
+    "id": 563,
+    "name": "Vladimir Kulakov",
+    "years": "1948–",
+    "knownFor": "archaeologist",
+    "type": "Y",
+    "group": "R1a",
+    "branch": "R-YP270",
+    "method": "published attribution; exact test modality not independently verified",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/kulakov/"
+    ]
+  },
+  {
+    "id": 564,
+    "name": "Artyom Lebedenko",
+    "years": "1989–",
+    "knownFor": "entrepreneur and public figure",
+    "type": "Y",
+    "group": "R1a",
+    "branch": "R-YP569",
+    "method": "published attribution; exact test modality not independently verified",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/lebedenko/"
+    ]
+  },
+  {
+    "id": 565,
+    "name": "Vladimir Lipunov",
+    "years": "1952–",
+    "knownFor": "astrophysicist",
+    "type": "Y",
+    "group": "Q",
+    "branch": "Q-YP5097",
+    "method": "published attribution; exact test modality not independently verified",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/lipunov/"
+    ]
+  },
+  {
+    "id": 566,
+    "name": "Totraz Lolaev",
+    "years": "1937–",
+    "knownFor": "philosopher",
+    "type": "Y",
+    "group": "G2a",
+    "branch": "G-FGC719",
+    "method": "published attribution; exact test modality not independently verified",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/lolaev/"
+    ]
+  },
+  {
+    "id": 567,
+    "name": "Boris Luzin",
+    "years": "1948–",
+    "knownFor": "economist and entrepreneur",
+    "type": "Y",
+    "group": "O",
+    "branch": "O-Y26376",
+    "method": "published attribution; exact test modality not independently verified",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/luzin/"
+    ]
+  },
+  {
+    "id": 568,
+    "name": "Stepan Maynagashev",
+    "years": "1886–1920",
+    "knownFor": "ethnographer",
+    "type": "Y",
+    "group": "N",
+    "branch": "N-VL67",
+    "method": "published attribution; exact test modality not independently verified",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/majnagashev/"
+    ]
+  },
+  {
+    "id": 569,
+    "name": "Oleg Matveychev",
+    "years": "1970–",
+    "knownFor": "political scientist",
+    "type": "Y",
+    "group": "R1a",
+    "branch": "R-YP418",
+    "method": "published attribution; exact test modality not independently verified",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/matveychev/"
+    ]
+  },
+  {
+    "id": 570,
+    "name": "Vladimir Pobedinsky",
+    "years": "1960–",
+    "knownFor": "photographer",
+    "type": "Y",
+    "group": "I1",
+    "branch": "I-L121",
+    "method": "published attribution; exact test modality not independently verified",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/pobedinskij/"
+    ]
+  },
+  {
+    "id": 571,
+    "name": "Zakhar Prilepin",
+    "years": "1975–",
+    "knownFor": "writer",
+    "type": "Y",
+    "group": "N",
+    "branch": "N-L550",
+    "method": "published attribution; exact test modality not independently verified",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/prilepin/"
+    ]
+  },
+  {
+    "id": 572,
+    "name": "Dmitry Samusev",
+    "years": "1969–",
+    "knownFor": "entrepreneur",
+    "type": "Y",
+    "group": "R1a",
+    "branch": "R-YP4772",
+    "method": "published attribution; exact test modality not independently verified",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/samusev/"
+    ]
+  },
+  {
+    "id": 573,
+    "name": "Viktor Vlasov",
+    "years": "1886–1970",
+    "knownFor": "pediatrician",
+    "type": "Y",
+    "group": "R1a",
+    "branch": "R-Y2902",
+    "method": "published attribution; exact test modality not independently verified",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/vlasov/"
+    ]
+  },
+  {
+    "id": 574,
+    "name": "Bartłomiej Sienkiewicz",
+    "years": "1961–",
+    "knownFor": "Polish politician and author",
+    "type": "Y",
+    "group": "N",
+    "branch": "N-M231",
+    "method": "self-reported test",
+    "sample": "",
+    "status": "reported",
+    "source": "Newsweek",
+    "urls": [
+      "https://www.newsweek.pl/historia/wedzony-septentrion/ljhbq1e"
+    ]
+  },
+  {
+    "id": 575,
+    "name": "House of Blois-Champagne",
+    "years": "10th–14th c.",
+    "knownFor": "medieval French comital dynasty",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-Y45029",
+    "method": "reported descendant haplotypes",
+    "sample": "",
+    "status": "reported",
+    "source": "Forum attribution (secondary)",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.30"
+    ]
+  },
+  {
+    "id": 576,
+    "name": "Updegraff family",
+    "years": "17th c.",
+    "knownFor": "early Pennsylvania settler family",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-CTS9320",
+    "method": "reported family haplotypes",
+    "sample": "",
+    "status": "reported",
+    "source": "Forum attribution (secondary)",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.30"
+    ]
+  },
+  {
+    "id": 577,
+    "name": "Lotfi Zadeh",
+    "years": "1921–2017",
+    "knownFor": "mathematician and computer scientist",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-V22",
+    "method": "reported personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "Forum attribution (secondary)",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.30"
+    ]
+  },
+  {
+    "id": 578,
+    "name": "Alexander Nevsky",
+    "years": "1221–1263",
+    "knownFor": "prince of Novgorod and Vladimir",
+    "type": "Y",
+    "group": "N",
+    "branch": "N-VL11",
+    "method": "reported analysis of son’s remains",
+    "sample": "",
+    "status": "reported",
+    "source": "Forum attribution (secondary)",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=273.135"
+    ]
+  },
+  {
+    "id": 579,
+    "name": "Vladimir Voroshilov",
+    "years": "1930–2001",
+    "knownFor": "television director and presenter",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-Y134415",
+    "method": "reported prediction from paternal relatives",
+    "sample": "",
+    "status": "reported",
+    "source": "Forum attribution (secondary)",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.75"
+    ]
+  },
+  {
+    "id": 580,
+    "name": "Bertold Wiesner",
+    "years": "1901–1972",
+    "knownFor": "reproductive physiologist",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-Y446694",
+    "method": "reported descendant prediction",
+    "sample": "",
+    "status": "reported",
+    "source": "Forum attribution (secondary)",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.75"
+    ]
+  },
+  {
+    "id": 581,
+    "name": "Louis-Pierre Montbrun",
+    "years": "1770–1812",
+    "knownFor": "French cavalry general",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-FTC75225",
+    "method": "reported collateral-line tests",
+    "sample": "",
+    "status": "reported",
+    "source": "Forum attribution (secondary)",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.75"
+    ]
+  },
+  {
+    "id": 582,
+    "name": "Walter Chrysler",
+    "years": "1875–1940",
+    "knownFor": "automobile industrialist",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-S3003",
+    "method": "reported Y12 STR prediction",
+    "sample": "",
+    "status": "reported",
+    "source": "Forum attribution (secondary)",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.75"
+    ]
+  },
+  {
+    "id": 583,
+    "name": "Gamal Abdel Nasser",
+    "years": "1918–1970",
+    "knownFor": "president of Egypt",
+    "type": "Y",
+    "group": "J",
+    "branch": "J-PF2254",
+    "method": "reported paternal relative test",
+    "sample": "",
+    "status": "reported",
+    "source": "Forum attribution (secondary)",
+    "urls": [
+      "https://genoplot.com/discussions/topic/17179/famous-j2a-m410-persons"
+    ]
+  },
+  {
+    "id": 584,
+    "name": "Baal Shem Tov",
+    "years": "c. 1698–1760",
+    "knownFor": "founder of Hasidism",
+    "type": "Y",
+    "group": "J",
+    "branch": "J-Z43501",
+    "method": "reported descendant-line inference",
+    "sample": "",
+    "status": "reported",
+    "source": "Forum attribution (secondary)",
+    "urls": [
+      "https://genoplot.com/discussions/topic/17179/famous-j2a-m410-persons"
     ]
   }
 ]

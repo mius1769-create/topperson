@@ -57,7 +57,7 @@ test('published catalog has mtDNA H1af2 matches and a broad Y T group',()=>{
  vm.runInNewContext(fs.readFileSync(new URL('../display-records.js',import.meta.url),'utf8'),context);
  const people=context.window.HAPLO_DISPLAY_RECORDS;
  assert.deepEqual(Array.from(findMtKin(people,'H1af2').matches,x=>x.person.id),[249,250,251,259]);
- assert.equal(findBroadYKin(people,'T-M184',[{snp:'M184'}]).matches.length,5);
+ assert.equal(findBroadYKin(people,'T-M184',[{snp:'M184'}]).matches.length,6);
 });
 
 test('changed subclades cannot reuse an obsolete kinship path',()=>{
