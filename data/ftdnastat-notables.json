@@ -5483,19 +5483,21 @@
         "type": "Y",
         "group": "J",
         "branch": "J-Y23457",
-        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "method": "Discover placement; surname project also reports J-Y23161, precise genealogical connection not independently verified",
         "sample": "",
         "status": "reported",
         "source": "FTDNAStat",
         "urls": [
-          "https://ftdnastat.github.io/en/clade/j-m304/#notable"
+          "https://ftdnastat.github.io/en/clade/j-m304/#notable",
+          "https://www.familytreedna.com/public/Rothschild?iframe=ydna-results-overview"
         ],
-        "treeUrl": "https://discover.familytreedna.com/y-dna/J-Y23457/tree"
+        "treeUrl": "https://discover.familytreedna.com/y-dna/J-Y23457/tree",
+        "candidateBranch": "J-Y23161"
       },
       "translation": {
         "name": "Род Ротшильдов",
         "knownFor": "европейская банковская династия, основанная Майером Амшелем Ротшильдом",
-        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "method": "ветвь Discover; в фамильном проекте также указан J-Y23161, точная родственная связь отдельно не проверена",
         "sample": "",
         "status": "указано в источнике"
       },

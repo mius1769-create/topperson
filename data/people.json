@@ -1946,7 +1946,7 @@
     "type": "Y",
     "group": "E1b1b",
     "branch": "Y161794 / M81 branch",
-    "method": "same-surname tester",
+    "method": "reported surname-line hypothesis; not a personal test",
     "sample": "",
     "status": "probable",
     "source": "Eupedia",
@@ -7434,6 +7434,150 @@
     "source": "Published attribution",
     "urls": [
       "https://www.igenea.com/ru/famous-people/elvispresley"
+    ]
+  },
+  {
+    "id": 639,
+    "name": "Alexey Shchusev",
+    "years": "1873–1949",
+    "knownFor": "architect",
+    "type": "Y",
+    "group": "R1a",
+    "branch": "R-YP1363",
+    "method": "reported family-line reconstruction",
+    "sample": "",
+    "status": "probable",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=904.90"
+    ]
+  },
+  {
+    "id": 640,
+    "name": "Rinat Fakhretdinov",
+    "years": "1991–",
+    "knownFor": "mixed martial artist",
+    "type": "Y",
+    "group": "R1a",
+    "branch": "R-L1029",
+    "method": "Y37 STR prediction",
+    "sample": "",
+    "status": "probable",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=904.90"
+    ]
+  },
+  {
+    "id": 641,
+    "name": "Stanislav Drobyshevsky",
+    "years": "1978–",
+    "knownFor": "anthropologist",
+    "type": "Y",
+    "group": "R1a",
+    "branch": "R-YP6048",
+    "method": "tentative surname-line prediction; not a personal test",
+    "sample": "",
+    "status": "probable",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=904.75"
+    ]
+  },
+  {
+    "id": 642,
+    "name": "Nikolai Yankovsky",
+    "years": "1956–",
+    "knownFor": "geneticist",
+    "type": "Y",
+    "group": "R1a",
+    "branch": "R-L260",
+    "method": "published STR profile and prediction",
+    "sample": "",
+    "status": "probable",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=904.75"
+    ]
+  },
+  {
+    "id": 643,
+    "name": "Soslan Dzhanayev",
+    "years": "1987–",
+    "knownFor": "football goalkeeper",
+    "type": "Y",
+    "group": "J2",
+    "branch": "J-Z6049",
+    "method": "reported STR attribution",
+    "sample": "",
+    "status": "probable",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=849.105"
+    ]
+  },
+  {
+    "id": 644,
+    "name": "Bardi family",
+    "years": "13th–14th c.",
+    "knownFor": "Florentine banking family",
+    "type": "Y",
+    "group": "J2",
+    "branch": "J-Z631",
+    "method": "reported Y12 match; tentative",
+    "sample": "",
+    "status": "probable",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=849.105"
+    ]
+  },
+  {
+    "id": 645,
+    "name": "Karabakh khans",
+    "years": "1748–1822",
+    "knownFor": "rulers of Karabakh Khanate",
+    "type": "Y",
+    "group": "J2",
+    "branch": "J-Z2444",
+    "method": "Y37 prediction of reported descendant",
+    "sample": "",
+    "status": "probable",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=849.105"
+    ]
+  },
+  {
+    "id": 646,
+    "name": "Western Zhou royal house",
+    "years": "c. 1046–771 BCE",
+    "knownFor": "ruling house of ancient China",
+    "type": "Y",
+    "group": "N",
+    "branch": "N-F1998",
+    "method": "suspected royal clan lineage",
+    "sample": "",
+    "status": "probable",
+    "source": "TheYtree",
+    "urls": [
+      "https://www.theytree.com/treeintro/N-F1998"
+    ]
+  },
+  {
+    "id": 647,
+    "name": "Leonardo da Vinci",
+    "years": "1452–1519",
+    "knownFor": "Renaissance artist and inventor",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-M81",
+    "method": "tentative attribution from DNA on associated artefacts; identity not established",
+    "sample": "",
+    "status": "probable",
+    "source": "bioRxiv preprint",
+    "urls": [
+      "https://www.biorxiv.org/content/10.64898/2026.01.06.697880v1.full.pdf"
     ]
   }
 ]

@@ -35,7 +35,7 @@ test('confirmed branches replace old claims while candidates do not become tree 
  assert.equal(get(249).branch,'H1af2');
  assert.equal(get(249).candidateBranch,'H1af2a');
  assert.equal(get(259).branch,'H1af2');
- assert.equal(get(123).unpublished,true);
+ assert.equal(get(123).candidateBranch,'E-Y161794');
  assert.equal(get(125).unpublished,true);
  assert.equal(get(47).branch,get(47).group);
  assert.equal(get(47).candidateBranch,'I-CTS10228');
@@ -45,7 +45,7 @@ test('confirmed branches replace old claims while candidates do not become tree 
 
 test('D cases and owner-withheld records are absent from the built public data',()=>{
  const bundle=fs.readFileSync(new URL('../data.js',import.meta.url),'utf8');
- for(const id of [24,120,123,125,126,236,239,240,241])assert.doesNotMatch(bundle,new RegExp('"id":'+id+'[,}]'));
+ for(const id of [24,120,125,126,236,239,240,241])assert.doesNotMatch(bundle,new RegExp('"id":'+id+'[,}]'));
 });
 
 test('2026 recheck retains all 145 reviewed IDs and source provenance',()=>{
