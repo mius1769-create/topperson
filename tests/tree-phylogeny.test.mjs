@@ -18,3 +18,5 @@ test('catalog retains all records and separates unresolved ones',()=>{
 });
 
 test('Genopoisk profiles terminate at supplied clades',()=>{for(const [id,branch] of Object.entries({651:'R-M417',652:'J-PF1292',224:'G-S19451',654:'R0',655:'N-L1026',656:'R-M420',657:'R-YP728',658:'N-Y10932',659:'N-CTS8173'}))assert.equal(paths[id].at(-1),branch);});
+
+test('broad mtDNA assignments are attached at conservative ancestral nodes',()=>{assert.equal(paths[130].at(-1),'R');assert.deepEqual(paths[176],['RSRS']);});
