@@ -17,7 +17,7 @@ test('supplemental FTDNAStat people have distinct IDs, sources and bilingual pro
 });
 
 test('every person has an ID, evidence URL and both language views',()=>{
- assert.equal(people.length,352);
+ assert.equal(people.length,365);
  assert.equal(new Set(people.map(p=>p.id)).size,people.length);
  for(const p of people){
   assert.ok(['Y','MT'].includes(p.type),`type ${p.id}`);
@@ -30,8 +30,8 @@ test('every person has an ID, evidence URL and both language views',()=>{
 });
 
 test('Y-DNA and mtDNA totals include verified additions',()=>{
- assert.equal(people.filter(p=>p.type==='Y').length,179);
- assert.equal(people.filter(p=>p.type==='MT').length,173);
+ assert.equal(people.filter(p=>p.type==='Y').length,191);
+ assert.equal(people.filter(p=>p.type==='MT').length,174);
 });
 
 test('tree links are restricted to YFull and FTDNA Discover',()=>{

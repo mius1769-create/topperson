@@ -5883,5 +5883,213 @@
     ],
     "evidenceRow": 127,
     "evidenceName": "Bolesław II"
+  },
+  {
+    "id": 542,
+    "name": "Danilo Tironov",
+    "years": "1550–1599",
+    "knownFor": "court servant of Ivan IV",
+    "type": "Y",
+    "group": "N",
+    "branch": "N-Y155153",
+    "method": "patrilineal descendant; targeted SNP",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/tironov/"
+    ]
+  },
+  {
+    "id": 543,
+    "name": "Lidia Groth",
+    "years": "1947–",
+    "knownFor": "historian",
+    "type": "MT",
+    "group": "J",
+    "branch": "J1c",
+    "method": "published mitochondrial attribution",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/groth/"
+    ]
+  },
+  {
+    "id": 544,
+    "name": "Yuri Bogatyrev",
+    "years": "1947–1989",
+    "knownFor": "Soviet theatre and film actor",
+    "type": "Y",
+    "group": "N",
+    "branch": "N-Z1936",
+    "method": "STR prediction from male-line relatives",
+    "sample": "",
+    "status": "probable",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/bogatyrev/"
+    ]
+  },
+  {
+    "id": 545,
+    "name": "Ivan Bunin",
+    "years": "1870–1953",
+    "knownFor": "writer and Nobel laureate",
+    "type": "Y",
+    "group": "N",
+    "branch": "N-Y9022",
+    "method": "published family-line attribution",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/bunin/"
+    ]
+  },
+  {
+    "id": 546,
+    "name": "Pavel Florensky",
+    "years": "1882–1937",
+    "knownFor": "priest, theologian and philosopher",
+    "type": "Y",
+    "group": "N",
+    "branch": "N-Z1936",
+    "method": "published family-line attribution",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/florensky/"
+    ]
+  },
+  {
+    "id": 547,
+    "name": "Mikhail Frunze",
+    "years": "1885–1925",
+    "knownFor": "Soviet military commander",
+    "type": "Y",
+    "group": "R1a",
+    "branch": "R-L1029",
+    "method": "published family-line attribution",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/frunze/"
+    ]
+  },
+  {
+    "id": 548,
+    "name": "Yegor Letov",
+    "years": "1964–2008",
+    "knownFor": "rock musician, leader of Grazhdanskaya Oborona",
+    "type": "Y",
+    "group": "I1",
+    "branch": "I-Y6340",
+    "method": "test of brother",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/letov/"
+    ]
+  },
+  {
+    "id": 549,
+    "name": "Mikhail Sholokhov",
+    "years": "1905–1984",
+    "knownFor": "writer, Nobel laureate",
+    "type": "Y",
+    "group": "J1",
+    "branch": "J-Z1828",
+    "method": "published family-line attribution",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/sholokhov/"
+    ]
+  },
+  {
+    "id": 550,
+    "name": "Ilya Glazunov",
+    "years": "1930–2017",
+    "knownFor": "painter and educator",
+    "type": "Y",
+    "group": "R1a",
+    "branch": "R-Z280",
+    "method": "published attribution",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/glazunov/"
+    ]
+  },
+  {
+    "id": 551,
+    "name": "Ivan Horvat",
+    "years": "1713–1786",
+    "knownFor": "Russian imperial general",
+    "type": "Y",
+    "group": "I2",
+    "branch": "I-PH908",
+    "method": "published family-line attribution",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/horvat/"
+    ]
+  },
+  {
+    "id": 552,
+    "name": "Ivan Tkachenko",
+    "years": "1979–2011",
+    "knownFor": "ice hockey player",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-V13",
+    "method": "published attribution",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/tkachenko/"
+    ]
+  },
+  {
+    "id": 553,
+    "name": "Georgy Mosolov",
+    "years": "1926–2018",
+    "knownFor": "Soviet test pilot",
+    "type": "Y",
+    "group": "R1a",
+    "branch": "R-Y4135",
+    "method": "published attribution",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/mosolov/"
+    ]
+  },
+  {
+    "id": 554,
+    "name": "Prokofy Yakovlev",
+    "years": "c. 1610",
+    "knownFor": "Muscovite service nobleman",
+    "type": "Y",
+    "group": "R1b",
+    "branch": "R-S9891",
+    "method": "published family-line attribution",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/yakovlev/"
+    ]
   }
 ]
