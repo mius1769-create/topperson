@@ -7630,5 +7630,165 @@
       "https://dna-academy.ru/",
       "https://ftdnastat.github.io/en/clade/i-s11003/"
     ]
+  },
+  {
+    "id": 653,
+    "name": "Evgeny Grishkovets",
+    "years": "1967–",
+    "knownFor": "Playwright, writer and actor",
+    "type": "Y",
+    "group": "G2a",
+    "branch": "G-S19451",
+    "method": "DNA tested by Genopoisk",
+    "sample": "",
+    "status": "reported",
+    "source": "Genopoisk",
+    "urls": [
+      "https://genopoisk.ru/"
+    ],
+    "treeUrl": "https://www.yfull.com/tree/G-S19451/",
+    "genopoiskTested": true
+  },
+  {
+    "id": 651,
+    "name": "Pavel Derevyanko",
+    "years": "1976–",
+    "knownFor": "Actor",
+    "type": "Y",
+    "group": "R1a",
+    "branch": "R-M417",
+    "method": "DNA tested by Genopoisk",
+    "sample": "",
+    "status": "reported",
+    "source": "Genopoisk",
+    "urls": [
+      "https://genopoisk.ru/"
+    ],
+    "treeUrl": "https://www.yfull.com/tree/R-M417/",
+    "genopoiskTested": true
+  },
+  {
+    "id": 654,
+    "name": "Nina Baklanova",
+    "years": "—",
+    "knownFor": "Participant in a Genopoisk DNA study",
+    "type": "MT",
+    "group": "R0",
+    "branch": "R0",
+    "method": "DNA tested by Genopoisk",
+    "sample": "",
+    "status": "reported",
+    "source": "Genopoisk",
+    "urls": [
+      "https://genopoisk.ru/"
+    ],
+    "genopoiskTested": true
+  },
+  {
+    "id": 652,
+    "name": "Mikhail Kozhukhov",
+    "years": "1956–",
+    "knownFor": "Journalist and television presenter",
+    "type": "Y",
+    "group": "J2a",
+    "branch": "J-PF1292*",
+    "method": "DNA tested by Genopoisk",
+    "sample": "",
+    "status": "reported",
+    "source": "Genopoisk",
+    "urls": [
+      "https://genopoisk.ru/"
+    ],
+    "treeUrl": "https://www.yfull.com/tree/J-PF1292/",
+    "genopoiskTested": true
+  },
+  {
+    "id": 655,
+    "name": "Evgeny Norin",
+    "years": "—",
+    "knownFor": "Historian and publicist",
+    "type": "Y",
+    "group": "N1a",
+    "branch": "N-L1026*",
+    "method": "DNA tested by Genopoisk",
+    "sample": "",
+    "status": "reported",
+    "source": "Genopoisk",
+    "urls": [
+      "https://genopoisk.ru/"
+    ],
+    "treeUrl": "https://www.yfull.com/tree/N-L1026/",
+    "genopoiskTested": true
+  },
+  {
+    "id": 656,
+    "name": "Denis Grigoriev (Karandash)",
+    "years": "1981–",
+    "knownFor": "Rapper and musician",
+    "type": "Y",
+    "group": "R1a",
+    "branch": "R1a",
+    "method": "DNA tested by Genopoisk",
+    "sample": "",
+    "status": "reported",
+    "source": "Genopoisk",
+    "urls": [
+      "https://genopoisk.ru/"
+    ],
+    "genopoiskTested": true
+  },
+  {
+    "id": 657,
+    "name": "Pavel Reutov",
+    "years": "—",
+    "knownFor": "Historian and creator of the Russian Sentry channel",
+    "type": "Y",
+    "group": "R1a",
+    "branch": "R-YP728",
+    "method": "DNA tested by Genopoisk",
+    "sample": "",
+    "status": "reported",
+    "source": "Genopoisk",
+    "urls": [
+      "https://genopoisk.ru/"
+    ],
+    "treeUrl": "https://www.yfull.com/tree/R-YP728/",
+    "genopoiskTested": true
+  },
+  {
+    "id": 658,
+    "name": "Illarion Shakhovskoy",
+    "years": "—",
+    "knownFor": "Participant in a Genopoisk DNA study",
+    "type": "Y",
+    "group": "N1a",
+    "branch": "N-Y10932",
+    "method": "DNA tested by Genopoisk",
+    "sample": "",
+    "status": "reported",
+    "source": "Genopoisk",
+    "urls": [
+      "https://genopoisk.ru/"
+    ],
+    "treeUrl": "https://www.yfull.com/tree/N-Y10932/",
+    "genopoiskTested": true
+  },
+  {
+    "id": 659,
+    "name": "Yegor Kholmogorov",
+    "years": "1975–",
+    "knownFor": "Publicist and writer",
+    "type": "Y",
+    "group": "N1a",
+    "branch": "N-CTS8173",
+    "method": "DNA tested by Genopoisk",
+    "sample": "",
+    "status": "reported",
+    "source": "Genopoisk",
+    "urls": [
+      "https://genopoisk.ru/"
+    ],
+    "treeUrl": "https://www.yfull.com/tree/N-CTS8173/",
+    "genopoiskTested": true
   }
 ]

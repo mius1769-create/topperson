@@ -16,3 +16,5 @@ test('catalog retains all records and separates unresolved ones',()=>{
  let n=root;while(n.children.size&& !n.people.length)n=[...n.children.values()][0];
  assert.equal(n.name,'J-FTT109');
 });
+
+test('Genopoisk profiles terminate at supplied clades',()=>{for(const [id,branch] of Object.entries({651:'R-M417',652:'J-PF1292',653:'G-S19451',654:'R0',655:'N-L1026',656:'R-M420',657:'R-YP728',658:'N-Y10932',659:'N-CTS8173'}))assert.equal(paths[id].at(-1),branch);});

@@ -53,3 +53,5 @@ body:has(.featured) .nav-add,.nav-add{background:#75dfc5;border:2px solid #a2f2d
 .stats{grid-template-columns:repeat(4,minmax(0,1fr)) 2fr}
 @media(max-width:800px){.stats{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:480px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats>div:nth-child(2){border-right:0}}
+
+.genopoisk-badge{display:inline-block;width:fit-content;max-width:100%;margin:6px 0;padding:5px 10px;border:1px solid #168360;border-radius:999px;background:#e1f6ed;color:#085e43;font-size:12px;font-weight:700;line-height:1.35;}
