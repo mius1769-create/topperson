@@ -119,5 +119,5 @@ $('birth-to').min=minYear;$('birth-to').max=maxYear;$('birth-to').value=maxYear;
 $('birth-to').oninput=render;$('country').onchange=()=>{initialMap=true;render()};
 $('map-reset').onclick=()=>{$('country').value='';mapGroup='';$('birth-to').value=maxYear;$('filter').value='';$('dna').value='';category='all';initialMap=true;render()};
 $('map-dna-switch').querySelectorAll('button').forEach(b=>{b.onclick=()=>{if(mapDna===b.dataset.mapDna)return;mapDna=b.dataset.mapDna;mapGroup='';initialMap=true;pendingFocus=null;const url=new URL(location.href);url.searchParams.set('dna',mapDna);history.replaceState(null,'',url);render()}});
-$('filter').oninput=render;$('dna').onchange=render;$('switch-lang').onclick=()=>{lang=lang==='ru'?'en':'ru';localStorage.setItem('haplo-lang',lang);render()};render();
+$('filter').value=new URLSearchParams(location.search).get('q')||'';$('filter').oninput=render;$('dna').onchange=render;$('switch-lang').onclick=()=>{lang=lang==='ru'?'en':'ru';localStorage.setItem('haplo-lang',lang);render()};render();
 
