@@ -1,24 +1,29 @@
 {
   "sourceUrl": "https://genopoisk.ru/",
-  "checked": "2026-12-10",
+  "checked": "2026-12-12",
   "updates": {
     "224": {
       "person": {
-        "branch": "G2a",
+        "branch": "G-S19451",
         "source": "Genopoisk",
         "method": "public Genopoisk DNA result",
         "sample": "",
         "status": "reported by Genopoisk",
-        "urls": ["https://genopoisk.ru/"],
+        "urls": [
+          "https://genopoisk.ru/"
+        ],
         "reviewGrade": null,
-        "candidateBranch": null
+        "candidateBranch": null,
+        "group": "G2a",
+        "treeUrl": "https://www.yfull.com/tree/G-S19451/",
+        "genopoiskTested": true
       },
       "translation": {
         "name": "Евгений Гришковец",
         "knownFor": "писатель, драматург, режиссёр и актёр",
-        "method": "результат ДНК-теста опубликован Генопоиском",
+        "method": "ДНК-исследование проведено Генопоиском",
         "sample": "",
-        "status": "опубликовано Генопоиском"
+        "status": "по данным Генопоиска"
       },
       "biography": {
         "ru": [
@@ -39,23 +44,27 @@
         "id": 651,
         "name": "Pavel Derevyanko",
         "years": "1976–",
-        "knownFor": "Russian stage and screen actor",
+        "knownFor": "Actor",
         "type": "Y",
         "group": "R1a",
-        "branch": "R1a",
-        "method": "public Genopoisk DNA result",
+        "branch": "R-M417",
+        "method": "DNA tested by Genopoisk",
         "sample": "",
-        "status": "reported by Genopoisk",
+        "status": "reported",
         "source": "Genopoisk",
-        "urls": ["https://genopoisk.ru/"],
+        "urls": [
+          "https://genopoisk.ru/"
+        ],
+        "treeUrl": "https://www.yfull.com/tree/R-M417/",
+        "genopoiskTested": true,
         "noPhoto": true
       },
       "translation": {
         "name": "Павел Деревянко",
-        "knownFor": "российский актёр театра и кино",
-        "method": "результат ДНК-теста опубликован Генопоиском",
+        "knownFor": "Актёр",
+        "method": "ДНК-исследование проведено Генопоиском",
         "sample": "",
-        "status": "опубликовано Генопоиском"
+        "status": "по данным Генопоиска"
       },
       "biography": {
         "ru": [
@@ -74,23 +83,27 @@
         "id": 652,
         "name": "Mikhail Kozhukhov",
         "years": "1956–",
-        "knownFor": "Russian journalist, producer and travel presenter",
+        "knownFor": "Journalist and television presenter",
         "type": "Y",
         "group": "J2a",
-        "branch": "J2a",
-        "method": "public Genopoisk DNA result",
+        "branch": "J-PF1292*",
+        "method": "DNA tested by Genopoisk",
         "sample": "",
-        "status": "reported by Genopoisk",
+        "status": "reported",
         "source": "Genopoisk",
-        "urls": ["https://genopoisk.ru/"],
+        "urls": [
+          "https://genopoisk.ru/"
+        ],
+        "treeUrl": "https://www.yfull.com/tree/J-PF1292/",
+        "genopoiskTested": true,
         "noPhoto": true
       },
       "translation": {
         "name": "Михаил Кожухов",
-        "knownFor": "российский журналист, продюсер и ведущий программ о путешествиях",
-        "method": "результат ДНК-теста опубликован Генопоиском",
+        "knownFor": "Журналист и телеведущий",
+        "method": "ДНК-исследование проведено Генопоиском",
         "sample": "",
-        "status": "опубликовано Генопоиском"
+        "status": "по данным Генопоиска"
       },
       "biography": {
         "ru": [
@@ -102,6 +115,226 @@
           "He became widely known for travel programmes, including In Search of Adventure and Around the World."
         ],
         "source": "https://ru.wikipedia.org/wiki/Кожухов,_Михаил_Юрьевич"
+      }
+    },
+    {
+      "person": {
+        "id": 654,
+        "name": "Nina Baklanova",
+        "years": "—",
+        "knownFor": "Participant in a Genopoisk DNA study",
+        "type": "MT",
+        "group": "R0",
+        "branch": "R0",
+        "method": "DNA tested by Genopoisk",
+        "sample": "",
+        "status": "reported",
+        "source": "Genopoisk",
+        "urls": [
+          "https://genopoisk.ru/"
+        ],
+        "genopoiskTested": true,
+        "noPhoto": true
+      },
+      "translation": {
+        "name": "Нина Бакланова",
+        "knownFor": "Участница ДНК-исследования Генопоиска",
+        "method": "ДНК-исследование проведено Генопоиском",
+        "sample": "",
+        "status": "по данным Генопоиска"
+      },
+      "biography": {
+        "ru": [
+          "Нина Бакланова — участница днк-исследования генопоиска."
+        ],
+        "en": [
+          "Nina Baklanova — participant in a genopoisk dna study."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 655,
+        "name": "Evgeny Norin",
+        "years": "—",
+        "knownFor": "Historian and publicist",
+        "type": "Y",
+        "group": "N1a",
+        "branch": "N-L1026*",
+        "method": "DNA tested by Genopoisk",
+        "sample": "",
+        "status": "reported",
+        "source": "Genopoisk",
+        "urls": [
+          "https://genopoisk.ru/"
+        ],
+        "treeUrl": "https://www.yfull.com/tree/N-L1026/",
+        "genopoiskTested": true,
+        "noPhoto": true
+      },
+      "translation": {
+        "name": "Евгений Норин",
+        "knownFor": "Историк и публицист",
+        "method": "ДНК-исследование проведено Генопоиском",
+        "sample": "",
+        "status": "по данным Генопоиска"
+      },
+      "biography": {
+        "ru": [
+          "Евгений Норин — историк и публицист."
+        ],
+        "en": [
+          "Evgeny Norin — historian and publicist."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 656,
+        "name": "Denis Grigoriev (Karandash)",
+        "years": "1981–",
+        "knownFor": "Rapper and musician",
+        "type": "Y",
+        "group": "R1a",
+        "branch": "R1a",
+        "method": "DNA tested by Genopoisk",
+        "sample": "",
+        "status": "reported",
+        "source": "Genopoisk",
+        "urls": [
+          "https://genopoisk.ru/"
+        ],
+        "genopoiskTested": true,
+        "noPhoto": true
+      },
+      "translation": {
+        "name": "Денис Григорьев (Карандаш)",
+        "knownFor": "Рэпер и музыкант",
+        "method": "ДНК-исследование проведено Генопоиском",
+        "sample": "",
+        "status": "по данным Генопоиска"
+      },
+      "biography": {
+        "ru": [
+          "Денис Григорьев (Карандаш) — рэпер и музыкант."
+        ],
+        "en": [
+          "Denis Grigoriev (Karandash) — rapper and musician."
+        ],
+        "source": "https://www.afisha.ru/people/karandash-307697/"
+      }
+    },
+    {
+      "person": {
+        "id": 657,
+        "name": "Pavel Reutov",
+        "years": "—",
+        "knownFor": "Historian and creator of the Russian Sentry channel",
+        "type": "Y",
+        "group": "R1a",
+        "branch": "R-YP728",
+        "method": "DNA tested by Genopoisk",
+        "sample": "",
+        "status": "reported",
+        "source": "Genopoisk",
+        "urls": [
+          "https://genopoisk.ru/"
+        ],
+        "treeUrl": "https://www.yfull.com/tree/R-YP728/",
+        "genopoiskTested": true,
+        "noPhoto": true
+      },
+      "translation": {
+        "name": "Павел Реутов",
+        "knownFor": "Историк, публицист, автор канала «Часовой»",
+        "method": "ДНК-исследование проведено Генопоиском",
+        "sample": "",
+        "status": "по данным Генопоиска"
+      },
+      "biography": {
+        "ru": [
+          "Павел Реутов — историк, публицист, автор канала «часовой»."
+        ],
+        "en": [
+          "Pavel Reutov — historian and creator of the russian sentry channel."
+        ],
+        "source": "https://sponsr.ru/russiansentry/about/"
+      }
+    },
+    {
+      "person": {
+        "id": 658,
+        "name": "Illarion Shakhovskoy",
+        "years": "—",
+        "knownFor": "Participant in a Genopoisk DNA study",
+        "type": "Y",
+        "group": "N1a",
+        "branch": "N-Y10932",
+        "method": "DNA tested by Genopoisk",
+        "sample": "",
+        "status": "reported",
+        "source": "Genopoisk",
+        "urls": [
+          "https://genopoisk.ru/"
+        ],
+        "treeUrl": "https://www.yfull.com/tree/N-Y10932/",
+        "genopoiskTested": true,
+        "noPhoto": true
+      },
+      "translation": {
+        "name": "Илларион Шаховской",
+        "knownFor": "Участник ДНК-исследования Генопоиска",
+        "method": "ДНК-исследование проведено Генопоиском",
+        "sample": "",
+        "status": "по данным Генопоиска"
+      },
+      "biography": {
+        "ru": [
+          "Илларион Шаховской — участник днк-исследования генопоиска."
+        ],
+        "en": [
+          "Illarion Shakhovskoy — participant in a genopoisk dna study."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 659,
+        "name": "Yegor Kholmogorov",
+        "years": "1975–",
+        "knownFor": "Publicist and writer",
+        "type": "Y",
+        "group": "N1a",
+        "branch": "N-CTS8173",
+        "method": "DNA tested by Genopoisk",
+        "sample": "",
+        "status": "reported",
+        "source": "Genopoisk",
+        "urls": [
+          "https://genopoisk.ru/"
+        ],
+        "treeUrl": "https://www.yfull.com/tree/N-CTS8173/",
+        "genopoiskTested": true,
+        "noPhoto": true
+      },
+      "translation": {
+        "name": "Егор Холмогоров",
+        "knownFor": "Публицист, писатель, историк идей",
+        "method": "ДНК-исследование проведено Генопоиском",
+        "sample": "",
+        "status": "по данным Генопоиска"
+      },
+      "biography": {
+        "ru": [
+          "Егор Холмогоров — публицист, писатель, историк идей."
+        ],
+        "en": [
+          "Yegor Kholmogorov — publicist and writer."
+        ],
+        "source": "https://danilevsky.rhga.ru/authors/kholmogorov-e-s/"
       }
     }
   ]

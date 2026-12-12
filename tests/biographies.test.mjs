@@ -9,7 +9,7 @@ vm.runInNewContext(fs.readFileSync(new URL('../display-records.js',import.meta.u
 const shown=context.window.HAPLO_DISPLAY_RECORDS;
 
 test('every visible person has one or two paragraphs in Russian and English',()=>{
- assert.equal(shown.length,623);
+ assert.equal(shown.length,629);
  for(const person of shown){
   for(const lang of ['ru','en']){
    const paragraphs=person.biography?.[lang];

@@ -18,7 +18,7 @@ export const groupLabel=k=>{const [type,group]=k.split(':');return (type==='MT'?
 // Distinct fixed colors for every catalog group in each DNA mode.
 const colors={
  Y:{C:'#b46b30',H:'#987c4a',L:'#5d9ba4',A:'#8e4b25',D:'#866326',E:'#a03b48',G:'#247548',I:'#275b9b',J:'#946014',N:'#34793c',O:'#506d26',Q:'#636575',R1a:'#b52843',R1b:'#185c82',T:'#6b4c85'},
- MT:{U:'#9a6a22',A:'#a23b38',B:'#a95c17',C:'#84671b',H:'#146e56',I:'#307e83',J:'#255b9b',K:'#7152a1',L:'#8d376e',M:'#5e622b',R:'#b13d64',T:'#a05c42',V:'#356b36',W:'#5b687a',X:'#424a8a'}
+ MT:{U:'#9a6a22',A:'#a23b38',B:'#a95c17',C:'#84671b',H:'#146e56',I:'#307e83',J:'#255b9b',K:'#7152a1',L:'#8d376e',M:'#5e622b',R:'#b13d64',R0:'#9c477a',T:'#a05c42',V:'#356b36',W:'#5b687a',X:'#424a8a'}
 };
 export function groupColor(key){const [type,group]=key.split(':');return colors[type]?.[group]||'#475569'}
 export function mapDnaMode(requested,records,ids=null){

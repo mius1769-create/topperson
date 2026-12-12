@@ -1242,15 +1242,6 @@
     ],
     "source": null
   },
-  "123": {
-    "ru": [
-      "Франц Кафка — немецкоязычный писатель из Праги, автор романов «Процесс» и «Замок»."
-    ],
-    "en": [
-      "Franz Kafka was a German-language writer from Prague, known for The Trial and The Castle."
-    ],
-    "source": null
-  },
   "124": {
     "ru": [
       "Зинедин Зидан — Футболист.",
@@ -4183,6 +4174,15 @@
     ],
     "source": null
   },
+  "123": {
+    "ru": [
+      "Франц Кафка — немецкоязычный писатель из Праги, автор романов «Процесс» и «Замок»."
+    ],
+    "en": [
+      "Franz Kafka was a German-language writer from Prague, known for The Trial and The Castle."
+    ],
+    "source": null
+  },
   "648": {
     "ru": [
       "Мика Хаккинен — финский автогонщик, двукратный чемпион Формулы-1."
@@ -4209,90 +4209,5 @@
       "Alexander Vinokurov — entrepreneur and media investor."
     ],
     "source": null
-  },
-  "651": {
-    "ru": [
-      "Павел Деревянко — российский актёр театра, кино и телевидения.",
-      "Он известен ролями в российских фильмах и телесериалах, а также работой в театре."
-    ],
-    "en": [
-      "Pavel Derevyanko is a Russian stage, film and television actor.",
-      "He is known for roles in Russian films and television series as well as stage performances."
-    ],
-    "source": "https://ru.wikipedia.org/wiki/Деревянко,_Павел_Юрьевич"
-  },
-  "652": {
-    "ru": [
-      "Михаил Кожухов — российский журналист, продюсер и телеведущий.",
-      "Широкую известность ему принесли программы о путешествиях, в том числе «В поисках приключений» и «Вокруг света»."
-    ],
-    "en": [
-      "Mikhail Kozhukhov is a Russian journalist, producer and television presenter.",
-      "He became widely known for travel programmes, including In Search of Adventure and Around the World."
-    ],
-    "source": "https://ru.wikipedia.org/wiki/Кожухов,_Михаил_Юрьевич"
-  },
-  "653": {
-    "ru": [
-      "Евгений Гришковец — драматург, писатель и актёр."
-    ],
-    "en": [
-      "Evgeny Grishkovets — playwright, writer and actor."
-    ],
-    "source": "https://www.domkino.tv/persons/5384"
-  },
-  "654": {
-    "ru": [
-      "Нина Бакланова — участница днк-исследования генопоиска."
-    ],
-    "en": [
-      "Nina Baklanova — participant in a genopoisk dna study."
-    ],
-    "source": null
-  },
-  "655": {
-    "ru": [
-      "Евгений Норин — историк и публицист."
-    ],
-    "en": [
-      "Evgeny Norin — historian and publicist."
-    ],
-    "source": null
-  },
-  "656": {
-    "ru": [
-      "Денис Григорьев (Карандаш) — рэпер и музыкант."
-    ],
-    "en": [
-      "Denis Grigoriev (Karandash) — rapper and musician."
-    ],
-    "source": "https://www.afisha.ru/people/karandash-307697/"
-  },
-  "657": {
-    "ru": [
-      "Павел Реутов — историк, публицист, автор канала «часовой»."
-    ],
-    "en": [
-      "Pavel Reutov — historian and creator of the russian sentry channel."
-    ],
-    "source": "https://sponsr.ru/russiansentry/about/"
-  },
-  "658": {
-    "ru": [
-      "Илларион Шаховской — участник днк-исследования генопоиска."
-    ],
-    "en": [
-      "Illarion Shakhovskoy — participant in a genopoisk dna study."
-    ],
-    "source": null
-  },
-  "659": {
-    "ru": [
-      "Егор Холмогоров — публицист, писатель, историк идей."
-    ],
-    "en": [
-      "Yegor Kholmogorov — publicist and writer."
-    ],
-    "source": "https://danilevsky.rhga.ru/authors/kholmogorov-e-s/"
   }
 }

@@ -6,15 +6,15 @@ const translations=JSON.parse(fs.readFileSync(new URL('../data/translations.json
 const supplemental=JSON.parse(fs.readFileSync(new URL('../data/ftdnastat-notables.json',import.meta.url))).records;
 const genopoisk=JSON.parse(fs.readFileSync(new URL('../data/genopoisk-public.json',import.meta.url)));
 
-test('public Genopoisk results keep source attribution and broad branches',()=>{
- assert.deepEqual(genopoisk.records.map(x=>[x.person.id,x.person.branch]),[[651,'R1a'],[652,'J2a']]);
- assert.equal(genopoisk.updates[224].person.branch,'G2a');
+test('public Genopoisk results keep source attribution and submitted branches',()=>{
+ assert.deepEqual(genopoisk.records.map(x=>[x.person.id,x.person.branch]),[[651,'R-M417'],[652,'J-PF1292*'],[654,'R0'],[655,'N-L1026*'],[656,'R1a'],[657,'R-YP728'],[658,'N-Y10932'],[659,'N-CTS8173']]);
+ assert.equal(genopoisk.updates[224].person.branch,'G-S19451');
  for(const {person,translation,biography} of genopoisk.records){
   assert.equal(person.source,'Genopoisk');
   assert.deepEqual(person.urls,['https://genopoisk.ru/']);
-  assert.ok(person.noPhoto&&translation.name);
-  assert.equal(biography.ru.length,2);
-  assert.equal(biography.en.length,2);
+  assert.ok(person.genopoiskTested&&person.noPhoto&&translation.name);
+  assert.ok(biography.ru.length>=1&&biography.ru.length<=2);
+  assert.ok(biography.en.length>=1&&biography.en.length<=2);
  }
 });
 

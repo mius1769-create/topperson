@@ -3226,69 +3226,6 @@
       "method": "личный тест в Академии ДНК-генеалогии, по сообщению редактора",
       "sample": "",
       "status": "сообщение редактора"
-    },
-    "651": {
-      "name": "Павел Деревянко",
-      "knownFor": "Актёр",
-      "method": "ДНК-исследование проведено Генопоиском",
-      "sample": "",
-      "status": "по данным Генопоиска"
-    },
-    "652": {
-      "name": "Михаил Кожухов",
-      "knownFor": "Журналист и телеведущий",
-      "method": "ДНК-исследование проведено Генопоиском",
-      "sample": "",
-      "status": "по данным Генопоиска"
-    },
-    "653": {
-      "name": "Евгений Гришковец",
-      "knownFor": "Драматург, писатель и актёр",
-      "method": "ДНК-исследование проведено Генопоиском",
-      "sample": "",
-      "status": "по данным Генопоиска"
-    },
-    "654": {
-      "name": "Нина Бакланова",
-      "knownFor": "Участница ДНК-исследования Генопоиска",
-      "method": "ДНК-исследование проведено Генопоиском",
-      "sample": "",
-      "status": "по данным Генопоиска"
-    },
-    "655": {
-      "name": "Евгений Норин",
-      "knownFor": "Историк и публицист",
-      "method": "ДНК-исследование проведено Генопоиском",
-      "sample": "",
-      "status": "по данным Генопоиска"
-    },
-    "656": {
-      "name": "Денис Григорьев (Карандаш)",
-      "knownFor": "Рэпер и музыкант",
-      "method": "ДНК-исследование проведено Генопоиском",
-      "sample": "",
-      "status": "по данным Генопоиска"
-    },
-    "657": {
-      "name": "Павел Реутов",
-      "knownFor": "Историк, публицист, автор канала «Часовой»",
-      "method": "ДНК-исследование проведено Генопоиском",
-      "sample": "",
-      "status": "по данным Генопоиска"
-    },
-    "658": {
-      "name": "Илларион Шаховской",
-      "knownFor": "Участник ДНК-исследования Генопоиска",
-      "method": "ДНК-исследование проведено Генопоиском",
-      "sample": "",
-      "status": "по данным Генопоиска"
-    },
-    "659": {
-      "name": "Егор Холмогоров",
-      "knownFor": "Публицист, писатель, историк идей",
-      "method": "ДНК-исследование проведено Генопоиском",
-      "sample": "",
-      "status": "по данным Генопоиска"
     }
   },
   "en": {
@@ -4869,69 +4806,6 @@
       "method": "Analysis of remains with proposed historical identification",
       "sample": "PIAST06",
       "status": "probable"
-    },
-    "651": {
-      "name": "Pavel Derevyanko",
-      "knownFor": "Actor",
-      "method": "DNA tested by Genopoisk",
-      "sample": "",
-      "status": "reported by Genopoisk"
-    },
-    "652": {
-      "name": "Mikhail Kozhukhov",
-      "knownFor": "Journalist and television presenter",
-      "method": "DNA tested by Genopoisk",
-      "sample": "",
-      "status": "reported by Genopoisk"
-    },
-    "653": {
-      "name": "Evgeny Grishkovets",
-      "knownFor": "Playwright, writer and actor",
-      "method": "DNA tested by Genopoisk",
-      "sample": "",
-      "status": "reported by Genopoisk"
-    },
-    "654": {
-      "name": "Nina Baklanova",
-      "knownFor": "Participant in a Genopoisk DNA study",
-      "method": "DNA tested by Genopoisk",
-      "sample": "",
-      "status": "reported by Genopoisk"
-    },
-    "655": {
-      "name": "Evgeny Norin",
-      "knownFor": "Historian and publicist",
-      "method": "DNA tested by Genopoisk",
-      "sample": "",
-      "status": "reported by Genopoisk"
-    },
-    "656": {
-      "name": "Denis Grigoriev (Karandash)",
-      "knownFor": "Rapper and musician",
-      "method": "DNA tested by Genopoisk",
-      "sample": "",
-      "status": "reported by Genopoisk"
-    },
-    "657": {
-      "name": "Pavel Reutov",
-      "knownFor": "Historian and creator of the Russian Sentry channel",
-      "method": "DNA tested by Genopoisk",
-      "sample": "",
-      "status": "reported by Genopoisk"
-    },
-    "658": {
-      "name": "Illarion Shakhovskoy",
-      "knownFor": "Participant in a Genopoisk DNA study",
-      "method": "DNA tested by Genopoisk",
-      "sample": "",
-      "status": "reported by Genopoisk"
-    },
-    "659": {
-      "name": "Yegor Kholmogorov",
-      "knownFor": "Publicist and writer",
-      "method": "DNA tested by Genopoisk",
-      "sample": "",
-      "status": "reported by Genopoisk"
     }
   }
 }
