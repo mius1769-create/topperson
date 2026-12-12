@@ -25,7 +25,7 @@ if(/actor|actress|singer|musician|composer|writer|poet|artist|director|novelist|
 if(/king|queen|emperor|empress|dynasty|pharaoh|monarch|medieval|ancient|корол|император|цариц|царь|династи|фараон|средневеков|древн/iu.test(v))t.push('history');
 return t.length?t:['other']}
 function sourceLink(url,label){const a=el('a',label);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a}
-function profileLink(p,label){const a=el('a',label);a.href='tree.html?person='+p.id;return a}
+function profileLink(p,label){const a=el('a',label);a.href='person/'+p.id+'/';return a}
 function selectOptions(node,rows,first){const old=node.value;node.replaceChildren(new Option(first,''),...rows.map(([key,label])=>new Option(label,key)));if(rows.some(([key])=>key===old))node.value=old}
 function modeRows(){return people.filter(p=>p.type===mapDna&&locById.has(p.id))}
 function mapControls(){
@@ -114,7 +114,7 @@ function render(){const t=labels[lang],m=mapCopy[lang];document.documentElement.
 
  if(layer&&initialMap&&visibleRows.length){map.fitBounds(visibleRows.map(({loc})=>[loc.lat,loc.lon]),{padding:[35,35],maxZoom:5});initialMap=false}drawMarkers();return}
  $('count').textContent=rows.length?t.count+': '+rows.length:t.empty;
- for(const p of rows){const v=localized(p),a=el('a');a.className='catalog-profile';a.href='tree.html?person='+p.id;if(p.photo){const img=el('img');img.src=p.photo;img.alt='';img.loading='lazy';a.append(img)}a.append(el('h3',v.name),el('small',p.years||''),el('p',p.branch+' · '+(p.type==='Y'?'Y-DNA':'mtDNA')),el('p',v.knownFor||''),el('small',window.HAPLO_REVIEW_STATUS?.(p.reviewGrade,lang)||v.status||''));if(p.genopoiskTested){const badge=el('span',lang==='ru'?'Протестированы в Генопоиске':'Tested by Genopoisk');badge.className='genopoisk-badge';a.append(badge)}if(p.photoNote)a.append(el('small',lang==='ru'?p.photoNoteRu:p.photoNote));const shell=el('div');shell.className='catalog-card-shell';shell.append(a,window.HAPLO_CORRECTION_BUTTON({...p,name:v.name},lang));$('grid').append(shell)}}
+ for(const p of rows){const v=localized(p),a=el('a');a.className='catalog-profile';a.href='person/'+p.id+'/';if(p.photo){const img=el('img');img.src=p.photo;img.alt='';img.loading='lazy';a.append(img)}a.append(el('h3',v.name),el('small',p.years||''),el('p',p.branch+' · '+(p.type==='Y'?'Y-DNA':'mtDNA')),el('p',v.knownFor||''),el('small',window.HAPLO_REVIEW_STATUS?.(p.reviewGrade,lang)||v.status||''));if(p.genopoiskTested){const badge=el('span',lang==='ru'?'Протестированы в Генопоиске':'Tested by Genopoisk');badge.className='genopoisk-badge';a.append(badge)}if(p.photoNote)a.append(el('small',lang==='ru'?p.photoNoteRu:p.photoNote));const shell=el('div');shell.className='catalog-card-shell';shell.append(a,window.HAPLO_CORRECTION_BUTTON({...p,name:v.name},lang));$('grid').append(shell)}}
 $('birth-to').min=minYear;$('birth-to').max=maxYear;$('birth-to').value=maxYear;
 $('birth-to').oninput=render;$('country').onchange=()=>{initialMap=true;render()};
 $('map-reset').onclick=()=>{$('country').value='';mapGroup='';$('birth-to').value=maxYear;$('filter').value='';$('dna').value='';category='all';initialMap=true;render()};

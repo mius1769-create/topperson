@@ -180,8 +180,8 @@ function renderMatch(match,ageInfo,userLine){
  const person=match.person,card=el('article','kin-card');
  card.tabIndex=0;card.id='kin-person-'+person.id;
  card.setAttribute('aria-label',`${t().open}: ${label(person)}`);
- card.addEventListener('click',event=>{if(event.target.closest('a,details,summary,button'))return;location.href=`tree.html?person=${person.id}`});
- card.addEventListener('keydown',event=>{if(event.key==='Enter'&&!event.target.closest('a,details,summary,button'))location.href=`tree.html?person=${person.id}`});
+ card.addEventListener('click',event=>{if(event.target.closest('a,details,summary,button'))return;location.href=`person/${person.id}/`});
+ card.addEventListener('keydown',event=>{if(event.key==='Enter'&&!event.target.closest('a,details,summary,button'))location.href=`person/${person.id}/`});
  const photo=person.photo?el('img','kin-photo'):el('span','kin-photo kin-initial',label(person).slice(0,1));
  if(person.photo){photo.src=person.photo;photo.alt='';photo.loading='lazy';photo.onerror=()=>{photo.onerror=null;photo.src=person.fallbackPortrait}}
  const body=el('div','kin-body'),head=el('div','kin-title');head.append(el('h3','',label(person)),el('span','kin-years',years(person)));body.append(head);if(person.photoNote)body.append(el('p','kin-method',lang==='ru'?person.photoNoteRu:person.photoNote));
@@ -209,7 +209,7 @@ function renderMatch(match,ageInfo,userLine){
  body.append(relation);
  if(match.anchorSource){const a=el('a','',lang==='ru'?'Источник сопоставления ветви ↗':'Branch placement source ↗');a.href=match.anchorSource;a.target='_blank';a.rel='noopener noreferrer';relation.append(a)}
  if(person.method)body.append(el('p','kin-method',`${t().methodLabel}: ${translations[lang]?.[person.id]?.method||person.method}`));
- const links=el('div','kin-links'),profile=el('a','',t().open);profile.href=`tree.html?person=${person.id}`;links.append(profile);
+ const links=el('div','kin-links'),profile=el('a','',t().open);profile.href=`person/${person.id}/`;links.append(profile);
  if(ageInfo?.url){const source=el('a','','FTDNAStat ↗');source.href=ageInfo.url;source.target='_blank';source.rel='noopener noreferrer';links.append(source)}
  body.append(links,window.HAPLO_CORRECTION_BUTTON({...person,name:translations[lang]?.[person.id]?.name||person.name},lang));card.append(photo,body);return card;
 }
