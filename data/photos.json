@@ -7,12 +7,30 @@
       "source": "Wikimedia Commons",
       "local": "assets/commons-2.jpg"
     },
+    "3": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Richard_III_portrait.jpg/250px-Richard_III_portrait.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Richard_III_portrait.jpg",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "artist": "Barthel II",
+      "attribution": "Barthel II",
+      "attributionEn": "Barthel II"
+    },
     "4": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/StalinCropped1943.jpg/330px-StalinCropped1943.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "credit": "https://commons.wikimedia.org/wiki/File:StalinCropped1943.jpg",
       "license": "Public domain",
       "source": "Wikimedia Commons",
       "local": "assets/commons-4.jpg"
+    },
+    "5": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Al_Capone.jpg/250px-Al_Capone.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Al_Capone.jpg",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "artist": "Pennsylvania Department of Corrections / FBI",
+      "attribution": "Pennsylvania Department of Corrections / FBI",
+      "attributionEn": "Pennsylvania Department of Corrections / FBI"
     },
     "7": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Richard_Stockton%2C_Class_of_1779_%281764-1828%29.jpg/500px-Richard_Stockton%2C_Class_of_1779_%281764-1828%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -62,6 +80,25 @@
       "license": "CC BY-SA 3.0",
       "source": "Wikimedia Commons",
       "local": "assets/portrait-13.jpg"
+    },
+    "14": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/JakeGyllenhaal-byPhilipRomano.jpg/250px-JakeGyllenhaal-byPhilipRomano.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:JakeGyllenhaal-byPhilipRomano.jpg",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "artist": "PhilipRomanoPhoto",
+      "attribution": "PhilipRomanoPhoto",
+      "attributionEn": "PhilipRomanoPhoto",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "15": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Portrait_of_Birger_Jarl.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Portrait_of_Birger_Jarl.jpg",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "artist": "Unknown artist",
+      "attribution": "Unknown artist",
+      "attributionEn": "Unknown artist"
     },
     "16": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Eric_of_Sweden_%281251%29_effigy_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -132,6 +169,15 @@
       "license": "Public domain",
       "source": "Wikimedia Commons",
       "local": "assets/portrait-26.jpg"
+    },
+    "27": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Leo_Tolstoy%2C_portrait.jpg/250px-Leo_Tolstoy%2C_portrait.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Leo_Tolstoy%2C_portrait.jpg",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "artist": "Sass, Moscow",
+      "attribution": "Sass, Moscow",
+      "attributionEn": "Sass, Moscow"
     },
     "28": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Chester_A._Arthur_by_Abraham_Bogardus_%28cropped%29_%282%29.jpg/960px-Chester_A._Arthur_by_Abraham_Bogardus_%28cropped%29_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -231,6 +277,25 @@
       "source": "Wikimedia Commons",
       "local": "assets/portrait-41.jpg"
     },
+    "42": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Bill_Clinton%2C_President_of_the_United_States.jpg/250px-Bill_Clinton%2C_President_of_the_United_States.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Bill_Clinton%2C_President_of_the_United_States.jpg",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "artist": "Office of President Bill Clinton",
+      "attribution": "Office of President Bill Clinton",
+      "attributionEn": "Office of President Bill Clinton"
+    },
+    "43": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Sting_2009_portrait.jpg/250px-Sting_2009_portrait.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Sting_2009_portrait.jpg",
+      "license": "CC BY 3.0",
+      "source": "Wikimedia Commons",
+      "artist": "David Shankbone",
+      "attribution": "David Shankbone",
+      "attributionEn": "David Shankbone",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+    },
     "44": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/James_Monroe_White_House_portrait_1819_%28cropped%29%282%29.jpg/960px-James_Monroe_White_House_portrait_1819_%28cropped%29%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "credit": "https://commons.wikimedia.org/wiki/File:James_Monroe_White_House_portrait_1819_(cropped)(2).jpg",
@@ -244,6 +309,15 @@
       "license": "Public domain",
       "source": "Wikimedia Commons",
       "local": "assets/portrait-45.jpg"
+    },
+    "46": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Portrait_of_Martin_Luther_at_his_Desk.jpg/250px-Portrait_of_Martin_Luther_at_his_Desk.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Portrait_of_Martin_Luther_at_his_Desk.jpg",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "artist": "Unknown artist",
+      "attribution": "Unknown artist",
+      "attributionEn": "Unknown artist"
     },
     "47": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/TF_62_2304_Nr001.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -265,6 +339,16 @@
       "license": "Public domain",
       "source": "Wikimedia Commons",
       "local": "assets/portrait-49.jpg"
+    },
+    "50": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Bill.Gates.jpg/250px-Bill.Gates.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Bill.Gates.jpg",
+      "license": "CC BY 3.0",
+      "source": "Wikimedia Commons",
+      "artist": "Stanford Precourt Institute for Energy",
+      "attribution": "Stanford Precourt Institute for Energy",
+      "attributionEn": "Stanford Precourt Institute for Energy",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
     },
     "51": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Actor_Vince_Vaughn_%282025%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -336,6 +420,25 @@
       "source": "Wikimedia Commons",
       "local": "assets/portrait-62.jpg"
     },
+    "63": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Dustin_Hoffman_Cannes_2017.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Dustin_Hoffman_Cannes_2017.jpg",
+      "license": "CC BY-SA 3.0",
+      "source": "Wikimedia Commons",
+      "artist": "Georges Biard",
+      "attribution": "Georges Biard",
+      "attributionEn": "Georges Biard",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "64": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Mohammed_bin_Rashid_Al_Maktoum.jpg/250px-Mohammed_bin_Rashid_Al_Maktoum.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Mohammed_bin_Rashid_Al_Maktoum.jpg",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "artist": "International Monetary Fund",
+      "attribution": "International Monetary Fund",
+      "attributionEn": "International Monetary Fund"
+    },
     "65": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Milorad_Dodik_2026_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "credit": "https://commons.wikimedia.org/wiki/File:Milorad_Dodik_2026_(cropped).jpg",
@@ -397,6 +500,26 @@
       "source": "Wikimedia Commons",
       "local": "assets/portrait-72.jpg"
     },
+    "73": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Adam_Sandler.jpg/250px-Adam_Sandler.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Adam_Sandler.jpg",
+      "license": "CC BY-SA 2.0",
+      "source": "Wikimedia Commons",
+      "artist": "Mario Antonio Pena Zapatería",
+      "attribution": "Mario Antonio Pena Zapatería",
+      "attributionEn": "Mario Antonio Pena Zapatería",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    "74": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Ben_Affleck_2012.jpg/250px-Ben_Affleck_2012.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Ben_Affleck_2012.jpg",
+      "license": "CC BY 2.0",
+      "source": "Wikimedia Commons",
+      "artist": "Elen Nivrae",
+      "attribution": "Elen Nivrae",
+      "attributionEn": "Elen Nivrae",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
     "75": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Casey_Affleck_at_the_83rd_Venice_International_Film_Festival.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "credit": "https://commons.wikimedia.org/wiki/File:Casey_Affleck_at_the_83rd_Venice_International_Film_Festival.jpg",
@@ -424,6 +547,15 @@
       "license": "Public domain",
       "source": "Wikimedia Commons",
       "local": "assets/portrait-79.png"
+    },
+    "81": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Nikolay_Przhevalsky_photoportrait_and_signature.jpg/250px-Nikolay_Przhevalsky_photoportrait_and_signature.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Nikolay_Przhevalsky_photoportrait_and_signature.jpg",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "artist": "Unknown photographer",
+      "attribution": "Unknown photographer",
+      "attributionEn": "Unknown photographer"
     },
     "83": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/%D0%A4%D0%BE%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%8F_%D0%90%D1%80%D1%81%D0%B5%D0%BD%D1%8C%D0%B5%D0%B2%D0%B0_%D0%92_%D0%9A_%D0%B4%D0%BE_1917_%D0%B3%D0%BE%D0%B4%D0%B0.jpg/960px-%D0%A4%D0%BE%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%8F_%D0%90%D1%80%D1%81%D0%B5%D0%BD%D1%8C%D0%B5%D0%B2%D0%B0_%D0%92_%D0%9A_%D0%B4%D0%BE_1917_%D0%B3%D0%BE%D0%B4%D0%B0.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -453,6 +585,25 @@
       "source": "Wikimedia Commons",
       "local": "assets/portrait-86.png"
     },
+    "87": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Evgeny_Mironov2.jpg/250px-Evgeny_Mironov2.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Evgeny_Mironov2.jpg",
+      "license": "CC BY-SA 3.0",
+      "source": "Wikimedia Commons",
+      "artist": "Zimin.V.G.",
+      "attribution": "Zimin.V.G.",
+      "attributionEn": "Zimin.V.G.",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "88": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Francis_drake_picture_2025.jpg/250px-Francis_drake_picture_2025.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Francis_drake_picture_2025.jpg",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "artist": "Jodocus Hondius",
+      "attribution": "Jodocus Hondius",
+      "attributionEn": "Jodocus Hondius"
+    },
     "90": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/David_Hume_Ramsay.jpg/960px-David_Hume_Ramsay.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "credit": "https://commons.wikimedia.org/wiki/File:David_Hume_Ramsay.jpg",
@@ -460,12 +611,31 @@
       "source": "Wikimedia Commons",
       "local": "assets/portrait-90.jpg"
     },
+    "91": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Tom_Hanks_face.jpg/250px-Tom_Hanks_face.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Tom_Hanks_face.jpg",
+      "license": "CC BY-SA 3.0",
+      "source": "Wikimedia Commons",
+      "artist": "Angela George",
+      "attribution": "Angela George",
+      "attributionEn": "Angela George",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
     "92": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Anderson_Cooper_%2844675408934%29_%28cropped%29.jpg/960px-Anderson_Cooper_%2844675408934%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "credit": "https://commons.wikimedia.org/wiki/File:Anderson_Cooper_(44675408934)_(cropped).jpg",
       "license": "CC BY-SA 2.0",
       "source": "Wikimedia Commons",
       "local": "assets/portrait-92.jpg"
+    },
+    "93": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Nikola_Tesla_%281856-1943%29_early_portrait.jpg/250px-Nikola_Tesla_%281856-1943%29_early_portrait.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Nikola_Tesla_(1856-1943)_early_portrait.jpg",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "artist": "Unknown photographer",
+      "attribution": "Unknown photographer",
+      "attributionEn": "Unknown photographer"
     },
     "94": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Bundesarchiv_Bild_183-1987-0313-507%2C_Rudolf_Hess_%28cropped%29%28b%29%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -502,6 +672,15 @@
       "noteRu": "",
       "edited": "Resized and JPEG-encoded; visual content unchanged"
     },
+    "97": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/AlexanderPushkin_portrait.jpg/250px-AlexanderPushkin_portrait.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:AlexanderPushkin_portrait.jpg",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "artist": "A.Robst",
+      "attribution": "A.Robst",
+      "attributionEn": "A.Robst"
+    },
     "98": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg/960px-Benjamin_Netanyahu%2C_February_2023_%28cropped%29%28b%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "credit": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu,_February_2023_(cropped)(b).jpg",
@@ -515,6 +694,15 @@
       "license": "Public domain",
       "source": "Wikimedia Commons",
       "local": "assets/portrait-99.jpg"
+    },
+    "102": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Oppenheimer.jpg/250px-Oppenheimer.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Oppenheimer.jpg",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "artist": "Unknown photographer",
+      "attribution": "Unknown photographer",
+      "attributionEn": "Unknown photographer"
     },
     "103": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Deepak_Chopra_by_Gage_Skidmore.jpg/960px-Deepak_Chopra_by_Gage_Skidmore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -536,12 +724,30 @@
       "note": "",
       "noteRu": ""
     },
+    "105": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Thomas_Jefferson_portrait.jpg/250px-Thomas_Jefferson_portrait.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Thomas_Jefferson_portrait.jpg",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "artist": "Unknown artist",
+      "attribution": "Unknown artist",
+      "attributionEn": "Unknown artist"
+    },
     "106": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/KhonsuTemple-Karnak-RamessesIII-2.jpg/960px-KhonsuTemple-Karnak-RamessesIII-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "credit": "https://commons.wikimedia.org/wiki/File:KhonsuTemple-Karnak-RamessesIII-2.jpg",
       "license": "CC BY-SA 3.0",
       "source": "Wikimedia Commons",
       "local": "assets/portrait-106.jpg"
+    },
+    "107": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Nelson_Mandela.jpg/250px-Nelson_Mandela.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Nelson_Mandela.jpg",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "artist": "White House Photograph Office, Clinton Administration",
+      "attribution": "White House Photograph Office, Clinton Administration",
+      "attributionEn": "White House Photograph Office, Clinton Administration"
     },
     "108": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Corvin_J%C3%A1nos_Mad%C3%A1ch.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -578,12 +784,40 @@
       "source": "Wikimedia Commons",
       "local": "assets/portrait-113.jpg"
     },
+    "114": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Wilbur_Wright_by_L%C3%A9on_Boll%C3%A9e%2C_1908%2C_gelatin_silver_print%2C_from_the_National_Portrait_Gallery_-_NPG-NPG_98_61Wright-000002.jpg/250px-Wilbur_Wright_by_L%C3%A9on_Boll%C3%A9e%2C_1908%2C_gelatin_silver_print%2C_from_the_National_Portrait_Gallery_-_NPG-NPG_98_61Wright-000002.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Wilbur_Wright_by_L%C3%A9on_Boll%C3%A9e%2C_1908%2C_gelatin_silver_print%2C_from_the_National_Portrait_Gallery_-_NPG-NPG_98_61Wright-000002.jpg",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "artist": "Léon Bollée",
+      "attribution": "Léon Bollée",
+      "attributionEn": "Léon Bollée"
+    },
+    "115": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Orville_Wright.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Orville_Wright.jpg",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "artist": "Unknown photographer",
+      "attribution": "Unknown photographer",
+      "attributionEn": "Unknown photographer"
+    },
     "116": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Lyndon_B._Johnson%2C_photo_portrait%2C_color_%283x4_cropped%29%282%29.jpg/960px-Lyndon_B._Johnson%2C_photo_portrait%2C_color_%283x4_cropped%29%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "credit": "https://commons.wikimedia.org/wiki/File:Lyndon_B._Johnson,_photo_portrait,_color_(3x4_cropped)(2).jpg",
       "license": "Public domain",
       "source": "Wikimedia Commons",
       "local": "assets/portrait-116.jpg"
+    },
+    "117": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Larry_Page.jpg/250px-Larry_Page.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Larry_Page.jpg",
+      "license": "CC BY 2.0",
+      "source": "Wikimedia Commons",
+      "artist": "Ehud Kenan",
+      "attribution": "Ehud Kenan",
+      "attributionEn": "Ehud Kenan",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
     },
     "118": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/William_Harvey_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -592,12 +826,31 @@
       "source": "Wikimedia Commons",
       "local": "assets/portrait-118.jpg"
     },
+    "119": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Napol%C3%A9on_Bonaparte_par_Paul_Delaroche.jpg/250px-Napol%C3%A9on_Bonaparte_par_Paul_Delaroche.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Napol%C3%A9on_Bonaparte_par_Paul_Delaroche.jpg",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "artist": "Paul Delaroche",
+      "attribution": "Paul Delaroche",
+      "attributionEn": "Paul Delaroche"
+    },
     "120": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Albert_Einstein_Head_cleaned.jpg/960px-Albert_Einstein_Head_cleaned.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "credit": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg",
       "license": "Public domain",
       "source": "Wikimedia Commons",
       "local": "assets/portrait-120.jpg"
+    },
+    "121": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Nicolas_Cage_2011_CC.jpg/250px-Nicolas_Cage_2011_CC.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Nicolas_Cage_2011_CC.jpg",
+      "license": "CC BY-SA 2.0",
+      "source": "Wikimedia Commons",
+      "artist": "Gerald Geronimo",
+      "attribution": "Gerald Geronimo",
+      "attributionEn": "Gerald Geronimo",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
     },
     "122": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Francis_Ford_Coppola_on_December_8%2C_2024_in_the_White_House_Oval_Office_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -612,6 +865,16 @@
       "license": "Public domain",
       "source": "Wikimedia Commons",
       "local": "assets/portrait-123.jpg"
+    },
+    "124": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Zinedine_Zidane.jpg/250px-Zinedine_Zidane.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Zinedine_Zidane.jpg",
+      "license": "CC BY-SA 2.0",
+      "source": "Wikimedia Commons",
+      "artist": "Walterlan Papetti",
+      "attribution": "Walterlan Papetti",
+      "attributionEn": "Walterlan Papetti",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
     },
     "125": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Bild-Ottavio_Leoni%2C_Caravaggio.jpg/960px-Bild-Ottavio_Leoni%2C_Caravaggio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
@@ -655,6 +918,19 @@
       "source": "Wikimedia Commons",
       "local": "assets/portrait-129.jpg"
     },
+    "130": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Elvis_Presley_promoting_Jailhouse_Rock.jpg/330px-Elvis_Presley_promoting_Jailhouse_Rock.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "https://commons.wikimedia.org/wiki/File:Elvis_Presley_promoting_Jailhouse_Rock.jpg",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "artist": "Metro-Goldwyn-Mayer, Inc. Reproduction Number: LC-USZ6-2067 Location: NYWTS -- BIOG",
+      "licenseUrl": "",
+      "attribution": "Автор: Metro-Goldwyn-Mayer, Inc. Reproduction Number: LC-USZ6-2067 Location: NYWTS -- BIOG · Public domain",
+      "attributionEn": "Author: Metro-Goldwyn-Mayer, Inc. Reproduction Number: LC-USZ6-2067 Location: NYWTS -- BIOG · Public domain",
+      "note": "",
+      "noteRu": "",
+      "wikiTitle": "Elvis Presley"
+    },
     "131": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Yo-Yo_Ma_in_2018_%28cropped%29.jpg/960px-Yo-Yo_Ma_in_2018_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "credit": "https://commons.wikimedia.org/wiki/File:Yo-Yo_Ma_in_2018_(cropped).jpg",
@@ -683,6 +959,24 @@
       "source": "Wikimedia Commons",
       "local": "assets/portrait-136.png"
     },
+    "137": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Peter_II_of_Russia.jpg/250px-Peter_II_of_Russia.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Peter_II_of_Russia.jpg",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "artist": "Unknown artist",
+      "attribution": "Unknown artist",
+      "attributionEn": "Unknown artist"
+    },
+    "138": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Marie_Antoinette.jpg/250px-Marie_Antoinette.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Marie_Antoinette.jpg",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "artist": "Unknown artist, possibly Jean-Baptiste André Gautier-Dagoty",
+      "attribution": "Unknown artist, possibly Jean-Baptiste André Gautier-Dagoty",
+      "attributionEn": "Unknown artist, possibly Jean-Baptiste André Gautier-Dagoty"
+    },
     "139": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/William_I_of_the_Netherlands.jpg/960px-William_I_of_the_Netherlands.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "credit": "https://commons.wikimedia.org/wiki/File:William_I_of_the_Netherlands.jpg",
@@ -704,6 +998,24 @@
       "source": "Wikimedia Commons",
       "local": "assets/portrait-141.jpg"
     },
+    "142": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Alexandra_F%C3%A9odorovna_%281872-1918%29%2C_imp%C3%A9ratrice_de_Russie_%281894-1917%29%2C_ND3172.jpg/250px-Alexandra_F%C3%A9odorovna_%281872-1918%29%2C_imp%C3%A9ratrice_de_Russie_%281894-1917%29%2C_ND3172.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Alexandra_F%C3%A9odorovna_(1872-1918)%2C_imp%C3%A9ratrice_de_Russie_(1894-1917)%2C_ND3172.jpg",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "artist": "Unknown photographer",
+      "attribution": "Unknown photographer",
+      "attributionEn": "Unknown photographer"
+    },
+    "143": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Queen_Victoria_1887.jpg/250px-Queen_Victoria_1887.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Queen_Victoria_1887.jpg",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "artist": "Alexander Bassano",
+      "attribution": "Alexander Bassano",
+      "attributionEn": "Alexander Bassano"
+    },
     "144": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Hans_Maler_-_Queen_Anne_of_Hungary_and_Bohemia_-_WGA13895.jpg/960px-Hans_Maler_-_Queen_Anne_of_Hungary_and_Bohemia_-_WGA13895.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "credit": "https://commons.wikimedia.org/wiki/File:Hans_Maler_-_Queen_Anne_of_Hungary_and_Bohemia_-_WGA13895.jpg",
@@ -717,6 +1029,25 @@
       "license": "Public domain",
       "source": "Wikimedia Commons",
       "local": "assets/portrait-145.jpg"
+    },
+    "146": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Napol%C3%A9on_Bonaparte_par_Paul_Delaroche.jpg/250px-Napol%C3%A9on_Bonaparte_par_Paul_Delaroche.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Napol%C3%A9on_Bonaparte_par_Paul_Delaroche.jpg",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "artist": "Paul Delaroche",
+      "attribution": "Paul Delaroche",
+      "attributionEn": "Paul Delaroche"
+    },
+    "147": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Portrait_of_Nicolas_Copernicus_Wellcome_M0006157.jpg/250px-Portrait_of_Nicolas_Copernicus_Wellcome_M0006157.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Portrait_of_Nicolas_Copernicus_Wellcome_M0006157.jpg",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "artist": "Wellcome Collection",
+      "attribution": "Wellcome Collection",
+      "attributionEn": "Wellcome Collection",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
     },
     "148": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
@@ -767,6 +1098,43 @@
       "source": "Wikimedia Commons",
       "local": "assets/portrait-154.jpg"
     },
+    "155": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Queen_Noor_of_Jordan.jpg/250px-Queen_Noor_of_Jordan.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Queen_Noor_of_Jordan.jpg",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "artist": "Visualnarrative",
+      "attribution": "Visualnarrative",
+      "attributionEn": "Visualnarrative",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "156": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Francesco_Petrarca00.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Francesco_Petrarca00.jpg",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "artist": "Unknown artist",
+      "attribution": "Unknown artist",
+      "attributionEn": "Unknown artist"
+    },
+    "157": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Richard_III_portrait.jpg/250px-Richard_III_portrait.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Richard_III_portrait.jpg",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "artist": "Barthel II",
+      "attribution": "Barthel II",
+      "attributionEn": "Barthel II"
+    },
+    "158": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Edward_IV%2C_Father_of_Elizabeth_of_York.jpg/250px-Edward_IV%2C_Father_of_Elizabeth_of_York.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Edward_IV%2C_Father_of_Elizabeth_of_York.jpg",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "artist": "Unknown artist",
+      "attribution": "Unknown artist",
+      "attributionEn": "Unknown artist"
+    },
     "159": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Thomas_Chaucer%2C_memorial_brass_%28cropped%29.jpg/500px-Thomas_Chaucer%2C_memorial_brass_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "https://commons.wikimedia.org/wiki/File:Thomas_Chaucer,_memorial_brass_(cropped).jpg",
@@ -809,6 +1177,23 @@
       "noteRu": "",
       "edited": "Resized and JPEG-encoded; visual content unchanged"
     },
+    "163": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Ximena_Navarrete_-_Miss_Universe_2010.jpg/250px-Ximena_Navarrete_-_Miss_Universe_2010.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Ximena_Navarrete_-_Miss_Universe_2010.jpg",
+      "license": "CC BY 2.0",
+      "source": "Wikimedia Commons",
+      "artist": "Abhisit Vejjajiva",
+      "attribution": "Abhisit Vejjajiva",
+      "attributionEn": "Abhisit Vejjajiva",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    "164": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Otzi-Quinson.jpg/330px-Otzi-Quinson.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "credit": "https://commons.wikimedia.org/wiki/File:Otzi-Quinson.jpg",
+      "license": "CC BY-SA 3.0",
+      "source": "Wikimedia Commons",
+      "local": "assets/commons-2.jpg"
+    },
     "165": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Mike_Nichols.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "credit": "https://commons.wikimedia.org/wiki/File:Mike_Nichols.jpg",
@@ -835,6 +1220,16 @@
       "note": "",
       "noteRu": "",
       "edited": "Resized and JPEG-encoded; visual content unchanged"
+    },
+    "167": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Meryl_Streep.jpg/250px-Meryl_Streep.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Meryl_Streep.jpg",
+      "license": "CC BY-SA 3.0",
+      "source": "Wikimedia Commons",
+      "artist": "Andreas Tai",
+      "attribution": "Andreas Tai",
+      "attributionEn": "Andreas Tai",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     "168": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Steven_Pinker_in_2023.jpg/500px-Steven_Pinker_in_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -919,6 +1314,25 @@
       "noteRu": "",
       "edited": "Resized and JPEG-encoded; visual content unchanged"
     },
+    "174": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/JakeGyllenhaal-byPhilipRomano.jpg/250px-JakeGyllenhaal-byPhilipRomano.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:JakeGyllenhaal-byPhilipRomano.jpg",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "artist": "PhilipRomanoPhoto",
+      "attribution": "PhilipRomanoPhoto",
+      "attributionEn": "PhilipRomanoPhoto",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "175": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Nelson_Mandela.jpg/250px-Nelson_Mandela.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Nelson_Mandela.jpg",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "artist": "White House Photograph Office, Clinton Administration",
+      "attribution": "White House Photograph Office, Clinton Administration",
+      "attributionEn": "White House Photograph Office, Clinton Administration"
+    },
     "176": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Condoleezza_Rice_cropped.jpg/500px-Condoleezza_Rice_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "https://commons.wikimedia.org/wiki/File:Condoleezza_Rice_cropped.jpg",
@@ -946,6 +1360,16 @@
       "note": "",
       "noteRu": "",
       "edited": "Resized and JPEG-encoded; visual content unchanged"
+    },
+    "180": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Diana%2C_Princess_of_Wales_1997_%282%29_%283%29.jpg/250px-Diana%2C_Princess_of_Wales_1997_%282%29_%283%29.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Diana%2C_Princess_of_Wales_1997_(2)_(3).jpg",
+      "license": "CC BY-SA 2.0",
+      "source": "Wikimedia Commons",
+      "artist": "John Mathew Smith & celebrity-photos.com",
+      "attribution": "John Mathew Smith & celebrity-photos.com",
+      "attributionEn": "John Mathew Smith & celebrity-photos.com",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
     },
     "181": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Prince_of_Wales_at_State_Banquet_2025-09-17_%280.75_crop%29.jpg/500px-Prince_of_Wales_at_State_Banquet_2025-09-17_%280.75_crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -988,6 +1412,15 @@
       "note": "",
       "noteRu": "",
       "edited": "Resized and JPEG-encoded; visual content unchanged"
+    },
+    "184": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Nicholas_II%2C_Tsar.jpg/250px-Nicholas_II%2C_Tsar.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Nicholas_II%2C_Tsar.jpg",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "artist": "Unknown photographer / Beinecke Library",
+      "attribution": "Unknown photographer / Beinecke Library",
+      "attributionEn": "Unknown photographer / Beinecke Library"
     },
     "185": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/King_Charles_I_after_original_by_van_Dyck.jpg/500px-King_Charles_I_after_original_by_van_Dyck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -1059,6 +1492,104 @@
       "noteRu": "",
       "edited": "Resized and JPEG-encoded; visual content unchanged"
     },
+    "205": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Bono_portrait_by_John_Hewson.png/250px-Bono_portrait_by_John_Hewson.png",
+      "credit": "https://commons.wikimedia.org/wiki/File:Bono_portrait_by_John_Hewson.png",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "artist": "John Hewson",
+      "attribution": "John Hewson",
+      "attributionEn": "John Hewson",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "206": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Martha_stewart.jpg/250px-Martha_stewart.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Martha_stewart.jpg",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "artist": "Colleen Sturtevant",
+      "attribution": "Colleen Sturtevant",
+      "attributionEn": "Colleen Sturtevant",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "207": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg/330px-Abraham_Lincoln_O-77_matte_collodion_print.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "artist": "Alexander Gardner",
+      "licenseUrl": "",
+      "attribution": "Автор: Alexander Gardner · Public domain",
+      "attributionEn": "Author: Alexander Gardner · Public domain",
+      "note": "",
+      "noteRu": "",
+      "wikiTitle": "Abraham Lincoln"
+    },
+    "209": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Sergey_Brin.JPG",
+      "credit": "https://commons.wikimedia.org/wiki/File:Sergey_Brin.JPG",
+      "license": "CC BY-SA 2.0",
+      "source": "Wikimedia Commons",
+      "artist": "enlewof",
+      "attribution": "enlewof",
+      "attributionEn": "enlewof",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+    },
+    "210": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Thomas_Jefferson_portrait.jpg/250px-Thomas_Jefferson_portrait.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Thomas_Jefferson_portrait.jpg",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "artist": "Unknown artist",
+      "attribution": "Unknown artist",
+      "attributionEn": "Unknown artist"
+    },
+    "215": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Garibaldi_%281866%29.jpg/960px-Garibaldi_%281866%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "credit": "https://commons.wikimedia.org/wiki/File:Garibaldi_(1866).jpg",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "local": "assets/portrait-113.jpg"
+    },
+    "216": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Larry_Page.jpg/250px-Larry_Page.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Larry_Page.jpg",
+      "license": "CC BY 2.0",
+      "source": "Wikimedia Commons",
+      "artist": "Ehud Kenan",
+      "attribution": "Ehud Kenan",
+      "attributionEn": "Ehud Kenan",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+    },
+    "218": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Vladimir_Putin_and_Vladimir_Vinokur.jpeg/250px-Vladimir_Putin_and_Vladimir_Vinokur.jpeg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_and_Vladimir_Vinokur.jpeg",
+      "license": "CC BY 3.0",
+      "source": "Wikimedia Commons",
+      "artist": "Kremlin.ru",
+      "attribution": "Kremlin.ru",
+      "attributionEn": "Kremlin.ru",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "noteRu": "Владимир Винокур на вручении государственной награды, 2013 год.",
+      "note": "Vladimir Vinokur at a state award ceremony, 2013."
+    },
+    "224": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Eugeny_Grishkovets_2019.jpg/250px-Eugeny_Grishkovets_2019.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Eugeny_Grishkovets_2019.jpg",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "artist": "Alexander Khanin",
+      "attribution": "Alexander Khanin",
+      "attributionEn": "Alexander Khanin",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "228": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "credit": "https://commons.wikimedia.org/wiki/File:Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_(cropped).jpg",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "local": "assets/portrait-40.jpg"
+    },
     "230": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Egor_Titov_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "credit": "https://commons.wikimedia.org/wiki/File:Egor_Titov_2018.jpg",
@@ -1072,6 +1603,16 @@
       "note": "",
       "noteRu": "",
       "edited": "Resized and JPEG-encoded; visual content unchanged"
+    },
+    "231": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Alexey_Buldakov.jpg/250px-Alexey_Buldakov.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Alexey_Buldakov.jpg",
+      "license": "CC BY-SA 3.0",
+      "source": "Wikimedia Commons",
+      "artist": "Alexey Yushenkov",
+      "attribution": "Alexey Yushenkov",
+      "attributionEn": "Alexey Yushenkov",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     "233": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Antun_Vrancic_by_Martin_Rota.jpg/500px-Antun_Vrancic_by_Martin_Rota.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -1129,6 +1670,24 @@
       "noteRu": "",
       "edited": "Resized and JPEG-encoded; visual content unchanged"
     },
+    "238": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Oppenheimer.jpg/250px-Oppenheimer.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Oppenheimer.jpg",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "artist": "Unknown photographer",
+      "attribution": "Unknown photographer",
+      "attributionEn": "Unknown photographer"
+    },
+    "242": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Miklukho-Maklai.jpg/250px-Miklukho-Maklai.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Miklukho-Maklai.jpg",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "artist": "А. А. Пазетти",
+      "attribution": "А. А. Пазетти",
+      "attributionEn": "А. А. Пазетти"
+    },
     "243": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Muhammad_Ali_NYWTS.jpg/500px-Muhammad_Ali_NYWTS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "https://commons.wikimedia.org/wiki/File:Muhammad_Ali_NYWTS.jpg",
@@ -1171,6 +1730,45 @@
       "noteRu": "",
       "edited": "Resized and JPEG-encoded; visual content unchanged"
     },
+    "246": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Thomas_Jefferson_portrait.jpg/250px-Thomas_Jefferson_portrait.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Thomas_Jefferson_portrait.jpg",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "artist": "Unknown artist",
+      "attribution": "Unknown artist",
+      "attributionEn": "Unknown artist"
+    },
+    "247": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Vladimir_Putin_and_Vladimir_Vinokur.jpeg/250px-Vladimir_Putin_and_Vladimir_Vinokur.jpeg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_and_Vladimir_Vinokur.jpeg",
+      "license": "CC BY 3.0",
+      "source": "Wikimedia Commons",
+      "artist": "Kremlin.ru",
+      "attribution": "Kremlin.ru",
+      "attributionEn": "Kremlin.ru",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "noteRu": "Владимир Винокур на вручении государственной награды, 2013 год.",
+      "note": "Vladimir Vinokur at a state award ceremony, 2013."
+    },
+    "248": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Nicholas_II%2C_Tsar.jpg/250px-Nicholas_II%2C_Tsar.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Nicholas_II%2C_Tsar.jpg",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "artist": "Unknown photographer / Beinecke Library",
+      "attribution": "Unknown photographer / Beinecke Library",
+      "attributionEn": "Unknown photographer / Beinecke Library"
+    },
+    "249": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Alexandra_F%C3%A9odorovna_%281872-1918%29%2C_imp%C3%A9ratrice_de_Russie_%281894-1917%29%2C_ND3172.jpg/250px-Alexandra_F%C3%A9odorovna_%281872-1918%29%2C_imp%C3%A9ratrice_de_Russie_%281894-1917%29%2C_ND3172.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Alexandra_F%C3%A9odorovna_(1872-1918)%2C_imp%C3%A9ratrice_de_Russie_(1894-1917)%2C_ND3172.jpg",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "artist": "Unknown photographer",
+      "attribution": "Unknown photographer",
+      "attributionEn": "Unknown photographer"
+    },
     "250": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Grand_Duchess_Maria_nikolaevna.jpg/500px-Grand_Duchess_Maria_nikolaevna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "https://commons.wikimedia.org/wiki/File:Grand_Duchess_Maria_nikolaevna.jpg",
@@ -1198,6 +1796,68 @@
       "note": "",
       "noteRu": "",
       "edited": "Resized and JPEG-encoded; visual content unchanged"
+    },
+    "252": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Richard_III_portrait.jpg/250px-Richard_III_portrait.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Richard_III_portrait.jpg",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "artist": "Barthel II",
+      "attribution": "Barthel II",
+      "attributionEn": "Barthel II"
+    },
+    "254": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Portrait_of_Nicolas_Copernicus_Wellcome_M0006157.jpg/250px-Portrait_of_Nicolas_Copernicus_Wellcome_M0006157.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Portrait_of_Nicolas_Copernicus_Wellcome_M0006157.jpg",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "artist": "Wellcome Collection",
+      "attribution": "Wellcome Collection",
+      "attributionEn": "Wellcome Collection",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "255": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Marie_Antoinette.jpg/250px-Marie_Antoinette.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Marie_Antoinette.jpg",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "artist": "Unknown artist, possibly Jean-Baptiste André Gautier-Dagoty",
+      "attribution": "Unknown artist, possibly Jean-Baptiste André Gautier-Dagoty",
+      "attributionEn": "Unknown artist, possibly Jean-Baptiste André Gautier-Dagoty"
+    },
+    "257": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Francesco_Petrarca00.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Francesco_Petrarca00.jpg",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "artist": "Unknown artist",
+      "attribution": "Unknown artist",
+      "attributionEn": "Unknown artist"
+    },
+    "258": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Otzi-Quinson.jpg/330px-Otzi-Quinson.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "credit": "https://commons.wikimedia.org/wiki/File:Otzi-Quinson.jpg",
+      "license": "CC BY-SA 3.0",
+      "source": "Wikimedia Commons",
+      "local": "assets/commons-2.jpg"
+    },
+    "259": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Queen_Victoria_1887.jpg/250px-Queen_Victoria_1887.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Queen_Victoria_1887.jpg",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "artist": "Alexander Bassano",
+      "attribution": "Alexander Bassano",
+      "attributionEn": "Alexander Bassano"
+    },
+    "260": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Nelson_Mandela.jpg/250px-Nelson_Mandela.jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Nelson_Mandela.jpg",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "artist": "White House Photograph Office, Clinton Administration",
+      "attribution": "White House Photograph Office, Clinton Administration",
+      "attributionEn": "White House Photograph Office, Clinton Administration"
     },
     "261": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Emperor_Higashiyama.jpg/500px-Emperor_Higashiyama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -3590,78 +4250,22 @@
     }
   },
   "local": {
-    "2": "assets/user-2.jpg",
-    "3": "assets/local-002.jpg",
-    "4": "assets/user-4.jpg",
-    "5": "assets/user-5.jpg",
     "6": "assets/user-6.jpg",
     "11": "assets/manual-11.webp",
-    "14": "assets/user-14.jpg",
-    "15": "assets/user-15.jpg",
     "21": "assets/user-21.jpg",
-    "27": "assets/user-27.jpg",
-    "40": "assets/user-40.jpg",
-    "42": "assets/user-42.jpg",
-    "43": "assets/user-43.jpg",
-    "46": "assets/local-010.jpg",
-    "50": "assets/local-011.jpg",
     "61": "assets/user-61.jpg",
-    "63": "assets/user-63.jpg",
-    "64": "assets/local-013.jpg",
-    "73": "assets/user-73.jpg",
-    "74": "assets/user-74.jpg",
     "77": "assets/user-77.jpg",
     "80": "assets/user-80.jpg",
-    "81": "assets/user-81.jpg",
     "82": "assets/user-82.jpg",
-    "84": "assets/user-84.jpg",
-    "87": "assets/user-87.jpg",
-    "88": "assets/user-88.jpg",
     "89": "assets/user-89.jpg",
-    "91": "assets/user-91.jpg",
-    "93": "assets/user-93.jpg",
-    "97": "assets/user-97.jpg",
-    "98": "assets/user-98.jpg",
     "100": "assets/user-100.jpg",
     "101": "assets/user-101.jpg",
-    "102": "assets/user-102.jpg",
-    "105": "assets/user-105.jpg",
-    "106": "assets/user-106.jpg",
-    "107": "assets/user-107.jpg",
     "109": "assets/user-109.jpg",
-    "113": "assets/user-113.jpg",
-    "114": "assets/user-114.jpg",
-    "115": "assets/user-115.jpg",
-    "117": "assets/user-117.jpg",
-    "119": "assets/user-119.jpg",
-    "120": "assets/user-120.jpg",
-    "121": "assets/user-121.jpg",
-    "123": "assets/user-123.jpg",
-    "124": "assets/user-124.jpg",
-    "130": "assets/user-130.jpg",
     "134": "assets/user-134.jpg",
     "135": "assets/user-135.jpg",
-    "137": "assets/local-031.jpg",
-    "138": "assets/local-032.jpg",
-    "142": "assets/user-142.jpg",
-    "143": "assets/local-034.jpg",
-    "146": "assets/user-146.jpg",
-    "147": "assets/user-147.jpg",
-    "148": "assets/user-148.jpg",
-    "155": "assets/user-155.jpg",
-    "156": "assets/user-156.jpg",
-    "157": "assets/user-157.jpg",
-    "158": "assets/user-158.jpg",
     "160": "assets/user-160.jpg",
-    "163": "assets/local-039.jpg",
-    "164": "assets/user-164.jpg",
-    "167": "assets/user-167.jpg",
-    "174": "assets/local-005.jpg",
-    "175": "assets/local-024.jpg",
     "178": "assets/user-178.jpg",
     "179": "assets/user-179.jpg",
-    "180": "assets/user-180.jpg",
-    "184": "assets/user-184.jpg",
     "188": "assets/user-188.jpg",
     "189": "assets/user-189.jpg",
     "190": "assets/user-190.jpg",
@@ -3677,44 +4281,20 @@
     "201": "assets/user-201.jpg",
     "202": "assets/user-202.jpg",
     "204": "assets/user-204.jpg",
-    "205": "assets/user-205.jpg",
-    "206": "assets/user-206.jpg",
-    "207": "assets/user-207.jpg",
     "208": "assets/user-208.jpg",
-    "209": "assets/user-209.jpg",
-    "210": "assets/user-210.jpg",
     "211": "assets/user-211.jpg",
     "213": "assets/user-213.jpg",
     "214": "assets/user-214.jpg",
-    "215": "assets/user-215.jpg",
-    "216": "assets/user-216.jpg",
     "217": "assets/user-217.jpg",
-    "218": "assets/user-218.jpg",
     "219": "assets/user-219.jpg",
     "220": "assets/user-220.jpg",
     "221": "assets/user-221.jpg",
     "222": "assets/user-222.jpg",
     "223": "assets/user-223.jpg",
-    "224": "assets/local-048.jpg",
     "225": "assets/user-225.jpg",
     "226": "assets/user-226.jpg",
     "227": "assets/user-227.jpg",
-    "228": "assets/user-228.jpg",
-    "231": "assets/local-049.jpg",
-    "238": "assets/user-238.jpg",
-    "242": "assets/user-242.jpg",
-    "246": "assets/user-246.jpg",
-    "247": "assets/user-247.jpg",
-    "248": "assets/user-248.jpg",
-    "249": "assets/user-249.jpg",
-    "252": "assets/user-252.jpg",
     "253": "assets/manual-253.webp",
-    "254": "assets/user-254.jpg",
-    "255": "assets/local-032.jpg",
-    "257": "assets/user-257.jpg",
-    "258": "assets/user-258.jpg",
-    "259": "assets/local-034.jpg",
-    "260": "assets/local-024.jpg",
     "263": "assets/manual-263.webp",
     "297": "assets/manual-297.webp",
     "298": "assets/manual-298.webp",
@@ -3760,27 +4340,6 @@
     "657": "assets/manual-657.webp"
   },
   "manual": {
-    "2": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/G2a/Эци охотник собиратель.png",
-      "match": "name score >= 0.70"
-    },
-    "4": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/G2a/Сталин.png",
-      "match": "name score >= 0.70"
-    },
-    "5": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/G2a/аль-капоне.png",
-      "match": "name score >= 0.70"
-    },
     "6": {
       "attribution": "Изображение предоставлено владельцем проекта",
       "attributionEn": "Image provided by the project owner",
@@ -3797,20 +4356,6 @@
       "original": "image(20261211-111928).webp",
       "match": "owner-supplied; historical image type labeled"
     },
-    "14": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/G2a/Джейк Джилленхол.png",
-      "match": "name score >= 0.70"
-    },
-    "15": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/I1/ярл Биргер.png",
-      "match": "name score >= 0.70"
-    },
     "21": {
       "attribution": "Изображение предоставлено владельцем проекта",
       "attributionEn": "Image provided by the project owner",
@@ -3818,61 +4363,12 @@
       "original": "Джеймс Уильсон_1742–1798.jpg",
       "match": "Qwen + name check"
     },
-    "27": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/I1/Лев Толстой.png",
-      "match": "name score >= 0.70"
-    },
-    "40": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/I1/Уорен бафен.png",
-      "match": "reviewed alias"
-    },
-    "42": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/I1/билл клинтон.png",
-      "match": "name score >= 0.70"
-    },
-    "43": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/I1/певец Стинг.png",
-      "match": "name score >= 0.70"
-    },
     "61": {
       "attribution": "Изображение предоставлено владельцем проекта",
       "attributionEn": "Image provided by the project owner",
       "publicationAuthorized": true,
       "original": "Беннетт Гринспан.jfif",
       "match": "Qwen + name check"
-    },
-    "63": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/J1/Дастин Хоффман.png",
-      "match": "name score >= 0.70"
-    },
-    "73": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/J2/адам сендлер.png",
-      "match": "name score >= 0.70"
-    },
-    "74": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/J2/бен афлек.png",
-      "match": "name score >= 0.70"
     },
     "77": {
       "attribution": "Изображение предоставлено владельцем проекта",
@@ -3888,13 +4384,6 @@
       "original": "Александр Можайский .jpg",
       "match": "Qwen + name check"
     },
-    "81": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/R1a/Przhevalsky.png",
-      "match": "name score >= 0.70"
-    },
     "82": {
       "attribution": "Изображение предоставлено владельцем проекта",
       "attributionEn": "Image provided by the project owner",
@@ -3902,61 +4391,12 @@
       "original": "Джесси Джеймс.jpg",
       "match": "corrected manually"
     },
-    "84": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/R1a/mihalkov.png",
-      "match": "name score >= 0.70"
-    },
-    "87": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/R1a/Евгений Миронов.png",
-      "match": "name score >= 0.70"
-    },
-    "88": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/R1a/Френсис Дрейк.png",
-      "match": "name score >= 0.70"
-    },
     "89": {
       "attribution": "Изображение предоставлено владельцем проекта",
       "attributionEn": "Image provided by the project owner",
       "publicationAuthorized": true,
       "original": "Сомерлед из Аргилла.jfif",
       "match": "Qwen + name check"
-    },
-    "91": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/R1a/том хэнкс.png",
-      "match": "name score >= 0.70"
-    },
-    "93": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/R1a/тесла.png",
-      "match": "name score >= 0.70"
-    },
-    "97": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/R1a/Пушкин.png",
-      "match": "name score >= 0.70"
-    },
-    "98": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/R1a/Бенжамин Натаньяху.png",
-      "match": "name score >= 0.70"
     },
     "100": {
       "attribution": "Изображение предоставлено владельцем проекта",
@@ -3972,110 +4412,12 @@
       "original": "Mikolaj_VII_Radziwill_(304306).jpg",
       "match": "Qwen + name check"
     },
-    "102": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/Q/Оппенгеймер.png",
-      "match": "name score >= 0.70"
-    },
-    "105": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/T/Томас Джеферсон.png",
-      "match": "name score >= 0.70"
-    },
-    "106": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/E/рамзес 3.png",
-      "match": "reviewed alias"
-    },
-    "107": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/E/нельсон мандела.png",
-      "match": "name score >= 0.70"
-    },
     "109": {
       "attribution": "Изображение предоставлено владельцем проекта",
       "attributionEn": "Image provided by the project owner",
       "publicationAuthorized": true,
       "original": "Кристофер Корвинус.jfif",
       "match": "Qwen + name check"
-    },
-    "113": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/E/Джузепе Гарибальди.png",
-      "match": "name score >= 0.70"
-    },
-    "114": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/E/братья райт.png",
-      "match": "reviewed alias"
-    },
-    "115": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/E/братья райт.png",
-      "match": "reviewed alias"
-    },
-    "117": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/E/Лари Пейдж.png",
-      "match": "name score >= 0.70"
-    },
-    "119": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/E/Наполеон.png",
-      "match": "name score >= 0.70"
-    },
-    "120": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/E/эншнейн.png",
-      "match": "reviewed alias"
-    },
-    "121": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/E/николас кейжд.png",
-      "match": "name score >= 0.70"
-    },
-    "123": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/E/кафка.png",
-      "match": "name score >= 0.70"
-    },
-    "124": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/E/Зидан футболист.png",
-      "match": "reviewed alias"
-    },
-    "130": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "MT/B/пресли.png",
-      "match": "name score >= 0.70"
     },
     "134": {
       "attribution": "Изображение предоставлено владельцем проекта",
@@ -4091,82 +4433,12 @@
       "original": "Фердинанд I.jfif",
       "match": "Qwen + name check"
     },
-    "142": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "MT/H/Царица Александра.png",
-      "match": "reviewed alias"
-    },
-    "146": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "MT/H/Наполеон.png",
-      "match": "name score >= 0.70"
-    },
-    "147": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "MT/H/Коперник.png",
-      "match": "name score >= 0.70"
-    },
-    "148": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "MT/H/Уорен бафен.png",
-      "match": "reviewed alias"
-    },
-    "155": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "MT/I/королеа Нур(Иордания).png",
-      "match": "name score >= 0.70"
-    },
-    "156": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "MT/J/Петрарка.png",
-      "match": "name score >= 0.70"
-    },
-    "157": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "MT/J/Ричард 3.png",
-      "match": "name score >= 0.70"
-    },
-    "158": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "MT/J/Эдуард 4.png",
-      "match": "name score >= 0.70"
-    },
     "160": {
       "attribution": "Изображение предоставлено владельцем проекта",
       "attributionEn": "Image provided by the project owner",
       "publicationAuthorized": true,
       "original": "Esther_Wojcicki_(cropped).jpg",
       "match": "corrected manually"
-    },
-    "164": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "MT/K/Эци охотник собиратель.png",
-      "match": "reviewed alias"
-    },
-    "167": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "MT/K/Мэрил Стрип.png",
-      "match": "name score >= 0.70"
     },
     "178": {
       "attribution": "Изображение предоставлено владельцем проекта",
@@ -4181,20 +4453,6 @@
       "publicationAuthorized": true,
       "original": "Хнум-Накх (Khnum-Nakht).png",
       "match": "Qwen + name check"
-    },
-    "180": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "MT/R/принцесса диана.png",
-      "match": "reviewed alias"
-    },
-    "184": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "MT/T/Николай 2 РОМАНОВ.png",
-      "match": "reviewed alias"
     },
     "188": {
       "attribution": "Изображение предоставлено владельцем проекта",
@@ -4301,47 +4559,12 @@
       "original": "Бенджамин Франклин.jpg",
       "match": "Qwen + name check"
     },
-    "205": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "MT/V/боно.png",
-      "match": "name score >= 0.70"
-    },
-    "206": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "MT/W/Марта Стюарт.png",
-      "match": "name score >= 0.70"
-    },
-    "207": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "MT/X/Линкольн.png",
-      "match": "name score >= 0.70"
-    },
     "208": {
       "attribution": "Изображение предоставлено владельцем проекта",
       "attributionEn": "Image provided by the project owner",
       "publicationAuthorized": true,
       "original": "Томми Ли.jfif",
       "match": "Qwen + name check"
-    },
-    "209": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/T/Сергей Брин.png",
-      "match": "name score >= 0.70"
-    },
-    "210": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/T/Томас Джеферсон.png",
-      "match": "name score >= 0.70"
     },
     "211": {
       "attribution": "Изображение предоставлено владельцем проекта",
@@ -4364,33 +4587,12 @@
       "original": "Carl_Zimmer_at_2026_Tucson_Festival_of_Books.jpg",
       "match": "Qwen + name check"
     },
-    "215": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/E/Джузепе Гарибальди.png",
-      "match": "name score >= 0.70"
-    },
-    "216": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/E/Лари Пейдж.png",
-      "match": "name score >= 0.70"
-    },
     "217": {
       "attribution": "Изображение предоставлено владельцем проекта",
       "attributionEn": "Image provided by the project owner",
       "publicationAuthorized": true,
       "original": "Теодор фон Карман.jfif",
       "match": "Qwen + name check"
-    },
-    "218": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/E/винокцр.png",
-      "match": "reviewed alias"
     },
     "219": {
       "attribution": "Изображение предоставлено владельцем проекта",
@@ -4448,62 +4650,6 @@
       "original": "Александр Гамильтон.png",
       "match": "Qwen + name check"
     },
-    "228": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/I1/Уорен бафен.png",
-      "match": "reviewed alias"
-    },
-    "238": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/Q/Оппенгеймер.png",
-      "match": "name score >= 0.70"
-    },
-    "242": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/R1b/Миклухо-Маклай.png",
-      "match": "name score >= 0.70"
-    },
-    "246": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/T/Томас Джеферсон.png",
-      "match": "name score >= 0.70"
-    },
-    "247": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "Y/E/винокцр.png",
-      "match": "reviewed alias"
-    },
-    "248": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "MT/T/Николай 2 РОМАНОВ.png",
-      "match": "reviewed alias"
-    },
-    "249": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "MT/H/Царица Александра.png",
-      "match": "reviewed alias"
-    },
-    "252": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "MT/J/Ричард 3.png",
-      "match": "name score >= 0.70"
-    },
     "253": {
       "attribution": "Фото, предоставленное владельцем проекта; первоначальный источник не уточнён. Изображение предоставлено владельцем проекта.",
       "attributionEn": "Photo provided by the project owner; original source not established. Image provided by the project owner.",
@@ -4512,27 +4658,6 @@
       "publicationAuthorized": true,
       "original": "image(20261211-112339).webp",
       "match": "owner-supplied; historical image type labeled"
-    },
-    "254": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "MT/H/Коперник.png",
-      "match": "name score >= 0.70"
-    },
-    "257": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "MT/J/Петрарка.png",
-      "match": "name score >= 0.70"
-    },
-    "258": {
-      "attribution": "Изображение предоставлено владельцем проекта",
-      "attributionEn": "Image provided by the project owner",
-      "publicationAuthorized": true,
-      "original": "MT/K/Эци охотник собиратель.png",
-      "match": "reviewed alias"
     },
     "263": {
       "attribution": "Предполагаемое изображение Ричарда Уоррена; атрибуция не подтверждена. Изображение предоставлено владельцем проекта.",

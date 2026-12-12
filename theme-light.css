@@ -104,3 +104,6 @@ footer span:first-child{color:#157a67}
 @media(max-width:560px){body:has(.featured) .phylo-tree{margin-left:10px;padding-left:8px}body:has(.featured) .map-scroll.vertical .map-root:after{left:10px}body:has(.featured) .phylo-tree>.phylo-item:before{left:-8px;width:8px}body:has(.featured) .phylo-children{margin-left:4px;padding-left:8px}body:has(.featured) .phylo-children>.phylo-item:before{left:-8px;width:8px}body:has(.featured) .phylo-item>.map-group{min-width:72px;padding:7px 8px}body:has(.featured) .phylo-item>.map-group small{font-size:10px}}
 
 .genopoisk-badge{display:inline-block;width:fit-content;max-width:100%;margin:6px 0;padding:5px 10px;border:1px solid #168360;border-radius:999px;background:#e1f6ed;color:#085e43;font-size:12px;font-weight:700;line-height:1.35;}
+
+/* Consistent uncropped portrait frames. */
+.hero-person img{border-radius:8px!important;border:1px solid #d5ded9!important;box-shadow:none!important}
