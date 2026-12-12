@@ -501,11 +501,11 @@
       "name": "Билл Гейтс",
       "type": "Y",
       "originalBranch": "Y3684 / Y3713",
-      "suggestedBranch": "I-Y3684 (Y3713)",
-      "grade": "C",
-      "verdict": "Eupedia заявляет о тесте близкого родственника без открытого номера образца и родословной; SNP не считать личным.",
+      "suggestedBranch": "I-BY189611",
+      "grade": "B",
+      "verdict": "FTDNA Discover notable placement; paternal-line attribution, not a personal test.",
       "urls": [
-        "https://www.eupedia.com/europe/Haplogroup_I2_Y-DNA.shtml"
+        "https://discover.familytreedna.com/y-dna/I-BY189611/notable"
       ],
       "recheck": {
         "date": "2026-12-07",
@@ -2210,11 +2210,11 @@
       "name": "Николас Кейдж",
       "type": "Y",
       "originalBranch": "M84",
-      "suggestedBranch": "E-M84; E-Z21429 (новый кандидат)",
-      "grade": "C",
-      "verdict": "Каталог e1b1b.net приводит более глубокий E-Z21429, но без опубликованного образца или родословной. Сохранить только как гипотезу.",
+      "suggestedBranch": "E-Z21429",
+      "grade": "B",
+      "verdict": "MolGen reports a family-line haplotype; attribution accepted for catalog, not a personal test.",
       "urls": [
-        "https://www.eupedia.com/genetics/famous_y-dna_by_haplogroup.shtml"
+        "https://forum.molgen.org/index.php?topic=1473.30"
       ],
       "recheck": {
         "date": "2026-12-07",

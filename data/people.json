@@ -778,12 +778,12 @@
     "type": "Y",
     "group": "I2",
     "branch": "Y3684 / Y3713",
-    "method": "close relative",
+    "method": "reported paternal-line attribution",
     "sample": "",
-    "status": "probable",
-    "source": "Eupedia",
+    "status": "reported",
+    "source": "FTDNA Discover",
     "urls": [
-      "https://eupedia.com/genetics/famous_y-dna_by_haplogroup.shtml"
+      "https://discover.familytreedna.com/y-dna/I-BY189611/notable"
     ]
   },
   {
@@ -1914,12 +1914,12 @@
     "type": "Y",
     "group": "E1b1b",
     "branch": "M84",
-    "method": "direct/lineage source",
+    "method": "reported paternal-line attribution",
     "sample": "",
     "status": "reported",
-    "source": "Eupedia",
+    "source": "MolGen",
     "urls": [
-      "https://eupedia.com/genetics/famous_y-dna_by_haplogroup.shtml"
+      "https://forum.molgen.org/index.php?topic=1473.30"
     ]
   },
   {
@@ -1928,14 +1928,14 @@
     "years": "b. 1939",
     "knownFor": "Director, producer, screenwriter",
     "type": "Y",
-    "group": "E1b1b",
-    "branch": "M84",
-    "method": "same paternal line",
+    "group": "E",
+    "branch": "E-Z21429",
+    "method": "reported paternal-line attribution",
     "sample": "",
     "status": "reported",
-    "source": "Eupedia",
+    "source": "MolGen",
     "urls": [
-      "https://eupedia.com/genetics/famous_y-dna_by_haplogroup.shtml"
+      "https://forum.molgen.org/index.php?topic=1473.30"
     ]
   },
   {
@@ -6570,6 +6570,870 @@
     "source": "Forum attribution (secondary)",
     "urls": [
       "https://genoplot.com/discussions/topic/17179/famous-j2a-m410-persons"
+    ]
+  },
+  {
+    "id": 585,
+    "name": "Marian Petsiukevich",
+    "years": "1904–1983",
+    "knownFor": "ethnographer",
+    "type": "Y",
+    "group": "N",
+    "branch": "N-BY32559",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=273.135"
+    ]
+  },
+  {
+    "id": 586,
+    "name": "Adam Mickiewicz",
+    "years": "1798–1855",
+    "knownFor": "poet",
+    "type": "Y",
+    "group": "N",
+    "branch": "N-Y24022",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=273.135"
+    ]
+  },
+  {
+    "id": 587,
+    "name": "Börje Salming",
+    "years": "1951–2022",
+    "knownFor": "ice hockey player",
+    "type": "Y",
+    "group": "N",
+    "branch": "N-CTS2929",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=273.135"
+    ]
+  },
+  {
+    "id": 588,
+    "name": "Jean Sibelius",
+    "years": "1865–1957",
+    "knownFor": "composer",
+    "type": "Y",
+    "group": "N",
+    "branch": "N-CTS2929",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=273.135"
+    ]
+  },
+  {
+    "id": 589,
+    "name": "Alexey Glyzin",
+    "years": "1954–",
+    "knownFor": "singer",
+    "type": "Y",
+    "group": "N",
+    "branch": "N-M231",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=273.135"
+    ]
+  },
+  {
+    "id": 590,
+    "name": "Abram Ioffe",
+    "years": "1880–1960",
+    "knownFor": "physicist",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-V13",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.30"
+    ]
+  },
+  {
+    "id": 591,
+    "name": "German Gandelman",
+    "years": "1962–",
+    "knownFor": "cardiologist",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-PF1952",
+    "method": "reported prediction; not SNP-confirmed",
+    "sample": "",
+    "status": "probable",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.30"
+    ]
+  },
+  {
+    "id": 592,
+    "name": "Garry Kasparov",
+    "years": "1963–",
+    "knownFor": "chess champion",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-M84",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.30"
+    ]
+  },
+  {
+    "id": 593,
+    "name": "Timur Weinstein",
+    "years": "1974–",
+    "knownFor": "television producer",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-M84",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.30"
+    ]
+  },
+  {
+    "id": 594,
+    "name": "Valery Gergiev",
+    "years": "1953–",
+    "knownFor": "conductor",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-Y160523",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.30"
+    ]
+  },
+  {
+    "id": 595,
+    "name": "Arkady Inin",
+    "years": "1938–",
+    "knownFor": "screenwriter",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-M35",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.30"
+    ]
+  },
+  {
+    "id": 596,
+    "name": "Amin al-Husseini",
+    "years": "1897–1974",
+    "knownFor": "political and religious leader",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-SK903",
+    "method": "reported prediction; not SNP-confirmed",
+    "sample": "",
+    "status": "probable",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.75"
+    ]
+  },
+  {
+    "id": 597,
+    "name": "Bruce Springsteen",
+    "years": "1949–",
+    "knownFor": "rock musician",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-FT12541",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.75"
+    ]
+  },
+  {
+    "id": 598,
+    "name": "Amirkhan Khavpachev",
+    "years": "1908–1985",
+    "knownFor": "poet",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-Y99171",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "Published attribution",
+    "urls": [
+      "https://discover.familytreedna.com/y-dna/E-Y99171/notable"
+    ]
+  },
+  {
+    "id": 599,
+    "name": "Philippe Mius d’Entremont",
+    "years": "1609–1700",
+    "knownFor": "Acadian settler",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-Y260948",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.75"
+    ]
+  },
+  {
+    "id": 600,
+    "name": "Zurab Tsereteli",
+    "years": "1934–2025",
+    "knownFor": "sculptor",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-FTB83219",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.75"
+    ]
+  },
+  {
+    "id": 601,
+    "name": "Joseph Barbera",
+    "years": "1911–2006",
+    "knownFor": "animator",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-Y85273",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "Published attribution",
+    "urls": [
+      "https://www.yfull.com/live/tree/E-Y85273/"
+    ]
+  },
+  {
+    "id": 602,
+    "name": "Khalid Boulahrouz",
+    "years": "1981–",
+    "knownFor": "footballer",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-FT76699",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.60"
+    ]
+  },
+  {
+    "id": 603,
+    "name": "Rahmah ibn Jabir al-Jalahimah",
+    "years": "1760–1826",
+    "knownFor": "Gulf maritime leader",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-A1831",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.60"
+    ]
+  },
+  {
+    "id": 604,
+    "name": "Hakim Ziyech",
+    "years": "1993–",
+    "knownFor": "footballer",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-CTS12227",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.60"
+    ]
+  },
+  {
+    "id": 605,
+    "name": "Gambino family",
+    "years": "20th c.",
+    "knownFor": "American organized crime family",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-PF2546",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.60"
+    ]
+  },
+  {
+    "id": 606,
+    "name": "Adem Jashari",
+    "years": "1955–1998",
+    "knownFor": "Kosovo Albanian militant leader",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-Y30588",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.60"
+    ]
+  },
+  {
+    "id": 607,
+    "name": "Hashim Thaci",
+    "years": "1968–",
+    "knownFor": "Kosovan politician",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-Y30588",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.60"
+    ]
+  },
+  {
+    "id": 608,
+    "name": "James Hetfield",
+    "years": "1963–",
+    "knownFor": "rock musician",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-FT363333",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.60"
+    ]
+  },
+  {
+    "id": 609,
+    "name": "Curiel family",
+    "years": "16th–18th c.",
+    "knownFor": "Sephardic diplomatic family",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-FGC51748",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.60"
+    ]
+  },
+  {
+    "id": 610,
+    "name": "Marin Boucher",
+    "years": "1589–1671",
+    "knownFor": "New France settler",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-FTC72910",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.60"
+    ]
+  },
+  {
+    "id": 611,
+    "name": "Kemal Kilicdaroglu",
+    "years": "1948–",
+    "knownFor": "Turkish politician",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-Y83929",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.60"
+    ]
+  },
+  {
+    "id": 612,
+    "name": "Winston Churchill",
+    "years": "1874–1965",
+    "knownFor": "British prime minister",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-BY56509",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.60"
+    ]
+  },
+  {
+    "id": 613,
+    "name": "Zviad Gamsakhurdia",
+    "years": "1939–1993",
+    "knownFor": "Georgian president",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-S2979",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.45"
+    ]
+  },
+  {
+    "id": 614,
+    "name": "Hakan Sukur",
+    "years": "1971–",
+    "knownFor": "footballer",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-V13",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.45"
+    ]
+  },
+  {
+    "id": 615,
+    "name": "Muammar Gaddafi",
+    "years": "1942–2011",
+    "knownFor": "Libyan leader",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-MZ3",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.45"
+    ]
+  },
+  {
+    "id": 616,
+    "name": "Rwandan Abami Bibitekerezo dynasty",
+    "years": "19th–20th c.",
+    "knownFor": "Rwandan royal house",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-FT157365",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.45"
+    ]
+  },
+  {
+    "id": 617,
+    "name": "Midhat Frasheri",
+    "years": "1880–1949",
+    "knownFor": "Albanian writer and politician",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-Y161799",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.45"
+    ]
+  },
+  {
+    "id": 618,
+    "name": "Vladimir Yashvil",
+    "years": "1764–1815",
+    "knownFor": "Russian imperial general",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-M35",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.45"
+    ]
+  },
+  {
+    "id": 619,
+    "name": "Islenyev family",
+    "years": "17th–19th c.",
+    "knownFor": "Russian noble family",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-FT127579",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.45"
+    ]
+  },
+  {
+    "id": 620,
+    "name": "Hugh Hefner",
+    "years": "1926–2017",
+    "knownFor": "publisher",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-Y145455",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.45"
+    ]
+  },
+  {
+    "id": 621,
+    "name": "Anastas Mikoyan",
+    "years": "1895–1978",
+    "knownFor": "Soviet statesman",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-FGC18960",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.45"
+    ]
+  },
+  {
+    "id": 622,
+    "name": "Artem Mikoyan",
+    "years": "1905–1970",
+    "knownFor": "aircraft designer",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-FGC18960",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.45"
+    ]
+  },
+  {
+    "id": 623,
+    "name": "Stas Namin",
+    "years": "1951–",
+    "knownFor": "musician",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-FGC18960",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.45"
+    ]
+  },
+  {
+    "id": 624,
+    "name": "Barry Barish",
+    "years": "1936–",
+    "knownFor": "physicist",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-L791",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.45"
+    ]
+  },
+  {
+    "id": 625,
+    "name": "Hicham El Guerrouj",
+    "years": "1974–",
+    "knownFor": "runner",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-M81",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.45"
+    ]
+  },
+  {
+    "id": 626,
+    "name": "Bilal Makhov",
+    "years": "1987–",
+    "knownFor": "wrestler",
+    "type": "Y",
+    "group": "J",
+    "branch": "J-Y234046",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "Published attribution",
+    "urls": [
+      "https://aadna.ru/mahov/"
+    ]
+  },
+  {
+    "id": 627,
+    "name": "Hazi Aslanov",
+    "years": "1910–1945",
+    "knownFor": "Soviet general",
+    "type": "Y",
+    "group": "J",
+    "branch": "J-FGC56143",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "Published attribution",
+    "urls": [
+      "https://www.familytreedna.com/public/Azerbaijan?iframe=yresults"
+    ]
+  },
+  {
+    "id": 628,
+    "name": "Edgar Allan Poe",
+    "years": "1809–1849",
+    "knownFor": "writer",
+    "type": "Y",
+    "group": "J",
+    "branch": "J-FT63319",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "Published attribution",
+    "urls": [
+      "https://www.familytreedna.com/public/Poe?iframe=ydna-results-overview"
+    ]
+  },
+  {
+    "id": 629,
+    "name": "Talysh khans",
+    "years": "18th–19th c.",
+    "knownFor": "ruling dynasty of Talysh",
+    "type": "Y",
+    "group": "J",
+    "branch": "J-FGC30640",
+    "method": "reported prediction; not SNP-confirmed",
+    "sample": "",
+    "status": "probable",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=849.105"
+    ]
+  },
+  {
+    "id": 630,
+    "name": "Khabib Nurmagomedov",
+    "years": "1988–",
+    "knownFor": "mixed martial artist",
+    "type": "Y",
+    "group": "J",
+    "branch": "J-M172",
+    "method": "reported clan-line inference; no personal test",
+    "sample": "",
+    "status": "probable",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=849.105"
+    ]
+  },
+  {
+    "id": 631,
+    "name": "Amurkhan Yandiev",
+    "years": "1949–",
+    "knownFor": "investigator",
+    "type": "Y",
+    "group": "J",
+    "branch": "J-Y30092",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "Published attribution",
+    "urls": [
+      "https://www.familytreedna.com/public/ingush?iframe=yresults"
+    ]
+  },
+  {
+    "id": 632,
+    "name": "Nikita Demidov",
+    "years": "1656–1725",
+    "knownFor": "industrialist",
+    "type": "Y",
+    "group": "R1a",
+    "branch": "R-CTS11962",
+    "method": "reported prediction; not SNP-confirmed",
+    "sample": "",
+    "status": "probable",
+    "source": "Published attribution",
+    "urls": [
+      "https://www.mediasphera.ru/issues/sudebno-meditsinskaya-ekspertiza/2014/3/downloads/ru/030039-4521201436"
+    ]
+  },
+  {
+    "id": 633,
+    "name": "Akinfiy Demidov",
+    "years": "1678–1745",
+    "knownFor": "industrialist",
+    "type": "Y",
+    "group": "R1a",
+    "branch": "R-CTS11962",
+    "method": "reported prediction; not SNP-confirmed",
+    "sample": "",
+    "status": "probable",
+    "source": "Published attribution",
+    "urls": [
+      "https://www.mediasphera.ru/issues/sudebno-meditsinskaya-ekspertiza/2014/3/downloads/ru/030039-4521201436"
+    ]
+  },
+  {
+    "id": 634,
+    "name": "Peter Demidov",
+    "years": "1807–1862",
+    "knownFor": "imperial adjutant general",
+    "type": "Y",
+    "group": "R1a",
+    "branch": "R-CTS11962",
+    "method": "reported prediction; not SNP-confirmed",
+    "sample": "",
+    "status": "probable",
+    "source": "Published attribution",
+    "urls": [
+      "https://www.mediasphera.ru/issues/sudebno-meditsinskaya-ekspertiza/2014/3/downloads/ru/030039-4521201436"
+    ]
+  },
+  {
+    "id": 635,
+    "name": "Igor Sakharov",
+    "years": "1932–",
+    "knownFor": "genealogist",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-Y6940",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "Published attribution",
+    "urls": [
+      "https://rutube.ru/video/e9108380f26fd65fe252e50813200262/"
+    ]
+  },
+  {
+    "id": 636,
+    "name": "Alexander Seleznev",
+    "years": "1934–",
+    "knownFor": "Soviet politician",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-Y109256",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "Published attribution",
+    "urls": [
+      "https://www.familytreedna.com/public/RussianEthnicProject?iframe=ydna-results-overview"
+    ]
+  },
+  {
+    "id": 637,
+    "name": "John Hunyadi",
+    "years": "c. 1407–1456",
+    "knownFor": "Hungarian military leader",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-COR1",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "Published attribution",
+    "urls": [
+      "https://www.cell.com/heliyon/fulltext/S2405-8440(22)03019-5"
+    ]
+  },
+  {
+    "id": 638,
+    "name": "Elvis Presley",
+    "years": "1935–1977",
+    "knownFor": "singer and actor",
+    "type": "Y",
+    "group": "I",
+    "branch": "I-F2044",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "Published attribution",
+    "urls": [
+      "https://www.igenea.com/ru/famous-people/elvispresley"
     ]
   }
 ]
