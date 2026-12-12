@@ -8,9 +8,9 @@ const byId=new Map(review.records.map(r=>[r.id,r]));
 const reviewed=people.map(p=>applyReview(p,byId.get(p.id)));
 const get=id=>reviewed.find(p=>p.id===id);
 
-test('all 173 feedback rows map to one original record and preserve provenance',()=>{
- assert.equal(review.records.length,173);
- assert.equal(byId.size,173);
+test('all 175 feedback rows map to one original record and preserve provenance',()=>{
+ assert.equal(review.records.length,175);
+ assert.equal(byId.size,175);
  for(const r of review.records){
   const p=get(r.id);
   assert.equal(p.originalBranch,r.originalBranch);
@@ -35,7 +35,7 @@ test('confirmed branches replace old claims while candidates do not become tree 
  assert.equal(get(249).branch,'H1af2');
  assert.equal(get(249).candidateBranch,'H1af2a');
  assert.equal(get(259).branch,'H1af2');
- assert.equal(get(123).unpublished,true);
+ assert.equal(get(123).candidateBranch,'E-Y161794');
  assert.equal(get(125).unpublished,true);
  assert.equal(get(47).branch,get(47).group);
  assert.equal(get(47).candidateBranch,'I-CTS10228');
@@ -43,9 +43,9 @@ test('confirmed branches replace old claims while candidates do not become tree 
  assert.equal(cleanSuggestedBranch('не установлено; Q1b1a — гипотеза'),null);
 });
 
-test('D cases are absent from the built public data',()=>{
+test('D cases and owner-withheld records are absent from the built public data',()=>{
  const bundle=fs.readFileSync(new URL('../data.js',import.meta.url),'utf8');
- for(const id of [24,120,123,125,126,239,240,241])assert.doesNotMatch(bundle,new RegExp('"id":'+id+'[,}]'));
+ for(const id of [24,120,125,126,236,239,240,241])assert.doesNotMatch(bundle,new RegExp('"id":'+id+'[,}]'));
 });
 
 test('2026 recheck retains all 145 reviewed IDs and source provenance',()=>{

@@ -6,13 +6,13 @@ window.HAPLO_ROOT_PHYLOGENY={
     {name:'A',group:'A'},
     {name:'BT',children:[{name:'CT',children:[
       {name:'DE',children:[{name:'D',group:'D'},{name:'E',group:'E'}]},
-      {name:'CF',children:[{name:'F',children:[{name:'GHIJK',children:[
+      {name:'CF',children:[{name:'C',group:'C'},{name:'F',children:[{name:'GHIJK',children:[
         {name:'G',group:'G'},
-        {name:'HIJK',children:[
+        {name:'HIJK',children:[{name:'H',group:'H'},
           {name:'IJK',children:[
             {name:'IJ',children:[{name:'I',group:'I'},{name:'J',group:'J'}]},
             {name:'K',children:[
-              {name:'LT',children:[{name:'T',group:'T'}]},
+              {name:'LT',children:[{name:'L',group:'L'},{name:'T',group:'T'}]},
               {name:'K2',children:[
                 {name:'K2a',children:[{name:'NO',children:[{name:'N',group:'N'},{name:'O',group:'O'}]}]},
                 {name:'K2b',children:[{name:'P',children:[{name:'Q',group:'Q'},{name:'R',group:'R'}]}]}
@@ -35,7 +35,7 @@ window.HAPLO_ROOT_PHYLOGENY={
           {name:'B',group:'B'},
           {name:'R0',children:[{name:'HV',children:[{name:'H',group:'H'},{name:'V',group:'V'}]}]},
           {name:'JT',children:[{name:'J',group:'J'},{name:'T',group:'T'}]},
-          {name:'U',children:[{name:'K',group:'K'}]}
+          {name:'U',group:'U',children:[{name:'K',group:'K'}]}
         ]}
       ]}
     ]}]}

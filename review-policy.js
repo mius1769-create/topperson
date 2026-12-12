@@ -18,7 +18,7 @@ export function applyReview(person,review){
   reviewSuggested:review.suggestedBranch,
   reviewUrls:review.urls,
   urls:[...new Set([...review.urls,...person.urls])],
-  unpublished:review.grade==='D'
+  unpublished:person.unpublished===true||review.grade==='D'
  };
  if(review.grade==='A/B'){
   next.branch=directAnchors.get(person.id)||person.group;
@@ -35,6 +35,7 @@ export function applyReview(person,review){
   next.candidateBranch=branch&&branch!==person.group?branch:null;
   delete next.treeUrl;
  }
+ if(review.methodOverride)next.method=review.methodOverride;
  if(person.id===225&&promoted)next.group='R1b';
  return next;
 }

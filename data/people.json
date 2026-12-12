@@ -374,14 +374,17 @@
     "knownFor": "Composer",
     "type": "Y",
     "group": "I1",
-    "branch": "Z138",
-    "method": "genetic analysis",
-    "sample": "",
-    "status": "reported",
-    "source": "Eupedia",
+    "branch": "I-FT396000",
+    "method": "Whole-genome sequencing of authenticated hair locks",
+    "sample": "hair",
+    "status": "supported by direct analysis",
+    "source": "Scientific research",
     "urls": [
-      "https://eupedia.com/genetics/famous_y-dna_by_haplogroup.shtml"
-    ]
+      "https://pubmed.ncbi.nlm.nih.gov/36958333/",
+      "https://doi.org/10.1016/j.cub.2023.02.041",
+      "https://ftdnastat.github.io/en/clade/i-m170/#notable"
+    ],
+    "treeUrl": "https://discover.familytreedna.com/y-dna/I-FT396000/tree"
   },
   {
     "id": 26,
@@ -775,12 +778,12 @@
     "type": "Y",
     "group": "I2",
     "branch": "Y3684 / Y3713",
-    "method": "close relative",
+    "method": "reported paternal-line attribution",
     "sample": "",
-    "status": "probable",
-    "source": "Eupedia",
+    "status": "reported",
+    "source": "FTDNA Discover",
     "urls": [
-      "https://eupedia.com/genetics/famous_y-dna_by_haplogroup.shtml"
+      "https://discover.familytreedna.com/y-dna/I-BY189611/notable"
     ]
   },
   {
@@ -1911,12 +1914,12 @@
     "type": "Y",
     "group": "E1b1b",
     "branch": "M84",
-    "method": "direct/lineage source",
+    "method": "reported paternal-line attribution",
     "sample": "",
     "status": "reported",
-    "source": "Eupedia",
+    "source": "MolGen",
     "urls": [
-      "https://eupedia.com/genetics/famous_y-dna_by_haplogroup.shtml"
+      "https://forum.molgen.org/index.php?topic=1473.30"
     ]
   },
   {
@@ -1925,14 +1928,14 @@
     "years": "b. 1939",
     "knownFor": "Director, producer, screenwriter",
     "type": "Y",
-    "group": "E1b1b",
-    "branch": "M84",
-    "method": "same paternal line",
+    "group": "E",
+    "branch": "E-Z21429",
+    "method": "reported paternal-line attribution",
     "sample": "",
     "status": "reported",
-    "source": "Eupedia",
+    "source": "MolGen",
     "urls": [
-      "https://eupedia.com/genetics/famous_y-dna_by_haplogroup.shtml"
+      "https://forum.molgen.org/index.php?topic=1473.30"
     ]
   },
   {
@@ -1943,7 +1946,7 @@
     "type": "Y",
     "group": "E1b1b",
     "branch": "Y161794 / M81 branch",
-    "method": "same-surname tester",
+    "method": "reported surname-line hypothesis; not a personal test",
     "sample": "",
     "status": "probable",
     "source": "Eupedia",
@@ -3757,7 +3760,9 @@
     "source": "MolGen",
     "urls": [
       "https://forum.molgen.org/index.php?topic=849.0"
-    ]
+    ],
+    "unpublished": true,
+    "exclusionReason": "Исключён владельцем проекта 2026-12-11: личность и генетическая атрибуция не подтверждены."
   },
   {
     "id": 237,
@@ -3976,10 +3981,10 @@
     "knownFor": "великая княжна",
     "type": "MT",
     "group": "H",
-    "branch": "H1af2 (YFull-ветвь)",
+    "branch": "H1af2",
     "method": "исторические останки",
     "sample": "собственные останки",
-    "status": "подтверждено",
+    "status": "reported phylogenetic refinement",
     "source": "MolGen",
     "urls": [
       "https://forum.molgen.org/index.php?topic=15368.15"
@@ -3992,10 +3997,10 @@
     "knownFor": "цесаревич, сын Николая II",
     "type": "MT",
     "group": "H",
-    "branch": "H1af2 (YFull-ветвь)",
+    "branch": "H1af2",
     "method": "исторические останки",
     "sample": "собственные останки",
-    "status": "подтверждено",
+    "status": "reported phylogenetic refinement",
     "source": "MolGen",
     "urls": [
       "https://forum.molgen.org/index.php?topic=15368.15"
@@ -4143,6 +4148,3487 @@
     "source": "MolGen",
     "urls": [
       "https://forum.molgen.org/index.php?topic=5323.0"
+    ]
+  },
+  {
+    "id": 301,
+    "name": "Cheddar Man",
+    "years": "c. 8300 BCE",
+    "knownFor": "Mesolithic individual from Gough’s Cave, England",
+    "type": "MT",
+    "group": "U",
+    "branch": "U5b1",
+    "method": "direct ancient DNA analysis",
+    "sample": "I6767",
+    "status": "confirmed",
+    "source": "Natural History Museum",
+    "urls": [
+      "https://www.nhm.ac.uk/our-science/research/projects/human-adaptation-diet-disease/cheddar-man-faq.html"
+    ],
+    "reviewGrade": "A",
+    "photo": ""
+  },
+  {
+    "id": 302,
+    "name": "Loschbour Man",
+    "years": "c. 6100 BCE",
+    "knownFor": "Mesolithic hunter-gatherer from Luxembourg",
+    "type": "MT",
+    "group": "U",
+    "branch": "U5b1a",
+    "method": "direct ancient DNA analysis",
+    "sample": "Loschbour",
+    "status": "confirmed",
+    "source": "Fu et al. 2016",
+    "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4943878/"
+    ],
+    "reviewGrade": "A",
+    "photo": ""
+  },
+  {
+    "id": 303,
+    "name": "La Braña 1",
+    "years": "c. 5800 BCE",
+    "knownFor": "Mesolithic hunter-gatherer from Spain",
+    "type": "MT",
+    "group": "U",
+    "branch": "U5b2c1",
+    "method": "direct ancient DNA analysis",
+    "sample": "LaBrana1",
+    "status": "confirmed",
+    "source": "Fu et al. 2016",
+    "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4943878/"
+    ],
+    "reviewGrade": "A",
+    "photo": ""
+  },
+  {
+    "id": 304,
+    "name": "Young Man of Byrsa",
+    "years": "6th c. BCE",
+    "knownFor": "Phoenician burial at Carthage",
+    "type": "MT",
+    "group": "U",
+    "branch": "U5b2c1",
+    "method": "direct ancient DNA analysis",
+    "sample": "Byrsa",
+    "status": "confirmed",
+    "source": "Matisoo-Smith et al. 2016",
+    "urls": [
+      "https://doi.org/10.1371/journal.pone.0155046"
+    ],
+    "reviewGrade": "A",
+    "photo": ""
+  },
+  {
+    "id": 305,
+    "name": "Djehutynakht tomb mummy",
+    "years": "c. 2000 BCE",
+    "knownFor": "Mummified male head from tomb 10A, Deir el-Bersha; personal identity uncertain",
+    "type": "MT",
+    "group": "U",
+    "branch": "U5b2b",
+    "method": "direct ancient DNA analysis",
+    "sample": "Djehutynakht",
+    "status": "confirmed",
+    "source": "Loreille et al. 2018",
+    "urls": [
+      "https://www.mdpi.com/2073-4425/9/3/135"
+    ],
+    "reviewGrade": "A",
+    "photo": ""
+  },
+  {
+    "id": 306,
+    "name": "Kostenki 14",
+    "years": "c. 35000 BCE",
+    "knownFor": "Upper Paleolithic individual from Kostenki, Russia",
+    "type": "MT",
+    "group": "U",
+    "branch": "U2",
+    "method": "direct ancient DNA analysis",
+    "sample": "Kostenki14",
+    "status": "confirmed",
+    "source": "Fu et al. 2016",
+    "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4943878/"
+    ],
+    "reviewGrade": "A",
+    "photo": ""
+  },
+  {
+    "id": 307,
+    "name": "Peștera Muierii 2",
+    "years": "c. 31300 BCE",
+    "knownFor": "Upper Paleolithic individual from Romania",
+    "type": "MT",
+    "group": "U",
+    "branch": "U6",
+    "method": "direct ancient DNA analysis",
+    "sample": "Muierii2",
+    "status": "confirmed",
+    "source": "Fu et al. 2016",
+    "urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4943878/"
+    ],
+    "reviewGrade": "A",
+    "photo": ""
+  },
+  {
+    "id": 308,
+    "name": "Sunghir 1",
+    "years": "c. 31000 BCE",
+    "knownFor": "Upper Paleolithic adult burial near Vladimir, Russia",
+    "type": "MT",
+    "group": "U",
+    "branch": "U8c",
+    "method": "direct ancient DNA analysis",
+    "sample": "SI",
+    "status": "confirmed",
+    "source": "Sikora et al. 2017",
+    "urls": [
+      "https://doi.org/10.1126/science.aao1807"
+    ],
+    "reviewGrade": "A",
+    "photo": ""
+  },
+  {
+    "id": 309,
+    "name": "Sunghir 2",
+    "years": "c. 32600 BCE",
+    "knownFor": "Upper Paleolithic individual from the double burial at Sunghir",
+    "type": "MT",
+    "group": "U",
+    "branch": "U2",
+    "method": "direct ancient DNA analysis",
+    "sample": "SII",
+    "status": "confirmed",
+    "source": "Sikora et al. 2017",
+    "urls": [
+      "https://doi.org/10.1126/science.aao1807"
+    ],
+    "reviewGrade": "A",
+    "photo": ""
+  },
+  {
+    "id": 310,
+    "name": "Samara hunter-gatherer",
+    "years": "5600–5555 BCE",
+    "knownFor": "Mesolithic individual from the Sok River, Russia",
+    "type": "MT",
+    "group": "U",
+    "branch": "U5a1d",
+    "method": "direct ancient DNA analysis",
+    "sample": "I0124",
+    "status": "confirmed",
+    "source": "Haak et al. 2015",
+    "urls": [
+      "https://reich.hms.harvard.edu/sites/reich.hms.harvard.edu/files/inline-files/nature14317.pdf"
+    ],
+    "reviewGrade": "A",
+    "photo": ""
+  },
+  {
+    "id": 311,
+    "name": "Motala 4",
+    "years": "c. 5600 BCE",
+    "knownFor": "Mesolithic individual from Motala, Sweden",
+    "type": "MT",
+    "group": "U",
+    "branch": "U5a2d",
+    "method": "direct ancient DNA analysis",
+    "sample": "Motala4",
+    "status": "confirmed",
+    "source": "Lazaridis et al. 2014",
+    "urls": [
+      "https://doi.org/10.1038/nature13673"
+    ],
+    "reviewGrade": "A",
+    "photo": ""
+  },
+  {
+    "id": 312,
+    "name": "Motala 1",
+    "years": "c. 5700 BCE",
+    "knownFor": "Mesolithic individual from Motala, Sweden",
+    "type": "MT",
+    "group": "U",
+    "branch": "U5a1",
+    "method": "direct ancient DNA analysis",
+    "sample": "Motala1",
+    "status": "confirmed",
+    "source": "Lazaridis et al. 2014",
+    "urls": [
+      "https://doi.org/10.1038/nature13673"
+    ],
+    "reviewGrade": "A",
+    "photo": ""
+  },
+  {
+    "id": 461,
+    "name": "Cao Cao",
+    "years": "155–220",
+    "knownFor": "Chinese military commander, poet and statesman",
+    "type": "Y",
+    "group": "O",
+    "branch": "O-F1462",
+    "method": "SNP analysis of remains attributed to a paternal relative and comparison with claimed descendants",
+    "sample": "",
+    "status": "supported by research on paternal lineage",
+    "source": "Scientific research",
+    "urls": [
+      "https://www.anthropol.ac.cn/EN/Y2016/V35/I04/617",
+      "https://pubmed.ncbi.nlm.nih.gov/22189622/",
+      "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
+    ],
+    "treeUrl": "https://discover.familytreedna.com/y-dna/O-F1462/tree"
+  },
+  {
+    "id": 462,
+    "name": "Nurhaci",
+    "years": "1559–1626",
+    "knownFor": "Jurchen ruler and founder of the Later Jin state",
+    "type": "Y",
+    "group": "C",
+    "branch": "C-F8951",
+    "method": "Y-SNP and whole-Y sequencing of members of the imperial lineage",
+    "sample": "",
+    "status": "supported by research on paternal lineage",
+    "source": "Scientific research",
+    "urls": [
+      "https://www.nature.com/articles/jhg201528",
+      "https://pubmed.ncbi.nlm.nih.gov/27853133/",
+      "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
+    ],
+    "treeUrl": "https://discover.familytreedna.com/y-dna/C-F8951/tree"
+  },
+  {
+    "id": 463,
+    "name": "House of Habsburg",
+    "years": "XI–XX вв.",
+    "knownFor": "European royal dynasty",
+    "type": "Y",
+    "group": "R1b",
+    "branch": "R-L2",
+    "method": "Reported paternal lineage in Arshba; historical attribution not independently verified",
+    "sample": "",
+    "status": "reported, unverified attribution",
+    "source": "Arshba",
+    "urls": [
+      "https://www.familytreedna.com/groups/habsburgfamilyproject/dna-results",
+      "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
+    ]
+  },
+  {
+    "id": 464,
+    "name": "Argunaia Shervashidze",
+    "years": "XIII в.",
+    "knownFor": "Member of the Abkhaz princely house of Shervashidze",
+    "type": "Y",
+    "group": "R1a",
+    "branch": "R-Z93",
+    "method": "Reported by Arshba with reference to the Georgian DNA Project; historical pedigree not independently verified",
+    "sample": "",
+    "status": "reported, unverified attribution",
+    "source": "Arshba",
+    "urls": [
+      "https://www.familytreedna.com/public/georgia?iframe=ydna-results-overview",
+      "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
+    ]
+  },
+  {
+    "id": 465,
+    "name": "Vardan Dadiani",
+    "years": "XII в.",
+    "knownFor": "Georgian nobleman of the Dadiani house",
+    "type": "Y",
+    "group": "G",
+    "branch": "G-M201",
+    "method": "Reported by Arshba with reference to the Georgian DNA Project; historical pedigree not independently verified",
+    "sample": "",
+    "status": "reported, unverified attribution",
+    "source": "Arshba",
+    "urls": [
+      "https://www.familytreedna.com/public/georgia?iframe=ydna-results-overview",
+      "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
+    ]
+  },
+  {
+    "id": 466,
+    "name": "Bejan Mikadze",
+    "years": "XVI в.",
+    "knownFor": "Member of the Mingrelian princely family of Mikadze",
+    "type": "Y",
+    "group": "G",
+    "branch": "G-M201",
+    "method": "Reported by Arshba with reference to the Georgian DNA Project; historical pedigree not independently verified",
+    "sample": "",
+    "status": "reported, unverified attribution",
+    "source": "Arshba",
+    "urls": [
+      "https://www.familytreedna.com/public/georgia?iframe=ydna-results-overview",
+      "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
+    ]
+  },
+  {
+    "id": 467,
+    "name": "Gela Gelovani",
+    "years": "XVII в.",
+    "knownFor": "Member of the Georgian princely family of Gelovani",
+    "type": "Y",
+    "group": "G",
+    "branch": "G-M201",
+    "method": "Reported by Arshba with reference to the Georgian DNA Project; historical pedigree not independently verified",
+    "sample": "",
+    "status": "reported, unverified attribution",
+    "source": "Arshba",
+    "urls": [
+      "https://www.familytreedna.com/public/georgia?iframe=ydna-results-overview",
+      "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
+    ]
+  },
+  {
+    "id": 468,
+    "name": "Hamlet Achba",
+    "years": "XVIII в.",
+    "knownFor": "Member of the Abkhaz princely house of Achba",
+    "type": "Y",
+    "group": "G2a",
+    "branch": "G-U1",
+    "method": "Reported by Arshba with reference to the Georgian DNA Project; historical pedigree not independently verified",
+    "sample": "",
+    "status": "reported, unverified attribution",
+    "source": "Arshba",
+    "urls": [
+      "https://www.familytreedna.com/public/georgia?iframe=ydna-results-overview",
+      "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
+    ]
+  },
+  {
+    "id": 469,
+    "name": "Tlabgan Ketsba",
+    "years": "XIX–XX вв.",
+    "knownFor": "Historical figure associated with local traditions about the founding of Gal",
+    "type": "Y",
+    "group": "G2a",
+    "branch": "G-PF3299",
+    "method": "Reported by Arshba with reference to the Georgian DNA Project; historical pedigree not independently verified",
+    "sample": "",
+    "status": "reported, unverified attribution",
+    "source": "Arshba",
+    "urls": [
+      "https://www.familytreedna.com/public/georgia?iframe=ydna-results-overview",
+      "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
+    ]
+  },
+  {
+    "id": 470,
+    "name": "Evstat Bibiluri",
+    "years": "XIX в.",
+    "knownFor": "Member of the Georgian Bibiluri family",
+    "type": "Y",
+    "group": "J1",
+    "branch": "J-CTS1460",
+    "method": "Reported by Arshba with reference to the Georgian DNA Project; historical pedigree not independently verified",
+    "sample": "",
+    "status": "reported, unverified attribution",
+    "source": "Arshba",
+    "urls": [
+      "https://www.familytreedna.com/public/georgia?iframe=ydna-results-overview",
+      "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
+    ]
+  },
+  {
+    "id": 471,
+    "name": "Vache Donauri",
+    "years": "IX в.",
+    "knownFor": "Member of the medieval Georgian princely house of Donauri",
+    "type": "Y",
+    "group": "I2",
+    "branch": "I-L596",
+    "method": "Reported by Arshba with reference to the Georgian DNA Project; historical pedigree not independently verified",
+    "sample": "",
+    "status": "reported, unverified attribution",
+    "source": "Arshba",
+    "urls": [
+      "https://www.familytreedna.com/public/georgia?iframe=ydna-results-overview",
+      "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
+    ]
+  },
+  {
+    "id": 472,
+    "name": "Ottoman dynasty",
+    "years": "1299–1924",
+    "knownFor": "Dynasty of the Ottoman sultans",
+    "type": "Y",
+    "group": "J2",
+    "branch": "J-L581",
+    "method": "WGS of documented male-line descendant; 2022 ESHG abstract P19.061.A",
+    "sample": "",
+    "status": "reported",
+    "source": "European Journal of Human Genetics",
+    "urls": [
+      "https://www.nature.com/articles/s41431-021-01026-1"
+    ]
+  },
+  {
+    "id": 473,
+    "name": "Marija of Serbia",
+    "years": "† 1189",
+    "knownFor": "Serbian princess and wife of Conrad II of Znojmo",
+    "type": "MT",
+    "group": "T",
+    "branch": "T2b2b1",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 2,
+    "evidenceName": "Marija of Serbia"
+  },
+  {
+    "id": 474,
+    "name": "Uroš II",
+    "years": "—",
+    "knownFor": "Grand Prince of Serbia",
+    "type": "MT",
+    "group": "T",
+    "branch": "T2b2b1",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 3,
+    "evidenceName": "Uroš II"
+  },
+  {
+    "id": 475,
+    "name": "Beloš",
+    "years": "—",
+    "knownFor": "Serbian prince, palatine of Hungary and ban of Croatia",
+    "type": "MT",
+    "group": "T",
+    "branch": "T2b2b1",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 4,
+    "evidenceName": "Beloš"
+  },
+  {
+    "id": 476,
+    "name": "Desa",
+    "years": "—",
+    "knownFor": "Grand Prince of Serbia",
+    "type": "MT",
+    "group": "T",
+    "branch": "T2b2b1",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 5,
+    "evidenceName": "Desa"
+  },
+  {
+    "id": 477,
+    "name": "Helen of Serbia",
+    "years": "† 1146",
+    "knownFor": "Queen of Hungary and wife of Béla II",
+    "type": "MT",
+    "group": "T",
+    "branch": "T2b2b1",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 6,
+    "evidenceName": "Helen of Serbia"
+  },
+  {
+    "id": 478,
+    "name": "Helen of Znojmo",
+    "years": "† 1202-1206",
+    "knownFor": "Polish duchess and wife of Casimir the Just",
+    "type": "MT",
+    "group": "T",
+    "branch": "T2b2b1",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 7,
+    "evidenceName": "Helen of Znojmo"
+  },
+  {
+    "id": 479,
+    "name": "Conrad II Otto",
+    "years": "† 1191",
+    "knownFor": "Duke of Bohemia of the Přemyslid dynasty",
+    "type": "MT",
+    "group": "T",
+    "branch": "T2b2b1",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 8,
+    "evidenceName": "Conrad II Otto"
+  },
+  {
+    "id": 480,
+    "name": "Konrad I Mazowiecki",
+    "years": "† 1247",
+    "knownFor": "Duke of Masovia and high duke of Poland",
+    "type": "MT",
+    "group": "T",
+    "branch": "T2b2b1",
+    "method": "Analysis of remains with proposed historical identification",
+    "sample": "PIAST05",
+    "status": "probable",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 10,
+    "evidenceName": "Konrad I Mazowiecki"
+  },
+  {
+    "id": 481,
+    "name": "Leszek Biały",
+    "years": "† 1227",
+    "knownFor": "High Duke of Poland",
+    "type": "MT",
+    "group": "T",
+    "branch": "T2b2b1",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 11,
+    "evidenceName": "Leszek Biały"
+  },
+  {
+    "id": 482,
+    "name": "Géza II",
+    "years": "† 1161/1162",
+    "knownFor": "King of Hungary of the Árpád dynasty",
+    "type": "MT",
+    "group": "T",
+    "branch": "T2b2b1",
+    "method": "Analysis of remains with proposed historical identification",
+    "sample": "HU52",
+    "status": "probable",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 16,
+    "evidenceName": "Géza II"
+  },
+  {
+    "id": 483,
+    "name": "Ladislaus II",
+    "years": "† 1163",
+    "knownFor": "King of Hungary",
+    "type": "MT",
+    "group": "T",
+    "branch": "T2b2b1",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 17,
+    "evidenceName": "Ladislaus II"
+  },
+  {
+    "id": 484,
+    "name": "Stephen IV",
+    "years": "† 1165",
+    "knownFor": "King of Hungary",
+    "type": "MT",
+    "group": "T",
+    "branch": "T2b2b1",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 18,
+    "evidenceName": "Stephen IV"
+  },
+  {
+    "id": 485,
+    "name": "Elizabeth (1154)",
+    "years": "† 1154",
+    "knownFor": "Wife of Polish duke Mieszko III the Old",
+    "type": "MT",
+    "group": "T",
+    "branch": "T2b2b1",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 21,
+    "evidenceName": "Elizabeth"
+  },
+  {
+    "id": 486,
+    "name": "Odon",
+    "years": "† 1194",
+    "knownFor": "Duke of Poznań of the Piast dynasty",
+    "type": "MT",
+    "group": "T",
+    "branch": "T2b2b1",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 22,
+    "evidenceName": "Odon"
+  },
+  {
+    "id": 487,
+    "name": "Euphrosyne of Kiev",
+    "years": "† 1193",
+    "knownFor": "Princess of Kyiv and queen of Hungary",
+    "type": "MT",
+    "group": "H",
+    "branch": "H1b",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 27,
+    "evidenceName": "Euphrosyne of Kiev"
+  },
+  {
+    "id": 488,
+    "name": "Anna of Antioch",
+    "years": "† 1184",
+    "knownFor": "Queen of Hungary and wife of Béla III",
+    "type": "MT",
+    "group": "H",
+    "branch": "H7b1",
+    "method": "Analysis of identified remains",
+    "sample": "HUAA",
+    "status": "confirmed",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 28,
+    "evidenceName": "Anna of Antioch"
+  },
+  {
+    "id": 489,
+    "name": "Béla III",
+    "years": "† 1196",
+    "knownFor": "King of Hungary",
+    "type": "MT",
+    "group": "H",
+    "branch": "H1b",
+    "method": "Analysis of identified remains",
+    "sample": "HU3B",
+    "status": "confirmed",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 29,
+    "evidenceName": "Béla III"
+  },
+  {
+    "id": 490,
+    "name": "Stephen III",
+    "years": "† 1172",
+    "knownFor": "King of Hungary",
+    "type": "MT",
+    "group": "H",
+    "branch": "H1b",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 30,
+    "evidenceName": "Stephen III"
+  },
+  {
+    "id": 491,
+    "name": "Andrew II",
+    "years": "† 1235",
+    "knownFor": "King of Hungary and participant in the Fifth Crusade",
+    "type": "MT",
+    "group": "H",
+    "branch": "H7b1",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 33,
+    "evidenceName": "Andrew II"
+  },
+  {
+    "id": 492,
+    "name": "Emeric",
+    "years": "† 1204",
+    "knownFor": "King of Hungary",
+    "type": "MT",
+    "group": "H",
+    "branch": "H7b1",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 34,
+    "evidenceName": "Emeric"
+  },
+  {
+    "id": 493,
+    "name": "Constance (1240)",
+    "years": "† 1240",
+    "knownFor": "Queen of Bohemia and wife of Ottokar I",
+    "type": "MT",
+    "group": "H",
+    "branch": "H7b1",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 38,
+    "evidenceName": "Constance"
+  },
+  {
+    "id": 494,
+    "name": "Wenceslaus I",
+    "years": "† 1253",
+    "knownFor": "King of Bohemia",
+    "type": "MT",
+    "group": "H",
+    "branch": "H7b1",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 42,
+    "evidenceName": "Wenceslaus I"
+  },
+  {
+    "id": 495,
+    "name": "Vladislaus",
+    "years": "† 1227",
+    "knownFor": "Margrave of Moravia",
+    "type": "MT",
+    "group": "H",
+    "branch": "H7b1",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 43,
+    "evidenceName": "Vladislaus"
+  },
+  {
+    "id": 496,
+    "name": "Přemysl",
+    "years": "† 1239",
+    "knownFor": "Margrave of Moravia",
+    "type": "MT",
+    "group": "H",
+    "branch": "H7b1",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 44,
+    "evidenceName": "Přemysl"
+  },
+  {
+    "id": 497,
+    "name": "Agnes (1282)",
+    "years": "† 1282",
+    "knownFor": "Bohemian princess and monastery founder",
+    "type": "MT",
+    "group": "H",
+    "branch": "H7b1",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 46,
+    "evidenceName": "Agnes"
+  },
+  {
+    "id": 498,
+    "name": "Anne of Bohemia",
+    "years": "† 1265",
+    "knownFor": "Duchess of Silesia and wife of Henry II the Pious",
+    "type": "MT",
+    "group": "H",
+    "branch": "H7b1",
+    "method": "Analysis of identified remains",
+    "sample": "PIAST18",
+    "status": "confirmed",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 47,
+    "evidenceName": "Anne of Bohemia"
+  },
+  {
+    "id": 499,
+    "name": "Elżbieta",
+    "years": "† 1265",
+    "knownFor": "Wife of Przemysł I of Greater Poland",
+    "type": "MT",
+    "group": "H",
+    "branch": "H7b1",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 48,
+    "evidenceName": "Elżbieta"
+  },
+  {
+    "id": 500,
+    "name": "Bolesław II Rogatka",
+    "years": "† 1278",
+    "knownFor": "Duke of Silesia and Legnica",
+    "type": "MT",
+    "group": "H",
+    "branch": "H7b1",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 50,
+    "evidenceName": "Bolesław II Rogatka"
+  },
+  {
+    "id": 501,
+    "name": "Henryk III Biały",
+    "years": "† 1266",
+    "knownFor": "Duke of Wrocław",
+    "type": "MT",
+    "group": "H",
+    "branch": "H7b1",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 52,
+    "evidenceName": "Henryk III Biały"
+  },
+  {
+    "id": 502,
+    "name": "Konrad I (1273/1274)",
+    "years": "† 1273/1274",
+    "knownFor": "Duke of Głogów",
+    "type": "MT",
+    "group": "H",
+    "branch": "H7b1",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 53,
+    "evidenceName": "Konrad I"
+  },
+  {
+    "id": 503,
+    "name": "Władysław (1270)",
+    "years": "† 1270",
+    "knownFor": "Archbishop of Salzburg",
+    "type": "MT",
+    "group": "H",
+    "branch": "H7b1",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 55,
+    "evidenceName": "Władysław"
+  },
+  {
+    "id": 504,
+    "name": "Konstancja",
+    "years": "† 1257",
+    "knownFor": "Wife of Casimir I of Kuyavia",
+    "type": "MT",
+    "group": "H",
+    "branch": "H7b1",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 57,
+    "evidenceName": "Konstancja"
+  },
+  {
+    "id": 505,
+    "name": "Leszek Czarny",
+    "years": "† 1288",
+    "knownFor": "High Duke of Poland",
+    "type": "MT",
+    "group": "H",
+    "branch": "H7b1",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 58,
+    "evidenceName": "Leszek Czarny"
+  },
+  {
+    "id": 506,
+    "name": "Ziemomysł",
+    "years": "† 1287",
+    "knownFor": "Duke of Inowrocław",
+    "type": "MT",
+    "group": "H",
+    "branch": "H7b1",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 59,
+    "evidenceName": "Ziemomysł"
+  },
+  {
+    "id": 507,
+    "name": "Przemysł II",
+    "years": "† 1296",
+    "knownFor": "King of Poland",
+    "type": "MT",
+    "group": "H",
+    "branch": "H7b1",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 63,
+    "evidenceName": "Przemysł II"
+  },
+  {
+    "id": 508,
+    "name": "Maria Laskarina",
+    "years": "† 1270",
+    "knownFor": "Byzantine princess and queen of Hungary",
+    "type": "MT",
+    "group": "B",
+    "branch": "B4b1a3a",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 65,
+    "evidenceName": "Maria Laskarina"
+  },
+  {
+    "id": 509,
+    "name": "Constance (1287)",
+    "years": "† 1287",
+    "knownFor": "Hungarian princess of the Árpád dynasty",
+    "type": "MT",
+    "group": "B",
+    "branch": "B4b1a3a",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 66,
+    "evidenceName": "Constance"
+  },
+  {
+    "id": 510,
+    "name": "Kinga",
+    "years": "† 1292",
+    "knownFor": "Hungarian princess and duchess of Kraków",
+    "type": "MT",
+    "group": "B",
+    "branch": "B4b1a3a",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 67,
+    "evidenceName": "Kinga"
+  },
+  {
+    "id": 511,
+    "name": "Anna (1270)",
+    "years": "† 1270",
+    "knownFor": "Hungarian princess of the Árpád dynasty",
+    "type": "MT",
+    "group": "B",
+    "branch": "B4b1a3a",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 69,
+    "evidenceName": "Anna"
+  },
+  {
+    "id": 512,
+    "name": "Margaret (1271)",
+    "years": "† 1271",
+    "knownFor": "Hungarian princess and Dominican nun",
+    "type": "MT",
+    "group": "B",
+    "branch": "B4b1a3a",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 70,
+    "evidenceName": "Margaret"
+  },
+  {
+    "id": 513,
+    "name": "Stephen (1272)",
+    "years": "† 1272",
+    "knownFor": "King of Hungary",
+    "type": "MT",
+    "group": "B",
+    "branch": "B4b1a3a",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 71,
+    "evidenceName": "Stephen"
+  },
+  {
+    "id": 514,
+    "name": "Yolanda",
+    "years": "† 1304",
+    "knownFor": "Hungarian princess and wife of Bolesław the Pious",
+    "type": "MT",
+    "group": "B",
+    "branch": "B4b1a3a",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 72,
+    "evidenceName": "Yolanda"
+  },
+  {
+    "id": 515,
+    "name": "Jadwiga",
+    "years": "† 1339",
+    "knownFor": "Queen of Poland and wife of Władysław Łokietek",
+    "type": "MT",
+    "group": "B",
+    "branch": "B4b1a3a",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 74,
+    "evidenceName": "Jadwiga"
+  },
+  {
+    "id": 516,
+    "name": "Bolesław III",
+    "years": "† 1352",
+    "knownFor": "Duke of Legnica and Brzeg",
+    "type": "MT",
+    "group": "B",
+    "branch": "B4b1a3a",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 76,
+    "evidenceName": "Bolesław III"
+  },
+  {
+    "id": 517,
+    "name": "Henryk VI",
+    "years": "† 1335",
+    "knownFor": "Duke of Wrocław",
+    "type": "MT",
+    "group": "B",
+    "branch": "B4b1a3a",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 77,
+    "evidenceName": "Henryk VI"
+  },
+  {
+    "id": 518,
+    "name": "Kunigunde",
+    "years": "† 1285",
+    "knownFor": "Queen of Bohemia and wife of Ottokar II",
+    "type": "MT",
+    "group": "B",
+    "branch": "B4b1a3a",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 85,
+    "evidenceName": "Kunigunde"
+  },
+  {
+    "id": 519,
+    "name": "Gryfina",
+    "years": "† 1309",
+    "knownFor": "Polish duchess of the Rurik dynasty",
+    "type": "MT",
+    "group": "B",
+    "branch": "B4b1a3a",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 87,
+    "evidenceName": "Gryfina"
+  },
+  {
+    "id": 520,
+    "name": "Agnes (1296)",
+    "years": "† 1296",
+    "knownFor": "Wife of Duke Rudolf II of Austria",
+    "type": "MT",
+    "group": "B",
+    "branch": "B4b1a3a",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 89,
+    "evidenceName": "Agnes"
+  },
+  {
+    "id": 521,
+    "name": "Wenceslaus II",
+    "years": "† 1305",
+    "knownFor": "King of Bohemia and Poland",
+    "type": "MT",
+    "group": "B",
+    "branch": "B4b1a3a",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 90,
+    "evidenceName": "Wenceslaus II"
+  },
+  {
+    "id": 522,
+    "name": "Wacław",
+    "years": "† 1336",
+    "knownFor": "Duke of Płock",
+    "type": "MT",
+    "group": "B",
+    "branch": "B4b1a3a",
+    "method": "Analysis of remains with proposed historical identification",
+    "sample": "PIAST11",
+    "status": "probable",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 92,
+    "evidenceName": "Wacław"
+  },
+  {
+    "id": 523,
+    "name": "Eufrozyna",
+    "years": "† 1327",
+    "knownFor": "Wife of Władysław of Oświęcim",
+    "type": "MT",
+    "group": "B",
+    "branch": "B4b1a3a",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 93,
+    "evidenceName": "Eufrozyna"
+  },
+  {
+    "id": 524,
+    "name": "Jan I Scholastyk",
+    "years": "† 1372",
+    "knownFor": "Duke of Oświęcim",
+    "type": "MT",
+    "group": "B",
+    "branch": "B4b1a3a",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 94,
+    "evidenceName": "Jan I Scholastyk"
+  },
+  {
+    "id": 525,
+    "name": "John Parricida",
+    "years": "† 1313",
+    "knownFor": "Duke of the House of Habsburg",
+    "type": "MT",
+    "group": "B",
+    "branch": "B4b1a3a",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 96,
+    "evidenceName": "John Parricida"
+  },
+  {
+    "id": 526,
+    "name": "Kunegunda",
+    "years": "† 1331-1333",
+    "knownFor": "Wife of Bernard of Świdnica",
+    "type": "MT",
+    "group": "B",
+    "branch": "B4b1a3a",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 97,
+    "evidenceName": "Kunegunda"
+  },
+  {
+    "id": 527,
+    "name": "Kazimierz III Wielki",
+    "years": "† 1370",
+    "knownFor": "King of Poland",
+    "type": "MT",
+    "group": "B",
+    "branch": "B4b1a3a",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 100,
+    "evidenceName": "Kazimierz III Wielki"
+  },
+  {
+    "id": 528,
+    "name": "Louis the Great",
+    "years": "† 1382",
+    "knownFor": "King of Hungary and Poland",
+    "type": "MT",
+    "group": "B",
+    "branch": "B4b1a3a",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 105,
+    "evidenceName": "Louis the Great"
+  },
+  {
+    "id": 529,
+    "name": "Andrew (1345)",
+    "years": "† 1345",
+    "knownFor": "Duke of Calabria",
+    "type": "MT",
+    "group": "B",
+    "branch": "B4b1a3a",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 106,
+    "evidenceName": "Andrew"
+  },
+  {
+    "id": 530,
+    "name": "Stephen (1354)",
+    "years": "† 1354",
+    "knownFor": "Duke of Slavonia",
+    "type": "MT",
+    "group": "B",
+    "branch": "B4b1a3a",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 107,
+    "evidenceName": "Stephen"
+  },
+  {
+    "id": 531,
+    "name": "Bolko II (1368)",
+    "years": "† 1368",
+    "knownFor": "Duke of Świdnica",
+    "type": "MT",
+    "group": "B",
+    "branch": "B4b1a3a",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 108,
+    "evidenceName": "Bolko II"
+  },
+  {
+    "id": 532,
+    "name": "Władysław (1401)",
+    "years": "† 1401",
+    "knownFor": "Duke of Opole",
+    "type": "MT",
+    "group": "B",
+    "branch": "B4b1a3a",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 112,
+    "evidenceName": "Władysław"
+  },
+  {
+    "id": 533,
+    "name": "Bolko III",
+    "years": "† 1382",
+    "knownFor": "Duke of Opole",
+    "type": "MT",
+    "group": "B",
+    "branch": "B4b1a3a",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 113,
+    "evidenceName": "Bolko III"
+  },
+  {
+    "id": 534,
+    "name": "Anna (1241-1245)",
+    "years": "† 1241-1245",
+    "knownFor": "Princess and wife of Daniel of Galicia",
+    "type": "MT",
+    "group": "H",
+    "branch": "H3s",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 119,
+    "evidenceName": "Anna"
+  },
+  {
+    "id": 535,
+    "name": "Iraklii",
+    "years": "† 1240",
+    "knownFor": "Son of Daniel of Galicia",
+    "type": "MT",
+    "group": "H",
+    "branch": "H3s",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 120,
+    "evidenceName": "Iraklii"
+  },
+  {
+    "id": 536,
+    "name": "Roman",
+    "years": "† 1261",
+    "knownFor": "Prince of the Romanovichi line",
+    "type": "MT",
+    "group": "H",
+    "branch": "H3s",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 121,
+    "evidenceName": "Roman"
+  },
+  {
+    "id": 537,
+    "name": "Pereyaslava",
+    "years": "† 1283",
+    "knownFor": "Wife of Siemowit I of Masovia",
+    "type": "MT",
+    "group": "H",
+    "branch": "H3s",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 122,
+    "evidenceName": "Pereyaslava"
+  },
+  {
+    "id": 538,
+    "name": "Shvarn",
+    "years": "† 1269/1270",
+    "knownFor": "Grand Duke of Lithuania",
+    "type": "MT",
+    "group": "H",
+    "branch": "H3s",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 123,
+    "evidenceName": "Shvarn"
+  },
+  {
+    "id": 539,
+    "name": "Leo I of Galicia",
+    "years": "† 1301",
+    "knownFor": "Prince of Galicia",
+    "type": "MT",
+    "group": "H",
+    "branch": "H3s",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 125,
+    "evidenceName": "Leo I of Galicia"
+  },
+  {
+    "id": 540,
+    "name": "Konrad II",
+    "years": "† 1294",
+    "knownFor": "Duke of Masovia",
+    "type": "MT",
+    "group": "H",
+    "branch": "H3s",
+    "method": "Scientific genealogical reconstruction of the maternal line",
+    "sample": "",
+    "status": "inferred",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 126,
+    "evidenceName": "Konrad II"
+  },
+  {
+    "id": 541,
+    "name": "Bolesław II (1313)",
+    "years": "† 1313",
+    "knownFor": "Duke of Masovia",
+    "type": "MT",
+    "group": "H",
+    "branch": "H3s",
+    "method": "Analysis of remains with proposed historical identification",
+    "sample": "PIAST06",
+    "status": "probable",
+    "source": "Nature Communications (2026)",
+    "urls": [
+      "https://www.nature.com/articles/s41467-026-71457-1#MOESM5",
+      "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-026-71457-1/MediaObjects/41467_2026_71457_MOESM5_ESM.xlsx"
+    ],
+    "evidenceRow": 127,
+    "evidenceName": "Bolesław II"
+  },
+  {
+    "id": 542,
+    "name": "Danilo Tironov",
+    "years": "1550–1599",
+    "knownFor": "court servant of Ivan IV",
+    "type": "Y",
+    "group": "N",
+    "branch": "N-Y155153",
+    "method": "patrilineal descendant; targeted SNP",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/tironov/"
+    ]
+  },
+  {
+    "id": 543,
+    "name": "Lidia Groth",
+    "years": "1947–",
+    "knownFor": "historian",
+    "type": "MT",
+    "group": "J",
+    "branch": "J1c",
+    "method": "published mitochondrial attribution",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/groth/"
+    ]
+  },
+  {
+    "id": 544,
+    "name": "Yuri Bogatyrev",
+    "years": "1947–1989",
+    "knownFor": "Soviet theatre and film actor",
+    "type": "Y",
+    "group": "N",
+    "branch": "N-Z1936",
+    "method": "STR prediction from male-line relatives",
+    "sample": "",
+    "status": "probable",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/bogatyrev/"
+    ]
+  },
+  {
+    "id": 545,
+    "name": "Ivan Bunin",
+    "years": "1870–1953",
+    "knownFor": "writer and Nobel laureate",
+    "type": "Y",
+    "group": "N",
+    "branch": "N-Y9022",
+    "method": "published family-line attribution",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/bunin/"
+    ]
+  },
+  {
+    "id": 546,
+    "name": "Pavel Florensky",
+    "years": "1882–1937",
+    "knownFor": "priest, theologian and philosopher",
+    "type": "Y",
+    "group": "N",
+    "branch": "N-Z1936",
+    "method": "published family-line attribution",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/florensky/"
+    ]
+  },
+  {
+    "id": 547,
+    "name": "Mikhail Frunze",
+    "years": "1885–1925",
+    "knownFor": "Soviet military commander",
+    "type": "Y",
+    "group": "R1a",
+    "branch": "R-L1029",
+    "method": "published family-line attribution",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/frunze/"
+    ]
+  },
+  {
+    "id": 548,
+    "name": "Yegor Letov",
+    "years": "1964–2008",
+    "knownFor": "rock musician, leader of Grazhdanskaya Oborona",
+    "type": "Y",
+    "group": "I1",
+    "branch": "I-Y6340",
+    "method": "test of brother",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/letov/"
+    ]
+  },
+  {
+    "id": 549,
+    "name": "Mikhail Sholokhov",
+    "years": "1905–1984",
+    "knownFor": "writer, Nobel laureate",
+    "type": "Y",
+    "group": "J1",
+    "branch": "J-Z1828",
+    "method": "published family-line attribution",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/sholokhov/"
+    ]
+  },
+  {
+    "id": 550,
+    "name": "Ilya Glazunov",
+    "years": "1930–2017",
+    "knownFor": "painter and educator",
+    "type": "Y",
+    "group": "R1a",
+    "branch": "R-Z280",
+    "method": "published attribution",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/glazunov/"
+    ]
+  },
+  {
+    "id": 551,
+    "name": "Ivan Horvat",
+    "years": "1713–1786",
+    "knownFor": "Russian imperial general",
+    "type": "Y",
+    "group": "I2",
+    "branch": "I-PH908",
+    "method": "published family-line attribution",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/horvat/"
+    ]
+  },
+  {
+    "id": 552,
+    "name": "Ivan Tkachenko",
+    "years": "1979–2011",
+    "knownFor": "ice hockey player",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-V13",
+    "method": "published attribution",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/tkachenko/"
+    ]
+  },
+  {
+    "id": 553,
+    "name": "Georgy Mosolov",
+    "years": "1926–2018",
+    "knownFor": "Soviet test pilot",
+    "type": "Y",
+    "group": "R1a",
+    "branch": "R-Y4135",
+    "method": "published attribution",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/mosolov/"
+    ]
+  },
+  {
+    "id": 554,
+    "name": "Prokofy Yakovlev",
+    "years": "c. 1610",
+    "knownFor": "Muscovite service nobleman",
+    "type": "Y",
+    "group": "R1b",
+    "branch": "R-S9891",
+    "method": "published family-line attribution",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/yakovlev/"
+    ]
+  },
+  {
+    "id": 555,
+    "name": "German Artamonov",
+    "years": "1966–",
+    "knownFor": "historian",
+    "type": "Y",
+    "group": "R1a",
+    "branch": "R-YP569",
+    "method": "published attribution; exact test modality not independently verified",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/artamonov/"
+    ]
+  },
+  {
+    "id": 556,
+    "name": "Anatoly Asaul",
+    "years": "1948–",
+    "knownFor": "economist",
+    "type": "Y",
+    "group": "I2",
+    "branch": "I-PH908",
+    "method": "published attribution; exact test modality not independently verified",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/asaul/"
+    ]
+  },
+  {
+    "id": 557,
+    "name": "Bay-Soltan son of Yunus",
+    "years": "d. 1902",
+    "knownFor": "healer and diarist",
+    "type": "Y",
+    "group": "J1",
+    "branch": "J-FTC22925",
+    "method": "published attribution; exact test modality not independently verified",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/bajsoltan/"
+    ]
+  },
+  {
+    "id": 558,
+    "name": "Alexander Bashirov",
+    "years": "1955–",
+    "knownFor": "actor and film director",
+    "type": "Y",
+    "group": "R1a",
+    "branch": "R-YP569",
+    "method": "published attribution; exact test modality not independently verified",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/bashirov/"
+    ]
+  },
+  {
+    "id": 559,
+    "name": "Grigory Bazlov",
+    "years": "1970–",
+    "knownFor": "ethnographer",
+    "type": "Y",
+    "group": "R1a",
+    "branch": "R-YP234",
+    "method": "published attribution; exact test modality not independently verified",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/bazlov/"
+    ]
+  },
+  {
+    "id": 560,
+    "name": "Pavel Brychkov",
+    "years": "1950–",
+    "knownFor": "writer",
+    "type": "Y",
+    "group": "I2",
+    "branch": "I-Y4882",
+    "method": "published attribution; exact test modality not independently verified",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/brychkov/"
+    ]
+  },
+  {
+    "id": 561,
+    "name": "Fyodor Goverdovsky",
+    "years": "c. 1430",
+    "knownFor": "Ryazan bishop’s boyar",
+    "type": "Y",
+    "group": "T",
+    "branch": "T-L131",
+    "method": "published attribution; exact test modality not independently verified",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/goverdovskij/"
+    ]
+  },
+  {
+    "id": 562,
+    "name": "Georgy Khizha",
+    "years": "1938–",
+    "knownFor": "statesman",
+    "type": "Y",
+    "group": "J1",
+    "branch": "J-FGC37479",
+    "method": "published attribution; exact test modality not independently verified",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/khizha/"
+    ]
+  },
+  {
+    "id": 563,
+    "name": "Vladimir Kulakov",
+    "years": "1948–",
+    "knownFor": "archaeologist",
+    "type": "Y",
+    "group": "R1a",
+    "branch": "R-YP270",
+    "method": "published attribution; exact test modality not independently verified",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/kulakov/"
+    ]
+  },
+  {
+    "id": 564,
+    "name": "Artyom Lebedenko",
+    "years": "1989–",
+    "knownFor": "entrepreneur and public figure",
+    "type": "Y",
+    "group": "R1a",
+    "branch": "R-YP569",
+    "method": "published attribution; exact test modality not independently verified",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/lebedenko/"
+    ]
+  },
+  {
+    "id": 565,
+    "name": "Vladimir Lipunov",
+    "years": "1952–",
+    "knownFor": "astrophysicist",
+    "type": "Y",
+    "group": "Q",
+    "branch": "Q-YP5097",
+    "method": "published attribution; exact test modality not independently verified",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/lipunov/"
+    ]
+  },
+  {
+    "id": 566,
+    "name": "Totraz Lolaev",
+    "years": "1937–",
+    "knownFor": "philosopher",
+    "type": "Y",
+    "group": "G2a",
+    "branch": "G-FGC719",
+    "method": "published attribution; exact test modality not independently verified",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/lolaev/"
+    ]
+  },
+  {
+    "id": 567,
+    "name": "Boris Luzin",
+    "years": "1948–",
+    "knownFor": "economist and entrepreneur",
+    "type": "Y",
+    "group": "O",
+    "branch": "O-Y26376",
+    "method": "published attribution; exact test modality not independently verified",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/luzin/"
+    ]
+  },
+  {
+    "id": 568,
+    "name": "Stepan Maynagashev",
+    "years": "1886–1920",
+    "knownFor": "ethnographer",
+    "type": "Y",
+    "group": "N",
+    "branch": "N-VL67",
+    "method": "published attribution; exact test modality not independently verified",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/majnagashev/"
+    ]
+  },
+  {
+    "id": 569,
+    "name": "Oleg Matveychev",
+    "years": "1970–",
+    "knownFor": "political scientist",
+    "type": "Y",
+    "group": "R1a",
+    "branch": "R-YP418",
+    "method": "published attribution; exact test modality not independently verified",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/matveychev/"
+    ]
+  },
+  {
+    "id": 570,
+    "name": "Vladimir Pobedinsky",
+    "years": "1960–",
+    "knownFor": "photographer",
+    "type": "Y",
+    "group": "I1",
+    "branch": "I-L121",
+    "method": "published attribution; exact test modality not independently verified",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/pobedinskij/"
+    ]
+  },
+  {
+    "id": 571,
+    "name": "Zakhar Prilepin",
+    "years": "1975–",
+    "knownFor": "writer",
+    "type": "Y",
+    "group": "N",
+    "branch": "N-L550",
+    "method": "published attribution; exact test modality not independently verified",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/prilepin/"
+    ]
+  },
+  {
+    "id": 572,
+    "name": "Dmitry Samusev",
+    "years": "1969–",
+    "knownFor": "entrepreneur",
+    "type": "Y",
+    "group": "R1a",
+    "branch": "R-YP4772",
+    "method": "published attribution; exact test modality not independently verified",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/samusev/"
+    ]
+  },
+  {
+    "id": 573,
+    "name": "Viktor Vlasov",
+    "years": "1886–1970",
+    "knownFor": "pediatrician",
+    "type": "Y",
+    "group": "R1a",
+    "branch": "R-Y2902",
+    "method": "published attribution; exact test modality not independently verified",
+    "sample": "",
+    "status": "reported",
+    "source": "TopDNK",
+    "urls": [
+      "https://topdnk.ru/catalog/vlasov/"
+    ]
+  },
+  {
+    "id": 574,
+    "name": "Bartłomiej Sienkiewicz",
+    "years": "1961–",
+    "knownFor": "Polish politician and author",
+    "type": "Y",
+    "group": "N",
+    "branch": "N-M231",
+    "method": "self-reported test",
+    "sample": "",
+    "status": "reported",
+    "source": "Newsweek",
+    "urls": [
+      "https://www.newsweek.pl/historia/wedzony-septentrion/ljhbq1e"
+    ]
+  },
+  {
+    "id": 575,
+    "name": "House of Blois-Champagne",
+    "years": "10th–14th c.",
+    "knownFor": "medieval French comital dynasty",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-Y45029",
+    "method": "reported descendant haplotypes",
+    "sample": "",
+    "status": "reported",
+    "source": "Forum attribution (secondary)",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.30"
+    ]
+  },
+  {
+    "id": 576,
+    "name": "Updegraff family",
+    "years": "17th c.",
+    "knownFor": "early Pennsylvania settler family",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-CTS9320",
+    "method": "reported family haplotypes",
+    "sample": "",
+    "status": "reported",
+    "source": "Forum attribution (secondary)",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.30"
+    ]
+  },
+  {
+    "id": 577,
+    "name": "Lotfi Zadeh",
+    "years": "1921–2017",
+    "knownFor": "mathematician and computer scientist",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-V22",
+    "method": "reported personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "Forum attribution (secondary)",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.30"
+    ]
+  },
+  {
+    "id": 578,
+    "name": "Alexander Nevsky",
+    "years": "1221–1263",
+    "knownFor": "prince of Novgorod and Vladimir",
+    "type": "Y",
+    "group": "N",
+    "branch": "N-VL11",
+    "method": "reported analysis of son’s remains",
+    "sample": "",
+    "status": "reported",
+    "source": "Forum attribution (secondary)",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=273.135"
+    ]
+  },
+  {
+    "id": 579,
+    "name": "Vladimir Voroshilov",
+    "years": "1930–2001",
+    "knownFor": "television director and presenter",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-Y134415",
+    "method": "reported prediction from paternal relatives",
+    "sample": "",
+    "status": "reported",
+    "source": "Forum attribution (secondary)",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.75"
+    ]
+  },
+  {
+    "id": 580,
+    "name": "Bertold Wiesner",
+    "years": "1901–1972",
+    "knownFor": "reproductive physiologist",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-FT41690",
+    "method": "reported descendant prediction",
+    "sample": "",
+    "status": "reported",
+    "source": "Forum attribution (secondary)",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.75",
+      "https://www.yfull.com/tree/E-FT41690/"
+    ]
+  },
+  {
+    "id": 581,
+    "name": "Louis-Pierre Montbrun",
+    "years": "1770–1812",
+    "knownFor": "French cavalry general",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-FTC75225",
+    "method": "reported collateral-line tests",
+    "sample": "",
+    "status": "reported",
+    "source": "Forum attribution (secondary)",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.75"
+    ]
+  },
+  {
+    "id": 582,
+    "name": "Walter Chrysler",
+    "years": "1875–1940",
+    "knownFor": "automobile industrialist",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-S3003",
+    "method": "reported Y12 STR prediction",
+    "sample": "",
+    "status": "reported",
+    "source": "Forum attribution (secondary)",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.75"
+    ]
+  },
+  {
+    "id": 583,
+    "name": "Gamal Abdel Nasser",
+    "years": "1918–1970",
+    "knownFor": "president of Egypt",
+    "type": "Y",
+    "group": "J",
+    "branch": "J-PF2254",
+    "method": "reported paternal relative test",
+    "sample": "",
+    "status": "reported",
+    "source": "Forum attribution (secondary)",
+    "urls": [
+      "https://genoplot.com/discussions/topic/17179/famous-j2a-m410-persons"
+    ]
+  },
+  {
+    "id": 584,
+    "name": "Baal Shem Tov",
+    "years": "c. 1698–1760",
+    "knownFor": "founder of Hasidism",
+    "type": "Y",
+    "group": "J",
+    "branch": "J-Z43501",
+    "method": "reported descendant-line inference",
+    "sample": "",
+    "status": "reported",
+    "source": "Forum attribution (secondary)",
+    "urls": [
+      "https://genoplot.com/discussions/topic/17179/famous-j2a-m410-persons"
+    ]
+  },
+  {
+    "id": 585,
+    "name": "Marian Petsiukevich",
+    "years": "1904–1983",
+    "knownFor": "ethnographer",
+    "type": "Y",
+    "group": "N",
+    "branch": "N-BY32559",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=273.135"
+    ]
+  },
+  {
+    "id": 586,
+    "name": "Adam Mickiewicz",
+    "years": "1798–1855",
+    "knownFor": "poet",
+    "type": "Y",
+    "group": "N",
+    "branch": "N-Y24022",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=273.135"
+    ]
+  },
+  {
+    "id": 587,
+    "name": "Börje Salming",
+    "years": "1951–2022",
+    "knownFor": "ice hockey player",
+    "type": "Y",
+    "group": "N",
+    "branch": "N-CTS2929",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=273.135"
+    ]
+  },
+  {
+    "id": 588,
+    "name": "Jean Sibelius",
+    "years": "1865–1957",
+    "knownFor": "composer",
+    "type": "Y",
+    "group": "N",
+    "branch": "N-CTS2929",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=273.135"
+    ]
+  },
+  {
+    "id": 589,
+    "name": "Alexey Glyzin",
+    "years": "1954–",
+    "knownFor": "singer",
+    "type": "Y",
+    "group": "N",
+    "branch": "N-M231",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=273.135"
+    ]
+  },
+  {
+    "id": 590,
+    "name": "Abram Ioffe",
+    "years": "1880–1960",
+    "knownFor": "physicist",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-V13",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.30"
+    ]
+  },
+  {
+    "id": 591,
+    "name": "German Gandelman",
+    "years": "1962–",
+    "knownFor": "cardiologist",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-PF1952",
+    "method": "reported prediction; not SNP-confirmed",
+    "sample": "",
+    "status": "probable",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.30"
+    ]
+  },
+  {
+    "id": 592,
+    "name": "Garry Kasparov",
+    "years": "1963–",
+    "knownFor": "chess champion",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-M84",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.30"
+    ]
+  },
+  {
+    "id": 593,
+    "name": "Timur Weinstein",
+    "years": "1974–",
+    "knownFor": "television producer",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-M84",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.30"
+    ]
+  },
+  {
+    "id": 594,
+    "name": "Valery Gergiev",
+    "years": "1953–",
+    "knownFor": "conductor",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-Y160523",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.30"
+    ]
+  },
+  {
+    "id": 595,
+    "name": "Arkady Inin",
+    "years": "1938–",
+    "knownFor": "screenwriter",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-M35",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.30"
+    ]
+  },
+  {
+    "id": 596,
+    "name": "Amin al-Husseini",
+    "years": "1897–1974",
+    "knownFor": "political and religious leader",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-SK903",
+    "method": "reported prediction; not SNP-confirmed",
+    "sample": "",
+    "status": "probable",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.75"
+    ]
+  },
+  {
+    "id": 597,
+    "name": "Bruce Springsteen",
+    "years": "1949–",
+    "knownFor": "rock musician",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-FT12541",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.75"
+    ]
+  },
+  {
+    "id": 598,
+    "name": "Amirkhan Khavpachev",
+    "years": "1908–1985",
+    "knownFor": "poet",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-Y99171",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "Published attribution",
+    "urls": [
+      "https://discover.familytreedna.com/y-dna/E-Y99171/notable"
+    ]
+  },
+  {
+    "id": 599,
+    "name": "Philippe Mius d’Entremont",
+    "years": "1609–1700",
+    "knownFor": "Acadian settler",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-Y260948",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.75"
+    ]
+  },
+  {
+    "id": 600,
+    "name": "Zurab Tsereteli",
+    "years": "1934–2025",
+    "knownFor": "sculptor",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-FTB83219",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.75"
+    ]
+  },
+  {
+    "id": 601,
+    "name": "Joseph Barbera",
+    "years": "1911–2006",
+    "knownFor": "animator",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-Y85273",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "Published attribution",
+    "urls": [
+      "https://www.yfull.com/live/tree/E-Y85273/"
+    ]
+  },
+  {
+    "id": 602,
+    "name": "Khalid Boulahrouz",
+    "years": "1981–",
+    "knownFor": "footballer",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-FT76699",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.60"
+    ]
+  },
+  {
+    "id": 603,
+    "name": "Rahmah ibn Jabir al-Jalahimah",
+    "years": "1760–1826",
+    "knownFor": "Gulf maritime leader",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-A1831",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.60"
+    ]
+  },
+  {
+    "id": 604,
+    "name": "Hakim Ziyech",
+    "years": "1993–",
+    "knownFor": "footballer",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-CTS12227",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.60"
+    ]
+  },
+  {
+    "id": 605,
+    "name": "Gambino family",
+    "years": "20th c.",
+    "knownFor": "American organized crime family",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-PF2546",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.60"
+    ]
+  },
+  {
+    "id": 606,
+    "name": "Adem Jashari",
+    "years": "1955–1998",
+    "knownFor": "Kosovo Albanian militant leader",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-Y30588",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.60"
+    ]
+  },
+  {
+    "id": 607,
+    "name": "Hashim Thaci",
+    "years": "1968–",
+    "knownFor": "Kosovan politician",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-Y30588",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.60"
+    ]
+  },
+  {
+    "id": 608,
+    "name": "James Hetfield",
+    "years": "1963–",
+    "knownFor": "rock musician",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-FT363333",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.60"
+    ]
+  },
+  {
+    "id": 609,
+    "name": "Curiel family",
+    "years": "16th–18th c.",
+    "knownFor": "Sephardic diplomatic family",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-FGC51748",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.60"
+    ]
+  },
+  {
+    "id": 610,
+    "name": "Marin Boucher",
+    "years": "1589–1671",
+    "knownFor": "New France settler",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-FTC72910",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.60"
+    ]
+  },
+  {
+    "id": 611,
+    "name": "Kemal Kilicdaroglu",
+    "years": "1948–",
+    "knownFor": "Turkish politician",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-Y83929",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.60"
+    ]
+  },
+  {
+    "id": 612,
+    "name": "Winston Churchill",
+    "years": "1874–1965",
+    "knownFor": "British prime minister",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-BY56509",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.60"
+    ]
+  },
+  {
+    "id": 613,
+    "name": "Zviad Gamsakhurdia",
+    "years": "1939–1993",
+    "knownFor": "Georgian president",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-S2979",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.45"
+    ]
+  },
+  {
+    "id": 614,
+    "name": "Hakan Sukur",
+    "years": "1971–",
+    "knownFor": "footballer",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-V13",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.45"
+    ]
+  },
+  {
+    "id": 615,
+    "name": "Muammar Gaddafi",
+    "years": "1942–2011",
+    "knownFor": "Libyan leader",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-MZ3",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.45"
+    ]
+  },
+  {
+    "id": 616,
+    "name": "Rwandan Abami Bibitekerezo dynasty",
+    "years": "19th–20th c.",
+    "knownFor": "Rwandan royal house",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-FT157365",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.45"
+    ]
+  },
+  {
+    "id": 617,
+    "name": "Midhat Frasheri",
+    "years": "1880–1949",
+    "knownFor": "Albanian writer and politician",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-Y161799",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.45"
+    ]
+  },
+  {
+    "id": 618,
+    "name": "Vladimir Yashvil",
+    "years": "1764–1815",
+    "knownFor": "Russian imperial general",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-M35",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.45"
+    ]
+  },
+  {
+    "id": 619,
+    "name": "Islenyev family",
+    "years": "17th–19th c.",
+    "knownFor": "Russian noble family",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-FT127579",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.45"
+    ]
+  },
+  {
+    "id": 620,
+    "name": "Hugh Hefner",
+    "years": "1926–2017",
+    "knownFor": "publisher",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-Y145455",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.45"
+    ]
+  },
+  {
+    "id": 621,
+    "name": "Anastas Mikoyan",
+    "years": "1895–1978",
+    "knownFor": "Soviet statesman",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-FGC18960",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.45"
+    ]
+  },
+  {
+    "id": 622,
+    "name": "Artem Mikoyan",
+    "years": "1905–1970",
+    "knownFor": "aircraft designer",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-FGC18960",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.45"
+    ]
+  },
+  {
+    "id": 623,
+    "name": "Stas Namin",
+    "years": "1951–",
+    "knownFor": "musician",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-FGC18960",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.45"
+    ]
+  },
+  {
+    "id": 624,
+    "name": "Barry Barish",
+    "years": "1936–",
+    "knownFor": "physicist",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-L791",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.45"
+    ]
+  },
+  {
+    "id": 625,
+    "name": "Hicham El Guerrouj",
+    "years": "1974–",
+    "knownFor": "runner",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-M81",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.45"
+    ]
+  },
+  {
+    "id": 626,
+    "name": "Bilal Makhov",
+    "years": "1987–",
+    "knownFor": "wrestler",
+    "type": "Y",
+    "group": "J",
+    "branch": "J-Z39975",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "Published attribution",
+    "urls": [
+      "https://aadna.ru/mahov/",
+      "https://www.yfull.com/tree/J-Z39975/"
+    ]
+  },
+  {
+    "id": 627,
+    "name": "Hazi Aslanov",
+    "years": "1910–1945",
+    "knownFor": "Soviet general",
+    "type": "Y",
+    "group": "J",
+    "branch": "J-FGC56143",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "Published attribution",
+    "urls": [
+      "https://www.familytreedna.com/public/Azerbaijan?iframe=yresults"
+    ]
+  },
+  {
+    "id": 628,
+    "name": "Edgar Allan Poe",
+    "years": "1809–1849",
+    "knownFor": "writer",
+    "type": "Y",
+    "group": "J",
+    "branch": "J-FT63319",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "Published attribution",
+    "urls": [
+      "https://www.familytreedna.com/public/Poe?iframe=ydna-results-overview"
+    ]
+  },
+  {
+    "id": 629,
+    "name": "Talysh khans",
+    "years": "18th–19th c.",
+    "knownFor": "ruling dynasty of Talysh",
+    "type": "Y",
+    "group": "J",
+    "branch": "J-FGC30640",
+    "method": "reported prediction; not SNP-confirmed",
+    "sample": "",
+    "status": "probable",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=849.105"
+    ]
+  },
+  {
+    "id": 630,
+    "name": "Khabib Nurmagomedov",
+    "years": "1988–",
+    "knownFor": "mixed martial artist",
+    "type": "Y",
+    "group": "J",
+    "branch": "J-M172",
+    "method": "reported clan-line inference; no personal test",
+    "sample": "",
+    "status": "probable",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=849.105"
+    ]
+  },
+  {
+    "id": 631,
+    "name": "Amurkhan Yandiev",
+    "years": "1949–",
+    "knownFor": "investigator",
+    "type": "Y",
+    "group": "J",
+    "branch": "J-Y30092",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "Published attribution",
+    "urls": [
+      "https://www.familytreedna.com/public/ingush?iframe=yresults"
+    ]
+  },
+  {
+    "id": 632,
+    "name": "Nikita Demidov",
+    "years": "1656–1725",
+    "knownFor": "industrialist",
+    "type": "Y",
+    "group": "R1a",
+    "branch": "R-CTS11962",
+    "method": "reported prediction; not SNP-confirmed",
+    "sample": "",
+    "status": "probable",
+    "source": "Published attribution",
+    "urls": [
+      "https://www.mediasphera.ru/issues/sudebno-meditsinskaya-ekspertiza/2014/3/downloads/ru/030039-4521201436"
+    ]
+  },
+  {
+    "id": 633,
+    "name": "Akinfiy Demidov",
+    "years": "1678–1745",
+    "knownFor": "industrialist",
+    "type": "Y",
+    "group": "R1a",
+    "branch": "R-CTS11962",
+    "method": "reported prediction; not SNP-confirmed",
+    "sample": "",
+    "status": "probable",
+    "source": "Published attribution",
+    "urls": [
+      "https://www.mediasphera.ru/issues/sudebno-meditsinskaya-ekspertiza/2014/3/downloads/ru/030039-4521201436"
+    ]
+  },
+  {
+    "id": 634,
+    "name": "Peter Demidov",
+    "years": "1807–1862",
+    "knownFor": "imperial adjutant general",
+    "type": "Y",
+    "group": "R1a",
+    "branch": "R-CTS11962",
+    "method": "reported prediction; not SNP-confirmed",
+    "sample": "",
+    "status": "probable",
+    "source": "Published attribution",
+    "urls": [
+      "https://www.mediasphera.ru/issues/sudebno-meditsinskaya-ekspertiza/2014/3/downloads/ru/030039-4521201436"
+    ]
+  },
+  {
+    "id": 635,
+    "name": "Igor Sakharov",
+    "years": "1932–",
+    "knownFor": "genealogist",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-Y6940",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "Published attribution",
+    "urls": [
+      "https://rutube.ru/video/e9108380f26fd65fe252e50813200262/"
+    ]
+  },
+  {
+    "id": 636,
+    "name": "Alexander Seleznev",
+    "years": "1934–",
+    "knownFor": "Soviet politician",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-Y109256",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "Published attribution",
+    "urls": [
+      "https://www.familytreedna.com/public/RussianEthnicProject?iframe=ydna-results-overview"
+    ]
+  },
+  {
+    "id": 637,
+    "name": "John Hunyadi",
+    "years": "c. 1407–1456",
+    "knownFor": "Hungarian military leader",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-COR1",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "Published attribution",
+    "urls": [
+      "https://www.cell.com/heliyon/fulltext/S2405-8440(22)03019-5"
+    ]
+  },
+  {
+    "id": 638,
+    "name": "Elvis Presley",
+    "years": "1935–1977",
+    "knownFor": "singer and actor",
+    "type": "Y",
+    "group": "I",
+    "branch": "I-F2044",
+    "method": "published attribution; not necessarily a personal test",
+    "sample": "",
+    "status": "reported",
+    "source": "Published attribution",
+    "urls": [
+      "https://www.igenea.com/ru/famous-people/elvispresley"
+    ]
+  },
+  {
+    "id": 639,
+    "name": "Alexey Shchusev",
+    "years": "1873–1949",
+    "knownFor": "architect",
+    "type": "Y",
+    "group": "R1a",
+    "branch": "R-YP1363",
+    "method": "reported family-line reconstruction",
+    "sample": "",
+    "status": "probable",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=904.90"
+    ]
+  },
+  {
+    "id": 640,
+    "name": "Rinat Fakhretdinov",
+    "years": "1991–",
+    "knownFor": "mixed martial artist",
+    "type": "Y",
+    "group": "R1a",
+    "branch": "R-L1029",
+    "method": "Y37 STR prediction",
+    "sample": "",
+    "status": "probable",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=904.90"
+    ]
+  },
+  {
+    "id": 641,
+    "name": "Stanislav Drobyshevsky",
+    "years": "1978–",
+    "knownFor": "anthropologist",
+    "type": "Y",
+    "group": "R1a",
+    "branch": "R-YP6048",
+    "method": "tentative surname-line prediction; not a personal test",
+    "sample": "",
+    "status": "probable",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=904.75"
+    ]
+  },
+  {
+    "id": 642,
+    "name": "Nikolai Yankovsky",
+    "years": "1956–",
+    "knownFor": "geneticist",
+    "type": "Y",
+    "group": "R1a",
+    "branch": "R-L260",
+    "method": "published STR profile and prediction",
+    "sample": "",
+    "status": "probable",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=904.75"
+    ]
+  },
+  {
+    "id": 643,
+    "name": "Soslan Dzhanayev",
+    "years": "1987–",
+    "knownFor": "football goalkeeper",
+    "type": "Y",
+    "group": "J2",
+    "branch": "J-Z6049",
+    "method": "reported STR attribution",
+    "sample": "",
+    "status": "probable",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=849.105"
+    ]
+  },
+  {
+    "id": 644,
+    "name": "Bardi family",
+    "years": "13th–14th c.",
+    "knownFor": "Florentine banking family",
+    "type": "Y",
+    "group": "J2",
+    "branch": "J-Z631",
+    "method": "reported Y12 match; tentative",
+    "sample": "",
+    "status": "probable",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=849.105"
+    ]
+  },
+  {
+    "id": 645,
+    "name": "Karabakh khans",
+    "years": "1748–1822",
+    "knownFor": "rulers of Karabakh Khanate",
+    "type": "Y",
+    "group": "J2",
+    "branch": "J-Z2444",
+    "method": "Y37 prediction of reported descendant",
+    "sample": "",
+    "status": "probable",
+    "source": "MolGen",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=849.105"
+    ]
+  },
+  {
+    "id": 646,
+    "name": "Western Zhou royal house",
+    "years": "c. 1046–771 BCE",
+    "knownFor": "ruling house of ancient China",
+    "type": "Y",
+    "group": "N",
+    "branch": "N-F1998",
+    "method": "suspected royal clan lineage",
+    "sample": "",
+    "status": "probable",
+    "source": "TheYtree",
+    "urls": [
+      "https://www.theytree.com/treeintro/N-F1998"
+    ]
+  },
+  {
+    "id": 647,
+    "name": "Leonardo da Vinci",
+    "years": "1452–1519",
+    "knownFor": "Renaissance artist and inventor",
+    "type": "Y",
+    "group": "E",
+    "branch": "E-M81",
+    "method": "tentative attribution from DNA on associated artefacts; identity not established",
+    "sample": "",
+    "status": "probable",
+    "source": "bioRxiv preprint",
+    "urls": [
+      "https://www.biorxiv.org/content/10.64898/2026.01.06.697880v1.full.pdf"
+    ]
+  },
+  {
+    "id": 648,
+    "name": "Mika Häkkinen",
+    "years": "1968–",
+    "knownFor": "Formula One racing driver",
+    "type": "Y",
+    "group": "N",
+    "branch": "N-CTS3103",
+    "method": "reported Big Y test of paternal cousin; relationship supplied by curator",
+    "sample": "",
+    "status": "reported",
+    "source": "Curator attribution",
+    "urls": [
+      "https://www.familytreedna.com/public/Hakkinen?iframe=ydna-results-overview"
+    ]
+  },
+  {
+    "id": 649,
+    "name": "Adlan Varaev",
+    "years": "1962–2016",
+    "knownFor": "freestyle wrestler",
+    "type": "Y",
+    "group": "J2",
+    "branch": "J-M172",
+    "method": "local project test of son, reported by curator",
+    "sample": "",
+    "status": "reported",
+    "source": "Curator attribution",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=849.0"
+    ]
+  },
+  {
+    "id": 650,
+    "name": "Alexander Vinokurov",
+    "years": "1970–",
+    "knownFor": "entrepreneur and media investor",
+    "type": "Y",
+    "group": "I2",
+    "branch": "I-S11003",
+    "method": "personal test at Academy of DNA Genealogy, reported by curator",
+    "sample": "",
+    "status": "reported",
+    "source": "Curator attribution",
+    "urls": [
+      "https://dna-academy.ru/",
+      "https://ftdnastat.github.io/en/clade/i-s11003/"
     ]
   }
 ]

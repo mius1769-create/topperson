@@ -122,12 +122,12 @@
   },
   "13": {
     "ru": [
-      "Лейн Стейли — американский певец и музыкант, связанный с гранж-сценой Сиэтла.",
-      "Он стал известен как первый вокалист группы Alice in Chains и обладатель узнаваемой манеры пения."
+      "Лейн Стейли — Музыкант, вокалист Alice in Chains.",
+      "Вокалист рок-группы Alice in Chains, одной из ключевых групп сиэтлского гранжа."
     ],
     "en": [
-      "Layne Staley was an American singer associated with Seattle's grunge scene.",
-      "He became known as the original lead vocalist of Alice in Chains and for his distinctive singing style."
+      "Layne Staley — Musician, Alice in Chains vocalist.",
+      "Lead vocalist of Alice in Chains, a leading Seattle grunge band."
     ],
     "source": null
   },
@@ -199,67 +199,67 @@
   },
   "20": {
     "ru": [
-      "Роберт Э. Ли — фигура американской военной истории.",
-      "Роберт Э. Ли известен как генерал Конфедерации."
+      "Роберт Э. Ли — генерал Конфедерации.",
+      "Командовал армией Северной Виргинии во время Гражданской войны в США."
     ],
     "en": [
-      "Robert E. Lee is a figure in American military history.",
-      "Robert E. Lee is known as confederate general."
+      "Robert E. Lee — Confederate general.",
+      "Commanded the Army of Northern Virginia during the American Civil War."
     ],
     "source": null
   },
   "21": {
     "ru": [
-      "Джеймс Уильсон — фигура американской истории.",
-      "Джеймс Уильсон известен как один из основателей Соединённых Штатов, юрист."
+      "Джеймс Уильсон — Один из основателей Соединённых Штатов; юрист.",
+      "Участвовал в создании Конституции США и стал одним из первых судей Верховного суда."
     ],
     "en": [
-      "James Wilson is a figure in American history.",
-      "James Wilson is known as founding Father, jurist."
+      "James Wilson — Founding Father; jurist.",
+      "Helped draft the US Constitution and became an early Supreme Court justice."
     ],
     "source": null
   },
   "22": {
     "ru": [
-      "Александр Гамильтон — фигура американской политической истории.",
-      "Александр Гамильтон известен как один из основателей страны, государственный деятель."
+      "Александр Гамильтон — Один из основателей страны; государственный деятель.",
+      "Первый министр финансов США и один из авторов «Записок федералиста»."
     ],
     "en": [
-      "Alexander Hamilton is a figure in American political history.",
-      "Alexander Hamilton is known as founding Father, statesman."
+      "Alexander Hamilton — Founding Father; statesman.",
+      "First US Secretary of the Treasury and a coauthor of the Federalist Papers."
     ],
     "source": null
   },
   "23": {
     "ru": [
-      "Эндрю Джексон — фигура американской политической истории.",
-      "Эндрю Джексон известен как 7-й президент США."
+      "Эндрю Джексон — 7-й президент США.",
+      "Седьмой президент США, занимавший пост в 1829–1837 годах."
     ],
     "en": [
-      "Andrew Jackson is a figure in American political history.",
-      "Andrew Jackson is known as 7th U.S. president."
+      "Andrew Jackson — 7th U.S. president.",
+      "Seventh US president, serving from 1829 to 1837."
     ],
     "source": null
   },
   "25": {
     "ru": [
-      "Лудвиг ван Бетховен — фигура германской культуры.",
-      "Лудвиг ван Бетховен известен как композитор."
+      "Людвиг ван Бетховен — композитор.",
+      "Один из крупнейших композиторов классической музыки, автор девяти симфоний, в том числе Пятой и Девятой."
     ],
     "en": [
-      "Ludwig van Beethoven is a figure in German culture.",
-      "Ludwig van Beethoven is known as composer."
+      "Ludwig van Beethoven — Composer.",
+      "A major classical composer who wrote nine symphonies, including the Fifth and Ninth."
     ],
-    "source": null
+    "source": "https://www.cam.ac.uk/stories/beethovens-dna-reveals-health-and-family-history-clues"
   },
   "26": {
     "ru": [
-      "Сэмюэл Морс — фигура американской науки.",
-      "Сэмюэл Морс известен как изобретатель, художник."
+      "Сэмюэл Морс — изобретатель, художник.",
+      "Разработал практическую систему электрического телеграфа и участвовал в создании азбуки Морзе."
     ],
     "en": [
-      "Samuel Morse is a figure in American science.",
-      "Samuel Morse is known as inventor, painter."
+      "Samuel Morse — Inventor, painter.",
+      "Developed a practical electric telegraph system and helped create Morse code."
     ],
     "source": null
   },
@@ -276,408 +276,404 @@
   },
   "28": {
     "ru": [
-      "Честер А. Артур — фигура американской политической истории.",
-      "Честер А. Артур известен как 21-й президент США."
+      "Честер А. Артур — 21-й президент США.",
+      "Вступил в должность после убийства президента Джеймса Гарфилда в 1881 году."
     ],
     "en": [
-      "Chester A. Arthur is a figure in American political history.",
-      "Chester A. Arthur is known as 21st U.S. president."
+      "Chester A. Arthur — 21st U.S. president.",
+      "Assumed office after President James Garfield was assassinated in 1881."
     ],
     "source": null
   },
   "29": {
     "ru": [
-      "Джон Харви Келлогг — фигура американской науки.",
-      "Джон Харви Келлогг известен как врач, один из пионеров производства сухих завтраков."
+      "Джон Харви Келлогг — Врач; один из пионеров производства сухих завтраков.",
+      "Возглавлял санаторий в Батл-Крике и участвовал в развитии производства зерновых завтраков."
     ],
     "en": [
-      "John Harvey Kellogg is a figure in American science.",
-      "John Harvey Kellogg is known as physician, cereal pioneer."
+      "John Harvey Kellogg — Physician; cereal pioneer.",
+      "Led the Battle Creek Sanitarium and helped pioneer breakfast cereals."
     ],
     "source": null
   },
   "30": {
     "ru": [
-      "Вилл Кейт Келлогг — фигура американской предпринимательской деятельности.",
-      "Вилл Кейт Келлогг известен как бизнесмен, основатель компании Келлогг."
+      "Вилл Кейт Келлогг — Бизнесмен; основатель компании Келлогг.",
+      "Основал компанию Kellogg, известную производством сухих завтраков."
     ],
     "en": [
-      "Will Keith Kellogg is a figure in American business.",
-      "Will Keith Kellogg is known as businessman, Kellogg founder."
+      "Will Keith Kellogg — Businessman; Kellogg founder.",
+      "Founded the Kellogg company, known for breakfast cereals."
     ],
     "source": null
   },
   "31": {
     "ru": [
-      "Фрэнк Б. Келлогг — фигура американской политической истории.",
-      "Фрэнк Б. Келлогг известен как секретарь по вопросам внешних дел США, лауреат Нобелевской премии."
+      "Фрэнк Б. Келлогг — Секретарь по вопросам внешних дел США; лауреат Нобелевской премии.",
+      "Участвовал в заключении пакта Бриана — Келлога и получил Нобелевскую премию мира."
     ],
     "en": [
-      "Frank B. Kellogg is a figure in American political history.",
-      "Frank B. Kellogg is known as u.S. Secretary of State, Nobel laureate."
+      "Frank B. Kellogg — U.S. Secretary of State; Nobel laureate.",
+      "Helped negotiate the Kellogg–Briand Pact and received the Nobel Peace Prize."
     ],
     "source": null
   },
   "32": {
     "ru": [
-      "Теодор Рузвельт — фигура американской политической истории.",
-      "Теодор Рузвельт известен как 26-й президент США."
+      "Теодор Рузвельт — 26-й президент США.",
+      "Продвигал антимонопольные реформы и охрану природных территорий США."
     ],
     "en": [
-      "Theodore Roosevelt is a figure in American political history.",
-      "Theodore Roosevelt is known as 26th U.S. president."
+      "Theodore Roosevelt — 26th U.S. president.",
+      "Promoted antitrust reforms and conservation of American natural lands."
     ],
     "source": null
   },
   "33": {
     "ru": [
-      "Франклин Д. Рузвельт — фигура американской политической истории.",
-      "Франклин Д. Рузвельт известен как 32-й президент США."
+      "Франклин Д. Рузвельт — 32-й президент США.",
+      "Руководил США в эпоху Великой депрессии и большей части Второй мировой войны."
     ],
     "en": [
-      "Franklin D. Roosevelt is a figure in American political history.",
-      "Franklin D. Roosevelt is known as 32nd U.S. president."
+      "Franklin D. Roosevelt — 32nd U.S. president.",
+      "Led the United States during the Great Depression and most of World War II."
     ],
     "source": null
   },
   "34": {
     "ru": [
-      "Корделл Хулл — фигура американской политической истории.",
-      "Корделл Хулл известен как американский министр иностранных дел, лауреат Нобелевской премии."
+      "Корделл Хулл — американский министр иностранных дел; лауреат Нобелевской премии.",
+      "Участвовал в формировании Организации Объединённых Наций; лауреат Нобелевской премии мира."
     ],
     "en": [
-      "Cordell Hull is a figure in American political history.",
-      "Cordell Hull is known as u.S. Secretary of State, Nobel laureate."
+      "Cordell Hull — U.S. Secretary of State; Nobel laureate.",
+      "Helped establish the United Nations and received the Nobel Peace Prize."
     ],
     "source": null
   },
   "35": {
     "ru": [
-      "Калвин Кулидж — фигура американской политической истории.",
-      "Калвин Кулидж известен как 30-й президент США."
+      "Калвин Кулидж — 30-й президент США.",
+      "Возглавлял США в период экономического роста 1920-х годов."
     ],
     "en": [
-      "Calvin Coolidge is a figure in American political history.",
-      "Calvin Coolidge is known as 30th U.S. president."
+      "Calvin Coolidge — 30th U.S. president.",
+      "Led the United States during the economic expansion of the 1920s."
     ],
     "source": null
   },
   "36": {
     "ru": [
-      "Джордж К. Маршалл — фигура американской политической истории.",
-      "Джордж К. Маршалл известен как американский генерал и государственный деятель, лауреат Нобелевской премии."
+      "Джордж К. Маршалл — американский генерал и государственный деятель; лауреат Нобелевской премии.",
+      "Организовал военное руководство США во Второй мировой войне и предложил план восстановления Европы."
     ],
     "en": [
-      "George C. Marshall is a figure in American political history.",
-      "George C. Marshall is known as u.S. general and statesman, Nobel laureate."
+      "George C. Marshall — U.S. general and statesman; Nobel laureate.",
+      "Organized US military leadership in World War II and proposed the European recovery plan."
     ],
     "source": null
   },
   "37": {
     "ru": [
-      "Рольф Неванлинна — фигура финской науки.",
-      "Рольф Неванлинна известен как математик."
+      "Рольф Неванлинна — Математик.",
+      "Внёс значительный вклад в теорию функций комплексного переменного."
     ],
     "en": [
-      "Rolf Nevanlinna is a figure in Finnish science.",
-      "Rolf Nevanlinna is known as mathematician."
+      "Rolf Nevanlinna — Mathematician.",
+      "Made major contributions to complex function theory."
     ],
     "source": null
   },
   "38": {
     "ru": [
-      "Уильям Фолкнер — фигура американской литературы.",
-      "Уильям Фолкнер известен как писатель, лауреат Нобелевской премии."
+      "Уильям Фолкнер — Писатель; лауреат Нобелевской премии.",
+      "Автор романов «Шум и ярость» и «Когда я умирала»; лауреат Нобелевской премии по литературе."
     ],
     "en": [
-      "William Faulkner is a figure in American literature.",
-      "William Faulkner is known as writer, Nobel laureate."
+      "William Faulkner — Writer; Nobel laureate.",
+      "Author of The Sound and the Fury and As I Lay Dying; Nobel literature laureate."
     ],
     "source": null
   },
   "39": {
     "ru": [
-      "Джимми Кэртер — фигура американской политической истории.",
-      "Джимми Кэртер известен как 39-й президент США."
+      "Джимми Кэртер — 39-й президент США.",
+      "Президент США в 1977–1981 годах, позднее получил Нобелевскую премию мира."
     ],
     "en": [
-      "Jimmy Carter is a figure in American political history.",
-      "Jimmy Carter is known as 39th U.S. president."
+      "Jimmy Carter — 39th U.S. president.",
+      "US president from 1977 to 1981 and later a Nobel Peace Prize laureate."
     ],
     "source": null
   },
   "40": {
     "ru": [
-      "Уоррен Баффетт — фигура американской предпринимательской деятельности.",
-      "Уоррен Баффетт известен как инвестор и бизнесмен."
+      "Уоррен Баффетт — Инвестор/бизнесмен.",
+      "Возглавил инвестиционную компанию Berkshire Hathaway и стал одним из самых известных инвесторов мира."
     ],
     "en": [
-      "Warren Buffett is a figure in American business.",
-      "Warren Buffett is known as investor и businessman."
+      "Warren Buffett — Investor/businessman.",
+      "Led Berkshire Hathaway and became one of the world’s best-known investors."
     ],
     "source": null
   },
   "41": {
     "ru": [
-      "Джимми Баффетт — фигура американской культуры.",
-      "Джимми Баффетт известен как певец и песенник."
+      "Джимми Баффетт — Певец/песенник.",
+      "Автор песни Margaritaville, ставшей символом его музыкального стиля."
     ],
     "en": [
-      "Jimmy Buffett is a figure in American culture.",
-      "Jimmy Buffett is known as singer и songwriter."
+      "Jimmy Buffett — Singer/songwriter.",
+      "Wrote Margaritaville, the song that came to define his musical style."
     ],
     "source": null
   },
   "42": {
     "ru": [
-      "Билл Клинтон — фигура американской политической истории.",
-      "Билл Клинтон известен как 42-й президент США."
+      "Билл Клинтон — 42-й президент США.",
+      "Дважды избирался президентом США и занимал пост в 1993–2001 годах."
     ],
     "en": [
-      "Bill Clinton is a figure in American political history.",
-      "Bill Clinton is known as 42nd U.S. president."
+      "Bill Clinton — 42nd U.S. president.",
+      "Twice elected US president, serving from 1993 to 2001."
     ],
     "source": null
   },
   "43": {
     "ru": [
-      "Стинг — фигура британской культуры.",
-      "Стинг известен как исполнитель, музыкант, актёр."
+      "Стинг — исполнитель, музыкант, актёр.",
+      "Получил известность как вокалист и бас-гитарист The Police, затем начал сольную карьеру."
     ],
     "en": [
-      "Sting is a figure in British culture.",
-      "Sting is known as musician, singer, actor."
+      "Sting — Musician, singer, actor.",
+      "Rose to fame as lead singer and bassist of The Police before pursuing a solo career."
     ],
     "source": null
   },
   "44": {
     "ru": [
-      "Джеймс Монро — фигура американской политической истории.",
-      "Джеймс Монро известен как 5-й президент США."
+      "Джеймс Монро — 5-й президент США.",
+      "Его президентство связано с провозглашением доктрины Монро в 1823 году."
     ],
     "en": [
-      "James Monroe is a figure in American political history.",
-      "James Monroe is known as 5th U.S. president."
+      "James Monroe — 5th U.S. president.",
+      "His presidency is associated with the Monroe Doctrine proclaimed in 1823."
     ],
     "source": null
   },
   "45": {
     "ru": [
-      "Михаил Барклай-де-Толли — фигура российской политической истории.",
-      "Михаил Барклай-де-Толли известен как императорский полководец Российской империи."
+      "Михаил Барклай-де-Толли — императорский полководец Российской империи.",
+      "Командовал русской армией во время Отечественной войны 1812 года и заграничных походов."
     ],
     "en": [
-      "Michael Andreas Barclay de Tolly is a figure in Russian political history.",
-      "Michael Andreas Barclay de Tolly is known as russian Imperial field marshal."
+      "Michael Andreas Barclay de Tolly — Russian Imperial field marshal.",
+      "Commanded Russian forces during the 1812 campaign and subsequent foreign campaigns."
     ],
     "source": null
   },
   "46": {
     "ru": [
-      "Мартин Лютер — фигура германской религиозной истории.",
-      "Мартин Лютер известен как реформатор протестантизма."
+      "Мартин Лютер — реформатор протестантизма.",
+      "Инициировал Реформацию и перевёл Библию на немецкий язык."
     ],
     "en": [
-      "Martin Luther is a figure in German religious history.",
-      "Martin Luther is known as protestant reformer."
+      "Martin Luther — Protestant reformer.",
+      "Initiated the Protestant Reformation and translated the Bible into German."
     ],
     "source": null
   },
   "47": {
     "ru": [
-      "Миклос Хорти — фигура венгерской истории.",
-      "Миклос Хорти известен как председатель Венгрии."
+      "Миклос Хорти — Председатель Венгрии.",
+      "Был регентом Венгрии с 1920 по 1944 год."
     ],
     "en": [
-      "Miklós Horthy is a figure in Hungarian history.",
-      "Miklós Horthy is known as regent of Hungary."
+      "Miklós Horthy — Regent of Hungary.",
+      "Served as regent of Hungary from 1920 to 1944."
     ],
     "source": null
   },
   "48": {
     "ru": [
-      "Новак Джокович — фигура сербской спортивной истории.",
-      "Новак Джокович известен как теннисист."
+      "Новак Джокович — Теннисист.",
+      "Один из наиболее титулованных теннисистов в истории турниров Большого шлема."
     ],
     "en": [
-      "Novak Djokovic is a figure in Serbian sports history.",
-      "Novak Djokovic is known as tennis player."
+      "Novak Djokovic — Tennis player.",
+      "One of the most decorated players in Grand Slam history."
     ],
     "source": null
   },
   "49": {
     "ru": [
-      "Генри Луц — фигура американской истории.",
-      "Генри Луц известен как издатель, основатель Time и Life и Fortune."
+      "Генри Луц — Издатель; основатель Time/Life/Fortune.",
+      "Создал журналы Time, Life и Fortune, оказавшие большое влияние на американскую прессу."
     ],
     "en": [
-      "Henry Luce is a figure in American history.",
-      "Henry Luce is known as publisher, founder of Time и Life и Fortune."
+      "Henry Luce — Publisher; founder of Time/Life/Fortune.",
+      "Created Time, Life and Fortune, influential publications in American journalism."
     ],
     "source": null
   },
   "50": {
     "ru": [
-      "Билл Гейтс — фигура американской истории.",
-      "Билл Гейтс известен как создатель Microsoft."
+      "Билл Гейтс — создатель Microsoft.",
+      "Сооснователь Microsoft и один из пионеров индустрии персональных компьютеров."
     ],
     "en": [
-      "Bill Gates is a figure in American history.",
-      "Bill Gates is known as microsoft co-founder."
+      "Bill Gates — Microsoft co-founder.",
+      "Cofounded Microsoft and helped pioneer the personal computer industry."
     ],
     "source": null
   },
   "51": {
     "ru": [
-      "Винс Ваун — фигура американской культуры.",
-      "Винс Ваун известен как актёр, продюсер, комедиант."
+      "Винс Ваун — актёр, продюсер, комедиант.",
+      "Известен по комедиям «Незваные гости» и «Старая закалка»."
     ],
     "en": [
-      "Vince Vaughn is a figure in American culture.",
-      "Vince Vaughn is known as actor, producer, comedian."
+      "Vince Vaughn — Actor, producer, comedian.",
+      "Known for comedies including Wedding Crashers and Old School."
     ],
     "source": null
   },
   "52": {
     "ru": [
-      "Энда Кени — фигура ирландской политической истории.",
-      "Энда Кени известен как ирландский политик, бывший премьер-министр."
+      "Энда Кени — ирландский политик; бывший премьер-министр.",
+      "Занимал пост главы правительства Ирландии с 2011 по 2017 год."
     ],
     "en": [
-      "Enda Kenny is a figure in Irish political history.",
-      "Enda Kenny is known as irish politician, former Taoiseach."
+      "Enda Kenny — Irish politician; former Taoiseach.",
+      "Served as Ireland’s Taoiseach from 2011 to 2017."
     ],
     "source": null
   },
   "53": {
     "ru": [
-      "Дэви Крокетт — фигура американской истории.",
-      "Дэви Крокетт известен как пионер американского фронтира, конгрессмен."
+      "Дэви Крокетт — Пионер американского фронтира, конгрессмен.",
+      "Представлял Теннесси в Конгрессе США и погиб при обороне Аламо."
     ],
     "en": [
-      "Davy Crockett is a figure in American history.",
-      "Davy Crockett is known as frontiersman, congressman."
+      "Davy Crockett — Frontiersman, congressman.",
+      "Represented Tennessee in Congress and died defending the Alamo."
     ],
     "source": null
   },
   "54": {
     "ru": [
-      "Джон Тайлер — фигура американской политической истории.",
-      "Джон Тайлер известен как 10-й президент США."
+      "Джон Тайлер — 10-й президент США.",
+      "Стал президентом после смерти Уильяма Генри Гаррисона в 1841 году."
     ],
     "en": [
-      "John Tyler is a figure in American political history.",
-      "John Tyler is known as 10th U.S. president."
+      "John Tyler — 10th U.S. president.",
+      "Became president following William Henry Harrison’s death in 1841."
     ],
     "source": null
   },
   "55": {
     "ru": [
-      "Ральф Уолдо Эмерсон — фигура американской литературы.",
-      "Ральф Уолдо Эмерсон известен как писатель, философ, поэт."
+      "Ральф Уолдо Эмерсон — писатель, философ, поэт.",
+      "Один из главных представителей американского трансцендентализма."
     ],
     "en": [
-      "Ralph Waldo Emerson is a figure in American literature.",
-      "Ralph Waldo Emerson is known as essayist, philosopher, poet."
+      "Ralph Waldo Emerson — Essayist, philosopher, poet.",
+      "A leading figure of American transcendentalism."
     ],
     "source": null
   },
   "56": {
     "ru": [
-      "Наполеон III — фигура французской политической истории.",
-      "Наполеон III известен как император Франции."
+      "Наполеон III — император Франции.",
+      "Провозгласил Вторую Французскую империю и правил до 1870 года."
     ],
     "en": [
-      "Napoleon III is a figure in French political history.",
-      "Napoleon III is known as emperor of the French."
+      "Napoleon III — Emperor of the French.",
+      "Proclaimed the Second French Empire and ruled until 1870."
     ],
     "source": null
   },
   "57": {
     "ru": [
-      "Эндрю Джонсон — фигура американской политической истории.",
-      "Эндрю Джонсон известен как 17-й президент США."
+      "Эндрю Джонсон — 17-й президент США.",
+      "Возглавил США после убийства Линкольна в период Реконструкции."
     ],
     "en": [
-      "Andrew Johnson is a figure in American political history.",
-      "Andrew Johnson is known as 17th U.S. president."
+      "Andrew Johnson — 17th U.S. president.",
+      "Led the United States during Reconstruction after Lincoln’s assassination."
     ],
     "source": null
   },
   "58": {
     "ru": [
-      "Джордж Армстронг Кастер — фигура американской истории.",
-      "Джордж Армстронг Кастер известен как офицер армии США."
+      "Джордж Армстронг Кастер — офицер армии США.",
+      "Участвовал в Гражданской войне США и погиб при Литл-Бигхорне в 1876 году."
     ],
     "en": [
-      "George Armstrong Custer is a figure in American history.",
-      "George Armstrong Custer is known as u.S. Army officer."
+      "George Armstrong Custer — U.S. Army officer.",
+      "Served in the American Civil War and died at Little Bighorn in 1876."
     ],
     "source": null
   },
   "59": {
     "ru": [
-      "Ибрагим Паша Кватарагаси — фигура османской политической истории.",
-      "Ибрагим Паша Кватарагаси известен как политик Османской империи."
+      "Ибрагим Паша Кватарагаси — политик Османской империи."
     ],
     "en": [
-      "Ibrahim Pasha Qataraghasi is a figure in Ottoman political history.",
-      "Ibrahim Pasha Qataraghasi is known as ottoman statesman."
+      "Ibrahim Pasha Qataraghasi — Ottoman statesman."
     ],
     "source": null
   },
   "60": {
     "ru": [
-      "Алан Дершовиц — фигура американской литературы.",
-      "Алан Дершовиц известен как юрист, правовед, автор книг."
+      "Алан Дершовиц — Юрист, правовед, автор книг.",
+      "Преподавал право в Гарварде и участвовал в известных судебных процессах."
     ],
     "en": [
-      "Alan Dershowitz is a figure in American literature.",
-      "Alan Dershowitz is known as lawyer, jurist, author."
+      "Alan Dershowitz — Lawyer, jurist, author.",
+      "Taught law at Harvard and participated in prominent legal cases."
     ],
     "source": null
   },
   "61": {
     "ru": [
-      "Беннетт Гринспан — фигура американской науки.",
-      "Беннетт Гринспан известен как пионер генетической генеалогии, основатель FamilyTreeDNA."
+      "Беннетт Гринспан — Пионер генетической генеалогии; основатель FamilyTreeDNA.",
+      "Основал FamilyTreeDNA, одну из первых компаний потребительской генетической генеалогии."
     ],
     "en": [
-      "Bennett Greenspan is a figure in American science.",
-      "Bennett Greenspan is known as genetic genealogy pioneer, FamilyTreeDNA founder."
+      "Bennett Greenspan — Genetic genealogy pioneer; FamilyTreeDNA founder.",
+      "Founded FamilyTreeDNA, an early consumer genetic genealogy company."
     ],
     "source": null
   },
   "62": {
     "ru": [
-      "Ноа Уэбстер-младший — фигура американской религиозной истории.",
-      "Ноа Уэбстер-младший известен как словарист, реформатор орфографии."
+      "Ноа Уэбстер-младший — Словарист; реформатор орфографии.",
+      "Создал влиятельный словарь американского английского языка, опубликованный в 1828 году."
     ],
     "en": [
-      "Noah Webster Jr. is a figure in American religious history.",
-      "Noah Webster Jr. is known as lexicographer, spelling reformer."
+      "Noah Webster Jr. — Lexicographer; spelling reformer.",
+      "Compiled an influential dictionary of American English published in 1828."
     ],
     "source": null
   },
   "63": {
     "ru": [
-      "Дастин Хофман — фигура американской культуры.",
-      "Дастин Хофман известен как актёр."
+      "Дастин Хофман — Актёр.",
+      "Получил премии «Оскар» за фильмы «Крамер против Крамера» и «Человек дождя»."
     ],
     "en": [
-      "Dustin Hoffman is a figure in American culture.",
-      "Dustin Hoffman is known as actor."
+      "Dustin Hoffman — Actor.",
+      "Won Academy Awards for Kramer vs. Kramer and Rain Man."
     ],
     "source": null
   },
   "64": {
     "ru": [
-      "Мухаммад ибн Рашид Аль Мактум — фигура эмиратской политической истории.",
-      "Мухаммад ибн Рашид Аль Мактум известен как премьер-министр ОАЭ, правитель Дубая."
+      "Мухаммад ибн Рашид Аль Мактум — Премьер-министр ОАЭ; правитель Дубая."
     ],
     "en": [
-      "Mohammed bin Rashid Al Maktoum is a figure in Emirati political history.",
-      "Mohammed bin Rashid Al Maktoum is known as uAE prime minister, ruler of Dubai."
+      "Mohammed bin Rashid Al Maktoum — UAE prime minister; ruler of Dubai."
     ],
     "source": null
   },
@@ -694,441 +690,413 @@
   },
   "66": {
     "ru": [
-      "Стивен Лангтон — фигура английской литературы.",
-      "Стивен Лангтон известен как архиепископ Кентербери, автор Магной Карты."
+      "Стивен Лангтон — Архиепископ Кентербери; автор Магной Карты.",
+      "Был архиепископом Кентерберийским в период подписания Великой хартии вольностей."
     ],
     "en": [
-      "Stephen Langton is a figure in English literature.",
-      "Stephen Langton is known as archbishop of Canterbury, Magna Carta author."
+      "Stephen Langton — Archbishop of Canterbury; Magna Carta author.",
+      "Was Archbishop of Canterbury at the time of Magna Carta."
     ],
     "source": null
   },
   "67": {
     "ru": [
-      "Винсент Ван Гог — фигура нидерландской культуры.",
-      "Винсент Ван Гог известен как художник."
+      "Винсент Ван Гог — Художник.",
+      "Автор картин «Звёздная ночь» и серии «Подсолнухи», один из крупнейших постимпрессионистов."
     ],
     "en": [
-      "Vincent van Gogh is a figure in Dutch culture.",
-      "Vincent van Gogh is known as painter."
+      "Vincent van Gogh — Painter.",
+      "Painted The Starry Night and the Sunflowers series, becoming a leading post-Impressionist."
     ],
     "source": null
   },
   "68": {
     "ru": [
-      "Джон Куртин — фигура австралийской политической истории.",
-      "Джон Куртин известен как 14-й премьер-министр Австралии."
+      "Джон Куртин — 14-й премьер-министр Австралии.",
+      "Возглавлял правительство Австралии в годы Второй мировой войны."
     ],
     "en": [
-      "John Curtin is a figure in Australian political history.",
-      "John Curtin is known as 14th Prime Minister of Australia."
+      "John Curtin — 14th Prime Minister of Australia.",
+      "Led Australia’s government during World War II."
     ],
     "source": null
   },
   "69": {
     "ru": [
-      "Берт Бахарах — фигура американской культуры.",
-      "Берт Бахарах известен как композитор, писец, продюсер."
+      "Берт Бахарах — Композитор, писец, продюсер.",
+      "Автор музыки к многочисленным популярным песням и лауреат премий «Оскар» и «Грэмми»."
     ],
     "en": [
-      "Burt Bacharach is a figure in American culture.",
-      "Burt Bacharach is known as composer, songwriter, producer."
+      "Burt Bacharach — Composer, songwriter, producer.",
+      "Composed numerous popular songs and won Academy and Grammy Awards."
     ],
     "source": null
   },
   "70": {
     "ru": [
-      "Майк Николс — фигура американской культуры.",
-      "Майк Николс известен как режиссёр, продюсер, комедиант."
+      "Майк Николс — Режиссёр, продюсер, комедиант.",
+      "Режиссёр фильма «Выпускник», удостоенный премии «Оскар»."
     ],
     "en": [
-      "Mike Nichols is a figure in American culture.",
-      "Mike Nichols is known as director, producer, comedian."
+      "Mike Nichols — Director, producer, comedian.",
+      "Directed The Graduate, winning an Academy Award."
     ],
     "source": null
   },
   "71": {
     "ru": [
-      "Берни Сандерс — фигура американской политической истории.",
-      "Берни Сандерс известен как американский политик."
+      "Берни Сандерс — американский политик.",
+      "Представлял штат Вермонт в Палате представителей и Сенате США."
     ],
     "en": [
-      "Bernie Sanders is a figure in American political history.",
-      "Bernie Sanders is known as u.S. politician."
+      "Bernie Sanders — U.S. politician.",
+      "Represented Vermont in the US House and Senate."
     ],
     "source": null
   },
   "72": {
     "ru": [
-      "Мэтт Луэр — фигура американской истории.",
-      "Мэтт Луэр известен как ведущий телевизионных новостей."
+      "Мэтт Луэр — Ведущий телевизионных новостей."
     ],
     "en": [
-      "Matt Lauer is a figure in American history.",
-      "Matt Lauer is known as television news anchor."
+      "Matt Lauer — Television news anchor."
     ],
     "source": null
   },
   "73": {
     "ru": [
-      "Адам Сандлер — фигура американской культуры.",
-      "Адам Сандлер известен как актёр, сценарист, продюсер."
+      "Адам Сандлер — Актёр, сценарист, продюсер.",
+      "Известен по фильмам «Счастливчик Гилмор» и «Неогранённые драгоценности»."
     ],
     "en": [
-      "Adam Sandler is a figure in American culture.",
-      "Adam Sandler is known as actor, screenwriter, producer."
+      "Adam Sandler — Actor, screenwriter, producer.",
+      "Known for Happy Gilmore and Uncut Gems."
     ],
     "source": null
   },
   "74": {
     "ru": [
-      "Бен Аффлек — фигура американской культуры.",
-      "Бен Аффлек известен как актёр, кинорежиссёр."
+      "Бен Аффлек — Актёр, кинорежиссёр.",
+      "Получил «Оскар» за сценарий «Умницы Уилла Хантинга» и фильм «Операция Арго»."
     ],
     "en": [
-      "Ben Affleck is a figure in American culture.",
-      "Ben Affleck is known as actor, filmmaker."
+      "Ben Affleck — Actor, filmmaker.",
+      "Won Academy Awards for Good Will Hunting and Argo."
     ],
     "source": null
   },
   "75": {
     "ru": [
-      "Кейси Аффлек — фигура американской культуры.",
-      "Кейси Аффлек известен как актёр, режиссёр, продюсер."
+      "Кейси Аффлек — Актёр, режиссёр, продюсер.",
+      "Получил премию «Оскар» за роль в фильме «Манчестер у моря»."
     ],
     "en": [
-      "Casey Affleck is a figure in American culture.",
-      "Casey Affleck is known as actor, director, producer."
+      "Casey Affleck — Actor, director, producer.",
+      "Won an Academy Award for Manchester by the Sea."
     ],
     "source": null
   },
   "76": {
     "ru": [
-      "Джон Стамос — фигура американской культуры.",
-      "Джон Стамос известен как актёр, продюсер, музыкант."
+      "Джон Стамос — Актёр, продюсер, музыкант."
     ],
     "en": [
-      "John Stamos is a figure in American culture.",
-      "John Stamos is known as actor, producer, musician."
+      "John Stamos — Actor, producer, musician."
     ],
     "source": null
   },
   "77": {
     "ru": [
-      "Иоанн Филд — фигура американской науки.",
-      "Иоанн Филд известен как астроном."
+      "Иоанн Филд — Астроном.",
+      "Английский астроном XVI века, использовавший гелиоцентрические идеи Коперника."
     ],
     "en": [
-      "John Field is a figure in American science.",
-      "John Field is known as astronomer."
+      "John Field — Astronomer.",
+      "Sixteenth-century English astronomer who used Copernican heliocentric ideas."
     ],
     "source": null
   },
   "78": {
     "ru": [
-      "Иоанн Лоример Ворден — фигура американской военной истории.",
-      "Иоанн Лоример Ворден известен как американский адмирал."
+      "Иоанн Лоример Ворден — американский адмирал.",
+      "Командовал броненосцем Monitor в сражении на рейде Хэмптон-Роудс."
     ],
     "en": [
-      "John Lorimer Worden is a figure in American military history.",
-      "John Lorimer Worden is known as u.S. rear admiral."
+      "John Lorimer Worden — U.S. rear admiral.",
+      "Commanded the ironclad Monitor at the Battle of Hampton Roads."
     ],
     "source": null
   },
   "79": {
     "ru": [
-      "Джон Энтони Попл — фигура британской науки.",
-      "Джон Энтони Попл известен как теоретический химик, лауреат Нобелевской премии."
+      "Джон Энтони Попл — теоретический химик; лауреат Нобелевской премии.",
+      "Получил Нобелевскую премию по химии за развитие вычислительных методов квантовой химии."
     ],
     "en": [
-      "John Anthony Pople is a figure in British science.",
-      "John Anthony Pople is known as theoretical chemist, Nobel laureate."
+      "John Anthony Pople — Theoretical chemist; Nobel laureate.",
+      "Received the Nobel Prize in Chemistry for computational methods in quantum chemistry."
     ],
     "source": null
   },
   "80": {
     "ru": [
-      "Александр Можайский — фигура российской военной истории.",
-      "Александр Можайский известен как адмирал, пионер авиации."
+      "Александр Можайский — адмирал; пионер авиации.",
+      "Работал над созданием одного из ранних проектов самолёта в Российской империи."
     ],
     "en": [
-      "Alexander Mozhaysky is a figure in Russian military history.",
-      "Alexander Mozhaysky is known as admiral, aviation pioneer."
+      "Alexander Mozhaysky — Admiral; aviation pioneer.",
+      "Worked on an early aircraft project in the Russian Empire."
     ],
     "source": null
   },
   "81": {
     "ru": [
-      "Николай Пржевальский — фигура российской истории.",
-      "Николай Пржевальский известен как географ и путешественник."
+      "Николай Пржевальский — географ и путешественник.",
+      "Исследовал Центральную Азию и описал ряд ранее неизвестных европейской науке животных."
     ],
     "en": [
-      "Nikolay Przhevalsky is a figure in Russian history.",
-      "Nikolay Przhevalsky is known as geographer and explorer."
+      "Nikolay Przhevalsky — Geographer and explorer.",
+      "Explored Central Asia and described animals previously unknown to European science."
     ],
     "source": null
   },
   "82": {
     "ru": [
-      "Джесси Джеймс — фигура американской криминальной истории.",
-      "Джесси Джеймс известен как преступник и лидер партизан."
+      "Джесси Джеймс — Преступник и лидер партизан.",
+      "Участник банды Джеймса — Янгеров, действовавшей после Гражданской войны в США."
     ],
     "en": [
-      "Jesse James is a figure in American criminal history.",
-      "Jesse James is known as outlaw and guerrilla leader."
+      "Jesse James — Outlaw and guerrilla leader.",
+      "Member of the James–Younger Gang active after the American Civil War."
     ],
     "source": null
   },
   "83": {
     "ru": [
-      "Владимир Арсеньев — фигура российской истории.",
-      "Владимир Арсеньев известен как исследователь Дальнего Востока России."
+      "Владимир Арсеньев — Исследователь Дальнего Востока России.",
+      "Исследовал Дальний Восток и написал книгу «Дерсу Узала»."
     ],
     "en": [
-      "Vladimir Arsenyev is a figure in Russian history.",
-      "Vladimir Arsenyev is known as explorer of Russian Far East."
+      "Vladimir Arsenyev — Explorer of Russian Far East.",
+      "Explored the Russian Far East and wrote Dersu Uzala."
     ],
     "source": null
   },
   "84": {
     "ru": [
-      "Никита Михалков — фигура российской культуры.",
-      "Никита Михалков известен как кинорежиссёр, актёр."
+      "Никита Михалков — Кинорежиссёр, актёр.",
+      "Режиссёр фильма «Утомлённые солнцем», получившего премию «Оскар»."
     ],
     "en": [
-      "Nikita Mikhalkov is a figure in Russian culture.",
-      "Nikita Mikhalkov is known as filmmaker, actor."
+      "Nikita Mikhalkov — Filmmaker, actor.",
+      "Directed Burnt by the Sun, which won an Academy Award."
     ],
     "source": null
   },
   "85": {
     "ru": [
-      "Бен Карсон — фигура американской науки.",
-      "Бен Карсон известен как врач, писатель, общественный деятель."
+      "Бен Карсон — Врач, писатель, общественный деятель.",
+      "Педиатрический нейрохирург, получивший известность за сложные операции."
     ],
     "en": [
-      "Ben Carson is a figure in American science.",
-      "Ben Carson is known as physician, author, public official."
+      "Ben Carson — Physician, author, public official.",
+      "Pediatric neurosurgeon known for complex surgical procedures."
     ],
     "source": null
   },
   "86": {
     "ru": [
-      "Тону Трубецкий — фигура эстонской культуры.",
-      "Тону Трубецкий известен как естонский музыкант и режиссёр."
+      "Тону Трубецкий — естонский музыкант/режиссёр."
     ],
     "en": [
-      "Tõnu Trubetsky is a figure in Estonian culture.",
-      "Tõnu Trubetsky is known as estonian musician и director."
+      "Tõnu Trubetsky — Estonian musician/director."
     ],
     "source": null
   },
   "87": {
     "ru": [
-      "Евгений Миронов — фигура российской культуры.",
-      "Евгений Миронов известен как русский актёр."
+      "Евгений Миронов — Русский актёр."
     ],
     "en": [
-      "Yevgeny Mironov is a figure in Russian culture.",
-      "Yevgeny Mironov is known as russian actor."
+      "Yevgeny Mironov — Russian actor."
     ],
     "source": null
   },
   "88": {
     "ru": [
-      "Фрэнсис Дрейк — фигура английской истории.",
-      "Фрэнсис Дрейк известен как навигатор и частный морской пират."
+      "Фрэнсис Дрейк — Навигатор и частный морской пират.",
+      "Совершил кругосветное плавание в 1577–1580 годах."
     ],
     "en": [
-      "Francis Drake is a figure in English history.",
-      "Francis Drake is known as navigator and privateer."
+      "Francis Drake — Navigator and privateer.",
+      "Circumnavigated the globe between 1577 and 1580."
     ],
     "source": null
   },
   "89": {
     "ru": [
-      "Сомерлед из Аргилла — фигура шотландской военной истории.",
-      "Сомерлед из Аргилла известен как владыка Островов, военный лидер."
+      "Сомерлед из Аргилла — Владыка Островов; военный лидер.",
+      "Средневековый правитель островов и западного побережья Шотландии."
     ],
     "en": [
-      "Somerled of Argyll is a figure in Scottish military history.",
-      "Somerled of Argyll is known as lord of the Isles, military leader."
+      "Somerled of Argyll — Lord of the Isles; military leader.",
+      "Medieval ruler of islands and the western coast of Scotland."
     ],
     "source": null
   },
   "90": {
     "ru": [
-      "Дэвид Хьюм — фигура шотландской истории.",
-      "Дэвид Хьюм известен как философ, историк, экономист."
+      "Дэвид Хьюм — Философ, историк, экономист.",
+      "Один из ведущих философов шотландского Просвещения, автор «Трактата о человеческой природе»."
     ],
     "en": [
-      "David Hume is a figure in Scottish history.",
-      "David Hume is known as philosopher, historian, economist."
+      "David Hume — Philosopher, historian, economist.",
+      "Leading Scottish Enlightenment philosopher and author of A Treatise of Human Nature."
     ],
     "source": null
   },
   "91": {
     "ru": [
-      "Том Хэнкс — фигура американской культуры.",
-      "Том Хэнкс известен как актёр, продюсер, режиссёр."
+      "Том Хэнкс — Актёр, продюсер, режиссёр.",
+      "Получил две премии «Оскар» за главные роли в фильмах «Филадельфия» и «Форрест Гамп»."
     ],
     "en": [
-      "Tom Hanks is a figure in American culture.",
-      "Tom Hanks is known as actor, producer, director."
+      "Tom Hanks — Actor, producer, director.",
+      "Won two Academy Awards for Philadelphia and Forrest Gump."
     ],
     "source": null
   },
   "92": {
     "ru": [
-      "Андерсон Купер — фигура американской литературы.",
-      "Андерсон Купер известен как журналист, телевизионный персонаж."
+      "Андерсон Купер — Журналист, телевизионный персонаж."
     ],
     "en": [
-      "Anderson Cooper is a figure in American literature.",
-      "Anderson Cooper is known as journalist, TV personality."
+      "Anderson Cooper — Journalist, TV personality."
     ],
     "source": null
   },
   "93": {
     "ru": [
-      "Никола Тесла — фигура сербской науки.",
-      "Никола Тесла известен как инженер, изобретатель."
+      "Никола Тесла — Инженер, изобретатель.",
+      "Разрабатывал системы переменного тока и внёс большой вклад в электротехнику."
     ],
     "en": [
-      "Nikola Tesla is a figure in Serbian science.",
-      "Nikola Tesla is known as inventor, electrical engineer."
+      "Nikola Tesla — Inventor, electrical engineer.",
+      "Developed alternating-current systems and made major contributions to electrical engineering."
     ],
     "source": null
   },
   "94": {
     "ru": [
-      "Рудольф Хесс — фигура германской политической истории.",
-      "Рудольф Хесс известен как нацистский политик, Заместитель Фюрера."
+      "Рудольф Хесс — Нацистский политик; Заместитель Фюрера."
     ],
     "en": [
-      "Rudolf Hess is a figure in German political history.",
-      "Rudolf Hess is known as nazi politician, Deputy Führer."
+      "Rudolf Hess — Nazi politician; Deputy Führer."
     ],
     "source": null
   },
   "95": {
     "ru": [
-      "Макс фон Сидов — фигура шведской культуры.",
-      "Макс фон Сидов известен как актёр."
+      "Макс фон Сидов — Актёр."
     ],
     "en": [
-      "Max von Sydow is a figure in Swedish culture.",
-      "Max von Sydow is known as actor."
+      "Max von Sydow — Actor."
     ],
     "source": null
   },
   "96": {
     "ru": [
-      "Вильям-Александр — фигура нидерландской политической истории.",
-      "Вильям-Александр известен как король Нидерландов."
+      "Вильям-Александр — Король Нидерландов."
     ],
     "en": [
-      "Willem-Alexander is a figure in Dutch political history.",
-      "Willem-Alexander is known as king of the Netherlands."
+      "Willem-Alexander — King of the Netherlands."
     ],
     "source": null
   },
   "97": {
     "ru": [
-      "Александр Пушкин — русский поэт и прозаик первой половины XIX века.",
-      "Его роман в стихах «Евгений Онегин» и другое творчество оказали большое влияние на русскую литературу."
+      "Александр Пушкин — Поэт и писатель.",
+      "Автор романа в стихах «Евгений Онегин» и один из основоположников современной русской литературы."
     ],
     "en": [
-      "Alexander Pushkin was a Russian poet and prose writer of the early nineteenth century.",
-      "His verse novel Eugene Onegin and other works profoundly influenced Russian literature."
+      "Alexander Pushkin — Poet and novelist.",
+      "Author of Eugene Onegin and a foundational figure in modern Russian literature."
     ],
     "source": null
   },
   "98": {
     "ru": [
-      "Биньямин Нетаньяху — фигура израильской политической истории.",
-      "Биньямин Нетаньяху известен как израильский политик."
+      "Биньямин Нетаньяху — Израильский политик."
     ],
     "en": [
-      "Benjamin Netanyahu is a figure in Israeli political history.",
-      "Benjamin Netanyahu is known as israeli politician."
+      "Benjamin Netanyahu — Israeli politician."
     ],
     "source": null
   },
   "99": {
     "ru": [
-      "Бела III Венгерский — фигура венгерской политической истории.",
-      "Бела III Венгерский известен как король Венгрии."
+      "Бела III Венгерский — король Венгрии."
     ],
     "en": [
-      "Béla III of Hungary is a figure in Hungarian political history.",
-      "Béla III of Hungary is known as king of Hungary."
+      "Béla III of Hungary — King of Hungary."
     ],
     "source": null
   },
   "100": {
     "ru": [
-      "Миколай «Красный» Радзивилл — фигура польской истории.",
-      "Миколай «Красный» Радзивилл известен как литовский магнат."
+      "Миколай «Красный» Радзивилл — литовский магнат."
     ],
     "en": [
-      "Mikołaj 'the Red' Radziwiłł is a figure in Polish history.",
-      "Mikołaj 'the Red' Radziwiłł is known as lithuanian magnate."
+      "Mikołaj 'the Red' Radziwiłł — Lithuanian magnate."
     ],
     "source": null
   },
   "101": {
     "ru": [
-      "Миколай Радзивилл — фигура польской истории.",
-      "Миколай Радзивилл известен как литовский дворянин."
+      "Миколай Радзивилл — литовский дворянин."
     ],
     "en": [
-      "Mikołaj Radziwiłł is a figure in Polish history.",
-      "Mikołaj Radziwiłł is known as lithuanian nobleman."
+      "Mikołaj Radziwiłł — Lithuanian nobleman."
     ],
     "source": null
   },
   "102": {
     "ru": [
-      "Дж. Роберт Оппенгеймер — фигура американской науки.",
-      "Дж. Роберт Оппенгеймер известен как теоретический физик, проект «Манхэттен»."
+      "Дж. Роберт Оппенгеймер — Теоретический физик; проект «Манхэттен».",
+      "Научный руководитель Лос-Аламосской лаборатории в рамках Манхэттенского проекта."
     ],
     "en": [
-      "J. Robert Oppenheimer is a figure in American science.",
-      "J. Robert Oppenheimer is known as theoretical physicist, Manhattan Project."
+      "J. Robert Oppenheimer — Theoretical physicist; Manhattan Project.",
+      "Scientific director of the Los Alamos laboratory during the Manhattan Project."
     ],
     "source": null
   },
   "103": {
     "ru": [
-      "Дипак Чопра — фигура американской литературы.",
-      "Дипак Чопра известен как автор и публичный спикер."
+      "Дипак Чопра — Автор и публичный спикер."
     ],
     "en": [
-      "Deepak Chopra is a figure in American literature.",
-      "Deepak Chopra is known as author and public speaker."
+      "Deepak Chopra — Author and public speaker."
     ],
     "source": null
   },
   "104": {
     "ru": [
-      "Ларри Дэвид — фигура американской культуры.",
-      "Ларри Дэвид известен как комедиант, писатель, актёр, продюсер."
+      "Ларри Дэвид — Комедиант, писатель, актёр, продюсер."
     ],
     "en": [
-      "Larry David is a figure in American culture.",
-      "Larry David is known as comedian, writer, actor, producer."
+      "Larry David — Comedian, writer, actor, producer."
     ],
     "source": null
   },
   "106": {
     "ru": [
-      "Рамесес III — фигура древнеегипетской истории.",
-      "Рамесес III известен как фараон Египта."
+      "Рамесес III — фараон Египта.",
+      "Последний крупный фараон XX династии, известный военными кампаниями против «народов моря»."
     ],
     "en": [
-      "Ramesses III is a figure in ancient Egyptian history.",
-      "Ramesses III is known as egyptian pharaoh."
+      "Ramesses III — Egyptian pharaoh.",
+      "Last major pharaoh of the Twentieth Dynasty, known for campaigns against the Sea Peoples."
     ],
     "source": null
   },
@@ -1145,441 +1113,387 @@
   },
   "108": {
     "ru": [
-      "Иоанн Корвинус — фигура венгерской истории.",
-      "Иоанн Корвинус известен как венгерский дворянин, семья Хуняди."
+      "Иоанн Корвинус — венгерский дворянин; семья Хуняди."
     ],
     "en": [
-      "John Corvinus is a figure in Hungarian history.",
-      "John Corvinus is known as hungarian nobleman, Hunyadi family."
+      "John Corvinus — Hungarian nobleman; Hunyadi family."
     ],
     "source": null
   },
   "109": {
     "ru": [
-      "Кристофер Корвинус — фигура хорватской истории.",
-      "Кристофер Корвинус известен как венгерский дворянин, семья Хуняди."
+      "Кристофер Корвинус — венгерский дворянин; семья Хуняди."
     ],
     "en": [
-      "Christopher Corvinus is a figure in Croatian history.",
-      "Christopher Corvinus is known as hungarian nobleman, Hunyadi family."
+      "Christopher Corvinus — Hungarian nobleman; Hunyadi family."
     ],
     "source": null
   },
   "110": {
     "ru": [
-      "Маттиас Корвинус — фигура венгерской политической истории.",
-      "Маттиас Корвинус известен как король Венгрии и Крояты."
+      "Маттиас Корвинус — король Венгрии и Крояты.",
+      "Король Венгрии и Хорватии, покровитель гуманизма и создатель знаменитой библиотеки Корвиниана."
     ],
     "en": [
-      "Matthias Corvinus is a figure in Hungarian political history.",
-      "Matthias Corvinus is known as king of Hungary and Croatia."
+      "Matthias Corvinus — King of Hungary and Croatia.",
+      "King of Hungary and Croatia, patron of humanism and creator of the Bibliotheca Corviniana."
     ],
     "source": null
   },
   "111": {
     "ru": [
-      "Скандербег — фигура албанской политической истории.",
-      "Скандербег известен как альбанский правитель и военачальник."
+      "Скандербег — альбанский правитель и военачальник.",
+      "Возглавлял сопротивление османскому завоеванию в Албании в XV веке."
     ],
     "en": [
-      "Skanderbeg is a figure in Albanian political history.",
-      "Skanderbeg is known as albanian lord and military commander."
+      "Skanderbeg — Albanian lord and military commander.",
+      "Led resistance to Ottoman conquest in Albania in the fifteenth century."
     ],
     "source": null
   },
   "112": {
     "ru": [
-      "Джон К. Калхун — фигура американской политической истории.",
-      "Джон К. Калхун известен как вице-президент США."
+      "Джон К. Калхун — Вице-президент США."
     ],
     "en": [
-      "John C. Calhoun is a figure in American political history.",
-      "John C. Calhoun is known as u.S. vice president."
+      "John C. Calhoun — U.S. vice president."
     ],
     "source": null
   },
   "114": {
     "ru": [
-      "Уилбер Райт — фигура американской истории.",
-      "Уилбер Райт известен как пионер авиации."
+      "Уилбер Райт — Пионер авиации.",
+      "Вместе с братом Орвиллом создал самолёт, совершивший управляемый моторный полёт в 1903 году."
     ],
     "en": [
-      "Wilbur Wright is a figure in American history.",
-      "Wilbur Wright is known as aviation pioneer."
+      "Wilbur Wright — Aviation pioneer.",
+      "With his brother Orville, built an airplane that achieved controlled powered flight in 1903."
     ],
     "source": null
   },
   "115": {
     "ru": [
-      "Орвилл Райт — фигура американской истории.",
-      "Орвилл Райт известен как пионер авиации."
+      "Орвилл Райт — Пионер авиации.",
+      "Вместе с братом Уилбуром создал самолёт, совершивший управляемый моторный полёт в 1903 году."
     ],
     "en": [
-      "Orville Wright is a figure in American history.",
-      "Orville Wright is known as aviation pioneer."
+      "Orville Wright — Aviation pioneer.",
+      "With his brother Wilbur, built an airplane that achieved controlled powered flight in 1903."
     ],
     "source": null
   },
   "116": {
     "ru": [
-      "Линдон Б. Джонсон — фигура американской политической истории.",
-      "Линдон Б. Джонсон известен как 36-й президент США."
+      "Линдон Б. Джонсон — 36-й президент США."
     ],
     "en": [
-      "Lyndon B. Johnson is a figure in American political history.",
-      "Lyndon B. Johnson is known as 36th U.S. president."
+      "Lyndon B. Johnson — 36th U.S. president."
     ],
     "source": null
   },
   "118": {
     "ru": [
-      "Вильям Харви — фигура английской науки.",
-      "Вильям Харви известен как врач, описал системную циркуляцию."
+      "Вильям Харви — Врач; описал системную циркуляцию.",
+      "Описал системное кровообращение в труде 1628 года."
     ],
     "en": [
-      "William Harvey is a figure in English science.",
-      "William Harvey is known as physician, described systemic circulation."
+      "William Harvey — Physician; described systemic circulation.",
+      "Described systemic circulation in a work published in 1628."
     ],
     "source": null
   },
   "119": {
     "ru": [
-      "Наполеон Бонапарт — фигура французской политической истории.",
-      "Наполеон Бонапарт известен как французский император."
+      "Наполеон Бонапарт — Французский император.",
+      "Стал императором Франции в 1804 году, провёл масштабные реформы и возглавил наполеоновские войны."
     ],
     "en": [
-      "Napoleon Bonaparte is a figure in French political history.",
-      "Napoleon Bonaparte is known as french emperor."
+      "Napoleon Bonaparte — French emperor.",
+      "Became Emperor of France in 1804, implemented major reforms and led the Napoleonic Wars."
     ],
     "source": null
   },
   "120": {
     "ru": [
-      "Альберт Эйнштейн — фигура германской науки.",
-      "Альберт Эйнштейн известен как физик."
+      "Альберт Эйнштейн — Физик."
     ],
     "en": [
-      "Albert Einstein is a figure in German science.",
-      "Albert Einstein is known as physicist."
+      "Albert Einstein — Physicist."
     ],
     "source": null
   },
   "121": {
     "ru": [
-      "Николас Кейдж — фигура американской культуры.",
-      "Николас Кейдж известен как актёр, продюсер."
+      "Николас Кейдж — Актёр, продюсер."
     ],
     "en": [
-      "Nicolas Cage is a figure in American culture.",
-      "Nicolas Cage is known as actor, producer."
+      "Nicolas Cage — Actor, producer."
     ],
     "source": null
   },
   "122": {
     "ru": [
-      "Фрэнсис Форд Коппола — фигура американской культуры.",
-      "Фрэнсис Форд Коппола известен как режиссёр, продюсер, сценарист."
+      "Фрэнсис Форд Коппола — Режиссёр, продюсер, сценарист.",
+      "Режиссёр трилогии «Крёстный отец» и фильма «Апокалипсис сегодня»."
     ],
     "en": [
-      "Francis Ford Coppola is a figure in American culture.",
-      "Francis Ford Coppola is known as director, producer, screenwriter."
+      "Francis Ford Coppola — Director, producer, screenwriter.",
+      "Directed The Godfather trilogy and Apocalypse Now."
     ],
     "source": null
   },
   "124": {
     "ru": [
-      "Зинедин Зидан — фигура французской спортивной истории.",
-      "Зинедин Зидан известен как футболист."
+      "Зинедин Зидан — Футболист.",
+      "Чемпион мира 1998 года в составе сборной Франции и обладатель «Золотого мяча»."
     ],
     "en": [
-      "Zinedine Zidane is a figure in French sports history.",
-      "Zinedine Zidane is known as footballer."
+      "Zinedine Zidane — Footballer.",
+      "1998 World Cup winner with France and Ballon d’Or recipient."
     ],
     "source": null
   },
   "127": {
     "ru": [
-      "Дэвид Аттенборо — фигура английской истории.",
-      "Дэвид Аттенборо известен как радиоведущий и естествоиспытатель."
+      "Дэвид Аттенборо — Радиоведущий и естествоиспытатель.",
+      "Создал документальные циклы о природе, включая Life on Earth и Planet Earth."
     ],
     "en": [
-      "David Attenborough is a figure in English history.",
-      "David Attenborough is known as broadcaster and naturalist."
+      "David Attenborough — Broadcaster and naturalist.",
+      "Created nature documentary series including Life on Earth and Planet Earth."
     ],
     "source": null
   },
   "128": {
     "ru": [
-      "Ричард Аттенборо — фигура английской культуры.",
-      "Ричард Аттенборо известен как актёр и режиссёр."
+      "Ричард Аттенборо — Актёр и режиссёр."
     ],
     "en": [
-      "Richard Attenborough is a figure in English culture.",
-      "Richard Attenborough is known as actor and director."
+      "Richard Attenborough — Actor and director."
     ],
     "source": null
   },
   "129": {
     "ru": [
-      "Эва Лонгория — фигура американской культуры.",
-      "Эва Лонгория известна как актриса, продюсер, режиссёр, активист и предприниматель."
+      "Эва Лонгория — актриса, продюсер, режиссёр, активист и предприниматель."
     ],
     "en": [
-      "Eva Longoria is a figure in American culture.",
-      "Eva Longoria is known as actress, producer, director, activist and entrepreneur."
+      "Eva Longoria — actress, producer, director, activist and entrepreneur."
     ],
     "source": null
   },
   "130": {
     "ru": [
-      "Элвис Пресли — фигура американской культуры.",
-      "Элвис Пресли известен как музыкант, певец и актёр."
+      "Элвис Пресли — музыкант, певец и актёр.",
+      "Один из самых влиятельных исполнителей рок-н-ролла, получивший прозвище «король рок-н-ролла»."
     ],
     "en": [
-      "Elvis Presley is a figure in American culture.",
-      "Elvis Presley is known as musician, singer and actor."
+      "Elvis Presley — musician, singer and actor.",
+      "A leading rock-and-roll performer known as the King of Rock and Roll."
     ],
     "source": null
   },
   "131": {
     "ru": [
-      "Йо-Йо Ма — фигура американской культуры.",
-      "Йо-Йо Ма известен как виолончелист."
+      "Йо-Йо Ма — виолончелист."
     ],
     "en": [
-      "Yo-Yo Ma is a figure in American culture.",
-      "Yo-Yo Ma is known as cellist."
+      "Yo-Yo Ma — cellist."
     ],
     "source": null
   },
   "132": {
     "ru": [
-      "Кристина Люиза из Оеттингена-Оеттингена — фигура германской истории.",
-      "Кристина Люиза из Оеттингена-Оеттингена известен как княгиня, общий матрилинейный предок линии Марии Терезии."
+      "Кристина Люиза из Оеттингена-Оеттингена — княгиня; общий матрилинейный предок линии Марии Терезии."
     ],
     "en": [
-      "Christine Louise of Oettingen-Oettingen is a figure in German history.",
-      "Christine Louise of Oettingen-Oettingen is known as countess, common maternal ancestor of the line of Maria Theresa."
+      "Christine Louise of Oettingen-Oettingen — countess; common maternal ancestor of the line of Maria Theresa."
     ],
     "source": null
   },
   "133": {
     "ru": [
-      "Иосиф II — фигура австрийской политической истории.",
-      "Иосиф II известен как император Священной Римской империи."
+      "Иосиф II — император Священной Римской империи."
     ],
     "en": [
-      "Joseph II is a figure in Austrian political history.",
-      "Joseph II is known as emperor of the Holy Roman Empire."
+      "Joseph II — emperor of the Holy Roman Empire."
     ],
     "source": null
   },
   "134": {
     "ru": [
-      "Леопольд II — фигура австрийской политической истории.",
-      "Леопольд II известен как император Священной Римской империи."
+      "Леопольд II — император Священной Римской империи."
     ],
     "en": [
-      "Leopold II is a figure in Austrian political history.",
-      "Leopold II is known as emperor of the Holy Roman Empire."
+      "Leopold II — emperor of the Holy Roman Empire."
     ],
     "source": null
   },
   "135": {
     "ru": [
-      "Фердинанд I — фигура австрийской политической истории.",
-      "Фердинанд I известен как император Австрии."
+      "Фердинанд I — император Австрии."
     ],
     "en": [
-      "Ferdinand I is a figure in Austrian political history.",
-      "Ferdinand I is known as emperor of Austria."
+      "Ferdinand I — emperor of Austria."
     ],
     "source": null
   },
   "136": {
     "ru": [
-      "Фридрих Вильгельм II, король Пруссии — фигура прусской политической истории.",
-      "Фридрих Вильгельм II, король Пруссии известен как король Пруссии."
+      "Фридрих Вильгельм II, король Пруссии — король Пруссии."
     ],
     "en": [
-      "Frederick William II of Prussia is a figure in Prussian political history.",
-      "Frederick William II of Prussia is known as king of Prussia."
+      "Frederick William II of Prussia — king of Prussia."
     ],
     "source": null
   },
   "137": {
     "ru": [
-      "Пётр II России — фигура российской политической истории.",
-      "Пётр II России известен как император России."
+      "Пётр II России — император России."
     ],
     "en": [
-      "Peter II of Russia is a figure in Russian political history.",
-      "Peter II of Russia is known as emperor of Russia."
+      "Peter II of Russia — emperor of Russia."
     ],
     "source": null
   },
   "139": {
     "ru": [
-      "Вильям I Нидерландов — фигура нидерландской политической истории.",
-      "Вильям I Нидерландов известен как король Нидерландов."
+      "Вильям I Нидерландов — король Нидерландов."
     ],
     "en": [
-      "William I of the Netherlands is a figure in Dutch political history.",
-      "William I of the Netherlands is known as king of the Netherlands."
+      "William I of the Netherlands — king of the Netherlands."
     ],
     "source": null
   },
   "140": {
     "ru": [
-      "Виктор Эммануэль II Италии — фигура итальянской политической истории.",
-      "Виктор Эммануэль II Италии известен как первый король объединённой Италии."
+      "Виктор Эммануэль II Италии — первый король объединённой Италии."
     ],
     "en": [
-      "Victor Emmanuel II of Italy is a figure in Italian political history.",
-      "Victor Emmanuel II of Italy is known as first king of unified Italy."
+      "Victor Emmanuel II of Italy — first king of unified Italy."
     ],
     "source": null
   },
   "141": {
     "ru": [
-      "Леопольд II Бельгийский — фигура бельгийской политической истории.",
-      "Леопольд II Бельгийский известен как король Бельгии."
+      "Леопольд II Бельгийский — король Бельгии."
     ],
     "en": [
-      "Leopold II of Belgium is a figure in Belgian political history.",
-      "Leopold II of Belgium is known as king of Belgium."
+      "Leopold II of Belgium — king of Belgium."
     ],
     "source": null
   },
   "144": {
     "ru": [
-      "Анна из Баварии и Венгрии — фигура богемской политической истории.",
-      "Анна из Баварии и Венгрии известна как королева-консорт и матрилинейный предок европейских династий."
+      "Анна из Баварии и Венгрии — королева-консорт и матрилинейный предок европейских династий."
     ],
     "en": [
-      "Anne of Bohemia and Hungary is a figure in Bohemian political history.",
-      "Anne of Bohemia and Hungary is known as queen-consort and matrilineal ancestor of European dynasties."
+      "Anne of Bohemia and Hungary — queen-consort and matrilineal ancestor of European dynasties."
     ],
     "source": null
   },
   "145": {
     "ru": [
-      "Жан-Пол Марат — фигура французской литературы.",
-      "Жан-Пол Марат известен как журналист и деятель Французской революции."
+      "Жан-Пол Марат — журналист и деятель Французской революции.",
+      "Издавал газету «Друг народа» и стал влиятельной фигурой Французской революции."
     ],
     "en": [
-      "Jean-Paul Marat is a figure in French literature.",
-      "Jean-Paul Marat is known as journalist and revolutionary figure in the French Revolution."
+      "Jean-Paul Marat — journalist and revolutionary figure in the French Revolution.",
+      "Published L’Ami du peuple and became an influential figure in the French Revolution."
     ],
     "source": null
   },
   "146": {
     "ru": [
-      "Наполеон Бонапарт — фигура французской политической истории.",
-      "Наполеон Бонапарт известен как император Франции."
+      "Наполеон Бонапарт — император Франции.",
+      "Стал императором Франции в 1804 году и провёл масштабные реформы."
     ],
     "en": [
-      "Napoleon Bonaparte is a figure in French political history.",
-      "Napoleon Bonaparte is known as emperor of France."
+      "Napoleon Bonaparte — Emperor of France.",
+      "Became Emperor of France in 1804 and implemented major reforms."
     ],
     "source": null
   },
   "147": {
     "ru": [
-      "Николай Коперник — фигура польской науки.",
-      "Николай Коперник известен как астроном."
+      "Николай Коперник — астроном.",
+      "Предложил гелиоцентрическую систему мира в труде «О вращении небесных сфер»."
     ],
     "en": [
-      "Nicolaus Copernicus is a figure in Polish science.",
-      "Nicolaus Copernicus is known as astronomer."
+      "Nicolaus Copernicus — astronomer.",
+      "Proposed a heliocentric model in On the Revolutions of the Heavenly Spheres."
     ],
     "source": null
   },
   "148": {
     "ru": [
-      "Уоррен Баффетт — фигура американской предпринимательской деятельности.",
-      "Уоррен Баффетт известен как инвестор и предприниматель."
+      "Уоррен Баффетт — инвестор и предприниматель."
     ],
     "en": [
-      "Warren Buffett is a figure in American business.",
-      "Warren Buffett is known as investor and entrepreneur."
+      "Warren Buffett — investor and entrepreneur."
     ],
     "source": null
   },
   "149": {
     "ru": [
-      "Джимми Баффетт — фигура американской культуры.",
-      "Джимми Баффетт известен как певец, автор песен, предприниматель."
+      "Джимми Баффетт — певец, автор песен, предприниматель."
     ],
     "en": [
-      "Jimmy Buffett is a figure in American culture.",
-      "Jimmy Buffett is known as singer, songwriter, entrepreneur."
+      "Jimmy Buffett — singer, songwriter, entrepreneur."
     ],
     "source": null
   },
   "150": {
     "ru": [
-      "Сьюзан Сарандон — фигура американской культуры.",
-      "Сьюзан Сарандон известна как актриса."
+      "Сьюзан Сарандон — актриса."
     ],
     "en": [
-      "Susan Sarandon is a figure in American culture.",
-      "Susan Sarandon is known as actress."
+      "Susan Sarandon — actress."
     ],
     "source": null
   },
   "151": {
     "ru": [
-      "Мехмет Оз — фигура американской литературы.",
-      "Мехмет Оз известен как кардиохирург, автор и телеведущий."
+      "Мехмет Оз — кардиохирург, автор и телеведущий."
     ],
     "en": [
-      "Mehmet Oz is a figure in American literature.",
-      "Mehmet Oz is known as cardiothoracic surgeon, author, television host."
+      "Mehmet Oz — cardiothoracic surgeon, author, television host."
     ],
     "source": null
   },
   "152": {
     "ru": [
-      "Лука, евангелист — фигура раннехристианской истории.",
-      "Лука, евангелист известен как один из четырёх евангелистов."
+      "Лука, евангелист — один из четырёх евангелистов."
     ],
     "en": [
-      "Luke the Evangelist is a figure in early Christian history.",
-      "Luke the Evangelist is known as one of the four evangelists."
+      "Luke the Evangelist — one of the four evangelists."
     ],
     "source": null
   },
   "153": {
     "ru": [
-      "Свейн II из Дании — фигура датской политической истории.",
-      "Свейн II из Дании известен как король Дании."
+      "Свейн II из Дании — король Дании."
     ],
     "en": [
-      "Sweyn II of Denmark is a figure in Danish political history.",
-      "Sweyn II of Denmark is known as king of Denmark."
+      "Sweyn II of Denmark — king of Denmark."
     ],
     "source": null
   },
   "154": {
     "ru": [
-      "Линда Айви — фигура американской науки.",
-      "Линда Айви известна как биолог, сооснователь 23andMe."
+      "Линда Айви — биолог, сооснователь 23andMe."
     ],
     "en": [
-      "Linda Avey is a figure in American science.",
-      "Linda Avey is known as biologist, co-founder of 23andMe."
+      "Linda Avey — biologist, co-founder of 23andMe."
     ],
     "source": null
   },
   "155": {
     "ru": [
-      "Королева Нур из Иордании — фигура иорданской политической истории.",
-      "Королева Нур из Иордании известна как королева Иордании."
+      "Королева Нур из Иордании — королева Иордании."
     ],
     "en": [
-      "Queen Noor of Jordan is a figure in Jordanian political history.",
-      "Queen Noor of Jordan is known as queen of Jordan."
+      "Queen Noor of Jordan — queen of Jordan."
     ],
     "source": null
   },
@@ -1596,67 +1510,55 @@
   },
   "158": {
     "ru": [
-      "Эдуард IV — фигура английской политической истории.",
-      "Эдуард IV известен как король Англии."
+      "Эдуард IV — король Англии."
     ],
     "en": [
-      "Edward IV is a figure in English political history.",
-      "Edward IV is known as king of England."
+      "Edward IV — king of England."
     ],
     "source": null
   },
   "159": {
     "ru": [
-      "Томас Чосер — фигура английской политической истории.",
-      "Томас Чосер известен как придворный и политик, сын Джеффри Чосера."
+      "Томас Чосер — Придворный и политик, сын Джеффри Чосера."
     ],
     "en": [
-      "Thomas Chaucer is a figure in English political history.",
-      "Thomas Chaucer is known as courtier and politician, son of Geoffrey Chaucer."
+      "Thomas Chaucer — courtier and politician, son of Geoffrey Chaucer."
     ],
     "source": null
   },
   "160": {
     "ru": [
-      "Эстер Хокман Войцицки — фигура американской литературы.",
-      "Эстер Хокман Войцицки известен как журналист и педагог."
+      "Эстер Хокман Войцицки — журналист и педагог."
     ],
     "en": [
-      "Esther Hochman Wojcicki is a figure in American literature.",
-      "Esther Hochman Wojcicki is known as journalist and educator."
+      "Esther Hochman Wojcicki — journalist and educator."
     ],
     "source": null
   },
   "161": {
     "ru": [
-      "Энн Воджицки — фигура американской науки.",
-      "Энн Воджицки известен как биолог, предприниматель, сооснователь 23andMe."
+      "Энн Воджицки — биолог, предприниматель, сооснователь 23andMe."
     ],
     "en": [
-      "Anne Wojcicki is a figure in American science.",
-      "Anne Wojcicki is known as biologist, entrepreneur, co-founder of 23andMe."
+      "Anne Wojcicki — biologist, entrepreneur, co-founder of 23andMe."
     ],
     "source": null
   },
   "162": {
     "ru": [
-      "Марио Батали — фигура американской истории.",
-      "Марио Батали известен как повар и телеведущий."
+      "Марио Батали — повар и телеведущий."
     ],
     "en": [
-      "Mario Batali is a figure in American history.",
-      "Mario Batali is known as chef and television personality."
+      "Mario Batali — chef and television personality."
     ],
     "source": null
   },
   "163": {
     "ru": [
-      "Химена Наваррете — фигура мексиканской культуры.",
-      "Химена Наваррете известна как модель, актриса, победительница Мисс Вселенная 2010."
+      "Химена Наваррете — модель, актриса, победительница Мисс Вселенная 2010."
     ],
     "en": [
-      "Ximena Navarrete is a figure in Mexican culture.",
-      "Ximena Navarrete is known as model, actress, winner of Miss Universe 2010."
+      "Ximena Navarrete — model, actress, winner of Miss Universe 2010."
     ],
     "source": null
   },
@@ -1673,111 +1575,91 @@
   },
   "165": {
     "ru": [
-      "Майк Николс — фигура американской культуры.",
-      "Майк Николс известен как режиссёр, продюсер, сценарист и комик."
+      "Майк Николс — режиссёр, продюсер, сценарист и комик."
     ],
     "en": [
-      "Mike Nichols is a figure in American culture.",
-      "Mike Nichols is known as director, producer, screenwriter and comedian."
+      "Mike Nichols — director, producer, screenwriter and comedian."
     ],
     "source": null
   },
   "166": {
     "ru": [
-      "Крейг Вентер — фигура американской науки.",
-      "Крейг Вентер известен как биолог и предприниматель."
+      "Крейг Вентер — биолог и предприниматель."
     ],
     "en": [
-      "Craig Venter is a figure in American science.",
-      "Craig Venter is known as biologist and entrepreneur."
+      "Craig Venter — biologist and entrepreneur."
     ],
     "source": null
   },
   "167": {
     "ru": [
-      "Мерил Стрип — фигура американской культуры.",
-      "Мерил Стрип известна как актриса."
+      "Мерил Стрип — актриса."
     ],
     "en": [
-      "Meryl Streep is a figure in American culture.",
-      "Meryl Streep is known as actress."
+      "Meryl Streep — actress."
     ],
     "source": null
   },
   "168": {
     "ru": [
-      "Стивен Пинкер — фигура канадской науки.",
-      "Стивен Пинкер известен как когнитивный психолог и популяризатор науки."
+      "Стивен Пинкер — когнитивный психолог и популяризатор науки."
     ],
     "en": [
-      "Steven Pinker is a figure in Canadian science.",
-      "Steven Pinker is known as cognitive psychologist and science popularizer."
+      "Steven Pinker — cognitive psychologist and science popularizer."
     ],
     "source": null
   },
   "169": {
     "ru": [
-      "Ларри Дэвид — фигура американской культуры.",
-      "Ларри Дэвид известен как комик, сценарист, актёр и продюсер."
+      "Ларри Дэвид — комик, сценарист, актёр и продюсер."
     ],
     "en": [
-      "Larry David is a figure in American culture.",
-      "Larry David is known as comedian, screenwriter, actor, and producer."
+      "Larry David — comedian, screenwriter, actor, and producer."
     ],
     "source": null
   },
   "170": {
     "ru": [
-      "Кейти Курик — фигура американской литературы.",
-      "Кейти Курик известна как тележурналист и телеведущая."
+      "Кейти Курик — тележурналист и телеведущая."
     ],
     "en": [
-      "Katie Couric is a figure in American literature.",
-      "Katie Couric is known as television journalist and host."
+      "Katie Couric — television journalist and host."
     ],
     "source": null
   },
   "171": {
     "ru": [
-      "Стивен Кольбер — фигура американской культуры.",
-      "Стивен Кольбер известен как комик, телеведущий и актёр."
+      "Стивен Кольбер — комик, телеведущий и актёр."
     ],
     "en": [
-      "Stephen Colbert is a figure in American culture.",
-      "Stephen Colbert is known as comedian, television host, and actor."
+      "Stephen Colbert — comedian, television host, and actor."
     ],
     "source": null
   },
   "172": {
     "ru": [
-      "Гарри Конник-младший — фигура американской культуры.",
-      "Гарри Конник-младший известен как певец, музыкант и актёр."
+      "Гарри Конник-младший — певец, музыкант и актёр."
     ],
     "en": [
-      "Harry Connick Jr. is a figure in American culture.",
-      "Harry Connick Jr. is known as singer, musician, and actor."
+      "Harry Connick Jr. — singer, musician, and actor."
     ],
     "source": null
   },
   "173": {
     "ru": [
-      "Мэги Гилленхэл — фигура американской культуры.",
-      "Мэги Гилленхэл известна как актриса."
+      "Мэги Гилленхэл — актриса."
     ],
     "en": [
-      "Maggie Gyllenhaal is a figure in American culture.",
-      "Maggie Gyllenhaal is known as actress."
+      "Maggie Gyllenhaal — actress."
     ],
     "source": null
   },
   "174": {
     "ru": [
-      "Джейк Гилленхэл — фигура американской культуры.",
-      "Джейк Гилленхэл известен как актёр."
+      "Джейк Гилленхэл — актёр."
     ],
     "en": [
-      "Jake Gyllenhaal is a figure in American culture.",
-      "Jake Gyllenhaal is known as actor."
+      "Jake Gyllenhaal — actor."
     ],
     "source": null
   },
@@ -1816,67 +1698,57 @@
   },
   "178": {
     "ru": [
-      "Накх-Анх — фигура древнеегипетской религиозной истории.",
-      "Накх-Анх известен как древнеегипетский жрец, один из «двух братьев»."
+      "Накх-Анх — древнеегипетский жрец, один из «двух братьев»."
     ],
     "en": [
-      "Nakht-Ankh is a figure in ancient Egyptian religious history.",
-      "Nakht-Ankh is known as ancient Egyptian priest, one of the two brothers."
+      "Nakht-Ankh — Ancient Egyptian priest, one of the two brothers."
     ],
     "source": null
   },
   "179": {
     "ru": [
-      "Хнум-Накх — фигура древнеегипетской религиозной истории.",
-      "Хнум-Накх известен как древнеегипетский жрец, один из «двух братьев»."
+      "Хнум-Накх — древнеегипетский жрец, один из «двух братьев»."
     ],
     "en": [
-      "Khnum-Nakht is a figure in ancient Egyptian religious history.",
-      "Khnum-Nakht is known as ancient Egyptian priest, one of the \"two brothers\"."
+      "Khnum-Nakht — Ancient Egyptian priest, one of the \"two brothers\"."
     ],
     "source": null
   },
   "180": {
     "ru": [
-      "Диана, принцесса Уэльская — фигура британской политической истории.",
-      "Диана, принцесса Уэльская известна как принцесса Уэльская."
+      "Диана, принцесса Уэльская — принцесса Уэльская.",
+      "Первая супруга будущего короля Карла III; известна благотворительной деятельностью."
     ],
     "en": [
-      "Diana, Princess of Wales is a figure in British political history.",
-      "Diana, Princess of Wales is known as princess of Wales."
+      "Diana, Princess of Wales — Princess of Wales.",
+      "First wife of the future King Charles III, known for her charitable work."
     ],
     "source": null
   },
   "181": {
     "ru": [
-      "Принц Уильям — фигура британской политической истории.",
-      "Принц Уильям известен как принц Уэльский."
+      "Принц Уильям — принц Уэльский."
     ],
     "en": [
-      "Prince William is a figure in British political history.",
-      "Prince William is known as prince of Wales."
+      "Prince William — Prince of Wales."
     ],
     "source": null
   },
   "182": {
     "ru": [
-      "Гарри, принц — фигура британской политической истории.",
-      "Гарри, принц известен как принц Великобритании."
+      "Гарри, принц — принц Великобритании."
     ],
     "en": [
-      "Prince Harry is a figure in British political history.",
-      "Prince Harry is known as prince of Britain."
+      "Prince Harry — Prince of Britain."
     ],
     "source": null
   },
   "183": {
     "ru": [
-      "Элизабет из Люксембурга — фигура люксембургской политической истории.",
-      "Элизабет из Люксембурга известна как королева Германии, Венгрии и Богемии, матрилинейный предок европейских династий."
+      "Элизабет из Люксембурга — королева Германии, Венгрии и Богемии; матрилинейный предок европейских династий."
     ],
     "en": [
-      "Elizabeth of Luxembourg is a figure in Luxembourgish political history.",
-      "Elizabeth of Luxembourg is known as queen of Germany, Hungary, and Bohemia, maternal ancestor of European dynasties."
+      "Elizabeth of Luxembourg — Queen of Germany, Hungary, and Bohemia; maternal ancestor of European dynasties."
     ],
     "source": null
   },
@@ -1893,276 +1765,230 @@
   },
   "185": {
     "ru": [
-      "Карл I Английский — фигура английской политической истории.",
-      "Карл I Английский известен как король Англии."
+      "Карл I Английский — король Англии."
     ],
     "en": [
-      "Charles I of England is a figure in English political history.",
-      "Charles I of England is known as king of England."
+      "Charles I of England — king of England."
     ],
     "source": null
   },
   "186": {
     "ru": [
-      "Георг I Великобритании — фигура британской политической истории.",
-      "Георг I Великобритании известен как король Великобритании."
+      "Георг I Великобритании — король Великобритании."
     ],
     "en": [
-      "George I of Great Britain is a figure in British political history.",
-      "George I of Great Britain is known as king of Great Britain."
+      "George I of Great Britain — king of Great Britain."
     ],
     "source": null
   },
   "187": {
     "ru": [
-      "Георг III Великобритании — фигура британской политической истории.",
-      "Георг III Великобритании известен как король Великобритании."
+      "Георг III Великобритании — король Великобритании."
     ],
     "en": [
-      "George III of Great Britain is a figure in British political history.",
-      "George III of Great Britain is known as king of Great Britain."
+      "George III of Great Britain — king of Great Britain."
     ],
     "source": null
   },
   "188": {
     "ru": [
-      "Георг V Великобритании — фигура британской политической истории.",
-      "Георг V Великобритании известен как король Великобритании."
+      "Георг V Великобритании — король Великобритании."
     ],
     "en": [
-      "George V of Great Britain is a figure in British political history.",
-      "George V of Great Britain is known as king of Great Britain."
+      "George V of Great Britain — king of Great Britain."
     ],
     "source": null
   },
   "189": {
     "ru": [
-      "Джеймс Кэрни, 3-й дук Фифе — фигура британской истории.",
-      "Джеймс Кэрни, 3-й дук Фифе известен как британский пэр."
+      "Джеймс Кэрни, 3-й дук Фифе — британский пэр."
     ],
     "en": [
-      "James Carnegie, 3rd Duke of Fife is a figure in British history.",
-      "James Carnegie, 3rd Duke of Fife is known as british peer."
+      "James Carnegie, 3rd Duke of Fife — British peer."
     ],
     "source": null
   },
   "190": {
     "ru": [
-      "Маурисс Нассау, принц Оранж — фигура нидерландской истории.",
-      "Маурисс Нассау, принц Оранж известен как штатгальтер Нидерландов."
+      "Маурисс Нассау, принц Оранж — штатгальтер Нидерландов."
     ],
     "en": [
-      "Maurice of Nassau, Prince of Orange is a figure in Dutch history.",
-      "Maurice of Nassau, Prince of Orange is known as states Governor of the Netherlands."
+      "Maurice of Nassau, Prince of Orange — States Governor of the Netherlands."
     ],
     "source": null
   },
   "191": {
     "ru": [
-      "Вильям IV, великий герцог Люксембурга — фигура люксембургской истории.",
-      "Вильям IV, великий герцог Люксембурга известен как великий герцог Люксембурга."
+      "Вильям IV, великий герцог Люксембурга — великий герцог Люксембурга."
     ],
     "en": [
-      "William IV, Grand Duke of Luxembourg is a figure in Luxembourgish history.",
-      "William IV, Grand Duke of Luxembourg is known as grand Duke of Luxembourg."
+      "William IV, Grand Duke of Luxembourg — Grand Duke of Luxembourg."
     ],
     "source": null
   },
   "192": {
     "ru": [
-      "Принц Наполеон Бонапарт — фигура французской политической истории.",
-      "Принц Наполеон Бонапарт известен как французский принц."
+      "Принц Наполеон Бонапарт — французский принц."
     ],
     "en": [
-      "Prince Napoléon Bonaparte is a figure in French political history.",
-      "Prince Napoléon Bonaparte is known as french prince."
+      "Prince Napoléon Bonaparte — French prince."
     ],
     "source": null
   },
   "193": {
     "ru": [
-      "Кристиан IV Дании — фигура датской политической истории.",
-      "Кристиан IV Дании известен как король Дании и Норвегии."
+      "Кристиан IV Дании — король Дании и Норвегии."
     ],
     "en": [
-      "Christian IV of Denmark is a figure in Danish political history.",
-      "Christian IV of Denmark is known as king of Denmark and Norway."
+      "Christian IV of Denmark — King of Denmark and Norway."
     ],
     "source": null
   },
   "194": {
     "ru": [
-      "Кристиан VIII Дании — фигура датской политической истории.",
-      "Кристиан VIII Дании известен как король Дании."
+      "Кристиан VIII Дании — король Дании."
     ],
     "en": [
-      "Christian VIII of Denmark is a figure in Danish political history.",
-      "Christian VIII of Denmark is known as king of Denmark."
+      "Christian VIII of Denmark — king of Denmark."
     ],
     "source": null
   },
   "195": {
     "ru": [
-      "Фридрих VI Дании — фигура датской политической истории.",
-      "Фридрих VI Дании известен как король Дании."
+      "Фридрих VI Дании — король Дании."
     ],
     "en": [
-      "Frederick VI of Denmark is a figure in Danish political history.",
-      "Frederick VI of Denmark is known as king of Denmark."
+      "Frederick VI of Denmark — king of Denmark."
     ],
     "source": null
   },
   "196": {
     "ru": [
-      "Фридрих VIII Дании — фигура датской политической истории.",
-      "Фридрих VIII Дании известен как король Дании."
+      "Фридрих VIII Дании — король Дании."
     ],
     "en": [
-      "Frederick VIII of Denmark is a figure in Danish political history.",
-      "Frederick VIII of Denmark is known as king of Denmark."
+      "Frederick VIII of Denmark — king of Denmark."
     ],
     "source": null
   },
   "197": {
     "ru": [
-      "Густав II Адольф Швеции — фигура шведской политической истории.",
-      "Густав II Адольф Швеции известен как король Швеции."
+      "Густав II Адольф Швеции — король Швеции."
     ],
     "en": [
-      "Gustavus Adolphus of Sweden is a figure in Swedish political history.",
-      "Gustavus Adolphus of Sweden is known as king of Sweden."
+      "Gustavus Adolphus of Sweden — king of Sweden."
     ],
     "source": null
   },
   "198": {
     "ru": [
-      "Карл X Густав Шведский — фигура шведской политической истории.",
-      "Карл X Густав Шведский известен как король Швеции."
+      "Карл X Густав Шведский — король Швеции."
     ],
     "en": [
-      "Charles X Gustav of Sweden is a figure in Swedish political history.",
-      "Charles X Gustav of Sweden is known as king of Sweden."
+      "Charles X Gustav of Sweden — king of Sweden."
     ],
     "source": null
   },
   "199": {
     "ru": [
-      "Олав V Норвежский — фигура норвежской политической истории.",
-      "Олав V Норвежский известен как король Норвегии."
+      "Олав V Норвежский — король Норвегии."
     ],
     "en": [
-      "Olav V of Norway is a figure in Norwegian political history.",
-      "Olav V of Norway is known as king of Norway."
+      "Olav V of Norway — king of Norway."
     ],
     "source": null
   },
   "200": {
     "ru": [
-      "Георг I Греции — фигура греческой политической истории.",
-      "Георг I Греции известен как король Греции."
+      "Георг I Греции — король Греции."
     ],
     "en": [
-      "George I of Greece is a figure in Greek political history.",
-      "George I of Greece is known as king of Greece."
+      "George I of Greece — king of Greece."
     ],
     "source": null
   },
   "201": {
     "ru": [
-      "Джесси Джеймс — фигура американской криминальной истории.",
-      "Джесси Джеймс известен как американский преступник и участник James-Younger Gang."
+      "Джесси Джеймс — американский преступник и участник James-Younger Gang."
     ],
     "en": [
-      "Jesse James is a figure in American criminal history.",
-      "Jesse James is known as american criminal and member of the James-Younger Gang."
+      "Jesse James — American criminal and member of the James-Younger Gang."
     ],
     "source": null
   },
   "202": {
     "ru": [
-      "Генри Луис Гейтс — фигура американской литературы.",
-      "Генри Луис Гейтс известен как литературный критик, историк и телеведущий."
+      "Генри Луис Гейтс — литературный критик, историк и телеведущий."
     ],
     "en": [
-      "Henry Louis Gates is a figure in American literature.",
-      "Henry Louis Gates is known as literary critic, historian, and television host."
+      "Henry Louis Gates — literary critic, historian, and television host."
     ],
     "source": null
   },
   "203": {
     "ru": [
-      "Эдди Изард — фигура британской культуры.",
-      "Эдди Изард известна как комик, актёр и писатель."
+      "Эдди Изард — комик, актёр и писатель."
     ],
     "en": [
-      "Eddie Izzard is a figure in British culture.",
-      "Eddie Izzard is known as comedian, actor, and writer."
+      "Eddie Izzard — comedian, actor, and writer."
     ],
     "source": null
   },
   "204": {
     "ru": [
-      "Бенджамин Франклин — фигура американской политической истории.",
-      "Бенджамин Франклин известен как учёный, дипломат и один из отцов-основателей США."
+      "Бенджамин Франклин — учёный, дипломат и один из отцов-основателей США.",
+      "Участвовал в создании США, проводил исследования электричества и подписал Декларацию независимости."
     ],
     "en": [
-      "Benjamin Franklin is a figure in American political history.",
-      "Benjamin Franklin is known as scientist, diplomat, and one of the founding fathers of the United States."
+      "Benjamin Franklin — scientist, diplomat, and one of the founding fathers of the United States.",
+      "Helped found the United States, studied electricity and signed the Declaration of Independence."
     ],
     "source": null
   },
   "205": {
     "ru": [
-      "Боно — фигура ирландской культуры.",
-      "Боно известен как музыкант, вокалист U2."
+      "Боно — музыкант, вокалист U2."
     ],
     "en": [
-      "Bono is a figure in Irish culture.",
-      "Bono is known as musician, vocalist for U2."
+      "Bono — musician, vocalist for U2."
     ],
     "source": null
   },
   "206": {
     "ru": [
-      "Марта Стюарт — фигура американской литературы.",
-      "Марта Стюарт известна как предприниматель, писатель и телеведущая."
+      "Марта Стюарт — предприниматель, писатель и телеведущая."
     ],
     "en": [
-      "Martha Stewart is a figure in American literature.",
-      "Martha Stewart is known as entrepreneur, author, and television personality."
+      "Martha Stewart — entrepreneur, author, and television personality."
     ],
     "source": null
   },
   "207": {
     "ru": [
-      "Абрахам Линкольн — фигура американской политической истории.",
-      "Абрахам Линкольн известен как 16-й президент США."
+      "Абрахам Линкольн — 16-й президент США.",
+      "Возглавлял США в годы Гражданской войны и издал Прокламацию об освобождении рабов."
     ],
     "en": [
-      "Abraham Lincoln is a figure in American political history.",
-      "Abraham Lincoln is known as 16th President of the United States."
+      "Abraham Lincoln — 16th President of the United States.",
+      "Led the US during the Civil War and issued the Emancipation Proclamation."
     ],
     "source": null
   },
   "208": {
     "ru": [
-      "Томми Ли — фигура американской культуры.",
-      "Томми Ли известен как барабанщик Mötley Crüe, диджей."
+      "Томми Ли — барабанщик Mötley Crüe, диджей."
     ],
     "en": [
-      "Tommy Lee is a figure in American culture.",
-      "Tommy Lee is known as drummer for Mötley Crüe, DJ."
+      "Tommy Lee — drummer for Mötley Crüe, DJ."
     ],
     "source": null
   },
   "209": {
     "ru": [
-      "Сергей Брин — фигура американской предпринимательской деятельности.",
-      "Сергей Брин известен как предприниматель, сооснователь Google."
+      "Сергей Брин — предприниматель, сооснователь Google."
     ],
     "en": [
-      "Sergey Brin is a figure in American business.",
-      "Sergey Brin is known as entrepreneur, co-founder of Google."
+      "Sergey Brin — entrepreneur, co-founder of Google."
     ],
     "source": null
   },
@@ -2179,144 +2005,122 @@
   },
   "211": {
     "ru": [
-      "Эдуард Колмановский — фигура советской культуры.",
-      "Эдуард Колмановский известен как советский и российский композитор."
+      "Эдуард Колмановский — советский и российский композитор."
     ],
     "en": [
-      "Eduard Kolmanovsky is a figure in Soviet culture.",
-      "Eduard Kolmanovsky is known as soviet and Russian composer."
+      "Eduard Kolmanovsky — Soviet and Russian composer."
     ],
     "source": null
   },
   "212": {
     "ru": [
-      "Александр Колмановский — фигура российской истории.",
-      "Александр Колмановский известен как борец и тренер по греко-римской борьбе."
+      "Александр Колмановский — борец и тренер по греко-римской борьбе."
     ],
     "en": [
-      "Alexander Colmanovsky is a figure in Russian history.",
-      "Alexander Colmanovsky is known as wrestler and coach of Greco-Roman wrestling."
+      "Alexander Colmanovsky — wrestler and coach of Greco-Roman wrestling."
     ],
     "source": null
   },
   "213": {
     "ru": [
-      "Династия Аль-Халифа — фигура бахрейнской истории.",
-      "Династия Аль-Халифа известен как правящая династия Бахрейна."
+      "Династия Аль-Халифа — правящая династия Бахрейна."
     ],
     "en": [
-      "Al Khalifa Dynasty is a figure in Bahraini history.",
-      "Al Khalifa Dynasty is known as ruling dynasty of Bahrain."
+      "Al Khalifa Dynasty — ruling dynasty of Bahrain."
     ],
     "source": null
   },
   "214": {
     "ru": [
-      "Карл Циммер — фигура американской литературы.",
-      "Карл Циммер известен как научно-популярный писатель и блогер."
+      "Карл Циммер — научно-популярный писатель и блогер."
     ],
     "en": [
-      "Carl Zimmer is a figure in American literature.",
-      "Carl Zimmer is known as popular science writer and blogger."
+      "Carl Zimmer — popular science writer and blogger."
     ],
     "source": null
   },
   "215": {
     "ru": [
-      "Джузеппе Гарибальди — фигура итальянской политической истории.",
-      "Джузеппе Гарибальди известен как итальянский полководец и политический деятель."
+      "Джузеппе Гарибальди — итальянский полководец и политический деятель.",
+      "Один из лидеров Рисорджименто; руководил походом Тысячи в 1860 году."
     ],
     "en": [
-      "Giuseppe Garibaldi is a figure in Italian political history.",
-      "Giuseppe Garibaldi is known as italian military leader and political figure."
+      "Giuseppe Garibaldi — Italian military leader and political figure.",
+      "A leader of the Risorgimento who led the Expedition of the Thousand in 1860."
     ],
     "source": null
   },
   "216": {
     "ru": [
-      "Ларри Пейдж — фигура американской предпринимательской деятельности.",
-      "Ларри Пейдж известен как предприниматель, сооснователь Google."
+      "Ларри Пейдж — предприниматель, сооснователь Google."
     ],
     "en": [
-      "Larry Page is a figure in American business.",
-      "Larry Page is known as entrepreneur, co-founder of Google."
+      "Larry Page — entrepreneur, co-founder of Google."
     ],
     "source": null
   },
   "217": {
     "ru": [
-      "Теодор фон Карман — фигура венгерской науки.",
-      "Теодор фон Карман известен как инженер и физик, специалист по аэродинамике."
+      "Теодор фон Карман — инженер и физик, специалист по аэродинамике."
     ],
     "en": [
-      "Theodor von Karman is a figure in Hungarian science.",
-      "Theodor von Karman is known as engineer and physicist, specialist in aerodynamics."
+      "Theodor von Karman — engineer and physicist, specialist in aerodynamics."
     ],
     "source": null
   },
   "219": {
     "ru": [
-      "Марко Милянов — фигура черногорской литературы.",
-      "Марко Милянов известен как черногорский писатель и военный деятель."
+      "Марко Милянов — черногорский писатель и военный деятель."
     ],
     "en": [
-      "Marko Miljanić is a figure in Montenegrin literature.",
-      "Marko Miljanić is known as montenegrin writer and military figure."
+      "Marko Miljanić — Montenegrin writer and military figure."
     ],
     "source": null
   },
   "220": {
     "ru": [
-      "Сергей Эйзенштейн — фигура советской культуры.",
-      "Сергей Эйзенштейн известен как советский режиссёр и теоретик кино."
+      "Сергей Эйзенштейн — советский режиссёр и теоретик кино.",
+      "Режиссёр фильмов «Броненосец Потёмкин» и «Александр Невский»."
     ],
     "en": [
-      "Sergei Eisenstein is a figure in Soviet culture.",
-      "Sergei Eisenstein is known as soviet film director and film theorist."
+      "Sergei Eisenstein — Soviet film director and film theorist.",
+      "Directed Battleship Potemkin and Alexander Nevsky."
     ],
     "source": null
   },
   "221": {
     "ru": [
-      "Арон Долгопольский — фигура советской науки.",
-      "Арон Долгопольский известен как лингвист, автор ностратической теории."
+      "Арон Долгопольский — лингвист, автор ностратической теории."
     ],
     "en": [
-      "Aron Dolgopol'sky is a figure in Soviet science.",
-      "Aron Dolgopol'sky is known as linguist, author of the nostratic theory."
+      "Aron Dolgopol'sky — linguist, author of the nostratic theory."
     ],
     "source": null
   },
   "222": {
     "ru": [
-      "Захир аль-Умар аз-Зейдани — фигура левантийской политической истории.",
-      "Захир аль-Умар аз-Зейдани известен как правитель Галилеи XVIII века, основатель Хайфы."
+      "Захир аль-Умар аз-Зейдани — правитель Галилеи XVIII века, основатель Хайфы."
     ],
     "en": [
-      "Zahir al-Umar al-Zaydani is a figure in Levantine political history.",
-      "Zahir al-Umar al-Zaydani is known as ruler of Galilee in the 18th century, founder of Haifa."
+      "Zahir al-Umar al-Zaydani — ruler of Galilee in the 18th century, founder of Haifa."
     ],
     "source": null
   },
   "223": {
     "ru": [
-      "Габриэль ле Ру — фигура французской истории.",
-      "Габриэль ле Ру известен как европейский первопоселенец мыса Доброй Надежды."
+      "Габриэль ле Ру — европейский первопоселенец мыса Доброй Надежды."
     ],
     "en": [
-      "Gabriel le Ru is a figure in French history.",
-      "Gabriel le Ru is known as european early settler of Cape Agulhas."
+      "Gabriel le Ru — European early settler of Cape Agulhas."
     ],
     "source": null
   },
   "224": {
     "ru": [
-      "Евгений Гришковец — фигура российской культуры.",
-      "Евгений Гришковец известен как писатель, драматург, режиссёр, актёр, музыкант."
+      "Евгений Гришковец — писатель, драматург, режиссёр, актёр, музыкант."
     ],
     "en": [
-      "Eugene Grishkovets is a figure in Russian culture.",
-      "Eugene Grishkovets is known as writer, dramatist, director, actor, musician."
+      "Eugene Grishkovets — writer, dramatist, director, actor, musician."
     ],
     "source": null
   },
@@ -2333,144 +2137,126 @@
   },
   "226": {
     "ru": [
-      "Александр Соколов — фигура российской истории.",
-      "Александр Соколов известен как основатель и главный редактор Антропогенез.ру."
+      "Александр Соколов — основатель и главный редактор Антропогенез.ру."
     ],
     "en": [
-      "Alexander Sokolov is a figure in Russian history.",
-      "Alexander Sokolov is known as founder and chief editor of Anthropogen.ru."
+      "Alexander Sokolov — founder and chief editor of Anthropogen.ru."
     ],
     "source": null
   },
   "230": {
     "ru": [
-      "Егор Титов — фигура российской спортивной истории.",
-      "Егор Титов известен как футболист, капитан «Спартака» и сборной России."
+      "Егор Титов — футболист, капитан «Спартака» и сборной России."
     ],
     "en": [
-      "Egor Titov is a figure in Russian sports history.",
-      "Egor Titov is known as footballer, captain of 'Spartak' and the Russian national team."
+      "Egor Titov — footballer, captain of 'Spartak' and the Russian national team."
     ],
     "source": null
   },
   "231": {
     "ru": [
-      "Алексей Булдаков — фигура советской культуры.",
-      "Алексей Булдаков известен как актёр театра и кино."
+      "Алексей Булдаков — актёр театра и кино."
     ],
     "en": [
-      "Alexey Buldakov is a figure in Soviet culture.",
-      "Alexey Buldakov is known as theater and film actor."
+      "Alexey Buldakov — theater and film actor."
     ],
     "source": null
   },
   "233": {
     "ru": [
-      "Антон Вранчич — фигура хорватской политической истории.",
-      "Антон Вранчич известен как епископ, писатель, историк и дипломат."
+      "Антон Вранчич — епископ, писатель, историк и дипломат."
     ],
     "en": [
-      "Antun Vrančić is a figure in Croatian political history.",
-      "Antun Vrančić is known as bishop, writer, historian, diplomat."
+      "Antun Vrančić — bishop, writer, historian, diplomat."
     ],
     "source": null
   },
   "234": {
     "ru": [
-      "Фауст Вранчич — фигура хорватской науки.",
-      "Фауст Вранчич известен как учёный, гуманист, изобретатель."
+      "Фауст Вранчич — учёный, гуманист, изобретатель."
     ],
     "en": [
-      "Faust Vrančić is a figure in Croatian science.",
-      "Faust Vrančić is known as scientist, humanist, inventor."
+      "Faust Vrančić — scientist, humanist, inventor."
     ],
     "source": null
   },
   "235": {
     "ru": [
-      "Ованес Туманян — фигура армянской литературы.",
-      "Ованес Туманян известен как армянский поэт и писатель."
+      "Ованес Туманян — армянский поэт и писатель."
     ],
     "en": [
-      "Ovanes Tumanyan is a figure in Armenian literature.",
-      "Ovanes Tumanyan is known as armenian poet and writer."
+      "Ovanes Tumanyan — Armenian poet and writer."
     ],
     "source": null
   },
   "236": {
     "ru": [
-      "Ник Донфрио — фигура американской политической истории.",
-      "Ник Донфрио известен как инженер, бывший исполнительный вице-президент IBM."
+      "Ник Донфрио — инженер, бывший исполнительный вице-президент IBM."
     ],
     "en": [
-      "Nick Donfrio is a figure in American political history.",
-      "Nick Donfrio is known as engineer, former executive vice president at IBM."
+      "Nick Donfrio — engineer, former executive vice president at IBM."
     ],
     "source": null
   },
   "237": {
     "ru": [
-      "Роберт Трухильо — фигура американской культуры.",
-      "Роберт Трухильо известен как бас-гитарист Metallica."
+      "Роберт Трухильо — бас-гитарист Metallica."
     ],
     "en": [
-      "Robert Trujillo is a figure in American culture.",
-      "Robert Trujillo is known as bass guitarist for Metallica."
+      "Robert Trujillo — bass guitarist for Metallica."
     ],
     "source": null
   },
   "242": {
     "ru": [
-      "Николай Миклухо-Маклай — фигура российской истории.",
-      "Николай Миклухо-Маклай известен как путешественник, этнограф и антрополог."
+      "Николай Миклухо-Маклай — путешественник, этнограф и антрополог.",
+      "Исследовал народы Новой Гвинеи и выступал против расовых предрассудков."
     ],
     "en": [
-      "Nikolai Miklouho-Maklakov is a figure in Russian history.",
-      "Nikolai Miklouho-Maklakov is known as traveler, ethnographer and anthropologist."
+      "Nikolai Miklouho-Maklakov — traveler, ethnographer and anthropologist.",
+      "Studied the peoples of New Guinea and opposed racial prejudice."
     ],
     "source": null
   },
   "243": {
     "ru": [
-      "Мухаммед Али — фигура американской спортивной истории.",
-      "Мухаммед Али известен как боксёр."
+      "Мухаммед Али — боксёр.",
+      "Олимпийский чемпион 1960 года и многократный чемпион мира по боксу в тяжёлом весе."
     ],
     "en": [
-      "Muhammad Ali is a figure in American sports history.",
-      "Muhammad Ali is known as boxer."
+      "Muhammad Ali — boxer.",
+      "1960 Olympic champion and multiple world heavyweight boxing champion."
     ],
     "source": null
   },
   "244": {
     "ru": [
-      "Майкл Джексон — фигура американской культуры.",
-      "Майкл Джексон известен как певец и музыкант."
+      "Майкл Джексон — певец и музыкант.",
+      "Один из самых влиятельных исполнителей поп-музыки, автор альбома Thriller."
     ],
     "en": [
-      "Michael Jackson is a figure in American culture.",
-      "Michael Jackson is known as singer and musician."
+      "Michael Jackson — singer and musician.",
+      "One of pop music’s most influential performers, creator of Thriller."
     ],
     "source": null
   },
   "245": {
     "ru": [
-      "Михаил Лермонтов — русский поэт и писатель эпохи романтизма.",
-      "Его роман «Герой нашего времени» и лирика сделали его одной из ключевых фигур русской литературы XIX века."
+      "Михаил Лермонтов — поэт и писатель.",
+      "Автор романа «Герой нашего времени» и поэмы «Мцыри»."
     ],
     "en": [
-      "Mikhail Lermontov was a Russian Romantic poet and writer.",
-      "His novel A Hero of Our Time and his poetry made him a major figure in nineteenth-century Russian literature."
+      "Mikhail Lermontov — poet and writer.",
+      "Author of A Hero of Our Time and the poem Mtsyri."
     ],
     "source": null
   },
   "247": {
     "ru": [
-      "Владимир Винокур — фигура советской культуры.",
-      "Владимир Винокур известен как юморист, певец и телеведущий."
+      "Владимир Винокур — юморист, певец и телеведущий."
     ],
     "en": [
-      "Vladimir Vinokur is a figure in Soviet culture.",
-      "Vladimir Vinokur is known as comedian, singer and television host."
+      "Vladimir Vinokur — comedian, singer and television host."
     ],
     "source": null
   },
@@ -2487,23 +2273,23 @@
   },
   "250": {
     "ru": [
-      "Мария Николаевна — фигура российской политической истории.",
-      "Мария Николаевна известна как великая княжна."
+      "Мария Николаевна — великая княжна.",
+      "Дочь императора Николая II и Александры Фёдоровны; погибла вместе с семьёй в 1918 году."
     ],
     "en": [
-      "Maria Nikolaevna is a figure in Russian political history.",
-      "Maria Nikolaevna is known as great princess."
+      "Maria Nikolaevna — great princess.",
+      "Daughter of Nicholas II and Alexandra Feodorovna, killed with her family in 1918."
     ],
     "source": null
   },
   "251": {
     "ru": [
-      "Алексей Николаевич — фигура российской истории.",
-      "Алексей Николаевич известен как цесаревич, сын Николая II."
+      "Алексей Николаевич — цесаревич, сын Николая II.",
+      "Единственный сын Николая II и Александры Фёдоровны, наследник российского престола."
     ],
     "en": [
-      "Alexei Nikolaevich is a figure in Russian history.",
-      "Alexei Nikolaevich is known as tsarevich, son of Nicholas II."
+      "Alexei Nikolaevich — tsarevich, son of Nicholas II.",
+      "Only son of Nicholas II and Alexandra Feodorovna and heir to the Russian throne."
     ],
     "source": null
   },
@@ -2520,12 +2306,10 @@
   },
   "253": {
     "ru": [
-      "Галина Бурдонская — фигура российской истории.",
-      "Галина Бурдонская известен как первая жена Василия Сталина."
+      "Галина Бурдонская — первая жена Василия Сталина."
     ],
     "en": [
-      "Galina Burdonova is a figure in Russian history.",
-      "Galina Burdonova is known as first wife of Vyacheslav Stalin."
+      "Galina Burdonova — first wife of Vyacheslav Stalin."
     ],
     "source": null
   },
@@ -2548,6 +2332,1881 @@
     "en": [
       "Victoria was a nineteenth-century British queen whose name defines an era.",
       "During her long reign, the British Empire expanded and the Victorian era became an important cultural term."
+    ],
+    "source": null
+  },
+  "301": {
+    "ru": [
+      "Мезолитический житель Британии, найденный в пещере Гофа.",
+      "В опубликованном генетическом исследовании митохондриальная линия определена как U5b1. Это результат анализа древней ДНК, а не реконструкция родословной."
+    ],
+    "en": [
+      "Mesolithic individual from Gough’s Cave, England",
+      "Published ancient DNA analysis identifies the maternal lineage as U5b1. This is genetic evidence rather than a reconstructed pedigree."
+    ],
+    "source": "https://www.nhm.ac.uk/our-science/research/projects/human-adaptation-diet-disease/cheddar-man-faq.html"
+  },
+  "302": {
+    "ru": [
+      "Мезолитический охотник-собиратель из Люксембурга.",
+      "В опубликованном генетическом исследовании митохондриальная линия определена как U5b1a. Это результат анализа древней ДНК, а не реконструкция родословной."
+    ],
+    "en": [
+      "Mesolithic hunter-gatherer from Luxembourg",
+      "Published ancient DNA analysis identifies the maternal lineage as U5b1a. This is genetic evidence rather than a reconstructed pedigree."
+    ],
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4943878/"
+  },
+  "303": {
+    "ru": [
+      "Мезолитический охотник-собиратель из Испании.",
+      "В опубликованном генетическом исследовании митохондриальная линия определена как U5b2c1. Это результат анализа древней ДНК, а не реконструкция родословной."
+    ],
+    "en": [
+      "Mesolithic hunter-gatherer from Spain",
+      "Published ancient DNA analysis identifies the maternal lineage as U5b2c1. This is genetic evidence rather than a reconstructed pedigree."
+    ],
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4943878/"
+  },
+  "304": {
+    "ru": [
+      "Финикийское погребение в Карфагене; исследован полный митогеном.",
+      "В опубликованном генетическом исследовании митохондриальная линия определена как U5b2c1. Это результат анализа древней ДНК, а не реконструкция родословной."
+    ],
+    "en": [
+      "Phoenician burial at Carthage",
+      "Published ancient DNA analysis identifies the maternal lineage as U5b2c1. This is genetic evidence rather than a reconstructed pedigree."
+    ],
+    "source": "https://doi.org/10.1371/journal.pone.0155046"
+  },
+  "305": {
+    "ru": [
+      "Мумифицированная мужская голова из гробницы 10A в Дейр-эль-Берше; точная личность не установлена.",
+      "В опубликованном генетическом исследовании митохондриальная линия определена как U5b2b. Это результат анализа древней ДНК, а не реконструкция родословной."
+    ],
+    "en": [
+      "Mummified male head from tomb 10A, Deir el-Bersha; personal identity uncertain",
+      "Published ancient DNA analysis identifies the maternal lineage as U5b2b. This is genetic evidence rather than a reconstructed pedigree."
+    ],
+    "source": "https://www.mdpi.com/2073-4425/9/3/135"
+  },
+  "306": {
+    "ru": [
+      "Верхнепалеолитический человек со стоянки Маркина гора под Воронежем.",
+      "В опубликованном генетическом исследовании митохондриальная линия определена как U2. Это результат анализа древней ДНК, а не реконструкция родословной."
+    ],
+    "en": [
+      "Upper Paleolithic individual from Kostenki, Russia",
+      "Published ancient DNA analysis identifies the maternal lineage as U2. This is genetic evidence rather than a reconstructed pedigree."
+    ],
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4943878/"
+  },
+  "307": {
+    "ru": [
+      "Верхнепалеолитическая находка из Румынии.",
+      "В опубликованном генетическом исследовании митохондриальная линия определена как U6. Это результат анализа древней ДНК, а не реконструкция родословной."
+    ],
+    "en": [
+      "Upper Paleolithic individual from Romania",
+      "Published ancient DNA analysis identifies the maternal lineage as U6. This is genetic evidence rather than a reconstructed pedigree."
+    ],
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4943878/"
+  },
+  "308": {
+    "ru": [
+      "Верхнепалеолитическое погребение взрослого человека под Владимиром.",
+      "В опубликованном генетическом исследовании митохондриальная линия определена как U8c. Это результат анализа древней ДНК, а не реконструкция родословной."
+    ],
+    "en": [
+      "Upper Paleolithic adult burial near Vladimir, Russia",
+      "Published ancient DNA analysis identifies the maternal lineage as U8c. This is genetic evidence rather than a reconstructed pedigree."
+    ],
+    "source": "https://doi.org/10.1126/science.aao1807"
+  },
+  "309": {
+    "ru": [
+      "Образец из двойного верхнепалеолитического погребения на Сунгире.",
+      "В опубликованном генетическом исследовании митохондриальная линия определена как U2. Это результат анализа древней ДНК, а не реконструкция родословной."
+    ],
+    "en": [
+      "Upper Paleolithic individual from the double burial at Sunghir",
+      "Published ancient DNA analysis identifies the maternal lineage as U2. This is genetic evidence rather than a reconstructed pedigree."
+    ],
+    "source": "https://doi.org/10.1126/science.aao1807"
+  },
+  "310": {
+    "ru": [
+      "Мезолитический человек с реки Сок, Самарская область.",
+      "В опубликованном генетическом исследовании митохондриальная линия определена как U5a1d. Это результат анализа древней ДНК, а не реконструкция родословной."
+    ],
+    "en": [
+      "Mesolithic individual from the Sok River, Russia",
+      "Published ancient DNA analysis identifies the maternal lineage as U5a1d. This is genetic evidence rather than a reconstructed pedigree."
+    ],
+    "source": "https://reich.hms.harvard.edu/sites/reich.hms.harvard.edu/files/inline-files/nature14317.pdf"
+  },
+  "311": {
+    "ru": [
+      "Мезолитическая находка из Муталы, Швеция.",
+      "В опубликованном генетическом исследовании митохондриальная линия определена как U5a2d. Это результат анализа древней ДНК, а не реконструкция родословной."
+    ],
+    "en": [
+      "Mesolithic individual from Motala, Sweden",
+      "Published ancient DNA analysis identifies the maternal lineage as U5a2d. This is genetic evidence rather than a reconstructed pedigree."
+    ],
+    "source": "https://doi.org/10.1038/nature13673"
+  },
+  "312": {
+    "ru": [
+      "Мезолитическая находка из Муталы, Швеция.",
+      "В опубликованном генетическом исследовании митохондриальная линия определена как U5a1. Это результат анализа древней ДНК, а не реконструкция родословной."
+    ],
+    "en": [
+      "Mesolithic individual from Motala, Sweden",
+      "Published ancient DNA analysis identifies the maternal lineage as U5a1. This is genetic evidence rather than a reconstructed pedigree."
+    ],
+    "source": "https://doi.org/10.1038/nature13673"
+  },
+  "461": {
+    "ru": [
+      "Цао Цао — китайский полководец, поэт и государственный деятель.",
+      "Фактически управлял империей Хань в начале III века."
+    ],
+    "en": [
+      "Cao Cao — Chinese military commander, poet and statesman.",
+      "He was the de facto ruler of the Han empire in the early third century."
+    ],
+    "source": "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
+  },
+  "462": {
+    "ru": [
+      "Нурхаци — чжурчжэньский правитель, основатель государства Поздняя Цзинь.",
+      "Объединил чжурчжэньские племена; его преемники основали империю Цин."
+    ],
+    "en": [
+      "Nurhaci — Jurchen ruler and founder of the Later Jin state.",
+      "He unified Jurchen tribes; his successors established the Qing dynasty."
+    ],
+    "source": "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
+  },
+  "463": {
+    "ru": [
+      "Династия Габсбургов — европейская монархическая династия.",
+      "Представители дома правили Австрией, Испанией и Священной Римской империей."
+    ],
+    "en": [
+      "House of Habsburg — European royal dynasty.",
+      "Members of the house ruled Austria, Spain and the Holy Roman Empire."
+    ],
+    "source": "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
+  },
+  "464": {
+    "ru": [
+      "Аргуная Шервашидзе (Чачба) — представитель абхазского княжеского дома Шервашидзе.",
+      "Род известен также под именем Чачба."
+    ],
+    "en": [
+      "Argunaia Shervashidze — Member of the Abkhaz princely house of Shervashidze.",
+      "The house is also known as Chachba."
+    ],
+    "source": "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
+  },
+  "465": {
+    "ru": [
+      "Вардан Дадиани — грузинский феодал и представитель княжеского рода Дадиани.",
+      "Род Дадиани играл заметную роль в истории Мегрелии."
+    ],
+    "en": [
+      "Vardan Dadiani — Georgian nobleman of the Dadiani house.",
+      "The Dadiani house played a major role in the history of Mingrelia."
+    ],
+    "source": "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
+  },
+  "466": {
+    "ru": [
+      "Бежан Микадзе — представитель мегрельского княжеского рода Микадзе.",
+      "Представители рода занимали административные должности в Мегрелии."
+    ],
+    "en": [
+      "Bejan Mikadze — Member of the Mingrelian princely family of Mikadze.",
+      "Members of the family held administrative offices in Mingrelia."
+    ],
+    "source": "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
+  },
+  "467": {
+    "ru": [
+      "Гела Геловани — представитель грузинского княжеского рода Геловани.",
+      "Род связан с историей Сванетии и Лечхуми."
+    ],
+    "en": [
+      "Gela Gelovani — Member of the Georgian princely family of Gelovani.",
+      "The family is associated with the history of Svaneti and Lechkhumi."
+    ],
+    "source": "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
+  },
+  "468": {
+    "ru": [
+      "Гамлет Ачба — представитель абхазского княжеского рода Ачба.",
+      "Род известен также под фамилией Анчабадзе."
+    ],
+    "en": [
+      "Hamlet Achba — Member of the Abkhaz princely house of Achba.",
+      "The house is also known as Anchabadze."
+    ],
+    "source": "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
+  },
+  "469": {
+    "ru": [
+      "Тлабган Кецба — историческая личность, связанная с местным преданием о возникновении Гала.",
+      "В местном предании Кецба считается одним из первых поселенцев."
+    ],
+    "en": [
+      "Tlabgan Ketsba — Historical figure associated with local traditions about the founding of Gal.",
+      "Local tradition remembers Ketsba as an early settler."
+    ],
+    "source": "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
+  },
+  "470": {
+    "ru": [
+      "Евстат Бибилури — представитель грузинского рода Бибилури.",
+      "Семейная традиция связывает род с историей Ксанских эриставов."
+    ],
+    "en": [
+      "Evstat Bibiluri — Member of the Georgian Bibiluri family.",
+      "Family tradition associates the lineage with the history of the Eristavs of Ksani."
+    ],
+    "source": "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
+  },
+  "471": {
+    "ru": [
+      "Ваче Донаури — представитель средневекового грузинского княжеского рода Донаури.",
+      "Род связан с историей Кахетии."
+    ],
+    "en": [
+      "Vache Donauri — Member of the medieval Georgian princely house of Donauri.",
+      "The house is associated with the history of Kakheti."
+    ],
+    "source": "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
+  },
+  "472": {
+    "ru": [
+      "Османская династия — династия султанов Османской империи.",
+      "Основанная Османом I династия правила империей до упразднения султаната."
+    ],
+    "en": [
+      "Ottoman dynasty — Dynasty of the Ottoman sultans.",
+      "Founded by Osman I, the dynasty ruled the empire until the abolition of the sultanate."
+    ],
+    "source": "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
+  },
+  "473": {
+    "ru": [
+      "Мария Сербская — сербская княжна, супруга Конрада II Зноемского."
+    ],
+    "en": [
+      "Marija of Serbia — Serbian princess and wife of Conrad II of Znojmo."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "474": {
+    "ru": [
+      "Урош II — великий жупан Рашки."
+    ],
+    "en": [
+      "Uroš II — Grand Prince of Serbia."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "475": {
+    "ru": [
+      "Белош — сербский князь, палатин Венгрии и бан Хорватии."
+    ],
+    "en": [
+      "Beloš — Serbian prince, palatine of Hungary and ban of Croatia."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "476": {
+    "ru": [
+      "Деса — великий жупан Сербии."
+    ],
+    "en": [
+      "Desa — Grand Prince of Serbia."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "477": {
+    "ru": [
+      "Елена Сербская — королева Венгрии, супруга Белы II."
+    ],
+    "en": [
+      "Helen of Serbia — Queen of Hungary and wife of Béla II."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "478": {
+    "ru": [
+      "Елена Зноемская — княгиня Польши, супруга Казимира Справедливого."
+    ],
+    "en": [
+      "Helen of Znojmo — Polish duchess and wife of Casimir the Just."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "479": {
+    "ru": [
+      "Конрад II Ота — князь Чехии из династии Пржемысловичей."
+    ],
+    "en": [
+      "Conrad II Otto — Duke of Bohemia of the Přemyslid dynasty."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "480": {
+    "ru": [
+      "Конрад I Мазовецкий — князь Мазовии и верховный князь Польши."
+    ],
+    "en": [
+      "Konrad I Mazowiecki — Duke of Masovia and high duke of Poland."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "481": {
+    "ru": [
+      "Лешек Белый — верховный князь Польши."
+    ],
+    "en": [
+      "Leszek Biały — High Duke of Poland."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "482": {
+    "ru": [
+      "Геза II — король Венгрии из династии Арпадов."
+    ],
+    "en": [
+      "Géza II — King of Hungary of the Árpád dynasty."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "483": {
+    "ru": [
+      "Ласло II — король Венгрии."
+    ],
+    "en": [
+      "Ladislaus II — King of Hungary."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "484": {
+    "ru": [
+      "Иштван IV — король Венгрии."
+    ],
+    "en": [
+      "Stephen IV — King of Hungary."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "485": {
+    "ru": [
+      "Елизавета Венгерская — супруга польского князя Мешко III Старого."
+    ],
+    "en": [
+      "Elizabeth (1154) — Wife of Polish duke Mieszko III the Old."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "486": {
+    "ru": [
+      "Одон Великопольский — князь Познани из династии Пястов."
+    ],
+    "en": [
+      "Odon — Duke of Poznań of the Piast dynasty."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "487": {
+    "ru": [
+      "Евфросиния Мстиславна — киевская княжна, королева Венгрии."
+    ],
+    "en": [
+      "Euphrosyne of Kiev — Princess of Kyiv and queen of Hungary."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "488": {
+    "ru": [
+      "Анна Антиохийская — королева Венгрии, супруга Белы III."
+    ],
+    "en": [
+      "Anna of Antioch — Queen of Hungary and wife of Béla III."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "489": {
+    "ru": [
+      "Бела III — король Венгрии."
+    ],
+    "en": [
+      "Béla III — King of Hungary."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "490": {
+    "ru": [
+      "Иштван III — король Венгрии."
+    ],
+    "en": [
+      "Stephen III — King of Hungary."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "491": {
+    "ru": [
+      "Андраш II — король Венгрии, участник Пятого крестового похода."
+    ],
+    "en": [
+      "Andrew II — King of Hungary and participant in the Fifth Crusade."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "492": {
+    "ru": [
+      "Имре — король Венгрии."
+    ],
+    "en": [
+      "Emeric — King of Hungary."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "493": {
+    "ru": [
+      "Констанция Венгерская — королева Чехии, супруга Пржемысла Отакара I."
+    ],
+    "en": [
+      "Constance (1240) — Queen of Bohemia and wife of Ottokar I."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "494": {
+    "ru": [
+      "Вацлав I — король Чехии."
+    ],
+    "en": [
+      "Wenceslaus I — King of Bohemia."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "495": {
+    "ru": [
+      "Владислав Моравский — маркграф Моравии."
+    ],
+    "en": [
+      "Vladislaus — Margrave of Moravia."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "496": {
+    "ru": [
+      "Пржемысл Моравский — маркграф Моравии."
+    ],
+    "en": [
+      "Přemysl — Margrave of Moravia."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "497": {
+    "ru": [
+      "Агнесса Чешская — чешская принцесса и основательница монастыря."
+    ],
+    "en": [
+      "Agnes (1282) — Bohemian princess and monastery founder."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "498": {
+    "ru": [
+      "Анна Чешская — супруга Генриха II Набожного, княгиня Силезии."
+    ],
+    "en": [
+      "Anne of Bohemia — Duchess of Silesia and wife of Henry II the Pious."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "499": {
+    "ru": [
+      "Елизавета Вроцлавская — супруга великопольского князя Пшемысла I."
+    ],
+    "en": [
+      "Elżbieta — Wife of Przemysł I of Greater Poland."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "500": {
+    "ru": [
+      "Болеслав II Рогатка — князь Силезии и Легницы."
+    ],
+    "en": [
+      "Bolesław II Rogatka — Duke of Silesia and Legnica."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "501": {
+    "ru": [
+      "Генрих III Белый — князь Вроцлава."
+    ],
+    "en": [
+      "Henryk III Biały — Duke of Wrocław."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "502": {
+    "ru": [
+      "Конрад I Глогувский — князь Глогува."
+    ],
+    "en": [
+      "Konrad I (1273/1274) — Duke of Głogów."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "503": {
+    "ru": [
+      "Владислав Зальцбургский — архиепископ Зальцбурга."
+    ],
+    "en": [
+      "Władysław (1270) — Archbishop of Salzburg."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "504": {
+    "ru": [
+      "Констанция Вроцлавская — супруга Казимира I Куявского."
+    ],
+    "en": [
+      "Konstancja — Wife of Casimir I of Kuyavia."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "505": {
+    "ru": [
+      "Лешек Чёрный — верховный князь Польши."
+    ],
+    "en": [
+      "Leszek Czarny — High Duke of Poland."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "506": {
+    "ru": [
+      "Земомысл Иновроцлавский — князь Иновроцлава."
+    ],
+    "en": [
+      "Ziemomysł — Duke of Inowrocław."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "507": {
+    "ru": [
+      "Пшемысл II — король Польши."
+    ],
+    "en": [
+      "Przemysł II — King of Poland."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "508": {
+    "ru": [
+      "Мария Ласкарина — византийская принцесса, королева Венгрии."
+    ],
+    "en": [
+      "Maria Laskarina — Byzantine princess and queen of Hungary."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "509": {
+    "ru": [
+      "Констанция Венгерская (†1287) — венгерская принцесса из династии Арпадов."
+    ],
+    "en": [
+      "Constance (1287) — Hungarian princess of the Árpád dynasty."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "510": {
+    "ru": [
+      "Кинга Польская — венгерская принцесса, княгиня Кракова."
+    ],
+    "en": [
+      "Kinga — Hungarian princess and duchess of Kraków."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "511": {
+    "ru": [
+      "Анна Венгерская (†1270) — венгерская принцесса из династии Арпадов."
+    ],
+    "en": [
+      "Anna (1270) — Hungarian princess of the Árpád dynasty."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "512": {
+    "ru": [
+      "Маргарита Венгерская — венгерская принцесса, доминиканская монахиня."
+    ],
+    "en": [
+      "Margaret (1271) — Hungarian princess and Dominican nun."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "513": {
+    "ru": [
+      "Иштван V — король Венгрии."
+    ],
+    "en": [
+      "Stephen (1272) — King of Hungary."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "514": {
+    "ru": [
+      "Иоланда Венгерская — венгерская принцесса, супруга Болеслава Набожного."
+    ],
+    "en": [
+      "Yolanda — Hungarian princess and wife of Bolesław the Pious."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "515": {
+    "ru": [
+      "Ядвига Калишская — королева Польши, супруга Владислава Локетека."
+    ],
+    "en": [
+      "Jadwiga — Queen of Poland and wife of Władysław Łokietek."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "516": {
+    "ru": [
+      "Болеслав III Расточитель — князь Легницы и Бжега."
+    ],
+    "en": [
+      "Bolesław III — Duke of Legnica and Brzeg."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "517": {
+    "ru": [
+      "Генрих VI Добрый — князь Вроцлава."
+    ],
+    "en": [
+      "Henryk VI — Duke of Wrocław."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "518": {
+    "ru": [
+      "Кунигунда Ростиславна — королева Чехии, супруга Пржемысла Отакара II."
+    ],
+    "en": [
+      "Kunigunde — Queen of Bohemia and wife of Ottokar II."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "519": {
+    "ru": [
+      "Грифина — княгиня Польши из рода Рюриковичей."
+    ],
+    "en": [
+      "Gryfina — Polish duchess of the Rurik dynasty."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "520": {
+    "ru": [
+      "Агнесса Чешская (†1296) — супруга герцога Рудольфа II Австрийского."
+    ],
+    "en": [
+      "Agnes (1296) — Wife of Duke Rudolf II of Austria."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "521": {
+    "ru": [
+      "Вацлав II — король Чехии и Польши."
+    ],
+    "en": [
+      "Wenceslaus II — King of Bohemia and Poland."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "522": {
+    "ru": [
+      "Вацлав Плоцкий — князь Плоцка."
+    ],
+    "en": [
+      "Wacław — Duke of Płock."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "523": {
+    "ru": [
+      "Евфросиния Мазовецкая — супруга Владислава Освенцимского."
+    ],
+    "en": [
+      "Eufrozyna — Wife of Władysław of Oświęcim."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "524": {
+    "ru": [
+      "Ян I Схоластик — князь Освенцима."
+    ],
+    "en": [
+      "Jan I Scholastyk — Duke of Oświęcim."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "525": {
+    "ru": [
+      "Иоганн Паррицида — герцог из рода Габсбургов."
+    ],
+    "en": [
+      "John Parricida — Duke of the House of Habsburg."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "526": {
+    "ru": [
+      "Кунигунда Польская — супруга Бернарда Свидницкого."
+    ],
+    "en": [
+      "Kunegunda — Wife of Bernard of Świdnica."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "527": {
+    "ru": [
+      "Казимир III Великий — король Польши."
+    ],
+    "en": [
+      "Kazimierz III Wielki — King of Poland."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "528": {
+    "ru": [
+      "Лайош I Великий — король Венгрии и Польши."
+    ],
+    "en": [
+      "Louis the Great — King of Hungary and Poland."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "529": {
+    "ru": [
+      "Андрей Венгерский — герцог Калабрии."
+    ],
+    "en": [
+      "Andrew (1345) — Duke of Calabria."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "530": {
+    "ru": [
+      "Иштван Анжуйский — герцог Славонии."
+    ],
+    "en": [
+      "Stephen (1354) — Duke of Slavonia."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "531": {
+    "ru": [
+      "Болько II Малый — князь Свидницы."
+    ],
+    "en": [
+      "Bolko II (1368) — Duke of Świdnica."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "532": {
+    "ru": [
+      "Владислав Опольчик — князь Ополе."
+    ],
+    "en": [
+      "Władysław (1401) — Duke of Opole."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "533": {
+    "ru": [
+      "Болько III Опольский — князь Ополе."
+    ],
+    "en": [
+      "Bolko III — Duke of Opole."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "534": {
+    "ru": [
+      "Анна (супруга Даниила Галицкого) — княгиня, супруга Даниила Романовича."
+    ],
+    "en": [
+      "Anna (1241-1245) — Princess and wife of Daniel of Galicia."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "535": {
+    "ru": [
+      "Ираклий Данилович — сын Даниила Галицкого."
+    ],
+    "en": [
+      "Iraklii — Son of Daniel of Galicia."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "536": {
+    "ru": [
+      "Роман Данилович — князь из рода Романовичей."
+    ],
+    "en": [
+      "Roman — Prince of the Romanovichi line."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "537": {
+    "ru": [
+      "Переяслава Даниловна — супруга Земовита I Мазовецкого."
+    ],
+    "en": [
+      "Pereyaslava — Wife of Siemowit I of Masovia."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "538": {
+    "ru": [
+      "Шварн Данилович — великий князь литовский."
+    ],
+    "en": [
+      "Shvarn — Grand Duke of Lithuania."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "539": {
+    "ru": [
+      "Лев Данилович — князь Галицкий."
+    ],
+    "en": [
+      "Leo I of Galicia — Prince of Galicia."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "540": {
+    "ru": [
+      "Конрад II Мазовецкий — князь Мазовии."
+    ],
+    "en": [
+      "Konrad II — Duke of Masovia."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "541": {
+    "ru": [
+      "Болеслав II Мазовецкий — князь Мазовии."
+    ],
+    "en": [
+      "Bolesław II (1313) — Duke of Masovia."
+    ],
+    "source": "https://www.nature.com/articles/s41467-026-71457-1#MOESM5"
+  },
+  "542": {
+    "ru": [
+      "Данило Тиронов — служилый человек опричного двора Ивана Грозного."
+    ],
+    "en": [
+      "Danilo Tironov — court servant of Ivan IV."
+    ],
+    "source": "https://topdnk.ru/catalog/tironov/"
+  },
+  "543": {
+    "ru": [
+      "Лидия Грот — историк."
+    ],
+    "en": [
+      "Lidia Groth — historian."
+    ],
+    "source": "https://topdnk.ru/catalog/groth/"
+  },
+  "544": {
+    "ru": [
+      "Юрий Богатырёв — советский актёр театра и кино."
+    ],
+    "en": [
+      "Yuri Bogatyrev — Soviet theatre and film actor."
+    ],
+    "source": "https://topdnk.ru/catalog/bogatyrev/"
+  },
+  "545": {
+    "ru": [
+      "Иван Бунин — писатель, лауреат Нобелевской премии по литературе."
+    ],
+    "en": [
+      "Ivan Bunin — writer and Nobel laureate."
+    ],
+    "source": "https://topdnk.ru/catalog/bunin/"
+  },
+  "546": {
+    "ru": [
+      "Павел Флоренский — священник, богослов и философ."
+    ],
+    "en": [
+      "Pavel Florensky — priest, theologian and philosopher."
+    ],
+    "source": "https://topdnk.ru/catalog/florensky/"
+  },
+  "547": {
+    "ru": [
+      "Михаил Фрунзе — советский военачальник."
+    ],
+    "en": [
+      "Mikhail Frunze — Soviet military commander."
+    ],
+    "source": "https://topdnk.ru/catalog/frunze/"
+  },
+  "548": {
+    "ru": [
+      "Егор Летов — рок-музыкант, лидер группы «Гражданская оборона»."
+    ],
+    "en": [
+      "Yegor Letov — rock musician, leader of Grazhdanskaya Oborona."
+    ],
+    "source": "https://topdnk.ru/catalog/letov/"
+  },
+  "549": {
+    "ru": [
+      "Михаил Шолохов — писатель, лауреат Нобелевской премии по литературе."
+    ],
+    "en": [
+      "Mikhail Sholokhov — writer, Nobel laureate."
+    ],
+    "source": "https://topdnk.ru/catalog/sholokhov/"
+  },
+  "550": {
+    "ru": [
+      "Илья Глазунов — художник и педагог."
+    ],
+    "en": [
+      "Ilya Glazunov — painter and educator."
+    ],
+    "source": "https://topdnk.ru/catalog/glazunov/"
+  },
+  "551": {
+    "ru": [
+      "Иван Хорват — генерал Российской империи, организатор заселения Новой Сербии."
+    ],
+    "en": [
+      "Ivan Horvat — Russian imperial general."
+    ],
+    "source": "https://topdnk.ru/catalog/horvat/"
+  },
+  "552": {
+    "ru": [
+      "Иван Ткаченко — хоккеист ярославского «Локомотива»."
+    ],
+    "en": [
+      "Ivan Tkachenko — ice hockey player."
+    ],
+    "source": "https://topdnk.ru/catalog/tkachenko/"
+  },
+  "553": {
+    "ru": [
+      "Георгий Мосолов — советский лётчик-испытатель, Герой Советского Союза."
+    ],
+    "en": [
+      "Georgy Mosolov — Soviet test pilot."
+    ],
+    "source": "https://topdnk.ru/catalog/mosolov/"
+  },
+  "554": {
+    "ru": [
+      "Прокофий Яковлев — служилый человек Елецкого уезда Московского царства."
+    ],
+    "en": [
+      "Prokofy Yakovlev — Muscovite service nobleman."
+    ],
+    "source": "https://topdnk.ru/catalog/yakovlev/"
+  },
+  "555": {
+    "ru": [
+      "Герман Артамонов — историк, популяризатор науки."
+    ],
+    "en": [
+      "German Artamonov — historian."
+    ],
+    "source": "https://topdnk.ru/catalog/artamonov/"
+  },
+  "556": {
+    "ru": [
+      "Анатолий Асаул — экономист, профессор."
+    ],
+    "en": [
+      "Anatoly Asaul — economist."
+    ],
+    "source": "https://topdnk.ru/catalog/asaul/"
+  },
+  "557": {
+    "ru": [
+      "Бай-Солтан сын Юнуса — лекарь и автор исторической хроники Северного Кавказа."
+    ],
+    "en": [
+      "Bay-Soltan son of Yunus — healer and diarist."
+    ],
+    "source": "https://topdnk.ru/catalog/bajsoltan/"
+  },
+  "558": {
+    "ru": [
+      "Александр Баширов — актёр и кинорежиссёр."
+    ],
+    "en": [
+      "Alexander Bashirov — actor and film director."
+    ],
+    "source": "https://topdnk.ru/catalog/bashirov/"
+  },
+  "559": {
+    "ru": [
+      "Григорий Базлов — этнограф, исследователь традиционной культуры."
+    ],
+    "en": [
+      "Grigory Bazlov — ethnographer."
+    ],
+    "source": "https://topdnk.ru/catalog/bazlov/"
+  },
+  "560": {
+    "ru": [
+      "Павел Брычков — писатель-прозаик."
+    ],
+    "en": [
+      "Pavel Brychkov — writer."
+    ],
+    "source": "https://topdnk.ru/catalog/brychkov/"
+  },
+  "561": {
+    "ru": [
+      "Фёдор Говердовский — боярин рязанского епископа."
+    ],
+    "en": [
+      "Fyodor Goverdovsky — Ryazan bishop’s boyar."
+    ],
+    "source": "https://topdnk.ru/catalog/goverdovskij/"
+  },
+  "562": {
+    "ru": [
+      "Георгий Хижа — бывший заместитель председателя правительства России."
+    ],
+    "en": [
+      "Georgy Khizha — statesman."
+    ],
+    "source": "https://topdnk.ru/catalog/khizha/"
+  },
+  "563": {
+    "ru": [
+      "Владимир Кулаков — археолог, исследователь Балтики."
+    ],
+    "en": [
+      "Vladimir Kulakov — archaeologist."
+    ],
+    "source": "https://topdnk.ru/catalog/kulakov/"
+  },
+  "564": {
+    "ru": [
+      "Артём Лебеденко — предприниматель и общественный деятель."
+    ],
+    "en": [
+      "Artyom Lebedenko — entrepreneur and public figure."
+    ],
+    "source": "https://topdnk.ru/catalog/lebedenko/"
+  },
+  "565": {
+    "ru": [
+      "Владимир Липунов — астрофизик, профессор МГУ."
+    ],
+    "en": [
+      "Vladimir Lipunov — astrophysicist."
+    ],
+    "source": "https://topdnk.ru/catalog/lipunov/"
+  },
+  "566": {
+    "ru": [
+      "Тотраз Лолаев — философ, профессор."
+    ],
+    "en": [
+      "Totraz Lolaev — philosopher."
+    ],
+    "source": "https://topdnk.ru/catalog/lolaev/"
+  },
+  "567": {
+    "ru": [
+      "Борис Лузин — экономист и предприниматель."
+    ],
+    "en": [
+      "Boris Luzin — economist and entrepreneur."
+    ],
+    "source": "https://topdnk.ru/catalog/luzin/"
+  },
+  "568": {
+    "ru": [
+      "Степан Майнагашев — этнограф и деятель хакасского национального движения."
+    ],
+    "en": [
+      "Stepan Maynagashev — ethnographer."
+    ],
+    "source": "https://topdnk.ru/catalog/majnagashev/"
+  },
+  "569": {
+    "ru": [
+      "Олег Матвейчев — политолог и философ."
+    ],
+    "en": [
+      "Oleg Matveychev — political scientist."
+    ],
+    "source": "https://topdnk.ru/catalog/matveychev/"
+  },
+  "570": {
+    "ru": [
+      "Владимир Побединский — фотохудожник."
+    ],
+    "en": [
+      "Vladimir Pobedinsky — photographer."
+    ],
+    "source": "https://topdnk.ru/catalog/pobedinskij/"
+  },
+  "571": {
+    "ru": [
+      "Захар Прилепин — писатель и публицист."
+    ],
+    "en": [
+      "Zakhar Prilepin — writer."
+    ],
+    "source": "https://topdnk.ru/catalog/prilepin/"
+  },
+  "572": {
+    "ru": [
+      "Дмитрий Самусев — предприниматель, соучредитель Академии ДНК-генеалогии."
+    ],
+    "en": [
+      "Dmitry Samusev — entrepreneur."
+    ],
+    "source": "https://topdnk.ru/catalog/samusev/"
+  },
+  "573": {
+    "ru": [
+      "Виктор Власов — советский педиатр, профессор."
+    ],
+    "en": [
+      "Viktor Vlasov — pediatrician."
+    ],
+    "source": "https://topdnk.ru/catalog/vlasov/"
+  },
+  "574": {
+    "ru": [
+      "Бартломей Сенкевич — польский политик и публицист."
+    ],
+    "en": [
+      "Bartłomiej Sienkiewicz — Polish politician and author."
+    ],
+    "source": "https://www.newsweek.pl/historia/wedzony-septentrion/ljhbq1e"
+  },
+  "575": {
+    "ru": [
+      "Династия Блуа-Шампань — династия средневековых французских графов."
+    ],
+    "en": [
+      "House of Blois-Champagne — medieval French comital dynasty."
+    ],
+    "source": "https://forum.molgen.org/index.php?topic=1473.30"
+  },
+  "576": {
+    "ru": [
+      "Род Апдеграф — род ранних переселенцев в Пенсильванию."
+    ],
+    "en": [
+      "Updegraff family — early Pennsylvania settler family."
+    ],
+    "source": "https://forum.molgen.org/index.php?topic=1473.30"
+  },
+  "577": {
+    "ru": [
+      "Лотфи Заде — математик, создатель теории нечётких множеств."
+    ],
+    "en": [
+      "Lotfi Zadeh — mathematician and computer scientist."
+    ],
+    "source": "https://forum.molgen.org/index.php?topic=1473.30"
+  },
+  "578": {
+    "ru": [
+      "Александр Невский — князь Новгородский и великий князь Владимирский."
+    ],
+    "en": [
+      "Alexander Nevsky — prince of Novgorod and Vladimir."
+    ],
+    "source": "https://forum.molgen.org/index.php?topic=273.135"
+  },
+  "579": {
+    "ru": [
+      "Владимир Ворошилов — автор и ведущий телеигры «Что? Где? Когда?»."
+    ],
+    "en": [
+      "Vladimir Voroshilov — television director and presenter."
+    ],
+    "source": "https://forum.molgen.org/index.php?topic=1473.75"
+  },
+  "580": {
+    "ru": [
+      "Бертольд Визнер — физиолог, исследователь репродуктивной медицины."
+    ],
+    "en": [
+      "Bertold Wiesner — reproductive physiologist."
+    ],
+    "source": "https://forum.molgen.org/index.php?topic=1473.75"
+  },
+  "581": {
+    "ru": [
+      "Луи-Пьер де Монбрен — французский кавалерийский генерал эпохи Наполеона."
+    ],
+    "en": [
+      "Louis-Pierre Montbrun — French cavalry general."
+    ],
+    "source": "https://forum.molgen.org/index.php?topic=1473.75"
+  },
+  "582": {
+    "ru": [
+      "Уолтер Крайслер — автомобильный промышленник, основатель Chrysler."
+    ],
+    "en": [
+      "Walter Chrysler — automobile industrialist."
+    ],
+    "source": "https://forum.molgen.org/index.php?topic=1473.75"
+  },
+  "583": {
+    "ru": [
+      "Гамаль Абдель Насер — президент Египта."
+    ],
+    "en": [
+      "Gamal Abdel Nasser — president of Egypt."
+    ],
+    "source": "https://genoplot.com/discussions/topic/17179/famous-j2a-m410-persons"
+  },
+  "584": {
+    "ru": [
+      "Баал Шем Тов — основатель хасидского движения."
+    ],
+    "en": [
+      "Baal Shem Tov — founder of Hasidism."
+    ],
+    "source": "https://genoplot.com/discussions/topic/17179/famous-j2a-m410-persons"
+  },
+  "585": {
+    "ru": [
+      "Марьян Пецюкевич — этнограф."
+    ],
+    "en": [
+      "Marian Petsiukevich — ethnographer."
+    ],
+    "source": null
+  },
+  "586": {
+    "ru": [
+      "Адам Мицкевич — поэт."
+    ],
+    "en": [
+      "Adam Mickiewicz — poet."
+    ],
+    "source": null
+  },
+  "587": {
+    "ru": [
+      "Бёрье Сальминг — хоккеист."
+    ],
+    "en": [
+      "Börje Salming — ice hockey player."
+    ],
+    "source": null
+  },
+  "588": {
+    "ru": [
+      "Ян Сибелиус — композитор."
+    ],
+    "en": [
+      "Jean Sibelius — composer."
+    ],
+    "source": null
+  },
+  "589": {
+    "ru": [
+      "Алексей Глызин — певец."
+    ],
+    "en": [
+      "Alexey Glyzin — singer."
+    ],
+    "source": null
+  },
+  "590": {
+    "ru": [
+      "Абрам Иоффе — физик, основатель научной школы."
+    ],
+    "en": [
+      "Abram Ioffe — physicist."
+    ],
+    "source": null
+  },
+  "591": {
+    "ru": [
+      "Герман Гандельман — кардиолог и телеведущий."
+    ],
+    "en": [
+      "German Gandelman — cardiologist."
+    ],
+    "source": null
+  },
+  "592": {
+    "ru": [
+      "Гарри Каспаров — чемпион мира по шахматам."
+    ],
+    "en": [
+      "Garry Kasparov — chess champion."
+    ],
+    "source": null
+  },
+  "593": {
+    "ru": [
+      "Тимур Вайнштейн — телевизионный продюсер."
+    ],
+    "en": [
+      "Timur Weinstein — television producer."
+    ],
+    "source": null
+  },
+  "594": {
+    "ru": [
+      "Валерий Гергиев — дирижёр."
+    ],
+    "en": [
+      "Valery Gergiev — conductor."
+    ],
+    "source": null
+  },
+  "595": {
+    "ru": [
+      "Аркадий Инин — писатель и сценарист."
+    ],
+    "en": [
+      "Arkady Inin — screenwriter."
+    ],
+    "source": null
+  },
+  "596": {
+    "ru": [
+      "Амин аль-Хусейни — муфтий Иерусалима."
+    ],
+    "en": [
+      "Amin al-Husseini — political and religious leader."
+    ],
+    "source": null
+  },
+  "597": {
+    "ru": [
+      "Брюс Спрингстин — рок-музыкант."
+    ],
+    "en": [
+      "Bruce Springsteen — rock musician."
+    ],
+    "source": null
+  },
+  "598": {
+    "ru": [
+      "Амирхан Хавпачев — кабардинский поэт."
+    ],
+    "en": [
+      "Amirkhan Khavpachev — poet."
+    ],
+    "source": null
+  },
+  "599": {
+    "ru": [
+      "Филипп Миус де Энтремон — поселенец Акадии."
+    ],
+    "en": [
+      "Philippe Mius d’Entremont — Acadian settler."
+    ],
+    "source": null
+  },
+  "600": {
+    "ru": [
+      "Зураб Церетели — скульптор и художник."
+    ],
+    "en": [
+      "Zurab Tsereteli — sculptor."
+    ],
+    "source": null
+  },
+  "601": {
+    "ru": [
+      "Джозеф Барбера — художник-мультипликатор."
+    ],
+    "en": [
+      "Joseph Barbera — animator."
+    ],
+    "source": null
+  },
+  "602": {
+    "ru": [
+      "Халид Буларуз — футболист."
+    ],
+    "en": [
+      "Khalid Boulahrouz — footballer."
+    ],
+    "source": null
+  },
+  "603": {
+    "ru": [
+      "Рахма ибн Джабир аль-Джалхами — морской предводитель Персидского залива."
+    ],
+    "en": [
+      "Rahmah ibn Jabir al-Jalahimah — Gulf maritime leader."
+    ],
+    "source": null
+  },
+  "604": {
+    "ru": [
+      "Хаким Зиеш — футболист."
+    ],
+    "en": [
+      "Hakim Ziyech — footballer."
+    ],
+    "source": null
+  },
+  "605": {
+    "ru": [
+      "Семья Гамбино — американский мафиозный клан."
+    ],
+    "en": [
+      "Gambino family — American organized crime family."
+    ],
+    "source": null
+  },
+  "606": {
+    "ru": [
+      "Адем Яшари — один из основателей Армии освобождения Косова."
+    ],
+    "en": [
+      "Adem Jashari — Kosovo Albanian militant leader."
+    ],
+    "source": null
+  },
+  "607": {
+    "ru": [
+      "Хашим Тачи — политический деятель Косова."
+    ],
+    "en": [
+      "Hashim Thaci — Kosovan politician."
+    ],
+    "source": null
+  },
+  "608": {
+    "ru": [
+      "Джеймс Хэтфилд — музыкант группы Metallica."
+    ],
+    "en": [
+      "James Hetfield — rock musician."
+    ],
+    "source": null
+  },
+  "609": {
+    "ru": [
+      "Семья Кюриэль — сефардский дипломатический род."
+    ],
+    "en": [
+      "Curiel family — Sephardic diplomatic family."
+    ],
+    "source": null
+  },
+  "610": {
+    "ru": [
+      "Марин Буше — поселенец Новой Франции."
+    ],
+    "en": [
+      "Marin Boucher — New France settler."
+    ],
+    "source": null
+  },
+  "611": {
+    "ru": [
+      "Кемаль Кылычдароглу — турецкий политик."
+    ],
+    "en": [
+      "Kemal Kilicdaroglu — Turkish politician."
+    ],
+    "source": null
+  },
+  "612": {
+    "ru": [
+      "Уинстон Черчилль — премьер-министр Великобритании."
+    ],
+    "en": [
+      "Winston Churchill — British prime minister."
+    ],
+    "source": null
+  },
+  "613": {
+    "ru": [
+      "Звиад Гамсахурдия — первый президент Грузии."
+    ],
+    "en": [
+      "Zviad Gamsakhurdia — Georgian president."
+    ],
+    "source": null
+  },
+  "614": {
+    "ru": [
+      "Хакан Шукюр — турецкий футболист."
+    ],
+    "en": [
+      "Hakan Sukur — footballer."
+    ],
+    "source": null
+  },
+  "615": {
+    "ru": [
+      "Муаммар Каддафи — ливийский государственный деятель."
+    ],
+    "en": [
+      "Muammar Gaddafi — Libyan leader."
+    ],
+    "source": null
+  },
+  "616": {
+    "ru": [
+      "Династия Абами Бибитекерезо — королевская династия Руанды."
+    ],
+    "en": [
+      "Rwandan Abami Bibitekerezo dynasty — Rwandan royal house."
+    ],
+    "source": null
+  },
+  "617": {
+    "ru": [
+      "Мидхат Фрашери — албанский писатель и политик."
+    ],
+    "en": [
+      "Midhat Frasheri — Albanian writer and politician."
+    ],
+    "source": null
+  },
+  "618": {
+    "ru": [
+      "Владимир Яшвиль — генерал Российской империи."
+    ],
+    "en": [
+      "Vladimir Yashvil — Russian imperial general."
+    ],
+    "source": null
+  },
+  "619": {
+    "ru": [
+      "Род Исленьевых — русский дворянский род."
+    ],
+    "en": [
+      "Islenyev family — Russian noble family."
+    ],
+    "source": null
+  },
+  "620": {
+    "ru": [
+      "Хью Хефнер — основатель журнала Playboy."
+    ],
+    "en": [
+      "Hugh Hefner — publisher."
+    ],
+    "source": null
+  },
+  "621": {
+    "ru": [
+      "Анастас Микоян — советский государственный деятель."
+    ],
+    "en": [
+      "Anastas Mikoyan — Soviet statesman."
+    ],
+    "source": null
+  },
+  "622": {
+    "ru": [
+      "Артём Микоян — авиаконструктор."
+    ],
+    "en": [
+      "Artem Mikoyan — aircraft designer."
+    ],
+    "source": null
+  },
+  "623": {
+    "ru": [
+      "Стас Намин — музыкант, основатель группы Цветы."
+    ],
+    "en": [
+      "Stas Namin — musician."
+    ],
+    "source": null
+  },
+  "624": {
+    "ru": [
+      "Барри Бэриш — физик, лауреат Нобелевской премии."
+    ],
+    "en": [
+      "Barry Barish — physicist."
+    ],
+    "source": null
+  },
+  "625": {
+    "ru": [
+      "Хишам эль-Герруж — легкоатлет."
+    ],
+    "en": [
+      "Hicham El Guerrouj — runner."
+    ],
+    "source": null
+  },
+  "626": {
+    "ru": [
+      "Билял Махов — борец, олимпийский чемпион."
+    ],
+    "en": [
+      "Bilal Makhov — wrestler."
+    ],
+    "source": null
+  },
+  "627": {
+    "ru": [
+      "Ази Асланов — советский генерал, дважды Герой Советского Союза."
+    ],
+    "en": [
+      "Hazi Aslanov — Soviet general."
+    ],
+    "source": null
+  },
+  "628": {
+    "ru": [
+      "Эдгар Аллан По — писатель и поэт."
+    ],
+    "en": [
+      "Edgar Allan Poe — writer."
+    ],
+    "source": null
+  },
+  "629": {
+    "ru": [
+      "Талышхановы — династия правителей Талышского ханства."
+    ],
+    "en": [
+      "Talysh khans — ruling dynasty of Talysh."
+    ],
+    "source": null
+  },
+  "630": {
+    "ru": [
+      "Хабиб Нурмагомедов — боец смешанных единоборств."
+    ],
+    "en": [
+      "Khabib Nurmagomedov — mixed martial artist."
+    ],
+    "source": null
+  },
+  "631": {
+    "ru": [
+      "Амурхан Яндиев — следователь."
+    ],
+    "en": [
+      "Amurkhan Yandiev — investigator."
+    ],
+    "source": null
+  },
+  "632": {
+    "ru": [
+      "Никита Демидов — промышленник, основатель династии Демидовых."
+    ],
+    "en": [
+      "Nikita Demidov — industrialist."
+    ],
+    "source": null
+  },
+  "633": {
+    "ru": [
+      "Акинфий Демидов — горнозаводской промышленник."
+    ],
+    "en": [
+      "Akinfiy Demidov — industrialist."
+    ],
+    "source": null
+  },
+  "634": {
+    "ru": [
+      "Пётр Демидов — генерал-адъютант Александра II."
+    ],
+    "en": [
+      "Peter Demidov — imperial adjutant general."
+    ],
+    "source": null
+  },
+  "635": {
+    "ru": [
+      "Игорь Сахаров — географ и генеалог."
+    ],
+    "en": [
+      "Igor Sakharov — genealogist."
+    ],
+    "source": null
+  },
+  "636": {
+    "ru": [
+      "Александр Селезнёв — советский партийный деятель."
+    ],
+    "en": [
+      "Alexander Seleznev — Soviet politician."
+    ],
+    "source": null
+  },
+  "637": {
+    "ru": [
+      "Янош Хуньяди — венгерский военачальник и регент."
+    ],
+    "en": [
+      "John Hunyadi — Hungarian military leader."
+    ],
+    "source": null
+  },
+  "638": {
+    "ru": [
+      "Элвис Пресли — певец и актёр."
+    ],
+    "en": [
+      "Elvis Presley — singer and actor."
+    ],
+    "source": null
+  },
+  "639": {
+    "ru": [
+      "Алексей Щусев — архитектор, создатель Мавзолея Ленина и Казанского вокзала."
+    ],
+    "en": [
+      "Alexey Shchusev — architect."
+    ],
+    "source": null
+  },
+  "640": {
+    "ru": [
+      "Ринат Фахретдинов — боец смешанных единоборств, участник UFC."
+    ],
+    "en": [
+      "Rinat Fakhretdinov — mixed martial artist."
+    ],
+    "source": null
+  },
+  "641": {
+    "ru": [
+      "Станислав Дробышевский — антрополог и популяризатор науки."
+    ],
+    "en": [
+      "Stanislav Drobyshevsky — anthropologist."
+    ],
+    "source": null
+  },
+  "642": {
+    "ru": [
+      "Николай Янковский — генетик, академик РАН."
+    ],
+    "en": [
+      "Nikolai Yankovsky — geneticist."
+    ],
+    "source": null
+  },
+  "643": {
+    "ru": [
+      "Сослан Джанаев — футбольный вратарь."
+    ],
+    "en": [
+      "Soslan Dzhanayev — football goalkeeper."
+    ],
+    "source": null
+  },
+  "644": {
+    "ru": [
+      "Род Барди — флорентийский банкирский род."
+    ],
+    "en": [
+      "Bardi family — Florentine banking family."
+    ],
+    "source": null
+  },
+  "645": {
+    "ru": [
+      "Династия карабахских ханов — правители Карабахского ханства."
+    ],
+    "en": [
+      "Karabakh khans — rulers of Karabakh Khanate."
+    ],
+    "source": null
+  },
+  "646": {
+    "ru": [
+      "Царский дом Западной Чжоу — царский дом древнего Китая."
+    ],
+    "en": [
+      "Western Zhou royal house — ruling house of ancient China."
+    ],
+    "source": null
+  },
+  "647": {
+    "ru": [
+      "Леонардо да Винчи — художник и изобретатель эпохи Возрождения."
+    ],
+    "en": [
+      "Leonardo da Vinci — Renaissance artist and inventor."
+    ],
+    "source": null
+  },
+  "123": {
+    "ru": [
+      "Франц Кафка — немецкоязычный писатель из Праги, автор романов «Процесс» и «Замок»."
+    ],
+    "en": [
+      "Franz Kafka was a German-language writer from Prague, known for The Trial and The Castle."
+    ],
+    "source": null
+  },
+  "648": {
+    "ru": [
+      "Мика Хаккинен — финский автогонщик, двукратный чемпион Формулы-1."
+    ],
+    "en": [
+      "Mika Häkkinen — Formula One racing driver."
+    ],
+    "source": null
+  },
+  "649": {
+    "ru": [
+      "Адлан Вараев — борец вольного стиля, серебряный призёр Олимпиады 1988 года."
+    ],
+    "en": [
+      "Adlan Varaev — freestyle wrestler."
+    ],
+    "source": null
+  },
+  "650": {
+    "ru": [
+      "Александр Винокуров — предприниматель, инвестор телеканала «Дождь»."
+    ],
+    "en": [
+      "Alexander Vinokurov — entrepreneur and media investor."
     ],
     "source": null
   }

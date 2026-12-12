@@ -1,6 +1,6 @@
 {
-  "retrieved": "2026-12-09",
-  "scope": "40 curated notable carriers from FTDNAStat Y-DNA branch pages",
+  "retrieved": "2026-12-11",
+  "scope": "188 curated or imported notable carriers from FTDNAStat Y-DNA branch pages",
   "records": [
     {
       "person": {
@@ -1478,6 +1478,5190 @@
         "en": [
           "Fukuoka Takachika was a Japanese statesman of the Meiji era.",
           "He took part in building the new government after the Meiji Restoration."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 313,
+        "name": "Aba family",
+        "years": "900 CE",
+        "knownFor": "medieval Hungarian noble family",
+        "type": "Y",
+        "group": "N",
+        "branch": "N-FTG22000",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/n-m231/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/N-FTG22000/tree"
+      },
+      "translation": {
+        "name": "Род Аба",
+        "knownFor": "венгерский средневековый род",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Род Аба — венгерский средневековый род."
+        ],
+        "en": [
+          "Aba family — medieval Hungarian noble family."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 314,
+        "name": "Abraham Lincoln",
+        "years": "1809–1865",
+        "knownFor": "16th US president, who led the country during the Civil War",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-BY56066",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-BY56066/tree"
+      },
+      "translation": {
+        "name": "Авраам Линкольн",
+        "knownFor": "16-й президент США, руководивший страной в годы Гражданской войны",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Авраам Линкольн — 16-й президент США, руководивший страной в годы Гражданской войны."
+        ],
+        "en": [
+          "Abraham Lincoln — 16th US president, who led the country during the Civil War."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 315,
+        "name": "Aconcagua mummy",
+        "years": "≈ 1450",
+        "knownFor": "Inca child whose mummy was found on Mount Aconcagua",
+        "type": "Y",
+        "group": "Q",
+        "branch": "Q-Y166275",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/q-m242/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/Q-Y166275/tree"
+      },
+      "translation": {
+        "name": "Мумия Аконкагуа",
+        "knownFor": "инкский ребёнок, мумия которого найдена на горе Аконкагуа",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Мумия Аконкагуа — инкский ребёнок, мумия которого найдена на горе Аконкагуа."
+        ],
+        "en": [
+          "Aconcagua mummy — Inca child whose mummy was found on Mount Aconcagua."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 316,
+        "name": "Aert van Beethoven",
+        "years": "1535–1609",
+        "knownFor": "ancestor of the Van Beethoven family from the historical Low Countries",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-Z2567",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-Z2567/tree"
+      },
+      "translation": {
+        "name": "Аэрт ван Бетховен",
+        "knownFor": "представитель предков семьи ван Бетховен из исторических Нидерландов",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Аэрт ван Бетховен — представитель предков семьи ван Бетховен из исторических Нидерландов."
+        ],
+        "en": [
+          "Aert van Beethoven — ancestor of the Van Beethoven family from the historical Low Countries."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 317,
+        "name": "Alexander Kielland",
+        "years": "1849–1906",
+        "knownFor": "Norwegian author and a major representative of literary realism",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-BY94555",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-BY94555/tree"
+      },
+      "translation": {
+        "name": "Александр Хьелланд",
+        "knownFor": "норвежский писатель, один из крупнейших представителей реализма",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Александр Хьелланд — норвежский писатель, один из крупнейших представителей реализма."
+        ],
+        "en": [
+          "Alexander Kielland — Norwegian author and a major representative of literary realism."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 318,
+        "name": "Aminoff family",
+        "years": "1400",
+        "knownFor": "noble family known in Sweden and Finland",
+        "type": "Y",
+        "group": "G",
+        "branch": "G-Z37375",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/g-m201/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/G-Z37375/tree"
+      },
+      "translation": {
+        "name": "Род Аминофф",
+        "knownFor": "дворянский род, известный в Швеции и Финляндии",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Род Аминофф — дворянский род, известный в Швеции и Финляндии."
+        ],
+        "en": [
+          "Aminoff family — noble family known in Sweden and Finland."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 319,
+        "name": "Anders Bure",
+        "years": "1571–1646",
+        "knownFor": "Swedish cartographer who mapped Scandinavia",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-FTE96153",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-FTE96153/tree"
+      },
+      "translation": {
+        "name": "Андерс Буре",
+        "knownFor": "шведский картограф, составитель карт Скандинавии",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Андерс Буре — шведский картограф, составитель карт Скандинавии."
+        ],
+        "en": [
+          "Anders Bure — Swedish cartographer who mapped Scandinavia."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 320,
+        "name": "Antonio Maceo",
+        "years": "1845–1896",
+        "knownFor": "Cuban military commander and leader in the struggle for independence",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-CTS2142",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-CTS2142/tree"
+      },
+      "translation": {
+        "name": "Антонио Масео",
+        "knownFor": "кубинский военачальник и участник борьбы за независимость Кубы",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Антонио Масео — кубинский военачальник и участник борьбы за независимость Кубы."
+        ],
+        "en": [
+          "Antonio Maceo — Cuban military commander and leader in the struggle for independence."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 321,
+        "name": "Asano Sōichirō",
+        "years": "1848–1930",
+        "knownFor": "Japanese entrepreneur and pioneer of industrial development",
+        "type": "Y",
+        "group": "D",
+        "branch": "D-CTS4093",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/d-m174/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/D-CTS4093/tree"
+      },
+      "translation": {
+        "name": "Асано Соичиро",
+        "knownFor": "японский предприниматель, один из пионеров промышленного развития страны",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Асано Соичиро — японский предприниматель, один из пионеров промышленного развития страны."
+        ],
+        "en": [
+          "Asano Sōichirō — Japanese entrepreneur and pioneer of industrial development."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 322,
+        "name": "Ashby Man",
+        "years": "≈ 993 CE",
+        "knownFor": "individual known from an archaeological discovery at Ashby",
+        "type": "Y",
+        "group": "Q",
+        "branch": "Q-Z780",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/q-m242/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/Q-Z780/tree"
+      },
+      "translation": {
+        "name": "Ashby Man",
+        "knownFor": "человек, известный по археологической находке в Эшби",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Ashby Man — человек, известный по археологической находке в Эшби."
+        ],
+        "en": [
+          "Ashby Man — individual known from an archaeological discovery at Ashby."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 323,
+        "name": "Bagrationi dynasty",
+        "years": "1189",
+        "knownFor": "Georgian royal dynasty that ruled medieval Georgia",
+        "type": "Y",
+        "group": "Q",
+        "branch": "Q-FT284461",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/q-m242/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/Q-FT284461/tree"
+      },
+      "translation": {
+        "name": "Династия Багратионов",
+        "knownFor": "грузинская царская династия, правившая в средневековой Грузии",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Династия Багратионов — грузинская царская династия, правившая в средневековой Грузии."
+        ],
+        "en": [
+          "Bagrationi dynasty — Georgian royal dynasty that ruled medieval Georgia."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 324,
+        "name": "Berkeley family",
+        "years": "1095",
+        "knownFor": "English aristocratic family associated with Berkeley Castle",
+        "type": "Y",
+        "group": "E",
+        "branch": "E-BY9750",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/e-m96/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/E-BY9750/tree"
+      },
+      "translation": {
+        "name": "Род Беркли",
+        "knownFor": "английский аристократический род, связанный с замком Беркли",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Род Беркли — английский аристократический род, связанный с замком Беркли."
+        ],
+        "en": [
+          "Berkeley family — English aristocratic family associated with Berkeley Castle."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 325,
+        "name": "Birte and Benjamin",
+        "years": "≈ 1720",
+        "knownFor": "historical individuals in an eighteenth-century family genealogy",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-L1335",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-L1335/tree"
+      },
+      "translation": {
+        "name": "Birte and Benjamin",
+        "knownFor": "исторические представители семейной генеалогии XVIII века",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Birte and Benjamin — исторические представители семейной генеалогии XVIII века."
+        ],
+        "en": [
+          "Birte and Benjamin — historical individuals in an eighteenth-century family genealogy."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 326,
+        "name": "Bishop Teodomiro",
+        "years": "≈ 800 CE",
+        "knownFor": "bishop of Iria Flavia associated with the discovery of the tomb of Saint James",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-S18382",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-S18382/tree"
+      },
+      "translation": {
+        "name": "Епископ Теодомир",
+        "knownFor": "епископ Ирии Флавии, связанный с историей обнаружения гробницы апостола Иакова",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Епископ Теодомир — епископ Ирии Флавии, связанный с историей обнаружения гробницы апостола Иакова."
+        ],
+        "en": [
+          "Bishop Teodomiro — bishop of Iria Flavia associated with the discovery of the tomb of Saint James."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 327,
+        "name": "Blue Fugate family",
+        "years": "1800",
+        "knownFor": "Kentucky family known for hereditary methemoglobinemia",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-FTA50432",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-FTA50432/tree"
+      },
+      "translation": {
+        "name": "Семья Фьюгейт",
+        "knownFor": "семья из Кентукки, известная наследственной метгемоглобинемией",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Семья Фьюгейт — семья из Кентукки, известная наследственной метгемоглобинемией."
+        ],
+        "en": [
+          "Blue Fugate family — Kentucky family known for hereditary methemoglobinemia."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 328,
+        "name": "Blue Jacket (Weyapiersenwah)",
+        "years": "1743–1810",
+        "knownFor": "Shawnee war leader who resisted American expansion",
+        "type": "Y",
+        "group": "Q",
+        "branch": "Q-M3",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/q-m242/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/Q-M3/tree"
+      },
+      "translation": {
+        "name": "Блю Джекет",
+        "knownFor": "военный предводитель народа шауни, участник борьбы против американской экспансии",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Блю Джекет — военный предводитель народа шауни, участник борьбы против американской экспансии."
+        ],
+        "en": [
+          "Blue Jacket (Weyapiersenwah) — Shawnee war leader who resisted American expansion."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 329,
+        "name": "Béla of Macsó",
+        "years": "≈ 1250",
+        "knownFor": "Hungarian prince and Duke of Macsó, grandson of King Béla IV",
+        "type": "Y",
+        "group": "N",
+        "branch": "N-VL16",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/n-m231/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/N-VL16/tree"
+      },
+      "translation": {
+        "name": "Бела из Мачвы",
+        "knownFor": "венгерский князь, герцог Мачвы, внук короля Белы IV",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Бела из Мачвы — венгерский князь, герцог Мачвы, внук короля Белы IV."
+        ],
+        "en": [
+          "Béla of Macsó — Hungarian prince and Duke of Macsó, grandson of King Béla IV."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 330,
+        "name": "Carl Axel Gottlund",
+        "years": "1796–1875",
+        "knownFor": "Finnish writer and collector of folklore",
+        "type": "Y",
+        "group": "I",
+        "branch": "I-FTE48904",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/i-m170/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/I-FTE48904/tree"
+      },
+      "translation": {
+        "name": "Карл Аксель Готтлунд",
+        "knownFor": "финский писатель и собиратель народного фольклора",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Карл Аксель Готтлунд — финский писатель и собиратель народного фольклора."
+        ],
+        "en": [
+          "Carl Axel Gottlund — Finnish writer and collector of folklore."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 331,
+        "name": "Cecil family",
+        "years": "1542",
+        "knownFor": "English noble family associated with Tudor politics",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-FGC51954",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-FGC51954/tree"
+      },
+      "translation": {
+        "name": "Род Сесилов",
+        "knownFor": "английский дворянский род, связанный с политикой эпохи Тюдоров",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Род Сесилов — английский дворянский род, связанный с политикой эпохи Тюдоров."
+        ],
+        "en": [
+          "Cecil family — English noble family associated with Tudor politics."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 332,
+        "name": "Cheddar Man",
+        "years": "≈ 8330 BCE",
+        "knownFor": "Mesolithic individual whose remains were found in Gough's Cave",
+        "type": "Y",
+        "group": "I",
+        "branch": "I-S2524",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/i-m170/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/I-S2524/tree"
+      },
+      "translation": {
+        "name": "Чеддарский человек",
+        "knownFor": "мезолитический человек, останки которого найдены в пещере Гофа",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Чеддарский человек — мезолитический человек, останки которого найдены в пещере Гофа."
+        ],
+        "en": [
+          "Cheddar Man — Mesolithic individual whose remains were found in Gough's Cave."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 333,
+        "name": "Clan Cameron",
+        "years": "1250",
+        "knownFor": "Scottish Highland clan",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-A6138",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-A6138/tree"
+      },
+      "translation": {
+        "name": "Клан Камерон",
+        "knownFor": "шотландский горский клан",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Клан Камерон — шотландский горский клан."
+        ],
+        "en": [
+          "Clan Cameron — Scottish Highland clan."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 334,
+        "name": "Clan Campbell",
+        "years": "1263",
+        "knownFor": "influential Scottish clan associated with Argyll",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-FGC10125",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-FGC10125/tree"
+      },
+      "translation": {
+        "name": "Клан Кэмпбелл",
+        "knownFor": "влиятельный шотландский клан, связанный с Аргайлом",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Клан Кэмпбелл — влиятельный шотландский клан, связанный с Аргайлом."
+        ],
+        "en": [
+          "Clan Campbell — influential Scottish clan associated with Argyll."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 335,
+        "name": "Clan Lindsay",
+        "years": "1086",
+        "knownFor": "Scottish noble clan",
+        "type": "Y",
+        "group": "I",
+        "branch": "I-FT11343",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/i-m170/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/I-FT11343/tree"
+      },
+      "translation": {
+        "name": "Клан Линдси",
+        "knownFor": "шотландский дворянский клан",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Клан Линдси — шотландский дворянский клан."
+        ],
+        "en": [
+          "Clan Lindsay — Scottish noble clan."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 336,
+        "name": "Clan MacLeod",
+        "years": "1215",
+        "knownFor": "Scottish clan historically associated with the Isle of Skye",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-BY3210",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-BY3210/tree"
+      },
+      "translation": {
+        "name": "Клан Маклауд",
+        "knownFor": "шотландский клан, исторически связанный с островом Скай",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Клан Маклауд — шотландский клан, исторически связанный с островом Скай."
+        ],
+        "en": [
+          "Clan MacLeod — Scottish clan historically associated with the Isle of Skye."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 337,
+        "name": "Clan Maxwell",
+        "years": "1296",
+        "knownFor": "Scottish noble clan",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-A1273",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-A1273/tree"
+      },
+      "translation": {
+        "name": "Клан Максвелл",
+        "knownFor": "шотландский дворянский клан",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Клан Максвелл — шотландский дворянский клан."
+        ],
+        "en": [
+          "Clan Maxwell — Scottish noble clan."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 338,
+        "name": "Clan McLaren",
+        "years": "1200",
+        "knownFor": "Scottish Highland clan",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-BY206760",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-BY206760/tree"
+      },
+      "translation": {
+        "name": "Клан Макларен",
+        "knownFor": "шотландский горский клан",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Клан Макларен — шотландский горский клан."
+        ],
+        "en": [
+          "Clan McLaren — Scottish Highland clan."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 339,
+        "name": "Clan Munro",
+        "years": "1320–1369",
+        "knownFor": "Scottish clan historically associated with Ross-shire",
+        "type": "Y",
+        "group": "I",
+        "branch": "I-Y12073",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/i-m170/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/I-Y12073/tree"
+      },
+      "translation": {
+        "name": "Клан Манро",
+        "knownFor": "шотландский клан, исторически связанный с Россширом",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Клан Манро — шотландский клан, исторически связанный с Россширом."
+        ],
+        "en": [
+          "Clan Munro — Scottish clan historically associated with Ross-shire."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 340,
+        "name": "Collin McKinney",
+        "years": "1766–1861",
+        "knownFor": "American politician and signer of the Texas Declaration of Independence",
+        "type": "Y",
+        "group": "R1a",
+        "branch": "R-FTG6998",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-z282/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-FTG6998/tree"
+      },
+      "translation": {
+        "name": "Коллин Маккинни",
+        "knownFor": "американский политик, подписавший Декларацию независимости Техаса",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Коллин Маккинни — американский политик, подписавший Декларацию независимости Техаса."
+        ],
+        "en": [
+          "Collin McKinney — American politician and signer of the Texas Declaration of Independence."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 341,
+        "name": "Coryell family",
+        "years": "1702",
+        "knownFor": "historical family lineage",
+        "type": "Y",
+        "group": "E",
+        "branch": "E-BY145801",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/e-m96/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/E-BY145801/tree"
+      },
+      "translation": {
+        "name": "Coryell family",
+        "knownFor": "историческая семейная линия",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Coryell family — историческая семейная линия."
+        ],
+        "en": [
+          "Coryell family — historical family lineage."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 342,
+        "name": "Ditchling man",
+        "years": "≈ 2170 BCE",
+        "knownFor": "individual known from an archaeological discovery at Ditchling",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-Z290",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-Z290/tree"
+      },
+      "translation": {
+        "name": "Ditchling man",
+        "knownFor": "человек, известный по археологической находке в Дитчлинге",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Ditchling man — человек, известный по археологической находке в Дитчлинге."
+        ],
+        "en": [
+          "Ditchling man — individual known from an archaeological discovery at Ditchling."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 343,
+        "name": "Dmitry Alexandrovich",
+        "years": "1250–1294",
+        "knownFor": "Prince of Pereyaslavl and Grand Prince of Vladimir, son of Alexander Nevsky",
+        "type": "Y",
+        "group": "N",
+        "branch": "N-VL11",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/n-m231/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/N-VL11/tree"
+      },
+      "translation": {
+        "name": "Дмитрий Александрович",
+        "knownFor": "князь Переяславский и великий князь Владимирский, сын Александра Невского",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Дмитрий Александрович — князь Переяславский и великий князь Владимирский, сын Александра Невского."
+        ],
+        "en": [
+          "Dmitry Alexandrovich — Prince of Pereyaslavl and Grand Prince of Vladimir, son of Alexander Nevsky."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 344,
+        "name": "Edward Bennett",
+        "years": "1577–1651",
+        "knownFor": "English merchant involved in the colonization of Virginia",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-FTA7413",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-FTA7413/tree"
+      },
+      "translation": {
+        "name": "Эдвард Беннетт",
+        "knownFor": "английский купец, участвовавший в колонизации Виргинии",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Эдвард Беннетт — английский купец, участвовавший в колонизации Виргинии."
+        ],
+        "en": [
+          "Edward Bennett — English merchant involved in the colonization of Virginia."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 345,
+        "name": "Edward Doty",
+        "years": "1599–1655",
+        "knownFor": "Mayflower passenger and Plymouth Colony settler",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-FT78842",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-FT78842/tree"
+      },
+      "translation": {
+        "name": "Эдвард Доти",
+        "knownFor": "пассажир «Мейфлауэра» и поселенец Плимутской колонии",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Эдвард Доти — пассажир «Мейфлауэра» и поселенец Плимутской колонии."
+        ],
+        "en": [
+          "Edward Doty — Mayflower passenger and Plymouth Colony settler."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 346,
+        "name": "Edward Mozingo",
+        "years": "≈ 1640",
+        "knownFor": "African-born man who lived in seventeenth-century colonial Virginia",
+        "type": "Y",
+        "group": "E",
+        "branch": "E-FTE13031",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/e-m96/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/E-FTE13031/tree"
+      },
+      "translation": {
+        "name": "Эдвард Мозинго",
+        "knownFor": "африканец, живший в колониальной Виргинии в XVII веке",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Эдвард Мозинго — африканец, живший в колониальной Виргинии в XVII веке."
+        ],
+        "en": [
+          "Edward Mozingo — African-born man who lived in seventeenth-century colonial Virginia."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 347,
+        "name": "Edward Winslow",
+        "years": "1595–1655",
+        "knownFor": "Mayflower passenger and governor of Plymouth Colony",
+        "type": "Y",
+        "group": "I",
+        "branch": "I-FT334733",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/i-m170/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/I-FT334733/tree"
+      },
+      "translation": {
+        "name": "Эдвард Уинслоу",
+        "knownFor": "пассажир «Мейфлауэра» и губернатор Плимутской колонии",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Эдвард Уинслоу — пассажир «Мейфлауэра» и губернатор Плимутской колонии."
+        ],
+        "en": [
+          "Edward Winslow — Mayflower passenger and governor of Plymouth Colony."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 348,
+        "name": "Ernest Wejher",
+        "years": "1517–1598",
+        "knownFor": "military and political figure of the Polish–Lithuanian Commonwealth",
+        "type": "Y",
+        "group": "G",
+        "branch": "G-Z2022",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/g-m201/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/G-Z2022/tree"
+      },
+      "translation": {
+        "name": "Эрнест Вейхер",
+        "knownFor": "военный и государственный деятель Речи Посполитой",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Эрнест Вейхер — военный и государственный деятель Речи Посполитой."
+        ],
+        "en": [
+          "Ernest Wejher — military and political figure of the Polish–Lithuanian Commonwealth."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 349,
+        "name": "Esko Uttermark",
+        "years": "1570–1635",
+        "knownFor": "",
+        "type": "Y",
+        "group": "N",
+        "branch": "N-BY28937",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/n-m231/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/N-BY28937/tree"
+      },
+      "translation": {
+        "name": "Esko Uttermark",
+        "knownFor": "",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Esko Uttermark (1570–1635)."
+        ],
+        "en": [
+          "Esko Uttermark (1570–1635)."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 350,
+        "name": "Ferdinandùs Appel (Botha)",
+        "years": "1665–1713",
+        "knownFor": "early European settler in the Cape Colony",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-FTC93287",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-FTC93287/tree"
+      },
+      "translation": {
+        "name": "Ferdinandùs Appel (Botha)",
+        "knownFor": "ранний европейский поселенец Капской колонии",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Ferdinandùs Appel (Botha) — ранний европейский поселенец Капской колонии."
+        ],
+        "en": [
+          "Ferdinandùs Appel (Botha) — early European settler in the Cape Colony."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 351,
+        "name": "Francis Eaton",
+        "years": "1596–1633",
+        "knownFor": "Mayflower passenger and Plymouth Colony settler",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-FGC53179",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-FGC53179/tree"
+      },
+      "translation": {
+        "name": "Francis Eaton",
+        "knownFor": "пассажир «Мейфлауэра» и поселенец Плимутской колонии",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Francis Eaton — пассажир «Мейфлауэра» и поселенец Плимутской колонии."
+        ],
+        "en": [
+          "Francis Eaton — Mayflower passenger and Plymouth Colony settler."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 352,
+        "name": "Francisco del Rosario Sánchez",
+        "years": "1817–1861",
+        "knownFor": "one of the founders of the Dominican Republic",
+        "type": "Y",
+        "group": "E",
+        "branch": "E-FT400496",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/e-m96/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/E-FT400496/tree"
+      },
+      "translation": {
+        "name": "Франсиско дель Росарио Санчес",
+        "knownFor": "один из основателей Доминиканской Республики",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Франсиско дель Росарио Санчес — один из основателей Доминиканской Республики."
+        ],
+        "en": [
+          "Francisco del Rosario Sánchez — one of the founders of the Dominican Republic."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 353,
+        "name": "Galgedil man",
+        "years": "≈ 950 CE",
+        "knownFor": "individual known from an archaeological discovery at Galgedil",
+        "type": "Y",
+        "group": "I",
+        "branch": "I-FTF38501",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/i-m170/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/I-FTF38501/tree"
+      },
+      "translation": {
+        "name": "Galgedil man",
+        "knownFor": "человек, известный по археологической находке в Гальгедиле",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Galgedil man — человек, известный по археологической находке в Гальгедиле."
+        ],
+        "en": [
+          "Galgedil man — individual known from an archaeological discovery at Galgedil."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 354,
+        "name": "Galtung family",
+        "years": "1519",
+        "knownFor": "historical Norwegian noble family",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-BY68820",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-BY68820/tree"
+      },
+      "translation": {
+        "name": "Galtung family",
+        "knownFor": "норвежский исторический дворянский род",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Galtung family — норвежский исторический дворянский род."
+        ],
+        "en": [
+          "Galtung family — historical Norwegian noble family."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 355,
+        "name": "Gamle Olof (Bure)",
+        "years": "1390–1460",
+        "knownFor": "ancestor of the Swedish Bure family",
+        "type": "Y",
+        "group": "G",
+        "branch": "G-Z30728",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/g-m201/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/G-Z30728/tree"
+      },
+      "translation": {
+        "name": "Gamle Olof (Bure)",
+        "knownFor": "предок шведского рода Буре",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Gamle Olof (Bure) — предок шведского рода Буре."
+        ],
+        "en": [
+          "Gamle Olof (Bure) — ancestor of the Swedish Bure family."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 356,
+        "name": "Gao Bin (高宾)",
+        "years": "503 CE – 572 CE",
+        "knownFor": "Chinese historical figure",
+        "type": "Y",
+        "group": "O",
+        "branch": "O-F1881",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/o-m175/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/O-F1881/tree"
+      },
+      "translation": {
+        "name": "Гао Бинь",
+        "knownFor": "китайский исторический деятель",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Гао Бинь — китайский исторический деятель."
+        ],
+        "en": [
+          "Gao Bin (高宾) — Chinese historical figure."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 357,
+        "name": "Gaspar Polanco Borbón",
+        "years": "1816–1867",
+        "knownFor": "Dominican military and political figure and president of the Dominican Republic",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-Y247139",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-Y247139/tree"
+      },
+      "translation": {
+        "name": "Гаспар Поланко Борбон",
+        "knownFor": "доминиканский военный и политический деятель, президент Доминиканской Республики",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Гаспар Поланко Борбон — доминиканский военный и политический деятель, президент Доминиканской Республики."
+        ],
+        "en": [
+          "Gaspar Polanco Borbón — Dominican military and political figure and president of the Dominican Republic."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 358,
+        "name": "Gemayel family",
+        "years": "1545",
+        "knownFor": "Lebanese family prominent in the country's political life",
+        "type": "Y",
+        "group": "J",
+        "branch": "J-FTB97205",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/j-m304/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/J-FTB97205/tree"
+      },
+      "translation": {
+        "name": "Gemayel family",
+        "knownFor": "ливанская семья, известная участием в политической жизни страны",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Gemayel family — ливанская семья, известная участием в политической жизни страны."
+        ],
+        "en": [
+          "Gemayel family — Lebanese family prominent in the country's political life."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 359,
+        "name": "Geoffrey de Mandeville",
+        "years": "1092–1144",
+        "knownFor": "Anglo-Norman magnate and Earl of Essex",
+        "type": "Y",
+        "group": "I",
+        "branch": "I-BY82922",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/i-m170/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/I-BY82922/tree"
+      },
+      "translation": {
+        "name": "Жоффруа де Мандевиль",
+        "knownFor": "англо-нормандский магнат, граф Эссекс",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Жоффруа де Мандевиль — англо-нормандский магнат, граф Эссекс."
+        ],
+        "en": [
+          "Geoffrey de Mandeville — Anglo-Norman magnate and Earl of Essex."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 360,
+        "name": "George Soule",
+        "years": "1601–1678",
+        "knownFor": "Mayflower passenger and Plymouth Colony settler",
+        "type": "Y",
+        "group": "I",
+        "branch": "I-A20032",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/i-m170/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/I-A20032/tree"
+      },
+      "translation": {
+        "name": "George Soule",
+        "knownFor": "пассажир «Мейфлауэра» и поселенец Плимутской колонии",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "George Soule — пассажир «Мейфлауэра» и поселенец Плимутской колонии."
+        ],
+        "en": [
+          "George Soule — Mayflower passenger and Plymouth Colony settler."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 361,
+        "name": "Grotenfelt family",
+        "years": "1677",
+        "knownFor": "Finnish noble family",
+        "type": "Y",
+        "group": "R1a",
+        "branch": "R-FTF71680",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-z282/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-FTF71680/tree"
+      },
+      "translation": {
+        "name": "Род Гротенфельт",
+        "knownFor": "финляндский дворянский род",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Род Гротенфельт — финляндский дворянский род."
+        ],
+        "en": [
+          "Grotenfelt family — Finnish noble family."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 362,
+        "name": "Gulle",
+        "years": "1460",
+        "knownFor": "",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-BY13832",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-BY13832/tree"
+      },
+      "translation": {
+        "name": "Gulle",
+        "knownFor": "",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Gulle (1460)."
+        ],
+        "en": [
+          "Gulle (1460)."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 363,
+        "name": "Gulsvik family",
+        "years": "1412",
+        "knownFor": "historical Norwegian family",
+        "type": "Y",
+        "group": "I",
+        "branch": "I-FT57402",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/i-m170/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/I-FT57402/tree"
+      },
+      "translation": {
+        "name": "Gulsvik family",
+        "knownFor": "норвежский исторический род",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Gulsvik family — норвежский исторический род."
+        ],
+        "en": [
+          "Gulsvik family — historical Norwegian family."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 364,
+        "name": "Hans Jonatan",
+        "years": "1784–1827",
+        "knownFor": "Caribbean-born man who settled in Iceland in the early nineteenth century",
+        "type": "Y",
+        "group": "I",
+        "branch": "I-Z78",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/i-m170/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/I-Z78/tree"
+      },
+      "translation": {
+        "name": "Ханс Йонатан",
+        "knownFor": "уроженец Карибского региона, поселившийся в Исландии в начале XIX века",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Ханс Йонатан — уроженец Карибского региона, поселившийся в Исландии в начале XIX века."
+        ],
+        "en": [
+          "Hans Jonatan — Caribbean-born man who settled in Iceland in the early nineteenth century."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 365,
+        "name": "Harfush dynasty",
+        "years": "1483–1865",
+        "knownFor": "dynasty of emirs that ruled in the Beqaa Valley",
+        "type": "Y",
+        "group": "E",
+        "branch": "E-BY172871",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/e-m96/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/E-BY172871/tree"
+      },
+      "translation": {
+        "name": "Династия Харфуш",
+        "knownFor": "династия эмиров, правившая в долине Бекаа",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Династия Харфуш — династия эмиров, правившая в долине Бекаа."
+        ],
+        "en": [
+          "Harfush dynasty — dynasty of emirs that ruled in the Beqaa Valley."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 366,
+        "name": "Hasanlu Lovers",
+        "years": "830–800 BCE",
+        "knownFor": "two individuals whose remains were discovered at Hasanlu",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-M12149",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-M12149/tree"
+      },
+      "translation": {
+        "name": "Влюблённые из Хасанлу",
+        "knownFor": "два человека, останки которых обнаружены при раскопках Хасанлу",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Влюблённые из Хасанлу — два человека, останки которых обнаружены при раскопках Хасанлу."
+        ],
+        "en": [
+          "Hasanlu Lovers — two individuals whose remains were discovered at Hasanlu."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 367,
+        "name": "Hellenstierna",
+        "years": "1694–1872",
+        "knownFor": "Swedish noble family",
+        "type": "Y",
+        "group": "R1a",
+        "branch": "R-BY151181",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-z282/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-BY151181/tree"
+      },
+      "translation": {
+        "name": "Род Хелленшерна",
+        "knownFor": "шведский дворянский род",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Род Хелленшерна — шведский дворянский род."
+        ],
+        "en": [
+          "Hellenstierna — Swedish noble family."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 368,
+        "name": "Henry Samson",
+        "years": "1603–1685",
+        "knownFor": "Mayflower passenger and early settler of Plymouth Colony",
+        "type": "Y",
+        "group": "I",
+        "branch": "I-FTB4532",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/i-m170/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/I-FTB4532/tree"
+      },
+      "translation": {
+        "name": "Henry Samson",
+        "knownFor": "пассажир «Мейфлауэра», один из первопоселенцев Плимутской колонии",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Henry Samson — пассажир «Мейфлауэра», один из первопоселенцев Плимутской колонии."
+        ],
+        "en": [
+          "Henry Samson — Mayflower passenger and early settler of Plymouth Colony."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 369,
+        "name": "Horowitz family",
+        "years": "1391",
+        "knownFor": "Jewish family known for its rabbinic tradition",
+        "type": "Y",
+        "group": "R1a",
+        "branch": "R-YP268",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m417/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-YP268/tree"
+      },
+      "translation": {
+        "name": "Род Горовиц",
+        "knownFor": "еврейский род, известный раввинскими традициями",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Род Горовиц — еврейский род, известный раввинскими традициями."
+        ],
+        "en": [
+          "Horowitz family — Jewish family known for its rabbinic tradition."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 370,
+        "name": "House of Bjelbo",
+        "years": "1100–1396",
+        "knownFor": "medieval Swedish dynasty whose members occupied the royal throne",
+        "type": "Y",
+        "group": "I",
+        "branch": "I-S63",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/i-m170/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/I-S63/tree"
+      },
+      "translation": {
+        "name": "Дом Бьельбу",
+        "knownFor": "средневековая шведская династия, представители которой занимали королевский престол",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Дом Бьельбу — средневековая шведская династия, представители которой занимали королевский престол."
+        ],
+        "en": [
+          "House of Bjelbo — medieval Swedish dynasty whose members occupied the royal throne."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 371,
+        "name": "House of Bourbon",
+        "years": "1272",
+        "knownFor": "European royal dynasty that ruled France and Spain",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-DF98",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-DF98/tree"
+      },
+      "translation": {
+        "name": "Династия Бурбонов",
+        "knownFor": "европейская королевская династия, правившая во Франции и Испании",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Династия Бурбонов — европейская королевская династия, правившая во Франции и Испании."
+        ],
+        "en": [
+          "House of Bourbon — European royal dynasty that ruled France and Spain."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 372,
+        "name": "House of Burgh",
+        "years": "1160",
+        "knownFor": "Anglo-Norman aristocratic family influential in Ireland",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-BY32575",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-BY32575/tree"
+      },
+      "translation": {
+        "name": "Дом де Бург",
+        "knownFor": "англо-нормандский аристократический род, влиятельный в Ирландии",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Дом де Бург — англо-нормандский аристократический род, влиятельный в Ирландии."
+        ],
+        "en": [
+          "House of Burgh — Anglo-Norman aristocratic family influential in Ireland."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 373,
+        "name": "House of Báthory",
+        "years": "1279",
+        "knownFor": "Hungarian aristocratic family that produced rulers of Transylvania",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-BY18860",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-BY18860/tree"
+      },
+      "translation": {
+        "name": "Род Батори",
+        "knownFor": "венгерский аристократический род, давший правителей Трансильвании",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Род Батори — венгерский аристократический род, давший правителей Трансильвании."
+        ],
+        "en": [
+          "House of Báthory — Hungarian aristocratic family that produced rulers of Transylvania."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 374,
+        "name": "House of Chavchavadze",
+        "years": "1438",
+        "knownFor": "Georgian princely family",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-FTF5399",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-FTF5399/tree"
+      },
+      "translation": {
+        "name": "Род Чавчавадзе",
+        "knownFor": "грузинский княжеский род",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Род Чавчавадзе — грузинский княжеский род."
+        ],
+        "en": [
+          "House of Chavchavadze — Georgian princely family."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 375,
+        "name": "House of Gediminid",
+        "years": "1315",
+        "knownFor": "dynasty of the Grand Dukes of Lithuania",
+        "type": "Y",
+        "group": "N",
+        "branch": "N-Y13978",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/n-m231/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/N-Y13978/tree"
+      },
+      "translation": {
+        "name": "Династия Гедиминовичей",
+        "knownFor": "династия великих князей литовских",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Династия Гедиминовичей — династия великих князей литовских."
+        ],
+        "en": [
+          "House of Gediminid — dynasty of the Grand Dukes of Lithuania."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 376,
+        "name": "House of Piast",
+        "years": "960 CE – 1675",
+        "knownFor": "first ruling dynasty of Poland",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-FTJ51348",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-FTJ51348/tree"
+      },
+      "translation": {
+        "name": "Династия Пястов",
+        "knownFor": "первая польская правящая династия",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Династия Пястов — первая польская правящая династия."
+        ],
+        "en": [
+          "House of Piast — first ruling dynasty of Poland."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 377,
+        "name": "House of Saud",
+        "years": "1720",
+        "knownFor": "ruling dynasty of Saudi Arabia",
+        "type": "Y",
+        "group": "J",
+        "branch": "J-FTT109",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/j-m304/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/J-FTT109/tree"
+      },
+      "translation": {
+        "name": "Династия Саудитов",
+        "knownFor": "правящая династия Саудовской Аравии",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Династия Саудитов — правящая династия Саудовской Аравии."
+        ],
+        "en": [
+          "House of Saud — ruling dynasty of Saudi Arabia."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 378,
+        "name": "House of Stuart",
+        "years": "1110–1177",
+        "knownFor": "royal dynasty of Scotland and England",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-FGC34909",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-FGC34909/tree"
+      },
+      "translation": {
+        "name": "Династия Стюартов",
+        "knownFor": "королевская династия Шотландии и Англии",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Династия Стюартов — королевская династия Шотландии и Англии."
+        ],
+        "en": [
+          "House of Stuart — royal dynasty of Scotland and England."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 379,
+        "name": "House of Wettin",
+        "years": "1030",
+        "knownFor": "German princely dynasty associated with Saxony",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-S8350",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-S8350/tree"
+      },
+      "translation": {
+        "name": "Династия Веттинов",
+        "knownFor": "немецкая княжеская династия, связанная с Саксонией",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Династия Веттинов — немецкая княжеская династия, связанная с Саксонией."
+        ],
+        "en": [
+          "House of Wettin — German princely dynasty associated with Saxony."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 380,
+        "name": "Hunyadi family",
+        "years": "1409–1505",
+        "knownFor": "Hungarian noble family to which King Matthias Corvinus belonged",
+        "type": "Y",
+        "group": "E",
+        "branch": "E-COR1",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/e-m96/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/E-COR1/tree"
+      },
+      "translation": {
+        "name": "Род Хуньяди",
+        "knownFor": "венгерский дворянский род, к которому принадлежал король Матьяш Корвин",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Род Хуньяди — венгерский дворянский род, к которому принадлежал король Матьяш Корвин."
+        ],
+        "en": [
+          "Hunyadi family — Hungarian noble family to which King Matthias Corvinus belonged."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 381,
+        "name": "Ichabod Crane",
+        "years": "1787–1857",
+        "knownFor": "nineteenth-century American military officer",
+        "type": "Y",
+        "group": "I",
+        "branch": "I-L22",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/i-m170/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/I-L22/tree"
+      },
+      "translation": {
+        "name": "Икабод Крейн",
+        "knownFor": "американский военный офицер XIX века",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Икабод Крейн — американский военный офицер XIX века."
+        ],
+        "en": [
+          "Ichabod Crane — nineteenth-century American military officer."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 382,
+        "name": "J. A. Folger",
+        "years": "1835–1889",
+        "knownFor": "American entrepreneur associated with the founding of the Folgers coffee company",
+        "type": "Y",
+        "group": "I",
+        "branch": "I-FGC87227",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/i-m170/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/I-FGC87227/tree"
+      },
+      "translation": {
+        "name": "Дж. А. Фолгер",
+        "knownFor": "американский предприниматель, связанный с основанием кофейной компании Folgers",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Дж. А. Фолгер — американский предприниматель, связанный с основанием кофейной компании Folgers."
+        ],
+        "en": [
+          "J. A. Folger — American entrepreneur associated with the founding of the Folgers coffee company."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 383,
+        "name": "Jacob Lock",
+        "years": "1767–1845",
+        "knownFor": "Historical resident of Barren County, Kentucky, whose estate proceedings date from 1845.",
+        "type": "Y",
+        "group": "H",
+        "branch": "H-BY67262",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/h-m69/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/H-BY67262/tree"
+      },
+      "translation": {
+        "name": "Джейкоб Лок",
+        "knownFor": "Исторический житель округа Баррен, штат Кентукки; его наследственное дело датируется 1845 годом.",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Джейкоб Лок — Исторический житель округа Баррен, штат Кентукки; его наследственное дело датируется 1845 годом."
+        ],
+        "en": [
+          "Jacob Lock — Historical resident of Barren County, Kentucky, whose estate proceedings date from 1845."
+        ],
+        "source": "https://kygenweb.net/barren/court/locksettlement.html"
+      }
+    },
+    {
+      "person": {
+        "id": 384,
+        "name": "Jarrahids",
+        "years": "971 CE",
+        "knownFor": "Arab dynasty influential in medieval Palestine",
+        "type": "Y",
+        "group": "J",
+        "branch": "J-BY207634",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/j-m304/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/J-BY207634/tree"
+      },
+      "translation": {
+        "name": "Джаррахиды",
+        "knownFor": "арабская династия, влиятельная в средневековой Палестине",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Джаррахиды — арабская династия, влиятельная в средневековой Палестине."
+        ],
+        "en": [
+          "Jarrahids — Arab dynasty influential in medieval Palestine."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 385,
+        "name": "Ji Lizhi (季立之)",
+        "years": "1212–1264",
+        "knownFor": "",
+        "type": "Y",
+        "group": "N",
+        "branch": "N-CTS1350",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/n-m231/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/N-CTS1350/tree"
+      },
+      "translation": {
+        "name": "Ji Lizhi (季立之)",
+        "knownFor": "",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Ji Lizhi (季立之) (1212–1264)."
+        ],
+        "en": [
+          "Ji Lizhi (季立之) (1212–1264)."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 386,
+        "name": "John Barber \"The Griswold Vampire\"",
+        "years": "1790–1845",
+        "knownFor": "Connecticut resident whose remains are associated with historical vampire beliefs",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-FTG54720",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-FTG54720/tree"
+      },
+      "translation": {
+        "name": "John Barber \"The Griswold Vampire\"",
+        "knownFor": "житель Коннектикута, останки которого связаны с историей народных верований о вампирах",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "John Barber \"The Griswold Vampire\" — житель Коннектикута, останки которого связаны с историей народных верований о вампирах."
+        ],
+        "en": [
+          "John Barber \"The Griswold Vampire\" — Connecticut resident whose remains are associated with historical vampire beliefs."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 387,
+        "name": "John Billington",
+        "years": "1580–1630",
+        "knownFor": "Mayflower passenger and Plymouth Colony settler",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-FTA18300",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-FTA18300/tree"
+      },
+      "translation": {
+        "name": "Джон Биллингтон",
+        "knownFor": "пассажир «Мейфлауэра» и поселенец Плимутской колонии",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Джон Биллингтон — пассажир «Мейфлауэра» и поселенец Плимутской колонии."
+        ],
+        "en": [
+          "John Billington — Mayflower passenger and Plymouth Colony settler."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 388,
+        "name": "John Bunch",
+        "years": "1630–1704",
+        "knownFor": "seventeenth-century resident of colonial Virginia",
+        "type": "Y",
+        "group": "E",
+        "branch": "E-CTS10652",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/e-m96/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/E-CTS10652/tree"
+      },
+      "translation": {
+        "name": "Джон Банч",
+        "knownFor": "житель колониальной Виргинии XVII века",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Джон Банч — житель колониальной Виргинии XVII века."
+        ],
+        "en": [
+          "John Bunch — seventeenth-century resident of colonial Virginia."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 389,
+        "name": "John Cotton",
+        "years": "1584–1652",
+        "knownFor": "English Puritan minister who emigrated to New England",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-BY17725",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-BY17725/tree"
+      },
+      "translation": {
+        "name": "Джон Коттон",
+        "knownFor": "английский пуританский проповедник, переселившийся в Новую Англию",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Джон Коттон — английский пуританский проповедник, переселившийся в Новую Англию."
+        ],
+        "en": [
+          "John Cotton — English Puritan minister who emigrated to New England."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 390,
+        "name": "John Evans",
+        "years": "1804–1891",
+        "knownFor": "",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-A1289",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-A1289/tree"
+      },
+      "translation": {
+        "name": "John Evans",
+        "knownFor": "",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "John Evans (1804–1891)."
+        ],
+        "en": [
+          "John Evans (1804–1891)."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 391,
+        "name": "John Howland",
+        "years": "1598–1673",
+        "knownFor": "Mayflower passenger and Plymouth Colony settler",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-FTA35340",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-FTA35340/tree"
+      },
+      "translation": {
+        "name": "Джон Хауленд",
+        "knownFor": "пассажир «Мейфлауэра» и поселенец Плимутской колонии",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Джон Хауленд — пассажир «Мейфлауэра» и поселенец Плимутской колонии."
+        ],
+        "en": [
+          "John Howland — Mayflower passenger and Plymouth Colony settler."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 392,
+        "name": "John Smyer",
+        "years": "1740–1846",
+        "knownFor": "",
+        "type": "Y",
+        "group": "J",
+        "branch": "J-BY40935",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/j-m304/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/J-BY40935/tree"
+      },
+      "translation": {
+        "name": "John Smyer",
+        "knownFor": "",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "John Smyer (1740–1846)."
+        ],
+        "en": [
+          "John Smyer (1740–1846)."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 393,
+        "name": "Joshua ”Old Jock” Perkins",
+        "years": "1732–1801",
+        "knownFor": "Eighteenth-century settler associated with Virginia and Tennessee. His paternal lineage is studied in a surname DNA project.",
+        "type": "Y",
+        "group": "E",
+        "branch": "E-FT375579",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/e-m96/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/E-FT375579/tree"
+      },
+      "translation": {
+        "name": "Джошуа «Олд Джок» Перкинс",
+        "knownFor": "Поселенец XVIII века, связанный с Виргинией и Теннесси. Его мужская линия изучается в фамильном ДНК-проекте.",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Джошуа «Олд Джок» Перкинс — Поселенец XVIII века, связанный с Виргинией и Теннесси. Его мужская линия изучается в фамильном ДНК-проекте."
+        ],
+        "en": [
+          "Joshua ”Old Jock” Perkins — Eighteenth-century settler associated with Virginia and Tennessee. His paternal lineage is studied in a surname DNA project."
+        ],
+        "source": "https://www.familytreedna.com/groups/driggers/about"
+      }
+    },
+    {
+      "person": {
+        "id": 394,
+        "name": "Jörg Jenatsch",
+        "years": "1596–1639",
+        "knownFor": "Swiss political and military figure of the Thirty Years' War era",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-U152",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-U152/tree"
+      },
+      "translation": {
+        "name": "Йорг Йенач",
+        "knownFor": "швейцарский политический и военный деятель эпохи Тридцатилетней войны",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Йорг Йенач — швейцарский политический и военный деятель эпохи Тридцатилетней войны."
+        ],
+        "en": [
+          "Jörg Jenatsch — Swiss political and military figure of the Thirty Years' War era."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 395,
+        "name": "Katzenellenbogen Rabbinic Lineage",
+        "years": "1482–1565",
+        "knownFor": "Jewish rabbinic family lineage",
+        "type": "Y",
+        "group": "J",
+        "branch": "J-FT116671",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/j-m304/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/J-FT116671/tree"
+      },
+      "translation": {
+        "name": "Katzenellenbogen Rabbinic Lineage",
+        "knownFor": "еврейская раввинская семейная линия",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Katzenellenbogen Rabbinic Lineage — еврейская раввинская семейная линия."
+        ],
+        "en": [
+          "Katzenellenbogen Rabbinic Lineage — Jewish rabbinic family lineage."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 396,
+        "name": "Kellogg family",
+        "years": "1626",
+        "knownFor": "Kellogg family known from American history",
+        "type": "Y",
+        "group": "I",
+        "branch": "I-FTA24986",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/i-m170/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/I-FTA24986/tree"
+      },
+      "translation": {
+        "name": "Семья Келлог",
+        "knownFor": "семья Келлог, известная по американской истории",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Семья Келлог — семья Келлог, известная по американской истории."
+        ],
+        "en": [
+          "Kellogg family — Kellogg family known from American history."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 397,
+        "name": "Kit Carson",
+        "years": "1809–1868",
+        "knownFor": "American explorer, scout and guide",
+        "type": "Y",
+        "group": "I",
+        "branch": "I-FT18647",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/i-m170/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/I-FT18647/tree"
+      },
+      "translation": {
+        "name": "Кит Карсон",
+        "knownFor": "американский путешественник, разведчик и проводник",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Кит Карсон — американский путешественник, разведчик и проводник."
+        ],
+        "en": [
+          "Kit Carson — American explorer, scout and guide."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 398,
+        "name": "Kuikka-Koponen",
+        "years": "1833–1890",
+        "knownFor": "Finnish folk magician Aapeli Koponen, subject of numerous folk tales",
+        "type": "Y",
+        "group": "N",
+        "branch": "N-Y129871",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/n-m231/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/N-Y129871/tree"
+      },
+      "translation": {
+        "name": "Куйкка-Копонен",
+        "knownFor": "финский народный фокусник Аапели Копонен, герой многочисленных фольклорных рассказов",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Куйкка-Копонен — финский народный фокусник Аапели Копонен, герой многочисленных фольклорных рассказов."
+        ],
+        "en": [
+          "Kuikka-Koponen — Finnish folk magician Aapeli Koponen, subject of numerous folk tales."
+        ],
+        "source": "https://vaara.finna.fi/Record/vaarakirjastot.57792"
+      }
+    },
+    {
+      "person": {
+        "id": 399,
+        "name": "Lars Levi Læstadius",
+        "years": "1800–1861",
+        "knownFor": "Swedish Lutheran pastor and founder of the Laestadian movement",
+        "type": "Y",
+        "group": "R1a",
+        "branch": "R-YP4451",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-z282/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-YP4451/tree"
+      },
+      "translation": {
+        "name": "Ларс Леви Лестадиус",
+        "knownFor": "шведский лютеранский пастор, основатель лестадианского движения",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Ларс Леви Лестадиус — шведский лютеранский пастор, основатель лестадианского движения."
+        ],
+        "en": [
+          "Lars Levi Læstadius — Swedish Lutheran pastor and founder of the Laestadian movement."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 400,
+        "name": "Lee family",
+        "years": "1732",
+        "knownFor": "historical Lee family",
+        "type": "Y",
+        "group": "I",
+        "branch": "I-BY70495",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/i-m170/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/I-BY70495/tree"
+      },
+      "translation": {
+        "name": "Род Ли",
+        "knownFor": "исторический род Ли",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Род Ли — исторический род Ли."
+        ],
+        "en": [
+          "Lee family — historical Lee family."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 401,
+        "name": "Liangdao Man",
+        "years": "≈ 6240 BCE",
+        "knownFor": "individual known from an archaeological discovery on Liangdao Island",
+        "type": "Y",
+        "group": "O",
+        "branch": "O-CTS5726",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/o-m175/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/O-CTS5726/tree"
+      },
+      "translation": {
+        "name": "Liangdao Man",
+        "knownFor": "человек, известный по археологической находке на острове Ляндао",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Liangdao Man — человек, известный по археологической находке на острове Ляндао."
+        ],
+        "en": [
+          "Liangdao Man — individual known from an archaeological discovery on Liangdao Island."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 402,
+        "name": "Lilliesköld",
+        "years": "1654",
+        "knownFor": "Swedish noble family",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-BY16549",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-BY16549/tree"
+      },
+      "translation": {
+        "name": "Род Лилльешёльд",
+        "knownFor": "шведский дворянский род",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Род Лилльешёльд — шведский дворянский род."
+        ],
+        "en": [
+          "Lilliesköld — Swedish noble family."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 403,
+        "name": "Lu Xun (陸遜)",
+        "years": "183 CE – 245 CE",
+        "knownFor": "Chinese general and statesman of the Three Kingdoms period",
+        "type": "Y",
+        "group": "O",
+        "branch": "O-F3386",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/o-m175/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/O-F3386/tree"
+      },
+      "translation": {
+        "name": "Лу Сюнь",
+        "knownFor": "китайский военачальник и государственный деятель эпохи Троецарствия",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Лу Сюнь — китайский военачальник и государственный деятель эпохи Троецарствия."
+        ],
+        "en": [
+          "Lu Xun (陸遜) — Chinese general and statesman of the Three Kingdoms period."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 404,
+        "name": "Magnús Jónsson",
+        "years": "1430–1471",
+        "knownFor": "",
+        "type": "Y",
+        "group": "I",
+        "branch": "I-FTD21693",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/i-m170/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/I-FTD21693/tree"
+      },
+      "translation": {
+        "name": "Magnús Jónsson",
+        "knownFor": "",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Magnús Jónsson (1430–1471)."
+        ],
+        "en": [
+          "Magnús Jónsson (1430–1471)."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 405,
+        "name": "Manx Viking Ancestor",
+        "years": "≈ 830 CE",
+        "knownFor": "Viking Age individual associated with the Isle of Man",
+        "type": "Y",
+        "group": "R1a",
+        "branch": "R-BY30726",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-z282/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-BY30726/tree"
+      },
+      "translation": {
+        "name": "Manx Viking Ancestor",
+        "knownFor": "человек эпохи викингов, связанный с островом Мэн",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Manx Viking Ancestor — человек эпохи викингов, связанный с островом Мэн."
+        ],
+        "en": [
+          "Manx Viking Ancestor — Viking Age individual associated with the Isle of Man."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 406,
+        "name": "Marriner Wood Merrill",
+        "years": "1832–1906",
+        "knownFor": "American religious leader and apostle of the Church of Jesus Christ of Latter-day Saints",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-FT63039",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-FT63039/tree"
+      },
+      "translation": {
+        "name": "Marriner Wood Merrill",
+        "knownFor": "американский религиозный деятель, апостол Церкви Иисуса Христа Святых последних дней",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Marriner Wood Merrill — американский религиозный деятель, апостол Церкви Иисуса Христа Святых последних дней."
+        ],
+        "en": [
+          "Marriner Wood Merrill — American religious leader and apostle of the Church of Jesus Christ of Latter-day Saints."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 407,
+        "name": "Matthew Lowe",
+        "years": "1690–1760",
+        "knownFor": "",
+        "type": "Y",
+        "group": "J",
+        "branch": "J-L862",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/j-m304/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/J-L862/tree"
+      },
+      "translation": {
+        "name": "Matthew Lowe",
+        "knownFor": "",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Matthew Lowe (1690–1760)."
+        ],
+        "en": [
+          "Matthew Lowe (1690–1760)."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 408,
+        "name": "Matthias Calonius",
+        "years": "1738–1817",
+        "knownFor": "Finnish jurist and statesman",
+        "type": "Y",
+        "group": "I",
+        "branch": "I-A6182",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/i-m170/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/I-A6182/tree"
+      },
+      "translation": {
+        "name": "Маттиас Калониус",
+        "knownFor": "финский юрист и государственный деятель",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Маттиас Калониус — финский юрист и государственный деятель."
+        ],
+        "en": [
+          "Matthias Calonius — Finnish jurist and statesman."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 409,
+        "name": "Mayflower Fuller Brothers",
+        "years": "1575–1633",
+        "knownFor": "Fuller brothers who participated in the Mayflower migration",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-Y85916",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-Y85916/tree"
+      },
+      "translation": {
+        "name": "Mayflower Fuller Brothers",
+        "knownFor": "братья Фуллер, участники переселения на «Мейфлауэре»",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Mayflower Fuller Brothers — братья Фуллер, участники переселения на «Мейфлауэре»."
+        ],
+        "en": [
+          "Mayflower Fuller Brothers — Fuller brothers who participated in the Mayflower migration."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 410,
+        "name": "Miler Magrath",
+        "years": "1523–1622",
+        "knownFor": "Irish churchman and Archbishop of Cashel",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-FTC15936",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-FTC15936/tree"
+      },
+      "translation": {
+        "name": "Майлер Маграт",
+        "knownFor": "ирландский церковный деятель, архиепископ Кашела",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Майлер Маграт — ирландский церковный деятель, архиепископ Кашела."
+        ],
+        "en": [
+          "Miler Magrath — Irish churchman and Archbishop of Cashel."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 411,
+        "name": "Motala Man",
+        "years": "≈ 5650 BCE",
+        "knownFor": "Mesolithic individual known from archaeological discoveries at Motala",
+        "type": "Y",
+        "group": "I",
+        "branch": "I-L596",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/i-m170/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/I-L596/tree"
+      },
+      "translation": {
+        "name": "Motala Man",
+        "knownFor": "человек мезолитической эпохи, известный по находкам в Мотале",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Motala Man — человек мезолитической эпохи, известный по находкам в Мотале."
+        ],
+        "en": [
+          "Motala Man — Mesolithic individual known from archaeological discoveries at Motala."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 412,
+        "name": "Nguyễn Sư Mạnh",
+        "years": "1458–1540",
+        "knownFor": "Vietnamese statesman and diplomat who led an embassy to Ming China",
+        "type": "Y",
+        "group": "D",
+        "branch": "D-FTF4",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/d-m174/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/D-FTF4/tree"
+      },
+      "translation": {
+        "name": "Нгуен Шы Мань",
+        "knownFor": "вьетнамский государственный деятель и дипломат, возглавлявший посольство в Китай эпохи Мин",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Нгуен Шы Мань — вьетнамский государственный деятель и дипломат.",
+          "В 1500 году возглавил посольство в Китай династии Мин."
+        ],
+        "en": [
+          "Nguyễn Sư Mạnh was a Vietnamese statesman and diplomat.",
+          "In 1500, he led an embassy to Ming China."
+        ],
+        "source": "https://giaoducthoidai.vn/nguoi-duy-nhat-duoc-phong-luong-quoc-thuong-thu-post500343.html"
+      }
+    },
+    {
+      "person": {
+        "id": 413,
+        "name": "O'Conor House",
+        "years": "1088",
+        "knownFor": "Irish royal dynasty that ruled Connacht",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-BY18115",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-BY18115/tree"
+      },
+      "translation": {
+        "name": "Дом О’Конор",
+        "knownFor": "ирландская королевская династия, правившая в Коннахте",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Дом О’Конор — ирландская королевская династия, правившая в Коннахте."
+        ],
+        "en": [
+          "O'Conor House — Irish royal dynasty that ruled Connacht."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 414,
+        "name": "Patrick Henry",
+        "years": "1736–1799",
+        "knownFor": "American politician and orator of the Revolutionary era",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-M269",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m207/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-M269/tree"
+      },
+      "translation": {
+        "name": "Патрик Генри",
+        "knownFor": "американский политик и оратор эпохи Войны за независимость",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Патрик Генри — американский политик и оратор эпохи Войны за независимость."
+        ],
+        "en": [
+          "Patrick Henry — American politician and orator of the Revolutionary era."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 415,
+        "name": "Peder Winstrup",
+        "years": "1605–1679",
+        "knownFor": "seventeenth-century Lutheran bishop of Lund",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-BY54766",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-BY54766/tree"
+      },
+      "translation": {
+        "name": "Педер Винструп",
+        "knownFor": "лютеранский епископ Лунда XVII века",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Педер Винструп — лютеранский епископ Лунда XVII века."
+        ],
+        "en": [
+          "Peder Winstrup — seventeenth-century Lutheran bishop of Lund."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 416,
+        "name": "Pedro Cota da Malha",
+        "years": "1530–1590",
+        "knownFor": "historical resident of Terceira in the Azores",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-BY46071",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-BY46071/tree"
+      },
+      "translation": {
+        "name": "Педру Кота да Малья",
+        "knownFor": "исторический житель острова Терсейра на Азорах",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Педру Кота да Малья — исторический житель острова Терсейра на Азорах."
+        ],
+        "en": [
+          "Pedro Cota da Malha — historical resident of Terceira in the Azores."
+        ],
+        "source": "https://www.ancestry.com/genealogy/records/pedro-cota-da-malha-24-29pzwvm"
+      }
+    },
+    {
+      "person": {
+        "id": 417,
+        "name": "Peter Gunnarsson Rambo",
+        "years": "1611–1698",
+        "knownFor": "Swedish settler in the colony of New Sweden",
+        "type": "Y",
+        "group": "R1a",
+        "branch": "R-BY27440",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-z282/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-BY27440/tree"
+      },
+      "translation": {
+        "name": "Петер Гуннарссон Рамбо",
+        "knownFor": "шведский переселенец в колонию Новая Швеция",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Петер Гуннарссон Рамбо — шведский переселенец в колонию Новая Швеция."
+        ],
+        "en": [
+          "Peter Gunnarsson Rambo — Swedish settler in the colony of New Sweden."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 418,
+        "name": "Petter Dass",
+        "years": "1647–1707",
+        "knownFor": "Norwegian poet and Lutheran pastor",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-FGC28635",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-FGC28635/tree"
+      },
+      "translation": {
+        "name": "Петтер Дасс",
+        "knownFor": "норвежский поэт и лютеранский пастор",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Петтер Дасс — норвежский поэт и лютеранский пастор."
+        ],
+        "en": [
+          "Petter Dass — Norwegian poet and Lutheran pastor."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 419,
+        "name": "Pierre Terrail",
+        "years": "1476–1524",
+        "knownFor": "French knight known as Bayard",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-M269",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m207/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-M269/tree"
+      },
+      "translation": {
+        "name": "Пьер Террайль де Баярд",
+        "knownFor": "французский рыцарь, известный как Баярд",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Пьер Террайль де Баярд — французский рыцарь, известный как Баярд."
+        ],
+        "en": [
+          "Pierre Terrail — French knight known as Bayard."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 420,
+        "name": "Pratt Brothers",
+        "years": "1807–1881",
+        "knownFor": "Pratt brothers, figures in the early Latter-day Saint movement",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-Z149",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-Z149/tree"
+      },
+      "translation": {
+        "name": "Братья Пратт",
+        "knownFor": "братья Пратт, деятели ранней истории движения Святых последних дней",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Братья Пратт — братья Пратт, деятели ранней истории движения Святых последних дней."
+        ],
+        "en": [
+          "Pratt Brothers — Pratt brothers, figures in the early Latter-day Saint movement."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 421,
+        "name": "Private John Pumphrey",
+        "years": "1762–1780",
+        "knownFor": "private soldier of the American Revolutionary era",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-FTH53428",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-FTH53428/tree"
+      },
+      "translation": {
+        "name": "Private John Pumphrey",
+        "knownFor": "рядовой военнослужащий эпохи Американской революции",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Private John Pumphrey — рядовой военнослужащий эпохи Американской революции."
+        ],
+        "en": [
+          "Private John Pumphrey — private soldier of the American Revolutionary era."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 422,
+        "name": "Qajar Shah dynasty",
+        "years": "1789",
+        "knownFor": "Qajar dynasty that ruled Iran",
+        "type": "Y",
+        "group": "J",
+        "branch": "J-FTA79725",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/j-m304/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/J-FTA79725/tree"
+      },
+      "translation": {
+        "name": "Династия Каджаров",
+        "knownFor": "династия Каджаров, правившая Ираном",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Династия Каджаров — династия Каджаров, правившая Ираном."
+        ],
+        "en": [
+          "Qajar Shah dynasty — Qajar dynasty that ruled Iran."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 423,
+        "name": "Rahmah ibn Jabir al-Jalhami",
+        "years": "1760–1826",
+        "knownFor": "Arab naval leader and corsair in the Persian Gulf",
+        "type": "Y",
+        "group": "E",
+        "branch": "E-BY6700",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/e-m96/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/E-BY6700/tree"
+      },
+      "translation": {
+        "name": "Рахма ибн Джабир аль-Джалахима",
+        "knownFor": "арабский морской военачальник и корсар Персидского залива",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Рахма ибн Джабир аль-Джалахима — арабский морской военачальник и корсар Персидского залива."
+        ],
+        "en": [
+          "Rahmah ibn Jabir al-Jalhami — Arab naval leader and corsair in the Persian Gulf."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 424,
+        "name": "Reenstierna family",
+        "years": "1672",
+        "knownFor": "historical Swedish noble family",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-FGC8507",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-FGC8507/tree"
+      },
+      "translation": {
+        "name": "Reenstierna family",
+        "knownFor": "шведский исторический дворянский род",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Reenstierna family — шведский исторический дворянский род."
+        ],
+        "en": [
+          "Reenstierna family — historical Swedish noble family."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 425,
+        "name": "Rev. Francis Doughty",
+        "years": "1616–1670",
+        "knownFor": "Protestant minister in colonial North America",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-FGC59779",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-FGC59779/tree"
+      },
+      "translation": {
+        "name": "Фрэнсис Даути",
+        "knownFor": "протестантский проповедник в колониальной Северной Америке",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Фрэнсис Даути — протестантский проповедник в колониальной Северной Америке."
+        ],
+        "en": [
+          "Rev. Francis Doughty — Protestant minister in colonial North America."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 426,
+        "name": "Richard de Percy",
+        "years": "1170–1244",
+        "knownFor": "English baron involved in the events surrounding Magna Carta",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-FTA59435",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-FTA59435/tree"
+      },
+      "translation": {
+        "name": "Ричард де Перси",
+        "knownFor": "английский барон, один из участников событий вокруг Великой хартии вольностей",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Ричард де Перси — английский барон, один из участников событий вокруг Великой хартии вольностей."
+        ],
+        "en": [
+          "Richard de Percy — English baron involved in the events surrounding Magna Carta."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 427,
+        "name": "Rothschild family",
+        "years": "1744–1812",
+        "knownFor": "European banking dynasty founded by Mayer Amschel Rothschild",
+        "type": "Y",
+        "group": "J",
+        "branch": "J-Y23457",
+        "method": "Discover placement; surname project also reports J-Y23161, precise genealogical connection not independently verified",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/j-m304/#notable",
+          "https://www.familytreedna.com/public/Rothschild?iframe=ydna-results-overview"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/J-Y23457/tree",
+        "candidateBranch": "J-Y23161"
+      },
+      "translation": {
+        "name": "Род Ротшильдов",
+        "knownFor": "европейская банковская династия, основанная Майером Амшелем Ротшильдом",
+        "method": "ветвь Discover; в фамильном проекте также указан J-Y23161, точная родственная связь отдельно не проверена",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Род Ротшильдов — европейская банковская династия, основанная Майером Амшелем Ротшильдом."
+        ],
+        "en": [
+          "Rothschild family — European banking dynasty founded by Mayer Amschel Rothschild."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 428,
+        "name": "Rothwell family",
+        "years": "1400",
+        "knownFor": "historical Rothwell family",
+        "type": "Y",
+        "group": "I",
+        "branch": "I-FGC12097",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/i-m170/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/I-FGC12097/tree"
+      },
+      "translation": {
+        "name": "Rothwell family",
+        "knownFor": "исторический род Ротвелл",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Rothwell family — исторический род Ротвелл."
+        ],
+        "en": [
+          "Rothwell family — historical Rothwell family."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 429,
+        "name": "Rurik dynasty",
+        "years": "830 CE",
+        "knownFor": "medieval princely dynasty of Rus'",
+        "type": "Y",
+        "group": "N",
+        "branch": "N-Y10931",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/n-m231/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/N-Y10931/tree"
+      },
+      "translation": {
+        "name": "Династия Рюриковичей",
+        "knownFor": "средневековая княжеская династия Руси",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Династия Рюриковичей — средневековая княжеская династия Руси."
+        ],
+        "en": [
+          "Rurik dynasty — medieval princely dynasty of Rus'."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 430,
+        "name": "Saint Henry",
+        "years": "973 CE – 1024",
+        "knownFor": "Henry II, Holy Roman Emperor",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-OTTO1",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-OTTO1/tree"
+      },
+      "translation": {
+        "name": "Генрих II Святой",
+        "knownFor": "Генрих II, император Священной Римской империи",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Генрих II Святой — Генрих II, император Священной Римской империи."
+        ],
+        "en": [
+          "Saint Henry — Henry II, Holy Roman Emperor."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 431,
+        "name": "Samuel \"Black Sam\" Bellamy",
+        "years": "1689–1717",
+        "knownFor": "English pirate known as Black Sam",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-FGC14126",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-FGC14126/tree"
+      },
+      "translation": {
+        "name": "Сэмюэл Беллами",
+        "knownFor": "английский пират, известный под прозвищем Чёрный Сэм",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Сэмюэл Беллами — английский пират, известный под прозвищем Чёрный Сэм."
+        ],
+        "en": [
+          "Samuel \"Black Sam\" Bellamy — English pirate known as Black Sam."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 432,
+        "name": "Samuel Wardwell",
+        "years": "1643–1692",
+        "knownFor": "Massachusetts resident executed during the Salem witch trials",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-BY153021",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-BY153021/tree"
+      },
+      "translation": {
+        "name": "Сэмюэл Уордвелл",
+        "knownFor": "житель Массачусетса, казнённый во время Салемского процесса над ведьмами",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Сэмюэл Уордвелл — житель Массачусетса, казнённый во время Салемского процесса над ведьмами."
+        ],
+        "en": [
+          "Samuel Wardwell — Massachusetts resident executed during the Salem witch trials."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 433,
+        "name": "Sayyid Ajjal",
+        "years": "1211–1279",
+        "knownFor": "Yuan dynasty statesman who governed Yunnan",
+        "type": "Y",
+        "group": "L",
+        "branch": "L-M76",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/l-m20/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/L-M76/tree"
+      },
+      "translation": {
+        "name": "Сайид Аджалл",
+        "knownFor": "государственный деятель империи Юань, управлявший провинцией Юньнань",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Сайид Аджалл — государственный деятель империи Юань, управлявший провинцией Юньнань."
+        ],
+        "en": [
+          "Sayyid Ajjal — Yuan dynasty statesman who governed Yunnan."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 434,
+        "name": "Segorbe Giant",
+        "years": "≈ 1050",
+        "knownFor": "individual known from an archaeological discovery at Segorbe",
+        "type": "Y",
+        "group": "E",
+        "branch": "E-L19",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/e-m96/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/E-L19/tree"
+      },
+      "translation": {
+        "name": "Segorbe Giant",
+        "knownFor": "человек, известный по археологической находке в Сегорбе",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Segorbe Giant — человек, известный по археологической находке в Сегорбе."
+        ],
+        "en": [
+          "Segorbe Giant — individual known from an archaeological discovery at Segorbe."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 435,
+        "name": "Shpoler Zeida",
+        "years": "1725–1811",
+        "knownFor": "Hasidic spiritual leader known as the Shpoler Zeide",
+        "type": "Y",
+        "group": "R1a",
+        "branch": "R-FT306415",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m417/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-FT306415/tree"
+      },
+      "translation": {
+        "name": "Шполер Зейде",
+        "knownFor": "хасидский духовный наставник, известный как Шполер Зейде",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Шполер Зейде — хасидский духовный наставник, известный как Шполер Зейде."
+        ],
+        "en": [
+          "Shpoler Zeida — Hasidic spiritual leader known as the Shpoler Zeide."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 436,
+        "name": "Sigurður Arason",
+        "years": "1678–1704",
+        "knownFor": "historical resident of Iceland",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-FTF101",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-FTF101/tree"
+      },
+      "translation": {
+        "name": "Сигюрдюр Арасон",
+        "knownFor": "исторический житель Исландии",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Сигюрдюр Арасон — исторический житель Исландии."
+        ],
+        "en": [
+          "Sigurður Arason — historical resident of Iceland."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 437,
+        "name": "Sir Ferdinando Wenman",
+        "years": "1576–1610",
+        "knownFor": "English knight of the late sixteenth and early seventeenth centuries",
+        "type": "Y",
+        "group": "I",
+        "branch": "I-S63",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/i-m170/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/I-S63/tree"
+      },
+      "translation": {
+        "name": "Sir Ferdinando Wenman",
+        "knownFor": "английский рыцарь конца XVI — начала XVII века",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Sir Ferdinando Wenman — английский рыцарь конца XVI — начала XVII века."
+        ],
+        "en": [
+          "Sir Ferdinando Wenman — English knight of the late sixteenth and early seventeenth centuries."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 438,
+        "name": "Sir John Coe",
+        "years": "1340–1415",
+        "knownFor": "",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-FTB15698",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-FTB15698/tree"
+      },
+      "translation": {
+        "name": "Sir John Coe",
+        "knownFor": "",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Sir John Coe (1340–1415)."
+        ],
+        "en": [
+          "Sir John Coe (1340–1415)."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 439,
+        "name": "Sir John Stewart (of Bonkyll)",
+        "years": "1246–1298",
+        "knownFor": "Scottish knight of the Stewart family",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-S781",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-S781/tree"
+      },
+      "translation": {
+        "name": "Джон Стюарт из Бонкила",
+        "knownFor": "шотландский рыцарь из рода Стюартов",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Джон Стюарт из Бонкила — шотландский рыцарь из рода Стюартов."
+        ],
+        "en": [
+          "Sir John Stewart (of Bonkyll) — Scottish knight of the Stewart family."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 440,
+        "name": "Slede Dall family",
+        "years": "1500",
+        "knownFor": "historical Slede Dall family",
+        "type": "Y",
+        "group": "I",
+        "branch": "I-JN65",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/i-m170/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/I-JN65/tree"
+      },
+      "translation": {
+        "name": "Slede Dall family",
+        "knownFor": "исторический род Сле́де-Далл",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Slede Dall family — исторический род Сле́де-Далл."
+        ],
+        "en": [
+          "Slede Dall family — historical Slede Dall family."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 441,
+        "name": "Slonk Hill man",
+        "years": "≈ 290 BCE",
+        "knownFor": "individual known from an archaeological discovery at Slonk Hill",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-CTS4528",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-CTS4528/tree"
+      },
+      "translation": {
+        "name": "Slonk Hill man",
+        "knownFor": "человек, известный по археологической находке на Слонк-Хилл",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Slonk Hill man — человек, известный по археологической находке на Слонк-Хилл."
+        ],
+        "en": [
+          "Slonk Hill man — individual known from an archaeological discovery at Slonk Hill."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 442,
+        "name": "Stephen Hopkins",
+        "years": "1581–1644",
+        "knownFor": "Mayflower passenger who previously took part in the colonization of Virginia",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-FGC71615",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-FGC71615/tree"
+      },
+      "translation": {
+        "name": "Стивен Хопкинс",
+        "knownFor": "пассажир «Мейфлауэра», ранее участвовавший в колонизации Виргинии",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Стивен Хопкинс — пассажир «Мейфлауэра», ранее участвовавший в колонизации Виргинии."
+        ],
+        "en": [
+          "Stephen Hopkins — Mayflower passenger who previously took part in the colonization of Virginia."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 443,
+        "name": "Sverresborg Well Man",
+        "years": "≈ 1200",
+        "knownFor": "individual whose remains were discovered in a well at medieval Sverresborg Castle",
+        "type": "Y",
+        "group": "I",
+        "branch": "I-A8581",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/i-m170/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/I-A8581/tree"
+      },
+      "translation": {
+        "name": "Sverresborg Well Man",
+        "knownFor": "человек, останки которого обнаружены в колодце средневекового замка Сверресборг",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Sverresborg Well Man — человек, останки которого обнаружены в колодце средневекового замка Сверресборг."
+        ],
+        "en": [
+          "Sverresborg Well Man — individual whose remains were discovered in a well at medieval Sverresborg Castle."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 444,
+        "name": "The Jewish priesthood (Cohanim) lineage",
+        "years": "≈ 700 BCE",
+        "knownFor": "traditional hereditary lineage of the Jewish priesthood",
+        "type": "Y",
+        "group": "J",
+        "branch": "J-Z18271",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/j-m304/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/J-Z18271/tree"
+      },
+      "translation": {
+        "name": "Коэны",
+        "knownFor": "традиционная наследственная линия еврейского священства",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Коэны — традиционная наследственная линия еврейского священства."
+        ],
+        "en": [
+          "The Jewish priesthood (Cohanim) lineage — traditional hereditary lineage of the Jewish priesthood."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 445,
+        "name": "Theo the Pipe Smoker",
+        "years": "1790–1820",
+        "knownFor": "historical Basel resident known as Theo the Pipe Smoker",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-BY126769",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-BY126769/tree"
+      },
+      "translation": {
+        "name": "Theo the Pipe Smoker",
+        "knownFor": "исторический житель Базеля, известный как курильщик трубки Тео",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Theo the Pipe Smoker — исторический житель Базеля, известный как курильщик трубки Тео."
+        ],
+        "en": [
+          "Theo the Pipe Smoker — historical Basel resident known as Theo the Pipe Smoker."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 446,
+        "name": "Thomas Powys",
+        "years": "1649–1719",
+        "knownFor": "English lawyer and statesman",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-FT287223",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-FT287223/tree"
+      },
+      "translation": {
+        "name": "Томас Поуис",
+        "knownFor": "английский юрист и государственный деятель",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Томас Поуис — английский юрист и государственный деятель."
+        ],
+        "en": [
+          "Thomas Powys — English lawyer and statesman."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 447,
+        "name": "Thomas Rogers",
+        "years": "1571–1621",
+        "knownFor": "Mayflower passenger and Plymouth Colony settler",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-FT260099",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-FT260099/tree"
+      },
+      "translation": {
+        "name": "Томас Роджерс",
+        "knownFor": "пассажир «Мейфлауэра» и поселенец Плимутской колонии",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Томас Роджерс — пассажир «Мейфлауэра» и поселенец Плимутской колонии."
+        ],
+        "en": [
+          "Thomas Rogers — Mayflower passenger and Plymouth Colony settler."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 448,
+        "name": "Tutankhamun",
+        "years": "1341–1323 BCE",
+        "knownFor": "ancient Egyptian pharaoh of the Eighteenth Dynasty",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-M343",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m207/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-M343/tree"
+      },
+      "translation": {
+        "name": "Тутанхамон",
+        "knownFor": "древнеегипетский фараон XVIII династии",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Тутанхамон — древнеегипетский фараон XVIII династии."
+        ],
+        "en": [
+          "Tutankhamun — ancient Egyptian pharaoh of the Eighteenth Dynasty."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 449,
+        "name": "Ulises Francisco Espaillat",
+        "years": "1823–1878",
+        "knownFor": "Dominican writer, politician and president of the Dominican Republic",
+        "type": "Y",
+        "group": "G",
+        "branch": "G-FTE24482",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/g-m201/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/G-FTE24482/tree"
+      },
+      "translation": {
+        "name": "Улисес Франсиско Эспайльят",
+        "knownFor": "доминиканский писатель и политик, президент Доминиканской Республики",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Улисес Франсиско Эспайльят — доминиканский писатель и политик, президент Доминиканской Республики."
+        ],
+        "en": [
+          "Ulises Francisco Espaillat — Dominican writer, politician and president of the Dominican Republic."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 450,
+        "name": "Uí Briúin",
+        "years": "350 CE",
+        "knownFor": "Irish dynastic group associated with Connacht",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-A259",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-A259/tree"
+      },
+      "translation": {
+        "name": "Уи Бриуйн",
+        "knownFor": "ирландская династическая группа, связанная с Коннахтом",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Уи Бриуйн — ирландская династическая группа, связанная с Коннахтом."
+        ],
+        "en": [
+          "Uí Briúin — Irish dynastic group associated with Connacht."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 451,
+        "name": "Verdun family",
+        "years": "≈ 1100",
+        "knownFor": "historical Verdun family",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-FT66305",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-FT66305/tree"
+      },
+      "translation": {
+        "name": "Verdun family",
+        "knownFor": "исторический род Верден",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Verdun family — исторический род Верден."
+        ],
+        "en": [
+          "Verdun family — historical Verdun family."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 452,
+        "name": "Vistegutten",
+        "years": "≈ 6150 BCE",
+        "knownFor": "Stone Age individual whose remains were found in Viste Cave in Norway",
+        "type": "Y",
+        "group": "I",
+        "branch": "I-M423",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/i-m170/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/I-M423/tree"
+      },
+      "translation": {
+        "name": "Vistegutten",
+        "knownFor": "человек каменного века, останки которого найдены в пещере Висте в Норвегии",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Vistegutten — человек каменного века, останки которого найдены в пещере Висте в Норвегии."
+        ],
+        "en": [
+          "Vistegutten — Stone Age individual whose remains were found in Viste Cave in Norway."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 453,
+        "name": "Wilford Woodruff",
+        "years": "1807–1898",
+        "knownFor": "American religious leader and fourth president of the Church of Jesus Christ of Latter-day Saints",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-FT247085",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-FT247085/tree"
+      },
+      "translation": {
+        "name": "Уилфорд Вудрафф",
+        "knownFor": "американский религиозный деятель, четвёртый президент Церкви Иисуса Христа Святых последних дней",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Уилфорд Вудрафф — американский религиозный деятель, четвёртый президент Церкви Иисуса Христа Святых последних дней."
+        ],
+        "en": [
+          "Wilford Woodruff — American religious leader and fourth president of the Church of Jesus Christ of Latter-day Saints."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 454,
+        "name": "William Farrar",
+        "years": "1583–1637",
+        "knownFor": "English settler in colonial Virginia",
+        "type": "Y",
+        "group": "R1a",
+        "branch": "R-YP5905",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m417/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-YP5905/tree"
+      },
+      "translation": {
+        "name": "Уильям Фаррар",
+        "knownFor": "английский переселенец в колониальную Виргинию",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Уильям Фаррар — английский переселенец в колониальную Виргинию."
+        ],
+        "en": [
+          "William Farrar — English settler in colonial Virginia."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 455,
+        "name": "William White",
+        "years": "1587–1621",
+        "knownFor": "Mayflower passenger and Plymouth Colony settler",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-FTC28001",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-FTC28001/tree"
+      },
+      "translation": {
+        "name": "Уильям Уайт",
+        "knownFor": "пассажир «Мейфлауэра» и поселенец Плимутской колонии",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Уильям Уайт — пассажир «Мейфлауэра» и поселенец Плимутской колонии."
+        ],
+        "en": [
+          "William White — Mayflower passenger and Plymouth Colony settler."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 456,
+        "name": "Younger Brothers Gang",
+        "years": "1844–1916",
+        "knownFor": "American outlaw group known for the Younger brothers' involvement in the James gang",
+        "type": "Y",
+        "group": "J",
+        "branch": "J-BY56545",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/j-m304/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/J-BY56545/tree"
+      },
+      "translation": {
+        "name": "Банда братьев Янгер",
+        "knownFor": "американская группа преступников, известная участием братьев Янгер в банде Джеймса",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Банда братьев Янгер — американская группа преступников, известная участием братьев Янгер в банде Джеймса."
+        ],
+        "en": [
+          "Younger Brothers Gang — American outlaw group known for the Younger brothers' involvement in the James gang."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 457,
+        "name": "Yuya",
+        "years": "1390–1374 BCE",
+        "knownFor": "ancient Egyptian official of the Eighteenth Dynasty and father of Queen Tiye",
+        "type": "Y",
+        "group": "G",
+        "branch": "G-P15",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/g-m201/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/G-P15/tree"
+      },
+      "translation": {
+        "name": "Юя",
+        "knownFor": "древнеегипетский сановник XVIII династии, отец царицы Тии",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Юя — древнеегипетский сановник XVIII династии, отец царицы Тии."
+        ],
+        "en": [
+          "Yuya — ancient Egyptian official of the Eighteenth Dynasty and father of Queen Tiye."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 458,
+        "name": "Zachary Macaulay",
+        "years": "1768–1838",
+        "knownFor": "British activist and opponent of the slave trade",
+        "type": "Y",
+        "group": "R1b",
+        "branch": "R-BY95766",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m269/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-BY95766/tree"
+      },
+      "translation": {
+        "name": "Закари Маколей",
+        "knownFor": "британский общественный деятель и противник работорговли",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Закари Маколей — британский общественный деятель и противник работорговли."
+        ],
+        "en": [
+          "Zachary Macaulay — British activist and opponent of the slave trade."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 459,
+        "name": "Zebulon Pike",
+        "years": "1779–1813",
+        "knownFor": "American soldier and explorer who led expeditions westward",
+        "type": "Y",
+        "group": "R1a",
+        "branch": "R-YP5462",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m417/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-YP5462/tree"
+      },
+      "translation": {
+        "name": "Зебулон Пайк",
+        "knownFor": "американский военный и исследователь, руководивший экспедициями на запад",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Зебулон Пайк — американский военный и исследователь, руководивший экспедициями на запад."
+        ],
+        "en": [
+          "Zebulon Pike — American soldier and explorer who led expeditions westward."
+        ],
+        "source": null
+      }
+    },
+    {
+      "person": {
+        "id": 460,
+        "name": "Árpád dynasty",
+        "years": "845 CE – 1301",
+        "knownFor": "medieval ruling dynasty of Hungary",
+        "type": "Y",
+        "group": "R1a",
+        "branch": "R-ARP11",
+        "method": "FTDNA Discover notable placement; individual basis not specified here",
+        "sample": "",
+        "status": "reported",
+        "source": "FTDNAStat",
+        "urls": [
+          "https://ftdnastat.github.io/en/clade/r-m417/#notable"
+        ],
+        "treeUrl": "https://discover.familytreedna.com/y-dna/R-ARP11/tree"
+      },
+      "translation": {
+        "name": "Династия Арпадов",
+        "knownFor": "венгерская правящая династия эпохи Средневековья",
+        "method": "Размещение в FTDNA Discover; основание для конкретной записи не указано",
+        "sample": "",
+        "status": "указано в источнике"
+      },
+      "biography": {
+        "ru": [
+          "Династия Арпадов — венгерская правящая династия эпохи Средневековья."
+        ],
+        "en": [
+          "Árpád dynasty — medieval ruling dynasty of Hungary."
         ],
         "source": null
       }
