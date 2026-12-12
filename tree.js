@@ -1,5 +1,5 @@
 import {compareTreeNodes} from './tree-order.js';
-import {paths,labels,version} from './tree-paths.js';
+import {paths,labels,version} from './tree-paths.js?v=2';
 import {buildCatalogTree} from './tree-model.js';
 const rows=window.HAPLO_DISPLAY_RECORDS||[],translations=window.HAPLO_TRANSLATIONS||{ru:{},en:{}};
 const canvas=document.querySelector('#tree-canvas'),query=document.querySelector('#tree-search'),tooltip=document.querySelector('#person-tooltip');

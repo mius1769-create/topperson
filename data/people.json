@@ -6499,13 +6499,14 @@
     "knownFor": "reproductive physiologist",
     "type": "Y",
     "group": "E",
-    "branch": "E-Y446694",
+    "branch": "E-FT41690",
     "method": "reported descendant prediction",
     "sample": "",
     "status": "reported",
     "source": "Forum attribution (secondary)",
     "urls": [
-      "https://forum.molgen.org/index.php?topic=1473.75"
+      "https://forum.molgen.org/index.php?topic=1473.75",
+      "https://www.yfull.com/tree/E-FT41690/"
     ]
   },
   {
@@ -7235,13 +7236,14 @@
     "knownFor": "wrestler",
     "type": "Y",
     "group": "J",
-    "branch": "J-Y234046",
+    "branch": "J-Z39975",
     "method": "published attribution; not necessarily a personal test",
     "sample": "",
     "status": "reported",
     "source": "Published attribution",
     "urls": [
-      "https://aadna.ru/mahov/"
+      "https://aadna.ru/mahov/",
+      "https://www.yfull.com/tree/J-Z39975/"
     ]
   },
   {
@@ -7619,13 +7621,14 @@
     "knownFor": "entrepreneur and media investor",
     "type": "Y",
     "group": "I2",
-    "branch": "I2a2a1b",
+    "branch": "I-S6596",
     "method": "personal test at Academy of DNA Genealogy, reported by curator",
     "sample": "",
     "status": "reported",
     "source": "Curator attribution",
     "urls": [
-      "https://dna-academy.ru/"
+      "https://dna-academy.ru/",
+      "https://ftdnastat.github.io/en/clade/i-s11003/"
     ]
   }
 ]
