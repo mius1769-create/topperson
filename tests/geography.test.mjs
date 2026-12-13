@@ -59,3 +59,14 @@ test('expanded map includes people without portraits and leaves unresolved place
  const code=fs.readFileSync(new URL('../catalog.js',import.meta.url),'utf8');
  assert.ok(code.includes('mapPersonCard(p,null)'));
 });
+
+import {mapYears,formatMapYear} from '../map-core.js';
+test('map chronology includes unmapped prehistoric catalog entries and full BCE years',()=>{
+ assert.equal(birthYear('c. 35000 BCE'),-35000);
+ assert.equal(birthYear('† 1146'),null);
+ assert.equal(birthYear('168?–1751'),null);
+ assert.deepEqual(mapYears([{years:'c. 35000 BCE'},{years:'941 CE – 1014'},{years:'b. 1948'}],2026),[-35000,941,1948,2026]);
+ assert.match(formatMapYear(-35000,'ru'),/до н. э./);
+ assert.ok(matchesMap({years:'c. 3300–3250 BCE'},{en:'Place'},{until:-3000}));
+ assert.equal(matchesMap({years:'c. 3300–3250 BCE'},{en:'Place'},{until:-3400}),false);
+});

@@ -1,9 +1,17 @@
 // Pure helpers: birth-year filtering, map grouping and deterministic pixel clustering.
 export function birthYear(years){
  const s=String(years||'').trim();
- if(/\b(?:century|c\.)\s*$|век|вв\./iu.test(s)||/^d\./i.test(s))return null;
- const n=s.match(/\d{3,4}/);if(!n)return null;
+ if(/\b(?:century|c\.)\s*$|век|вв\./iu.test(s)||/^(?:d\.|†|умер)/i.test(s))return null;
+ const n=s.match(/\d{1,5}(?![\d?])/);if(!n||/\d\?/.test(s)||Number(n[0])===0)return null;
  return /BCE|BC\b|до\s*н\.?\s*э/iu.test(s)?-Number(n[0]):Number(n[0]);
+}
+// Discrete catalog dates keep modern years navigable even with prehistoric records.
+export function mapYears(records,now=new Date().getFullYear()){
+ return [...new Set([...records.map(p=>birthYear(p.years)).filter(y=>y!==null&&y<=now),now])].sort((a,b)=>a-b);
+}
+export function formatMapYear(year,lang='ru'){
+ const n=Math.abs(year).toLocaleString(lang==='ru'?'ru-RU':'en-US');
+ return year<0?n+(lang==='ru'?' до н. э.':' BCE'):n;
 }
 // Map legend is a broad grouping, never a change to the original DNA record.
 export function mapGroupName(p){

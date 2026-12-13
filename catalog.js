@@ -4,7 +4,7 @@ const mapMode=view==='map';
 // Keep old collection bookmarks working by showing the people catalog.
 if(view==='collections'){const url=new URL(location.href);url.searchParams.delete('view');history.replaceState(null,'',url);}
 import {places} from './map-places.js?v=map-coverage-6';
-import {birthYear,groupKey,groupColor,countryKey,countryName,matchesMap,clusterPoints,mapDnaMode,clusterGroups,mapGroupName} from './map-core.js?v=map-coverage-6';
+import {birthYear,groupKey,groupColor,countryKey,countryName,matchesMap,clusterPoints,mapDnaMode,clusterGroups,mapGroupName,mapYears,formatMapYear} from './map-core.js?v=map-time-1';
 const labels={ru:{home:'Главная',mine:'Моя линия',tree:'Древо',people:'Персоны',map:'Карта',all:'Все известные личности',science:'Учёные',russia:'Россия и российская история',politics:'Политики',arts:'Творческие люди',history:'Исторические личности',other:'Другие',title:'Коллекции персон',mapTitle:'Карта известных людей',intro:'Найдите персону по профессии, имени или генетической ветви.',mapIntro:'Места рождения по опубликованным биографиям; координаты приблизительные.',note:'Коллекции предварительно составлены по описаниям каталога; одна персона может входить в несколько коллекций. Генетическая атрибуция различается по достоверности.',mapNote:'На карте показаны персоны с установленным или явно отмеченным вероятным местом рождения. Координаты приблизительны; генетическая атрибуция имеет отдельный уровень достоверности.',search:'Имя или субклад',source:'Источник места рождения',empty:'Нет записей по фильтру',count:'Записей',fallback:'Карта недоступна, смотрите список мест.'},en:{home:'Home',mine:'My lineage',tree:'Tree',people:'People',map:'Map',all:'All notable people',science:'Scientists',russia:'Russia and Russian history',politics:'Politicians',arts:'Arts and culture',history:'Historical figures',other:'Other',title:'People collections',mapTitle:'Notable people map',intro:'Explore by occupation, name or genetic branch.',mapIntro:'Birthplaces from published biographies; approximate coordinates.',note:'Preliminary collections based on catalog descriptions; people can belong to several collections. Genetic attribution has varying evidence levels.',mapNote:'People with documented or explicitly marked probable birthplaces are mapped. Coordinates are approximate; genetic attribution has a separate evidence grade.',search:'Name or subclade',source:'Birthplace source',empty:'No matching records',count:'Records',fallback:'Map unavailable; see the list of places.'}};
 let lang=localStorage.getItem('haplo-lang')==='en'?'en':'ru',category=(['science','russia','politics','arts','history','other'].includes(new URLSearchParams(location.search).get('category'))?new URLSearchParams(location.search).get('category'):'all'),map,layer,initialMap=true,visibleRows=[];
 const locById=new Map(places.map(x=>[x.id,x]));
@@ -12,7 +12,7 @@ const idsParam=new URLSearchParams(location.search).get('ids');
 let kinIds=idsParam===null?null:new Set(idsParam.split(',').filter(x=>/^\d+$/.test(x)).map(Number));
 let mapDna=mapDnaMode(new URLSearchParams(location.search).get('dna'),people,kinIds),mapGroup='';
 let markerById=new Map(),pendingFocus=null;
-const maxYear=new Date().getFullYear(),minYear=Math.min(...people.filter(p=>locById.has(p.id)).map(p=>birthYear(p.years)).filter(y=>y!==null),maxYear);
+const maxYear=new Date().getFullYear(),years=mapYears(people,maxYear),lastYearIndex=years.length-1;
 const mapCopy={ru:{country:'Страна (современная)',allCountries:'Все страны',group:'Гаплогруппа',allGroups:'Все гаплогруппы',time:'Родились не позднее',allYears:'Все годы',reset:'Сбросить фильтры',coverage:'Покрытие карты',records:'ДНК-записей',locations:'мест',geoSource:'Координаты',profile:'Карточка персоны',kin:'На карте показаны результаты раздела «Моя линия», имеющие известное место рождения. Общая гаплогруппа сама по себе не доказывает близкого родства.',clearKin:'Показать всех',zoom:'Приблизить группу',mixed:'Несколько гаплогрупп',unknown:'Год рождения неизвестен'},en:{country:'Country (present day)',allCountries:'All countries',group:'Haplogroup',allGroups:'All haplogroups',time:'Born by',allYears:'All years',reset:'Reset filters',coverage:'Map coverage',records:'DNA records',locations:'locations',geoSource:'Coordinates',profile:'Person profile',kin:'Map shows results of My lineage with known birthplaces. A shared haplogroup alone does not establish close kinship.',clearKin:'Show everyone',zoom:'Zoom to group',mixed:'Multiple haplogroups',unknown:'Birth year unknown'}};
 const $=id=>document.getElementById(id);
 function el(tag,txt){const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;return n}
@@ -37,7 +37,7 @@ function mapControls(){
  $('country-label').textContent=m.country;$('map-reset').textContent=m.reset;
  const countries=new Map();for(const p of modeRows()){const loc=locById.get(p.id);countries.set(countryKey(loc),countryName(loc,lang))}
  selectOptions($('country'),[...countries].sort((a,b)=>a[1].localeCompare(b[1],lang)),m.allCountries);
- const slide=$('birth-to');$('time-label').textContent=Number(slide.value)===maxYear?m.allYears:m.time+' '+slide.value;
+ const slide=$('birth-to'),year=years[Number(slide.value)];$('time-label').textContent=year===maxYear?m.allYears:m.time+' '+formatMapYear(year,lang);slide.setAttribute('aria-valuetext',$('time-label').textContent);$('time-start').textContent=formatMapYear(years[0],lang);$('time-end').textContent=formatMapYear(maxYear,lang);
  $('kin-notice').hidden=!kinIds;$('kin-notice').replaceChildren();if(kinIds){const clear=el('button',m.clearKin);clear.type='button';clear.onclick=()=>{kinIds=null;const u=new URL(location.href);u.searchParams.delete('ids');history.replaceState(null,'',u);initialMap=true;render()};$('kin-notice').append(el('span',m.kin+' '),clear)}
 }
 function drawLegend(){
@@ -94,7 +94,7 @@ function render(){const t=labels[lang],m=mapCopy[lang];document.documentElement.
  const rows=people.filter(p=>(!dna||p.type===dna)&&(category==='all'||tags(p).includes(category))&&[p.name,p.branch,p.candidateBranch,window.HAPLO_SUBCLADE_LABEL(p,lang),p.group,translations.ru?.[p.id]?.name,translations.en?.[p.id]?.name].some(s=>String(s||'').toLowerCase().includes(q)));
  $('map-panel').hidden=!mapMode;$('grid').hidden=mapMode;$('grid').replaceChildren();$('places').replaceChildren();$('unmapped-places').replaceChildren();$('unmapped-section').hidden=true;
  if(mapMode){
- const until=Number($('birth-to').value)===maxYear?Infinity:Number($('birth-to').value);
+ const until=Number($('birth-to').value)===lastYearIndex?Infinity:years[Number($('birth-to').value)];
  const opts={country:$('country').value,group:mapGroup,until,ids:kinIds};
  visibleRows=rows.filter(p=>matchesMap(p,locById.get(p.id),opts)).map(p=>({p,loc:locById.get(p.id)}));
  const unique=new Set(visibleRows.map(({loc})=>loc.lat+','+loc.lon)).size;
@@ -115,9 +115,9 @@ function render(){const t=labels[lang],m=mapCopy[lang];document.documentElement.
  if(layer&&initialMap&&visibleRows.length){map.fitBounds(visibleRows.map(({loc})=>[loc.lat,loc.lon]),{padding:[35,35],maxZoom:5});initialMap=false}drawMarkers();return}
  $('count').textContent=rows.length?t.count+': '+rows.length:t.empty;
  for(const p of rows){const v=localized(p),a=el('a');a.className='catalog-profile';a.href='person/'+p.id+'/';if(p.photo){const img=el('img');img.src=p.photo;img.alt='';img.loading='lazy';a.append(img)}a.append(el('h3',v.name),el('small',p.years||''),el('p',window.HAPLO_SUBCLADE_LABEL(p,lang)+' · '+(p.type==='Y'?'Y-DNA':'mtDNA')),el('p',v.knownFor||''),el('small',window.HAPLO_REVIEW_STATUS?.(p.reviewGrade,lang)||v.status||''));if(p.genopoiskTested){const badge=el('span',lang==='ru'?'Протестированы в Генопоиске':'Tested by Genopoisk');badge.className='genopoisk-badge';a.append(badge)}if(p.photoNote)a.append(el('small',lang==='ru'?p.photoNoteRu:p.photoNote));const shell=el('div');shell.className='catalog-card-shell';shell.append(a,window.HAPLO_CORRECTION_BUTTON({...p,name:v.name},lang));$('grid').append(shell)}}
-$('birth-to').min=minYear;$('birth-to').max=maxYear;$('birth-to').value=maxYear;
+$('birth-to').min=0;$('birth-to').max=lastYearIndex;$('birth-to').value=lastYearIndex;
 $('birth-to').oninput=render;$('country').onchange=()=>{initialMap=true;render()};
-$('map-reset').onclick=()=>{$('country').value='';mapGroup='';$('birth-to').value=maxYear;$('filter').value='';$('dna').value='';category='all';initialMap=true;render()};
+$('map-reset').onclick=()=>{$('country').value='';mapGroup='';$('birth-to').value=lastYearIndex;$('filter').value='';$('dna').value='';category='all';initialMap=true;render()};
 $('map-dna-switch').querySelectorAll('button').forEach(b=>{b.onclick=()=>{if(mapDna===b.dataset.mapDna)return;mapDna=b.dataset.mapDna;mapGroup='';initialMap=true;pendingFocus=null;const url=new URL(location.href);url.searchParams.set('dna',mapDna);history.replaceState(null,'',url);render()}});
 $('filter').value=new URLSearchParams(location.search).get('q')||'';$('filter').oninput=render;$('dna').onchange=render;$('switch-lang').onclick=()=>{lang=lang==='ru'?'en':'ru';localStorage.setItem('haplo-lang',lang);render()};render();
 
