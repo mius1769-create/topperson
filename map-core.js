@@ -30,8 +30,9 @@ const colors={
 };
 export function groupColor(key){const [type,group]=key.split(':');return colors[type]?.[group]||'#475569'}
 export function mapDnaMode(requested,records,ids=null){
- if(requested==='Y'||requested==='MT')return requested;
- return ids&&records.some(p=>ids.has(p.id)&&p.type==='MT')&&!records.some(p=>ids.has(p.id)&&p.type==='Y')?'MT':'Y';
+ if(['Y','MT','ALL'].includes(requested))return requested;
+ const types=new Set(ids?records.filter(p=>ids.has(p.id)).map(p=>p.type):[]);
+ return types.size===1?[...types][0]:'ALL';
 }
 export function clusterGroups(items){
  const counts=new Map();

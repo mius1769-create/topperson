@@ -116,3 +116,15 @@ for(const filename of ['index.html','catalog.html','tree.html','cousins.html','c
  const prefix='../'.repeat(filename.split('/').length-1);
  const html=fs.readFileSync(file,'utf8');if(!html.includes('analytics.js'))fs.writeFileSync(file,html.replace('</body>','<script defer src="'+prefix+'analytics.js?v=1"></script></body>'));
 }
+
+// Check the geography against exactly the records shown in the public catalog.
+import {places as mapPlaces} from '../map-places.js';
+const mappedIds=new Set(mapPlaces.map(place=>place.id));
+const missingPlaces=people.filter(person=>!mappedIds.has(person.id));
+if(mappedIds.size!==mapPlaces.length || mapPlaces.some(place=>!people.some(p=>p.id===place.id))){
+ throw new Error('Duplicate or non-public record in map-places.js');
+}
+console.log('Map coverage: '+(people.length-missingPlaces.length)+'/'+people.length);
+if(missingPlaces.length){
+ console.warn('Map review needed for IDs: '+missingPlaces.map(p=>p.id).join(', '));
+}

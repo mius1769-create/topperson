@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
 import {places} from '../map-places.js';
-test('map locations refer to public records and include source, coordinates and place type',()=>{const c={window:{}};for(const p of ['data.js','display-records.js'])vm.runInNewContext(fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'),c);const ids=new Set(c.window.HAPLO_DISPLAY_RECORDS.map(p=>p.id));assert.equal(new Set(places.map(p=>p.id)).size,places.length);for(const p of places){assert.ok(ids.has(p.id),String(p.id));assert.ok(Number.isFinite(p.lat)&&Math.abs(p.lat)<=90&&Number.isFinite(p.lon)&&Math.abs(p.lon)<=180);assert.equal(new URL(p.source).protocol,'https:');assert.ok(p.ru&&p.en&&p.precision);assert.equal(p.kind,'birth');if(p.geoSource)assert.equal(new URL(p.geoSource).protocol,'https:')}});
+test('map locations refer to public records and include source, coordinates and place type',()=>{const c={window:{}};for(const p of ['data.js','display-records.js'])vm.runInNewContext(fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'),c);const ids=new Set(c.window.HAPLO_DISPLAY_RECORDS.map(p=>p.id));assert.equal(new Set(places.map(p=>p.id)).size,places.length);for(const p of places){assert.ok(ids.has(p.id),String(p.id));assert.ok(Number.isFinite(p.lat)&&Math.abs(p.lat)<=90&&Number.isFinite(p.lon)&&Math.abs(p.lon)<=180);assert.equal(new URL(p.source).protocol,'https:');assert.ok(p.ru&&p.en&&p.precision);assert.ok(['birth','find'].includes(p.kind));if(p.geoSource)assert.equal(new URL(p.geoSource).protocol,'https:')}});
 
 import {birthYear,groupKey,countryKey,groupColor,matchesMap,clusterPoints} from '../map-core.js';
 test('map filters birth year, present-day country, DNA group and selected lineage IDs independently',()=>{
@@ -22,11 +22,11 @@ test('disputed and withheld IDs never appear on the geographical map',()=>{for(c
 
 
 import {mapDnaMode,clusterGroups,mapGroupName} from '../map-core.js';
-test('exclusive DNA map modes preserve the correct lineage selection and default to Y',()=>{
+test('combined DNA map respects explicit modes and single-lineage selections',()=>{
  const rows=[{id:1,type:'Y'},{id:2,type:'MT'}];
- assert.equal(mapDnaMode(null,rows),'Y');
+ assert.equal(mapDnaMode(null,rows),'ALL');
  assert.equal(mapDnaMode(null,rows,new Set([2])),'MT');
- assert.equal(mapDnaMode(null,rows,new Set([1,2])),'Y');
+ assert.equal(mapDnaMode(null,rows,new Set([1,2])),'ALL');
  assert.equal(mapDnaMode('MT',rows),'MT');
  assert.equal(mapDnaMode('Y',rows,new Set([2])),'Y');
 });
@@ -76,4 +76,17 @@ test('compact map cards omit unknown birthplace badges and portrait annotations'
  assert.ok(code.includes('if(loc)card.append(place)'));
  assert.ok(code.includes('if(sources.childElementCount)'));
  assert.doesNotMatch(code,/photoNote|photoCredit|Место рождения уточняется/);
+});
+
+test('combined view preserves findspots and both DNA records for the same person',()=>{
+ assert.equal(mapDnaMode('ALL',[{id:1,type:'Y'}],new Set([1])),'ALL');
+ const byId=new Map(places.map(p=>[p.id,p]));
+ for(const [a,b] of [[314,207],[638,130],[2,164]]){
+  assert.equal(byId.get(a).lat,byId.get(b).lat);
+  assert.equal(byId.get(a).lon,byId.get(b).lon);
+ }
+ assert.equal(byId.get(2).kind,'find');
+ assert.equal(byId.get(661).kind,'birth');
+ assert.equal(byId.get(661).precision,'region');
+ assert.match(byId.get(661).ru,/Нива-3/);
 });
