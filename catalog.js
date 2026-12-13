@@ -128,7 +128,15 @@ function render(){const t=labels[lang],m=mapCopy[lang];document.documentElement.
  for(const p of rows){const v=localized(p),a=el('a');a.className='catalog-profile';a.href='person/'+p.id+'/';if(p.photo){const img=el('img');img.src=p.photo;img.alt='';img.loading='lazy';a.append(img)}a.append(el('h3',v.name),el('small',p.years||''),el('p',window.HAPLO_SUBCLADE_LABEL(p,lang)+' · '+(p.type==='Y'?'Y-DNA':'mtDNA')),el('p',v.knownFor||''),el('small',window.HAPLO_REVIEW_STATUS?.(p.reviewGrade,lang)||v.status||''));if(p.genopoiskTested){const badge=el('span',lang==='ru'?'Протестированы в Генопоиске':'Tested by Genopoisk');badge.className='genopoisk-badge';a.append(badge)}const shell=el('div');shell.className='catalog-card-shell';shell.append(a,window.HAPLO_CORRECTION_BUTTON({...p,name:v.name},lang));$('grid').append(shell)}}
 $('birth-to').min=0;$('birth-to').max=lastYearIndex;$('birth-to').value=lastYearIndex;
 $('birth-to').oninput=render;$('country').onchange=()=>{initialMap=true;render()};
-$('map-reset').onclick=()=>{$('country').value='';mapGroup='';$('birth-to').value=lastYearIndex;$('filter').value='';$('dna').value='';category='all';initialMap=true;render()};
+$('map-reset').onclick=()=>{
+ $('country').value='';mapGroup='';$('birth-to').value=lastYearIndex;
+ $('filter').value='';$('dna').value='';category='all';pendingFocus=null;
+ mapDna=mapDnaMode(null,people,kinIds);
+ const url=new URL(location.href);
+ url.searchParams.delete('dna');url.searchParams.delete('q');
+ history.replaceState(null,'',url);
+ initialMap=true;render();
+};
 $('map-dna-switch').querySelectorAll('button').forEach(b=>{b.onclick=()=>{if(mapDna===b.dataset.mapDna)return;mapDna=b.dataset.mapDna;mapGroup='';initialMap=true;pendingFocus=null;const url=new URL(location.href);url.searchParams.set('dna',mapDna);history.replaceState(null,'',url);render()}});
 $('filter').value=new URLSearchParams(location.search).get('q')||'';$('filter').oninput=render;$('dna').onchange=render;$('switch-lang').onclick=()=>{lang=lang==='ru'?'en':'ru';localStorage.setItem('haplo-lang',lang);render()};render();
 
