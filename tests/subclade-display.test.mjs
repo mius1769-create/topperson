@@ -15,3 +15,12 @@ test('subclade labels preserve candidates without changing authoritative tree an
  assert.equal(w.HAPLO_SUBCLADE_LABEL(w.HAPLO_DISPLAY_RECORDS.find(p=>p.id===13)),'G2a');
  assert.equal(w.HAPLO_SUBCLADE_LABEL(w.HAPLO_DISPLAY_RECORDS.find(p=>p.id===14)),'G2a');
 });
+test('root audit distinguishes T-M70 from T-M184 and retains cautious H anchors',()=>{
+ const ctx=vm.createContext({window:{}});for(const f of ['data.js','display-records.js'])vm.runInContext(read(f),ctx);
+ const w=ctx.window,get=id=>w.HAPLO_DISPLAY_RECORDS.find(p=>p.id===id);
+ assert.equal(w.HAPLO_SUBCLADE_LABEL(get(209)),'T-M70');
+ assert.match(get(209).reviewVerdict,/дочерняя ветвь T-M184/);
+ assert.equal(get(132).branch,'H');assert.match(get(132).reviewVerdict,/A6953G/);
+ assert.match(get(255).urls.join(' '),/10\.18483\/ijSci\.2335/);
+ assert.equal(get(589).reviewGrade,'C');
+});
