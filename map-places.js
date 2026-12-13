@@ -2908,3 +2908,5 @@ export const places = [
     "checked": "2026-12-11"
   }
 ];
+
+places.push({id:660,lat:-29.1208,lon:26.2376,ru:"Блумфонтейн, ЮАР",en:"Bloemfontein, South Africa",precision:"city",source:"https://www.tolkienestate.com/life/biography/",geoSource:"https://www.statssa.gov.za/?id=7349&page_id=4286",kind:"birth",checked:"2026-12-13"});

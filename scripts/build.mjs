@@ -4,7 +4,7 @@ import {fileURLToPath} from 'node:url';
 import {applyReview} from '../review-policy.js';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const originalPeople=JSON.parse(fs.readFileSync(path.join(root,'data/people.json'),'utf8'));
-const notable=JSON.parse(fs.readFileSync(path.join(root,'data/ftdnastat-notables.json'),'utf8')).records;
+const notable=[...JSON.parse(fs.readFileSync(path.join(root,'data/ftdnastat-notables.json'),'utf8')).records,...JSON.parse(fs.readFileSync(path.join(root,'data/editorial-additions.json'),'utf8'))];
 const genopoisk=JSON.parse(fs.readFileSync(path.join(root,'data/genopoisk-public.json'),'utf8'));
 const sourcePeople=[...originalPeople,...notable.map(entry=>entry.person),...genopoisk.records.map(entry=>entry.person)];
 const review=JSON.parse(fs.readFileSync(path.join(root,'data/subclade-review.json'),'utf8'));
