@@ -1,3 +1,4 @@
+import {showMatchCard} from './match-share.js?v=1';
 import {loadTree,nodeAge,exactMatches,resolveAlias} from './ftdnastat-tree.js?v=1';
 import {snpFromInput,exactClade,parseCladePage,findCatalogKin,findBroadYKin,findMtKin,mtClade} from './cousins-core.js?v=tmrca-1';
 
@@ -211,6 +212,7 @@ function renderMatch(match,ageInfo,userLine){
  if(person.method)body.append(el('p','kin-method',`${t().methodLabel}: ${translations[lang]?.[person.id]?.method||person.method}`));
  const links=el('div','kin-links'),profile=el('a','',t().open);profile.href=`person/${person.id}/`;links.append(profile);
  if(ageInfo?.url){const source=el('a','','FTDNAStat ↗');source.href=ageInfo.url;source.target='_blank';source.rel='noopener noreferrer';links.append(source)}
+ const share=el('button','match-share-button',tr('Поделиться генетическим совпадением','Share genetic match'));share.type='button';share.onclick=async()=>{share.disabled=true;try{const age=!match.broad&&validAge(ageInfo?.age);await showMatchCard({lang,dna:dnaType==='Y'?'Y-ДНК / Y-DNA':'мтДНК / mtDNA',name:label(person),userLine,personLine:person.branch,shared,broad:!!match.broad,age:age?ageText(age):'',range:age?ageRange(age):''})}catch{share.textContent=tr('Не удалось создать PNG — повторить','Could not create PNG — retry')}finally{share.disabled=false}};links.append(share);
  body.append(links,window.HAPLO_CORRECTION_BUTTON({...person,name:translations[lang]?.[person.id]?.name||person.name},lang));card.append(photo,body);return card;
 }
 function resetResults(){timeline.replaceChildren();timeline.hidden=true;results.replaceChildren();summary.hidden=true;summary.replaceChildren();document.getElementById('results-count').textContent='';status.textContent=''}
