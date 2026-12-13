@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
 import {places} from '../map-places.js';
-test('map locations refer to public records and include source, coordinates and place type',()=>{const c={window:{}};for(const p of ['data.js','display-records.js'])vm.runInNewContext(fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'),c);const ids=new Set(c.window.HAPLO_DISPLAY_RECORDS.map(p=>p.id));assert.equal(new Set(places.map(p=>p.id)).size,places.length);for(const p of places){assert.ok(ids.has(p.id),String(p.id));assert.ok(Number.isFinite(p.lat)&&Math.abs(p.lat)<=90&&Number.isFinite(p.lon)&&Math.abs(p.lon)<=180);assert.equal(new URL(p.source).protocol,'https:');assert.ok(p.ru&&p.en&&p.precision);assert.ok(['birth','find'].includes(p.kind));if(p.geoSource)assert.equal(new URL(p.geoSource).protocol,'https:')}});
+test('map locations refer to public records and include source, coordinates and place type',()=>{const c={window:{}};for(const p of ['data.js','display-records.js'])vm.runInNewContext(fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'),c);const ids=new Set(c.window.HAPLO_DISPLAY_RECORDS.map(p=>p.id));assert.equal(places.length,ids.size);assert.equal(new Set(places.map(p=>p.id)).size,places.length);for(const p of places){assert.ok(ids.has(p.id),String(p.id));assert.ok(Number.isFinite(p.lat)&&Math.abs(p.lat)<=90&&Number.isFinite(p.lon)&&Math.abs(p.lon)<=180);assert.equal(new URL(p.source).protocol,'https:');assert.ok(p.ru&&p.en&&p.precision);assert.ok(['birth','find','family','origin','burial','relic','capital'].includes(p.kind));if(p.geoSource)assert.equal(new URL(p.geoSource).protocol,'https:')}});
 
 import {birthYear,groupKey,countryKey,groupColor,matchesMap,clusterPoints} from '../map-core.js';
 test('map filters birth year, present-day country, DNA group and selected lineage IDs independently',()=>{
@@ -18,7 +18,7 @@ test('clustering preserves every record including coinciding coordinates and sep
  const clusters=clusterPoints(rows,p=>({x:p.lon,y:p.lat}),20);
  assert.equal(clusters.length,2);assert.deepEqual(clusters.map(c=>c.items.map(x=>x.p.id)),[[1,2],[3]]);assert.equal(clusters[0].lat,1);
 });
-test('disputed and withheld IDs never appear on the geographical map',()=>{for(const id of [24,120,123,125,126,239,240,241])assert.ok(!places.some(p=>p.id===id));assert.ok(places.length>=100)});
+test('withheld IDs never appear on the geographical map',()=>{for(const id of [24,120,125,126,239,240,241])assert.ok(!places.some(p=>p.id===id));assert.ok(places.length>=100)});
 
 
 import {mapDnaMode,clusterGroups,mapGroupName} from '../map-core.js';
@@ -52,10 +52,16 @@ test('map filters combine all parent and descendant Y groups without mutating de
  assert.equal(groupKey(y('R1a')),'Y:R1a');assert.equal(groupKey(y('R1b')),'Y:R1b');
  assert.equal(mapGroupName({type:'MT',group:'G2'}),'G2');
 });
-test('expanded map includes people without portraits and leaves unresolved places unpinned',()=>{
+test('expanded map includes people without portraits and distinguishes placeholders',()=>{
  assert.ok(places.length>=243);
  for(const id of [212,280])assert.ok(places.some(p=>p.id===id),String(id));
- for(const id of [11,59,236,253,263,267,297,298])assert.ok(!places.some(p=>p.id===id),String(id));
+ assert.ok(!places.some(p=>p.id===236));
+ const byId=new Map(places.map(p=>[p.id,p]));
+ for(const id of [11,59,253,263,267,298])assert.equal(byId.get(id).kind,'capital');
+ for(const p of places.filter(p=>p.kind==='capital')){assert.equal(p.precision,'placeholder');assert.ok(p.basis&&p.geoSource)}
+ assert.equal(byId.get(123).ru,'Прага, Чехия');
+ assert.equal(byId.get(297).precision,'uncertain');
+ for(const id of [480,541,522])assert.equal(byId.get(id).kind,'find');
  const code=fs.readFileSync(new URL('../catalog.js',import.meta.url),'utf8');
  assert.ok(code.includes('mapPersonCard(p,null)'));
 });

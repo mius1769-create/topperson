@@ -3087,3 +3087,6 @@ places.push(
   {"id":659,"lat":55.75583,"lon":37.61778,"ru":"Москва, Россия","en":"Moscow, Russia","precision":"city","kind":"birth","source":"https://en.wikipedia.org/wiki/Yegor_Kholmogorov","checked":"2026-12-13","geoSource":"https://en.wikipedia.org/wiki/Moscow"},
   {"id":661,"lat":67.15694,"lon":32.41167,"ru":"Нива-3, Кандалакша, Россия","en":"Niva-3, Kandalaksha, Russia","precision":"region","kind":"birth","source":"https://ru.wikipedia.org/wiki/%D0%9D%D0%B8%D0%B2%D0%B0-3","checked":"2026-12-13","geoSource":"https://en.wikipedia.org/wiki/Kandalaksha"}
 );
+
+import {reviewedPlaces} from './map-reviewed.js?v=coverage-1';
+places.push(...reviewedPlaces);

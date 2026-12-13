@@ -126,5 +126,5 @@ if(mappedIds.size!==mapPlaces.length || mapPlaces.some(place=>!people.some(p=>p.
 }
 console.log('Map coverage: '+(people.length-missingPlaces.length)+'/'+people.length);
 if(missingPlaces.length){
- console.warn('Map review needed for IDs: '+missingPlaces.map(p=>p.id).join(', '));
+ throw new Error('Map review needed for IDs: '+missingPlaces.map(p=>p.id).join(', '));
 }
