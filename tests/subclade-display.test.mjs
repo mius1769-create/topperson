@@ -1,0 +1,15 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import vm from 'node:vm';
+const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
+test('subclade labels preserve candidates without changing authoritative tree anchors',()=>{
+ const ctx=vm.createContext({window:{}});for(const f of ['data.js','display-records.js'])vm.runInContext(read(f),ctx);
+ const w=ctx.window,person=w.HAPLO_DISPLAY_RECORDS.find(p=>p.id===10);
+ assert.equal(person.branch,'G');assert.equal(w.HAPLO_SUBCLADE_LABEL(person),'G-Z6748 (предположительно)');
+ assert.equal(w.HAPLO_SUBCLADE_LABEL({group:'G',branch:'G',candidateBranch:'G-M201'}),'Субклад не установлен');
+ assert.equal(w.HAPLO_SUBCLADE_LABEL({group:'R1a',branch:'R1a',candidateBranch:'R-M420'}),'Субклад не установлен');
+ assert.equal(w.HAPLO_SUBCLADE_LABEL({group:'H',branch:'H',candidateBranch:'H1af2'}),'H1af2 (предположительно)');
+ assert.match(read('person/10/index.html'),/Субклад<\/small><strong>G-Z6748 \(предположительно\)/);
+ for(const p of w.HAPLO_DISPLAY_RECORDS)assert.notEqual(w.HAPLO_SUBCLADE_LABEL(p),p.group);
+});

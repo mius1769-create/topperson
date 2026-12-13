@@ -79,11 +79,14 @@
       "name": "Ларри Бирд",
       "type": "Y",
       "originalBranch": "Z6748",
-      "suggestedBranch": "G-FGC486 (кандидат); G-Z6748 (прежний кандидат)",
+      "suggestedBranch": "G-Z6748 (реконструкция по предполагаемым родственникам); G-FGC486 (альтернативный кандидат)",
       "grade": "C",
-      "verdict": "Big Y-500 участника проекта Byrd подтверждает G-FGC486; в группе указан Thomas Bird из Broxton. Родословную баскетболиста к конкретной линии подтвердить не удалось. Источник связи — форум.",
+      "verdict": "Eupedia и iGENEA приводят G-Z6748 по предполагаемой мужской линии Томаса Бирда; независимое подтверждение родословной баскетболиста отсутствует. G-FGC486 указан для участника фамильного проекта, связь с персоной не доказана.",
       "urls": [
-        "https://www.eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml"
+        "https://www.eupedia.com/europe/Haplogroup_G2a_Y-DNA.shtml",
+        "https://www.eupedia.com/genetics/famous_y-dna_by_haplogroup.shtml",
+        "https://www.igenea.us/en/famous-people/larrybird",
+        "https://www.eupedia.com/forum/threads/searching-for-famous-g2a-members.40870/"
       ],
       "recheck": {
         "date": "2026-12-07",
