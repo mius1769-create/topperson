@@ -16,12 +16,11 @@ window.HAPLO_STRICT_BRANCH=(branch,group)=>{
 // Keep the documented tree anchor separate from the published candidate label.
 window.HAPLO_SUBCLADE_LABEL=(p,lang='ru')=>{
  const unknown=lang==='en'?'Subclade not established':'Субклад не установлен';
- const candidate=lang==='en'?' (candidate)':' (предположительно)';
  const aliases={G:'G-M201',T:'T-M70',E:'E-M96',Q:'Q-M242',I1:'I-M253',I2:'I-M438',J1:'J-M267',J2:'J-M172',R1a:'R-M420',R1b:'R-M343',Q1b:'Q-L275',E1b1a:'E-M2',E1b1b:'E-M35'};
  const broad=value=>!value||value===p.group||value===aliases[p.group]||/^[A-Z]$/.test(value);
  if(!broad(p.branch))return p.branch;
- if(!broad(p.candidateBranch))return p.candidateBranch+candidate;
+ if(!broad(p.candidateBranch))return p.candidateBranch;
  // A broad published assignment is still genetic information, not an unknown result.
- if(p.candidateBranch&&p.candidateBranch!==p.branch)return p.candidateBranch+candidate;
+ if(p.candidateBranch&&p.candidateBranch!==p.branch)return p.candidateBranch;
  return p.branch||p.group||unknown;
 };
