@@ -203,9 +203,7 @@ function renderMatch(match,ageInfo,userLine){
    metric.append(el('small','kin-age-source',ageProvenance(ageInfo)));
   }else metric.append(el('span','kin-age-unavailable',t().missingAge));
   relation.append(metric);
-  const test=el('a','kin-test-link',lang==='ru'?'Уточнить по ДНК-тесту ↗':'Refine with a DNA test ↗');
-  test.href=dnaType==='Y'?'https://genopoisk.ru/strelka':'https://genopoisk.ru/fullmt';
-  test.target='_blank';test.rel='noopener noreferrer';relation.append(test);
+
  }
  body.append(relation);
  if(match.anchorSource){const a=el('a','',lang==='ru'?'Источник сопоставления ветви ↗':'Branch placement source ↗');a.href=match.anchorSource;a.target='_blank';a.rel='noopener noreferrer';relation.append(a)}
