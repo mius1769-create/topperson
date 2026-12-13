@@ -5,3 +5,6 @@ export const paths={"2":["A-PR2921","A-L1098","A-V168","A-V221","BT-M42","CT-M16
 
 // Tolkien: documented paternal-line reconstruction; downstream nodes verified against YFull R-Y42738.
 paths[660]=[...paths[563], "R-YP351","R-Y24031","R-Y201632","R-Y9081","R-YP350","R-Y42738"];
+
+// YFull I-Y79653, sample YF072007.
+paths[661]=[...paths[274].slice(0,paths[274].indexOf('I-L813')+1),'I-Y515276','I-Y18927','I-Y21736','I-FT85121','I-Y79653'];

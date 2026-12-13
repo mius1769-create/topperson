@@ -25,5 +25,44 @@
       "en": ["J. R. R. Tolkien was an English writer and philologist born in Bloemfontein. He wrote The Hobbit and The Lord of the Rings.", "The reported R-Y42738 assignment is based on a Big Y test of a documented paternal relative, published in 2021."],
       "source": "https://www.tolkienestate.com/life/biography/"
     }
+  },
+  {
+    "person": {
+      "id": 661,
+      "name": "Venedikt Yerofeyev",
+      "years": "1938–1990",
+      "knownFor": "Russian writer, author of Moscow to the End of the Line",
+      "type": "Y",
+      "group": "I1",
+      "branch": "I-Y79653",
+      "method": "Reported paternal-line relative, not a direct test of the writer",
+      "sample": "#446568 / YF072007",
+      "status": "reported",
+      "source": "FamilyTreeDNA I-L813 / YFull",
+      "urls": [
+        "https://www.yfull.com/tree/I-Y79653/",
+        "https://www.familytreedna.com/public/i-l813y-haplogroup?iframe=yresults"
+      ],
+      "treeUrl": "https://www.yfull.com/tree/I-Y79653/",
+      "noPhoto": true
+    },
+    "translation": {
+      "name": "Венедикт Васильевич Ерофеев",
+      "knownFor": "русский писатель, автор поэмы «Москва — Петушки»",
+      "method": "Тест предполагаемого родственника по прямой мужской линии. Самого писателя не тестировали в рамках этого исследования.",
+      "sample": "#446568 / YF072007",
+      "status": "предположительно по отцовской линии"
+    },
+    "biography": {
+      "ru": [
+        "Венедикт Ерофеев (1938–1990) — русский писатель. В поэме «Москва — Петушки» герой Веничка рассказывает о своей поездке на электричке из Москвы к любимой женщине и сыну.",
+        "В проекте FamilyTreeDNA I-L813 для набора № 446568 указан предок Гаврила Ерофеев из Ельшанки Симбирского края и субклад I-FT251624 в группе Y79653. В YFull образец YF072007 относится к I-Y79653*. Связь этой отцовской линии с писателем требует документального подтверждения."
+      ],
+      "en": [
+        "Venedikt Yerofeyev (1938–1990) was a Russian writer best known for Moskva–Petushki.",
+        "FamilyTreeDNA lists kit #446568 under Y79653 as I-FT251624. YFull places YF072007 at I-Y79653*. The proposed paternal connection to the writer remains unverified."
+      ],
+      "source": "https://ru.wikipedia.org/wiki/Ерофеев,_Венедикт_Васильевич"
+    }
   }
 ]
