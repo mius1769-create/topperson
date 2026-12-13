@@ -70,3 +70,10 @@ test('map chronology includes unmapped prehistoric catalog entries and full BCE 
  assert.ok(matchesMap({years:'c. 3300–3250 BCE'},{en:'Place'},{until:-3000}));
  assert.equal(matchesMap({years:'c. 3300–3250 BCE'},{en:'Place'},{until:-3400}),false);
 });
+
+test('compact map cards omit unknown birthplace badges and portrait annotations',()=>{
+ const code=fs.readFileSync(new URL('../catalog.js',import.meta.url),'utf8').split('function mapPersonCard')[1].split('function personPopup')[0];
+ assert.ok(code.includes('if(loc)card.append(place)'));
+ assert.ok(code.includes('if(sources.childElementCount)'));
+ assert.doesNotMatch(code,/photoNote|photoCredit|Место рождения уточняется/);
+});
