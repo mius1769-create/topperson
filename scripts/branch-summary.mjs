@@ -18,11 +18,15 @@ function details(key){
  (key.startsWith('Y:')?'<p><a href="https://discover.familytreedna.com/y-dna/'+encodeURIComponent(n.name)+'/story" target="_blank" rel="noopener noreferrer">Подробнее в FamilyTreeDNA Discover ↗</a></p>':'');
 }
 const credit='<p class="muted"><small>Источник статистики: <a href="https://ftdnastat.github.io/en/data/" target="_blank" rel="noopener noreferrer">FTDNAStat / FamilyTreeDNA</a>, сборка 13.12.2026. <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0 (компиляция)</a>.</small></p>';
+const noDetails='<p>Пока нет подробной информации</p>';
+function statistics(key){
+ return key && data.nodes[key] ? details(key)+credit : noDetails;
+}
 export function groupSummary(type,group){
  const key=data.groups[type+':'+group];
- return '<section class="panel"><h2>О гаплогруппе '+esc(group)+'</h2><p>Гаплогруппа — большая ветвь генетического древа, объединяющая людей с общими наследуемыми мутациями. '+(type==='Y'?'Y-ДНК передаётся по прямой отцовской линии от отца к сыну.':'Митохондриальная ДНК передаётся от матери детям и прослеживает прямую материнскую линию.')+' Это лишь одна линия предков человека, а не его национальность или всё происхождение.</p>'+ (key?details(key):'<p>Однозначное соответствие обозначения узлу текущей выгрузки не установлено. Числа и география пока не приводятся.</p>')+credit+'</section>';
+ return '<section class="panel"><h2>О гаплогруппе '+esc(group)+'</h2><p>Гаплогруппа — большая ветвь генетического древа, объединяющая людей с общими наследуемыми мутациями. '+(type==='Y'?'Y-ДНК передаётся по прямой отцовской линии от отца к сыну.':'Митохондриальная ДНК передаётся от матери детям и прослеживает прямую материнскую линию.')+' Это лишь одна линия предков человека, а не его национальность или всё происхождение.</p>'+statistics(key)+'</section>';
 }
 export function branchSummary(p){
  const key=data.branches[p.type+':'+p.branch],group=data.groups[p.type+':'+p.group];
- return '<section class="panel"><h2>О субкладе '+esc(p.branch)+'</h2><p>Субклад — более конкретная ветвь гаплогруппы, выделенная по наследуемым мутациям. Чем точнее определён субклад, тем точнее можно установить положение линии на древе. '+(p.branch.endsWith('*')?'Звёздочка означает, что более глубокая ветвь не установлена в доступной атрибуции. ':'')+'</p>'+ (key&&key===group?'<p>В карточке указана та же ветвь, что и в общей справке. Более глубокое положение не установлено.</p>':key?details(key):'<p>Для указанного обозначения не найден однозначный узел в выгрузке FTDNAStat. Не подменяем его статистикой соседней ветви.</p>')+credit+'</section>';
+ return '<section class="panel"><h2>О субкладе '+esc(p.branch)+'</h2><p>Субклад — более конкретная ветвь гаплогруппы, выделенная по наследуемым мутациям. Чем точнее определён субклад, тем точнее можно установить положение линии на древе. '+(p.branch.endsWith('*')?'Звёздочка означает, что более глубокая ветвь не установлена в доступной атрибуции. ':'')+'</p>'+statistics(key===group?null:key)+'</section>';
 }

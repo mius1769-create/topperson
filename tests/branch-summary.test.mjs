@@ -10,7 +10,10 @@ test('Napoleon uses the current exact branch and group, not original E-M34',()=>
 });
 test('unresolved branch never substitutes adjacent statistics',()=>{
  const html=branchSummary({type:'Y',group:'E',branch:'E-DOESNOTEXIST'});
- assert.match(html,/не найден однозначный узел/);assert.doesNotMatch(html,/<meter/);
+ for(const panel of [html,groupSummary('Y','UNKNOWN'),branchSummary({type:'Y',group:'E1b1b',branch:'E-M215'})]){
+  assert.match(panel,/Пока нет подробной информации/);
+  assert.doesNotMatch(panel,/<meter|выгрузк|Источник статистики/);
+ }
 });
 test('static person and haplogroup page contain readable summaries',()=>{
  const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
