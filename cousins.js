@@ -185,7 +185,7 @@ function renderMatch(match,ageInfo,userLine){
  card.addEventListener('keydown',event=>{if(event.key==='Enter'&&!event.target.closest('a,details,summary,button'))location.href=`person/${person.id}/`});
  const photo=person.photo?el('img','kin-photo'):el('span','kin-photo kin-initial',label(person).slice(0,1));
  if(person.photo){photo.src=person.photo;photo.alt='';photo.loading='lazy';photo.onerror=()=>{photo.onerror=null;photo.src=person.fallbackPortrait}}
- const body=el('div','kin-body'),head=el('div','kin-title');head.append(el('h3','',label(person)),el('span','kin-years',years(person)));body.append(head);if(person.photoNote)body.append(el('p','kin-method',lang==='ru'?person.photoNoteRu:person.photoNote));
+ const body=el('div','kin-body'),head=el('div','kin-title');head.append(el('h3','',label(person)),el('span','kin-years',years(person)));body.append(head);
  for(const paragraph of person.biography?.[lang]||[translations[lang]?.[person.id]?.knownFor||person.knownFor])body.append(el('p','kin-known',paragraph));
  const relation=el('div','kin-relationship');
  const yPrefix=match.person.branch.match(/^[A-Z]+(?=-)/)?.[0];
@@ -207,7 +207,7 @@ function renderMatch(match,ageInfo,userLine){
  }
  body.append(relation);
  if(match.anchorSource){const a=el('a','',lang==='ru'?'Источник сопоставления ветви ↗':'Branch placement source ↗');a.href=match.anchorSource;a.target='_blank';a.rel='noopener noreferrer';relation.append(a)}
- if(person.method)body.append(el('p','kin-method',`${t().methodLabel}: ${translations[lang]?.[person.id]?.method||person.method}`));
+ 
  const links=el('div','kin-links'),profile=el('a','',t().open);profile.href=`person/${person.id}/`;links.append(profile);
  if(ageInfo?.url){const source=el('a','','FTDNAStat ↗');source.href=ageInfo.url;source.target='_blank';source.rel='noopener noreferrer';links.append(source)}
  const share=el('button','match-share-button',tr('Поделиться генетическим совпадением','Share genetic match'));share.type='button';share.onclick=async()=>{share.disabled=true;try{const age=!match.broad&&validAge(ageInfo?.age);await showMatchCard({lang,dna:dnaType==='Y'?'Y-ДНК / Y-DNA':'мтДНК / mtDNA',name:label(person),userLine,personLine:person.branch,shared,broad:!!match.broad,age:age?ageText(age):'',range:age?ageRange(age):''})}catch{share.textContent=tr('Не удалось создать PNG — повторить','Could not create PNG — retry')}finally{share.disabled=false}};links.append(share);
