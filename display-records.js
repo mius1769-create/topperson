@@ -21,5 +21,7 @@ window.HAPLO_SUBCLADE_LABEL=(p,lang='ru')=>{
  const broad=value=>!value||value===p.group||value===aliases[p.group]||/^[A-Z]$/.test(value);
  if(!broad(p.branch))return p.branch;
  if(!broad(p.candidateBranch))return p.candidateBranch+candidate;
- return unknown;
+ // A broad published assignment is still genetic information, not an unknown result.
+ if(p.candidateBranch&&p.candidateBranch!==p.branch)return p.candidateBranch+candidate;
+ return p.branch||p.group||unknown;
 };
