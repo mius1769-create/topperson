@@ -82,3 +82,13 @@ test('FTDNAStat maternal metric retains TMRCA range',()=>{
  assert.deepEqual(result.age,{mean:4800,low:4200,high:5400});
  assert.equal(result.path.at(-1).snp,'H1A');
 });
+
+test('display path starts at the appropriate core group without mutating kinship paths',async()=>{
+ const {displayLineage}=await import('../cousins-core.js');
+ const path=['A-PR2921','BT-M42','R-M207','R-M173','R-M420','R-M459','R-M417','R-L1029'].map(name=>({name}));
+ assert.deepEqual(displayLineage(path,'Y'),['R1a (R-M420)','R-M459','R-M417','R-L1029']);
+ assert.equal(path.length,8);
+ assert.deepEqual(displayLineage(['RSRS','L3','N','R','HV','H','H1'].map(name=>({name})),'MT'),['H','H1']);
+ assert.deepEqual(displayLineage(['A-X','R-M207','R-M343','R-L51'].map(name=>({name})),'Y'),['R1b (R-M343)','R-L51']);
+ assert.deepEqual(displayLineage(['I-P109'].map(name=>({name})),'Y'),['I-P109']);
+});

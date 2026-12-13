@@ -106,3 +106,38 @@ export function findBroadYKin(people,query,path){
   ||(people.some(p=>p.type==='Y'&&p.group===prefix)?prefix:null);
  return {group,matches:group?people.filter(p=>p.type==='Y'&&!p.unpublished&&p.group===group).sort((a,b)=>a.id-b.id).map(person=>({person,shared:group,broad:true})):[]};
 }
+
+// Presentation only. Never truncate the paths used to calculate kinship.
+export function displayLineage(path,type){
+ if(!path?.length)return [];
+ const names=path.map(n=>String(n.name||''));
+ if(type==='MT'){
+  const group=names.at(-1).match(/^[A-Z]/i)?.[0].toUpperCase();
+  const i=names.findIndex(n=>n.toUpperCase()===group);
+  const j=i<0?names.findIndex(n=>n.toUpperCase().startsWith(group)&&n.toUpperCase()!=='RSRS'):i;
+  return names.slice(j<0?names.length-1:j);
+ }
+ const terminalPrefix=names.at(-1).split('-')[0];
+ const anchors={
+  M420:'R1a',M343:'R1b',M253:'I1',P215:'I2',M438:'I2',
+  V38:'E1b1a',M2:'E1b1a',M215:'E1b1b',M35:'E1b1b',
+  P287:'G2',P15:'G2a',M267:'J1',M172:'J2',M410:'J2a',
+  M46:'N1a',L275:'Q1b',M207:'R',M170:'I',M96:'E',M201:'G',
+  M304:'J',M231:'N',M175:'O',M242:'Q',M184:'T',M20:'L',
+  M69:'H',M130:'C',M174:'D'
+ };
+ // Prefer the canonical upstream anchor for a group rather than a later synonym.
+ let index=-1,label=null;
+ for(let i=0;i<path.length;i++){
+  const n=path[i],prefix=names[i].split('-')[0];
+  if(prefix!==terminalPrefix)continue;
+  const snps=[names[i].split('-').at(-1),n.snp,...(n.snps||[])].filter(Boolean).map(s=>String(s).toUpperCase());
+  const group=snps.map(s=>anchors[s]).find(g=>g&&g[0]===terminalPrefix);
+  if(group&&(!label||group.length>label.length)){index=i;label=group;}
+ }
+ if(index<0)index=names.findIndex(n=>n.split('-')[0]===terminalPrefix);
+ if(index<0)return names;
+ const result=names.slice(index);
+ if(label)result[0]=label+' ('+result[0]+')';
+ return result;
+}

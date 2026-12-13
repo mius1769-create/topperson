@@ -1,6 +1,6 @@
 import {showMatchCard} from './match-share.js?v=1';
 import {loadTree,nodeAge,exactMatches,resolveAlias} from './ftdnastat-tree.js?v=1';
-import {snpFromInput,exactClade,parseCladePage,findCatalogKin,findBroadYKin,findMtKin,mtClade} from './cousins-core.js?v=tmrca-1';
+import {snpFromInput,exactClade,parseCladePage,findCatalogKin,findBroadYKin,findMtKin,mtClade,displayLineage} from './cousins-core.js?v=lineage-2';
 
 import {validAge,timelineGroups,ageInfo,lookupSnapshot,historicalYear,historyDate,historicalScale,lookupCatalogPath} from './timeline-core.js?v=era-2';
 import {places} from './map-places.js';
@@ -231,7 +231,7 @@ async function packageSearch(type,query,run){
  document.getElementById('results-title').textContent=t().yourLine+': '+node.name;
  document.getElementById('results-count').textContent=matches.length?t().found+': '+matches.length:'';
  summary.hidden=false;
- summary.append(el('strong','',t().chain+': '),el('span','',tree.path(node).map(n=>n.name).join(' → ')));
+ summary.append(el('strong','',t().chain+': '),el('span','',displayLineage(tree.path(node),type).join(' → ')));
  const age=nodeAge(node);
  if(age)summary.append(el('small','',tr('TMRCA вашей ветви (Discover, BP 1950): ','Your branch TMRCA (Discover, BP 1950): ')+ageText(age)+(ageRange(age)?' · '+ageRange(age):'')));
  const yfRange=ci=>Array.isArray(ci)&&ci.length===2?(' · '+tr('интервал: ','interval: ')+formatYears(Math.min(...ci))+'–'+formatYears(Math.max(...ci))+' '+t().years):'';
@@ -297,7 +297,7 @@ async function search(value){
  const matches=reviewed.length?reviewed:broad.matches;
  document.getElementById('results-title').textContent=`${t().yourLine}: ${parsed.input}`;
  document.getElementById('results-count').textContent=matches.length?`${t().found}: ${matches.length}`:'';
- if(page?.path?.length){summary.hidden=false;summary.append(el('strong','',t().chain+': '),el('span','',page.path.map(p=>p.name).join(' → ')));if(page.updated)summary.append(el('small','',`${t().asOf}: ${page.updated}${page.snapshot?' · '+tr('сохранённая копия','saved copy'):''}`))}
+ if(page?.path?.length){summary.hidden=false;summary.append(el('strong','',t().chain+': '),el('span','',displayLineage(page.path,'Y').join(' → ')));if(page.updated)summary.append(el('small','',`${t().asOf}: ${page.updated}${page.snapshot?' · '+tr('сохранённая копия','saved copy'):''}`))}
  status.textContent=broad.matches.length?t().broad:sourceIssue?t()[sourceIssue]:reviewed.length?t().noPersonal:t().emptyY;
  if(!matches.length)return;
  const ages=new Map();for(const match of reviewed){const crumb=page?.path?.find(x=>x.snp===match.shared);if(!crumb)continue;const slug=crumb.url?.split('/').filter(Boolean).at(-1)||page.slug;if(!ages.has(match.shared))ages.set(match.shared,slug===page.slug?Promise.resolve(page):cladePage(slug).catch(()=>null))}
