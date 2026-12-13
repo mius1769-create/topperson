@@ -31,6 +31,7 @@ const capitals = {
 };
 
 const located = [
+  {"id":654,"lat":53.1959,"lon":45.0183,"ru":"Пенза, Россия","en":"Penza, Russia","kind":"birth","precision":"city","source":"https://top.genopoisk.ru/person/654/","geoSource":"https://en.wikipedia.org/wiki/Penza"},
   {"id":16,"lat":58.38417,"lon":13.65417,"geoSource":"https://en.wikipedia.org/wiki/Varnhem_Abbey","ru":"Аббатство Варнхем, Швеция","en":"Varnhem Abbey, Sweden","kind":"find","precision":"site","source":"https://en.wikipedia.org/wiki/Erik_Birgersson"},
   {"id":77,"lat":53.725,"lon":-1.5392,"geoSource":"https://en.wikipedia.org/wiki/East_Ardsley","ru":"Ист-Арсли, Йоркшир, Великобритания","en":"East Ardsley, Yorkshire, United Kingdom","kind":"birth","precision":"probable","source":"https://en.wikipedia.org/wiki/John_Field_(astronomer)"},
   {"id":99,"lat":47.19556,"lon":18.40889,"geoSource":"https://en.wikipedia.org/wiki/Sz%C3%A9kesfeh%C3%A9rv%C3%A1r","ru":"Секешфехервар, королевская базилика, Венгрия","en":"Royal basilica, Székesfehérvár, Hungary","kind":"find","precision":"site","source":"https://en.wikipedia.org/wiki/B%C3%A9la_III_of_Hungary"},
@@ -244,7 +245,6 @@ const placeholders = [
   {"id":642,"capital":"RU","basis":"conflict","source":"https://forum.molgen.org/index.php?topic=904.75"},
   {"id":645,"capital":"AZ","basis":"family","source":"https://en.wikipedia.org/wiki/Karabakh_Khanate"},
   {"id":646,"capital":"CN","basis":"family","source":"https://en.wikipedia.org/wiki/Western_Zhou"},
-  {"id":654,"capital":"RU","basis":"project","source":"https://genopoisk.ru/"},
   {"id":655,"capital":"RU","basis":"link","source":"https://genopoisk.ru/"},
   {"id":657,"capital":"RU","basis":"project","source":"https://genopoisk.ru/"},
   {"id":658,"capital":"RU","basis":"project","source":"https://genopoisk.ru/"}

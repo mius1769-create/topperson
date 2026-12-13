@@ -122,7 +122,7 @@
         "id": 654,
         "name": "Nina Baklanova",
         "years": "—",
-        "knownFor": "Participant in a Genopoisk DNA study",
+        "knownFor": "Journalist, traveler, filmmaker for the My Planet TV channel, editor-in-chief of travel programs and author of a book about traveling across Russia",
         "type": "MT",
         "group": "R0",
         "branch": "R0",
@@ -138,17 +138,17 @@
       },
       "translation": {
         "name": "Нина Бакланова",
-        "knownFor": "Участница ДНК-исследования Генопоиска",
+        "knownFor": "Журналистка, путешественница, автор фильмов на телеканале «Моя планета», шеф-редактор программ о путешествиях и автор книги о путешествиях по России",
         "method": "ДНК-исследование проведено Генопоиском",
         "sample": "",
         "status": "по данным Генопоиска"
       },
       "biography": {
         "ru": [
-          "Нина Бакланова — участница днк-исследования генопоиска."
+          "Нина Валерьевна Бакланова родилась в Пензе."
         ],
         "en": [
-          "Nina Baklanova — participant in a genopoisk dna study."
+          "Nina Valeryevna Baklanova was born in Penza, Russia."
         ],
         "source": null
       }
