@@ -30,8 +30,10 @@ function profileLink(p,label){const a=el('a',label);a.href='person/'+p.id+'/';re
 function selectOptions(node,rows,first){const old=node.value;node.replaceChildren(new Option(first,''),...rows.map(([key,label])=>new Option(label,key)));if(rows.some(([key])=>key===old))node.value=old}
 const inMode=p=>mapDna==='ALL'||p.type===mapDna;
 function dnaLabel(key){
- const [type,group]=key.split(':');
- return mapDna==='ALL'?(type==='Y'?'Y':'mt')+' · '+group:group;
+ return key.split(':')[1];
+}
+function lineageLabel(key){
+ return key.startsWith('Y:')?bilingual('Отцовская линия','Paternal line'):bilingual('Материнская линия','Maternal line');
 }
 const locationFilter=$('map-location');
 const requestedLocation=new URLSearchParams(location.search).get('location');
@@ -88,7 +90,7 @@ function mapControls(){
  $('map-tools').hidden=!mapMode;$('map-legend').hidden=!mapMode;$('map-dna-switch').hidden=!mapMode;$('dna').hidden=mapMode;
  if(!mapMode)return;
  $('map-dna-switch').setAttribute('aria-label',lang==='ru'?'Тип ДНК':'DNA type');
- $('map-dna-switch').querySelectorAll('button').forEach(b=>{b.textContent=b.dataset.mapDna==='ALL'?(lang==='ru'?'Все ДНК':'All DNA'):b.dataset.mapDna==='Y'?(lang==='ru'?'Y-ДНК':'Y-DNA'):(lang==='ru'?'мтДНК':'mtDNA');b.setAttribute('aria-pressed',String(b.dataset.mapDna===mapDna))});
+ $('map-dna-switch').querySelectorAll('button').forEach(b=>{b.textContent=b.dataset.mapDna==='ALL'?bilingual('Все','All'):b.dataset.mapDna==='Y'?bilingual('Отцовская','Paternal'):bilingual('Материнская','Maternal');b.setAttribute('aria-pressed',String(b.dataset.mapDna===mapDna))});
  $('country-label').textContent=m.country;$('map-reset').textContent=m.reset;
  const countries=new Map();for(const p of modeRows()){const loc=locById.get(p.id);countries.set(countryKey(loc),countryName(loc,lang))}
  selectOptions($('country'),[...countries].sort((a,b)=>a[1].localeCompare(b[1],lang)),m.allCountries);
@@ -100,10 +102,10 @@ function drawLegend(){
  const title=el('span',m.group+':');title.className='legend-title';legend.append(title);
  const all=el('button',lang==='ru'?'Все':'All');all.className='legend-all';all.type='button';all.setAttribute('aria-pressed',String(!mapGroup));all.onclick=()=>{mapGroup='';render()};legend.append(all);
  for(const key of [...new Set(people.filter(inMode).map(groupKey))].sort()){
-  const b=el('button',dnaLabel(key));b.type='button';b.style.setProperty('--group-color',groupColor(key));b.setAttribute('aria-pressed',String(key===mapGroup));b.setAttribute('aria-label',m.group+' '+dnaLabel(key));if(mapGroup&&mapGroup!==key)b.classList.add('is-muted');b.onclick=()=>{mapGroup=mapGroup===key?'':key;render()};legend.append(b);
+  const b=el('button',dnaLabel(key));b.type='button';b.style.setProperty('--group-color',groupColor(key));b.setAttribute('aria-pressed',String(key===mapGroup));b.title=lineageLabel(key);b.setAttribute('aria-label',m.group+' '+dnaLabel(key)+', '+b.title);if(mapGroup&&mapGroup!==key)b.classList.add('is-muted');b.onclick=()=>{mapGroup=mapGroup===key?'':key;render()};legend.append(b);
  }
 }
-function groupChip(p){const chip=el('span',dnaLabel(groupKey(p)));chip.className='map-group-chip';chip.style.setProperty('--group-color',groupColor(groupKey(p)));return chip}
+function groupChip(p){const chip=el('span',dnaLabel(groupKey(p)));chip.className='map-group-chip';chip.title=lineageLabel(groupKey(p));chip.style.setProperty('--group-color',groupColor(groupKey(p)));return chip}
 function locationIcon(){const icon=document.createElementNS('http://www.w3.org/2000/svg','svg');icon.setAttribute('viewBox','0 0 24 24');icon.setAttribute('aria-hidden','true');const path=document.createElementNS(icon.namespaceURI,'path');path.setAttribute('d','M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z M15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z');icon.append(path);return icon}
 function focusPerson(p,loc){
  if(!map)return;pendingFocus=p.id;map.setView([loc.lat,loc.lon],Math.max(7,map.getZoom()),{animate:false});if(pendingFocus!==null)drawMarkers();$('world-map').scrollIntoView({behavior:'smooth',block:'center'});
@@ -123,7 +125,7 @@ function mapPersonCard(p,loc){
 }
 function personPopup(p,loc){const v=localized(p),m=mapCopy[lang],t=labels[lang],article=el('article');
  if(p.photo&&p.photoKind!=='illustration'){const img=el('img');img.src=p.photo;img.alt='';img.loading='lazy';img.onerror=()=>img.remove();article.append(img)}
- article.append(el('strong',v.name),el('p',p.years||m.unknown),popupPlace(loc),el('p',dnaLabel(groupKey(p))+' · '+window.HAPLO_SUBCLADE_LABEL(p,lang)),el('p',window.HAPLO_REVIEW_STATUS?.(p.reviewGrade,lang)||v.status||''),profileLink(p,m.profile),placeSource(loc,t.source));if(loc.geoSource)article.append(sourceLink(loc.geoSource,m.geoSource));article.append(window.HAPLO_CORRECTION_BUTTON({...p,name:v.name},lang));return article
+ article.append(el('strong',v.name),el('p',p.years||m.unknown),popupPlace(loc),el('p',[...new Set([dnaLabel(groupKey(p)),window.HAPLO_SUBCLADE_LABEL(p,lang)])].join(' · ')),el('p',window.HAPLO_REVIEW_STATUS?.(p.reviewGrade,lang)||v.status||''),profileLink(p,m.profile),placeSource(loc,t.source));if(loc.geoSource)article.append(sourceLink(loc.geoSource,m.geoSource));article.append(window.HAPLO_CORRECTION_BUTTON({...p,name:v.name},lang));return article
 }
 function drawMarkers(){if(!layer)return;layer.clearLayers();markerById.clear();const m=mapCopy[lang];
  const clusters=clusterPoints(visibleRows,loc=>map.project([loc.lat,loc.lon],map.getZoom()),68);
