@@ -127,5 +127,82 @@
       "https://www.eupedia.com/europe/Haplogroup_H_mtDNA.shtml",
       "https://www.familytreedna.com/mtdna-haplogroup-mutations.aspx"
     ]
+  },
+  "91": {
+    "group": "R1a",
+    "branch": "R-BY172059",
+    "candidateBranch": null,
+    "reviewGrade": "B",
+    "reviewSuggested": "R-BY172059",
+    "reviewVerdict": "Тест родственника по мужской линии. Результаты Big Y опубликованы в проекте Hanks.",
+    "method": "Тест родственника по мужской линии. Результаты Big Y опубликованы в проекте Hanks.",
+    "methodEn": "Big Y testing of paternal relatives in the Hanks project.",
+    "source": "FamilyTreeDNA Discover",
+    "urls": [
+      "https://discover.familytreedna.com/y-dna/R-BY172059/notable"
+    ],
+    "treeUrl": "https://discover.familytreedna.com/y-dna/R-BY172059/tree",
+    "status": "по данным FamilyTreeDNA Discover"
+  },
+  "95": {
+    "group": "R1a",
+    "branch": "R-FT148920",
+    "candidateBranch": null,
+    "reviewGrade": "B",
+    "reviewSuggested": "R-FT148920",
+    "reviewVerdict": "Тест родственника по мужской линии. Данные Big Y из проекта R1a.",
+    "method": "Тест родственника по мужской линии. Данные Big Y из проекта R1a.",
+    "methodEn": "Big Y testing of a paternal relative in the R1a project.",
+    "source": "FamilyTreeDNA Discover",
+    "urls": [
+      "https://discover.familytreedna.com/y-dna/R-FT148920/notable"
+    ],
+    "treeUrl": "https://discover.familytreedna.com/y-dna/R-FT148920/tree",
+    "status": "по данным FamilyTreeDNA Discover"
+  },
+  "82": {
+    "group": "R1b",
+    "branch": "R-FTB35148",
+    "candidateBranch": null,
+    "reviewGrade": null,
+    "reviewSuggested": "R-FTB35148",
+    "reviewVerdict": "Ветвь указана в FamilyTreeDNA Discover для Джесси Джеймса (1847–1882). Способ определения не указан.",
+    "method": "Ветвь указана в FamilyTreeDNA Discover для Джесси Джеймса (1847–1882). Способ определения не указан.",
+    "methodEn": "Listed in FamilyTreeDNA Discover for Jesse James (1847–1882). Testing method unspecified.",
+    "source": "FamilyTreeDNA Discover",
+    "urls": [
+      "https://discover.familytreedna.com/y-dna/R-FTB35148/notable"
+    ],
+    "treeUrl": "https://discover.familytreedna.com/y-dna/R-FTB35148/tree",
+    "status": "по данным FamilyTreeDNA Discover"
+  },
+  "93": {
+    "group": "R1a",
+    "branch": "R1a",
+    "candidateBranch": "R-YP417",
+    "reviewGrade": "C",
+    "reviewSuggested": "R-YP417",
+    "reviewVerdict": "По тесту родственника Теслы в сербском проекте «Порекло» предполагается ветвь R-YP417.",
+    "method": "По тесту родственника Теслы в сербском проекте «Порекло» предполагается ветвь R-YP417.",
+    "methodEn": "R-YP417 is predicted from a relative’s test in the Serbian DNA Project Poreklo.",
+    "source": "FamilyTreeDNA Discover",
+    "urls": [
+      "https://discover.familytreedna.com/y-dna/R-YP417/notable"
+    ],
+    "treeUrl": "https://discover.familytreedna.com/y-dna/R-YP417/tree",
+    "status": "по данным FamilyTreeDNA Discover"
+  },
+  "88": {
+    "candidateBranch": null,
+    "reviewSuggested": "R1a (спорно)",
+    "reviewVerdict": "Принадлежность мореплавателя к R1a спорна. В проекте Drake результат R-L664 относится к Фрэнсису Дрейку из Нью-Джерси (ок. 1615–1687). Связь по отцовской линии с мореплавателем, умершим в 1596 году, не установлена.",
+    "method": "Принадлежность мореплавателя к R1a спорна. В проекте Drake результат R-L664 относится к Фрэнсису Дрейку из Нью-Джерси (ок. 1615–1687). Связь по отцовской линии с мореплавателем, умершим в 1596 году, не установлена.",
+    "methodEn": "The R-L664 record names Francis Drake of New Jersey (c. 1615–1687). A paternal link to the navigator (died 1596) has not been established.",
+    "treeUrl": "",
+    "urls": [
+      "https://www.familytreedna.com/public/Drake?iframe=yresults",
+      "https://www.britannica.com/biography/Francis-Drake"
+    ],
+    "status": "спорно"
   }
 }

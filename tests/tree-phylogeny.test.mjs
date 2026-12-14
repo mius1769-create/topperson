@@ -26,3 +26,16 @@ test('Tolkien is placed on the documented R-Y42738 branch',()=>{
  assert.ok(paths[660].includes('R-Z92'));
  assert.ok(paths[660].includes('R-YP350'));
 });
+test('Discover placements and provisional R1a branches remain distinct',async()=>{
+ const {tentativePaths}=await import('../tree-paths.js');
+ for(const [id,leaf] of [[91,'R-BY172059'],[95,'R-FT148920'],[82,'R-FTB35148']]){
+  assert.equal(paths[id].at(-1),leaf);
+  assert.ok(paths[id].includes(id===82?'R-M343':'R-M420'));
+ }
+ for(const [id,leaf] of [[93,'R-YP417'],[94,'R-M458'],[96,'R-S18681']]){
+  assert.equal(tentativePaths[id].at(-1),leaf);
+  assert.equal(paths[id].at(-1),'R-M420');
+ }
+ assert.equal(paths[88].at(-1),'R-M420');
+ assert.equal(tentativePaths[88],undefined);
+});

@@ -14,14 +14,14 @@ const rootAudit=JSON.parse(fs.readFileSync(path.join(root,'data/root-audit.json'
 const people=sourcePeople.map(p=>{
  const reviewed={...applyReview(p,byId.get(p.id)),...(genopoisk.updates[p.id]?.person||{})};
  const audit=rootAudit[String(p.id)];
- if(audit){const {urls=[],...fields}=audit;Object.assign(reviewed,fields);reviewed.urls=[...new Set([...reviewed.urls,...urls])];}
+ if(audit){const {urls=[],methodEn,...fields}=audit;Object.assign(reviewed,fields);if(methodEn)reviewed.method=methodEn;reviewed.urls=[...new Set(methodEn?[...urls,...reviewed.urls]:[...reviewed.urls,...urls])];}
  return biographies[p.id]?{...reviewed,biography:biographies[p.id]}:reviewed;
 });
 const translations=JSON.parse(fs.readFileSync(path.join(root,'data/translations.json'),'utf8'));
 for(const entry of notable){translations.ru[entry.person.id]=entry.translation;translations.en[entry.person.id]={name:entry.person.name,knownFor:entry.person.knownFor,method:entry.person.method,sample:'',status:entry.person.status}}
 for(const entry of genopoisk.records){translations.ru[entry.person.id]=entry.translation;translations.en[entry.person.id]={name:entry.person.name,knownFor:entry.person.knownFor,method:entry.person.method,sample:'',status:entry.person.status}}
 for(const [id,entry] of Object.entries(genopoisk.updates)){translations.ru[id]={...translations.ru[id],...entry.translation};translations.en[id]={...translations.en[id],method:entry.person.method,sample:entry.person.sample,status:entry.person.status}}
-for(const [id,audit] of Object.entries(rootAudit)){if(audit.method||audit.sample){const previous=translations.ru[id]||{};translations.ru[id]={...previous,...(audit.method?{method:audit.method}:{}),...(audit.sample?{sample:audit.sample}:{})};}}
+for(const [id,audit] of Object.entries(rootAudit)){if(audit.methodEn)translations.en[id]={...translations.en[id],method:audit.methodEn};if(audit.method||audit.sample){const previous=translations.ru[id]||{};translations.ru[id]={...previous,...(audit.method?{method:audit.method}:{}),...(audit.sample?{sample:audit.sample}:{})};}}
 const photos=JSON.parse(fs.readFileSync(path.join(root,'data/photos.json'),'utf8'));
 const ids=new Set();
 for(const p of people){
