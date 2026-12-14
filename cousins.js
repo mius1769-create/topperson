@@ -213,7 +213,7 @@ function renderMatch(match,ageInfo,userLine){
  const share=el('button','match-share-button',tr('Поделиться генетическим совпадением','Share genetic match'));share.type='button';share.onclick=async()=>{share.disabled=true;try{const age=!match.broad&&validAge(ageInfo?.age);await showMatchCard({lang,dna:dnaType==='Y'?'Y-ДНК / Y-DNA':'мтДНК / mtDNA',name:label(person),userLine,personLine:person.branch,shared,broad:!!match.broad,age:age?ageText(age):'',range:age?ageRange(age):''})}catch{share.textContent=tr('Не удалось создать PNG — повторить','Could not create PNG — retry')}finally{share.disabled=false}};links.append(share);
  body.append(links,window.HAPLO_CORRECTION_BUTTON({...person,name:translations[lang]?.[person.id]?.name||person.name},lang));card.append(photo,body);return card;
 }
-function resetResults(){timeline.replaceChildren();timeline.hidden=true;results.replaceChildren();summary.hidden=true;summary.replaceChildren();document.getElementById('results-count').textContent='';status.textContent=''}
+function resetResults(){shareLine.hidden=true;delete document.getElementById('test-offer').dataset.valid;document.getElementById('test-offer').hidden=true;timeline.replaceChildren();timeline.hidden=true;results.replaceChildren();summary.hidden=true;summary.replaceChildren();document.getElementById('results-count').textContent='';status.textContent=''}
 function addMapLink(matches){
  const ids=[...new Set(matches.map(m=>m.person.id))],n=ids.filter(id=>mapIds.has(id)).length;
  if(!n)return;
@@ -243,10 +243,33 @@ async function packageSearch(type,query,run){
  const entries=matches.map(match=>({match,info:ageInfo({age:nodeAge(match.sharedNode),updated:tree.version},match.sharedNode.name,'https://ftdnastat.github.io/data/')})); 
  renderTimeline(entries,node.name);for(const entry of entries)results.append(renderMatch(entry.match,entry.info,node.name));addMapLink(matches);return true;
 }
+const shareLine=document.getElementById('share-line');
+shareLine.onclick=async()=>{
+ const url=location.href;
+ if(navigator.share){
+  try{await navigator.share({title:document.title,url});return}catch(e){if(e.name==='AbortError')return}
+ }
+ try{await navigator.clipboard.writeText(url);shareLine.textContent=tr('Ссылка скопирована','Copied')}
+ catch{window.prompt(tr('Скопируйте ссылку','Copy link'),url)}
+};
 async function search(value){
+ const id=revision+1;
+ await runSearch(value);
+ if(id!==revision||!document.getElementById('test-offer').dataset.valid)return;
+ document.getElementById('test-offer').hidden=false;
+ shareLine.hidden=false;
+ shareLine.textContent=tr('Поделиться ссылкой на мою ветвь','Share my branch link');
+}
+async function runSearch(value){
  const run=++revision,query=String(value||'').trim();resetResults();
  const parsed=dnaType==='Y'?snpFromInput(query):mtClade(query);
  if(!parsed){status.textContent=dnaType==='Y'?t().invalidY:t().invalidMt;return}
+ const offer=document.getElementById('test-offer');
+ offer.dataset.valid='1';
+ offer.querySelector('strong').textContent=tr('Хотите уточнить свою ветвь?', 'Want to refine your branch?');
+ offer.querySelector('p').textContent=dnaType==='Y'?tr('Тест Y-ДНК исследует прямую отцовскую линию. Для него нужен образец мужчины этой линии.','A Y-DNA test requires a male sample from the direct paternal line.'):tr('Тест мтДНК исследует прямую материнскую линию. Его могут пройти и мужчины, и женщины.','An mtDNA test traces the direct maternal line for both women and men.');
+ offer.querySelector('a').textContent=tr('Заказать ДНК-тест ↗','Order a DNA test ↗');
+ offer.querySelector('[data-test-person]').textContent=tr('Хочу протестировать персону ↗','Suggest a person for testing ↗');
  history.replaceState(null,'',`?type=${dnaType.toLowerCase()}&clade=${encodeURIComponent(dnaType==='Y'?parsed.input:parsed)}`);
  status.textContent=t().loading;
  try{if(await packageSearch(dnaType,dnaType==='Y'?parsed.input:parsed,run))return}catch{}
