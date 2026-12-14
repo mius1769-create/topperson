@@ -1,28 +1,16 @@
-// Derived counts from FTDNAStat data package 2026.12.13 (CC BY 4.0 compilation).
-// Original source terms apply. Counts are aggregated across descendant nodes.
 import fs from 'node:fs';
-const data=JSON.parse(fs.readFileSync(new URL('../data/branch-summary.json',import.meta.url),'utf8'));
-const fmt=n=>n.toLocaleString('ru-RU');
-const regions=new Intl.DisplayNames(['ru'],{type:'region'});
-const countries={Italy:'IT',Germany:'DE',Poland:'PL',England:'GB',Scotland:'GB',Wales:'GB', 'Russian Federation':'RU','United States':'US',Ireland:'IE',France:'FR',Ukraine:'UA',Sweden:'SE',Norway:'NO',Finland:'FI',Spain:'ES',Turkey:'TR',India:'IN',China:'CN','Saudi Arabia':'SA',Portugal:'PT',Canada:'CA',Hungary:'HU',Belarus:'BY',Lithuania:'LT',Netherlands:'NL',Greece:'GR',Iran:'IR','United Kingdom':'GB',Romania:'RO',Pakistan:'PK',Armenia:'AM',Iraq:'IQ',Israel:'IL',Bulgaria:'BG',Czechia:'CZ','Czech Republic':'CZ',Denmark:'DK',Austria:'AT',Switzerland:'CH',Australia:'AU'};
-const country=n=>({England:'Англия',Scotland:'Шотландия',Wales:'Уэльс'}[n]|| (countries[n]?regions.of(countries[n]):n));
+import {distributionHTML} from '../distribution.js';
+const data=JSON.parse(fs.readFileSync(new URL('../data/distributions.json',import.meta.url),'utf8'));
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-function details(key){
- const n=data.nodes[key];if(!n)return '';
- const known=n.known;
- return '<p>Обозначение на дереве FTDNA: <strong>'+esc(n.name)+'</strong>.'+(n.parent?' Родительская ветвь: '+esc(n.parent)+'.':'')+'</p>'+
- (n.age?'<p>По оценке Discover общий предок ныне известных линий этой ветви жил примерно <strong>'+fmt(n.age)+' лет до 1950 года</strong> (TMRCA). Это не дата появления мутации и не возраст родства конкретных людей.</p>':'<p>Оценка возраста общего предка в выгрузке отсутствует.</p>')+
- '<p>В ветви и её ответвлениях учтено тестов FTDNA: <strong>'+fmt(n.kits)+'</strong>.</p>'+
- (known&&n.countries.length?'<figure style="margin:1em 0"><figcaption><strong>Наиболее частые указанные страны происхождения предков</strong></figcaption>'+n.countries.map(([name,count])=>'<div style="margin:.5em 0"><span>'+esc(country(name))+' — '+fmt(count)+'</span><meter style="display:block;width:100%;height:1em;accent-color:#197b68" min="0" max="'+known+'" value="'+count+'">'+count+'</meter></div>').join('')+'<small>Из '+fmt(known)+' записей с указанной географией; без географии — '+fmt(n.unknown)+'. Это состав базы, а не частоты среди населения.</small></figure>':'<p>Географических данных недостаточно для диаграммы.</p>')+
- (key.startsWith('Y:')?'<p><a href="https://discover.familytreedna.com/y-dna/'+encodeURIComponent(n.name)+'/story" target="_blank" rel="noopener noreferrer">Подробнее в FamilyTreeDNA Discover ↗</a></p>':'');
-}
 const noDetails='<p>Пока нет подробной информации</p>';
 function statistics(key){
- return key && data.nodes[key] ? details(key) : noDetails;
+ if(!key)return noDetails;
+ return distributionHTML(data.nodes[key]);
 }
-export function groupSummary(type,group){
+export function groupSummary(type,group,person=null){
+ const hasSubclade=person&&person.branch!==group&&data.branches[type+':'+person.branch]!==data.groups[type+':'+group];
  const key=data.groups[type+':'+group];
- return '<section class="panel"><h2>О гаплогруппе '+esc(group)+'</h2><p>Гаплогруппа — большая ветвь генетического древа, объединяющая людей с общими наследуемыми мутациями. '+(type==='Y'?'Y-ДНК передаётся по прямой отцовской линии от отца к сыну.':'Митохондриальная ДНК передаётся от матери детям и прослеживает прямую материнскую линию.')+' Это лишь одна линия предков человека, а не его национальность или всё происхождение.</p>'+statistics(key)+'</section>';
+ return '<section class="panel"><h2>О гаплогруппе '+esc(group)+'</h2><p>Гаплогруппа — большая ветвь генетического древа, объединяющая людей с общими наследуемыми мутациями. '+(type==='Y'?'Y-ДНК передаётся по прямой отцовской линии от отца к сыну.':'Митохондриальная ДНК передаётся от матери детям и прослеживает прямую материнскую линию.')+' Это лишь одна линия предков человека, а не его национальность или всё происхождение.</p>'+(hasSubclade?'':statistics(key))+'</section>';
 }
 export function branchSummary(p){
  const key=data.branches[p.type+':'+p.branch],group=data.groups[p.type+':'+p.group];

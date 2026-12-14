@@ -354,13 +354,14 @@
       "type": "Y",
       "group": "G2a",
       "branch": "G2a",
-      "method": "Forum report of a collateral relative’s test; L1266 is tentative, with no independently verified pedigree or lab result.",
+      "method": "Forum report of a collateral relative’s test; L1266 is an STR prediction, with no independently verified pedigree or lab result.",
       "sample": "",
       "status": "reported",
       "reviewGrade": "C",
       "source": "MolGen: Известные представители G2a (2021)",
       "urls": [
-        "https://forum.molgen.org/index.php?topic=1693.60"
+        "https://forum.molgen.org/index.php?topic=1693.60",
+        "https://forum.molgen.org/index.php/topic,1387.msg528403.html#msg528403"
       ],
       "noPhoto": true,
       "candidateBranch": "G-L1266"
@@ -368,7 +369,7 @@
     "translation": {
       "name": "Нестор Аполлонович Лакоба",
       "knownFor": "государственный деятель советской Абхазии",
-      "method": "Форумное сообщение о тесте двоюродного внучатого племянника. G-L1266 предположен автором; лабораторное подтверждение и патернальная цепочка не опубликованы.",
+      "method": "Форумное сообщение о тесте двоюродного внучатого племянника. G-L1266 предположен по STR-маркерам родственника; лабораторное подтверждение и патернальная цепочка не опубликованы.",
       "sample": "",
       "status": "кандидат, требуется проверка"
     },

@@ -42,4 +42,11 @@ const home=fs.readFileSync(homeFile,'utf8').replace(/(data-person-id="(\d+)"[^>]
 fs.writeFileSync(homeFile,home);
 console.log(`Built ${publicPeople.length} public records; ${people.length-publicPeople.length} withheld`);
 
+if(process.env.GITHUB_ACTIONS==='true'||process.env.TREE_DIR){
+ const {refresh}=await import('./distributions.mjs');
+ try{await refresh(publicPeople)}catch(error){
+  if(process.env.TREE_DIR)throw error;
+  console.warn('Using bundled branch geography:',error.message);
+ }
+}
 await import('./build-person-pages.mjs');

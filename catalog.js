@@ -146,7 +146,7 @@ function drawMarkers(){if(!layer)return;layer.clearLayers();markerById.clear();c
  if(pendingFocus!==null&&markerById.has(pendingFocus)){markerById.get(pendingFocus).openPopup();pendingFocus=null}
 }
 import {evidence as assess,methods,levels} from './evidence.js';
-import {paths} from './tree-paths.js?v=tolkien-1';
+import {paths} from './tree-paths.js?v=geo-2';
 const directory=$('directory'), updated=directory.dataset.date;
 const proof=new Map(people.map(p=>[p.id,assess(p,{...p,...translations.ru[p.id]})]));
 const bilingual=(ru,en)=>lang==='ru'?ru:en;
@@ -164,7 +164,7 @@ const eras={old:['До 500 г.','Before 500'],middle:['500–1499','500–1499']
 function era(y){return y===null?'unknown':y<500?'old':y<1500?'middle':y<1800?'early':y<1900?'xix':'modern'}
 const fields={group:['Гаплогруппа','Haplogroup'],place:['Страна на карте','Map country'],era:['Год рождения','Birth year',eras],role:['Род занятий','Occupation',occupations],level:['Достоверность','Evidence level',levels],method:['Основание','Method',methods],order:['Сортировка','Sort by',{az:['По имени','Name'],early:['Сначала ранние','Earliest first'],late:['Сначала поздние','Latest first'],group:['По гаплогруппе','Haplogroup']}]};
 if(!mapMode){
- import('./compare.js?v=3').then(()=>{$('compare-panel').hidden=lang!=='ru'}).catch(()=>{});
+ import('./compare.js?v=4').then(()=>{$('compare-panel').hidden=lang!=='ru'}).catch(()=>{});
  panel.hidden=false;panel.open=matchMedia('(min-width: 850px)').matches;
  for(const k of Object.keys(fields)){
   const label=el('label'),select=el('select');select.id='by-'+k;

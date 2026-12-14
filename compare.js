@@ -1,4 +1,4 @@
-import {paths,version} from './tree-paths.js?v=tolkien-1';
+import {paths,version} from './tree-paths.js?v=geo-2';
 function localComparison(p,q){
  const left=paths[p.id]||[],right=paths[q.id]||[];
  let i=0;

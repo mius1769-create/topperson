@@ -5,7 +5,7 @@ import {groupSummary,branchSummary} from '../scripts/branch-summary.mjs';
 test('Napoleon uses the current exact branch and group, not original E-M34',()=>{
  assert.match(groupSummary('Y','E1b1b'),/E-M215/);
  const html=branchSummary({type:'Y',group:'E1b1b',branch:'E-BY36878'});
- assert.match(html,/E-BY36878/);assert.match(html,/Италия — 2/);assert.doesNotMatch(html,/E-M34/);
+ assert.match(html,/E-BY36878/);assert.match(html,/Италия<\/span><b>2<\/b>/);assert.doesNotMatch(html,/E-M34/);
  assert.match(html,/состав базы, а не частоты/);
 });
 test('unresolved branch never substitutes adjacent statistics',()=>{

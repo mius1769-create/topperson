@@ -18,7 +18,9 @@ paths[664]=[...paths[5]];
 paths[665]=[...u1Path,'G-Z29424','G-FGC31400'];
 paths[667]=[...paths[135]];
 paths[668]=[...paths[68]];
-// Eva Braun, Lakoba and Slobodkin remain without independently established personal tree anchors.
+// Lakoba and Slobodkin: reported G2a only. Neither candidate SNP is established.
+for(const id of [669,670])paths[id]=[...paths[6]]; // G-P15
+// The mtDNA attribution of Eva Braun remains unresolved.
 
 // 18-marker Y-STR predictions: use only established root anchors; never assert a downstream SNP.
 for(const id of [671,672,674,678])paths[id]=[...paths[80]];

@@ -1,3 +1,4 @@
+import {distribution,distributionHTML} from './distribution.js';
 import {cardSource} from './card-sources.js';
 import {showMatchCard} from './match-share.js?v=1';
 import {loadTree,nodeAge,exactMatches,resolveAlias} from './ftdnastat-tree.js?v=1';
@@ -230,14 +231,7 @@ async function packageSearch(type,query,run){
  document.getElementById('results-count').textContent=matches.length?t().found+': '+matches.length:'';
  summary.hidden=false;
  summary.append(el('strong','',t().chain+': '),el('span','',displayLineage(tree.path(node),type).join(' → ')));
- const age=nodeAge(node);
- if(age)summary.append(el('small','',tr('TMRCA вашей ветви (Discover, BP 1950): ','Your branch TMRCA (Discover, BP 1950): ')+ageText(age)+(ageRange(age)?' · '+ageRange(age):'')));
- const yfRange=ci=>Array.isArray(ci)&&ci.length===2?(' · '+tr('интервал: ','interval: ')+formatYears(Math.min(...ci))+'–'+formatYears(Math.max(...ci))+' '+t().years):'';
- if(Number.isFinite(node.yf_tmrca))summary.append(el('small','',tr('TMRCA YFull: ','YFull TMRCA: ')+(node.tmrca_open?'> ':'')+formatYears(node.yf_tmrca)+' '+t().years+yfRange(node.yf_ci)));
- if(Number.isFinite(node.formed))summary.append(el('small','',tr('Образование ветви YFull: ','YFull branch formation: ')+(node.formed_open?'> ':'')+formatYears(node.formed)+' '+t().years+yfRange(node.formed_ci)));
- if(Number.isFinite(node.kits))summary.append(el('small','',tr('Тестов непосредственно на ветви: ','Tests directly on branch: ')+formatYears(node.kits)+(Number.isFinite(node.bigY)?' · Big Y: '+formatYears(node.bigY):'')));
- const countries=Object.entries(node.countries||{}).filter(([k])=>k!=='Unknown Origin').sort((a,b)=>b[1]-a[1]).slice(0,5);
- if(countries.length)summary.append(el('small','',tr('Страны тестов на ветви: ','Test countries on branch: ')+countries.map(([k,v])=>k+' '+formatYears(v)).join(' · ')));
+ summary.insertAdjacentHTML('beforeend',distributionHTML(distribution(node,tree.byId),lang));
  status.textContent=matches.length?t().noPersonal:(type==='Y'?t().emptyY:t().emptyMt);
  const entries=matches.map(match=>({match,info:ageInfo({age:nodeAge(match.sharedNode),updated:tree.version},match.sharedNode.name,'https://ftdnastat.github.io/data/')})); 
  renderTimeline(entries,node.name);for(const entry of entries)results.append(renderMatch(entry.match,entry.info,node.name));addMapLink(matches);return true;
@@ -259,6 +253,21 @@ async function search(value){
  shareLine.hidden=false;
  shareLine.textContent=tr('Поделиться ссылкой на мою ветвь','Share my branch link');
 }
+// A cached chart is shown only for a unique exact name, never for a nearby match.
+async function cachedDistribution(type,query,run){
+ try{
+  const response=await fetch('data/distributions.json');
+  if(!response.ok)return;
+  const cache=await response.json();
+  if(run!==revision||summary.querySelector('.spread'))return;
+  const token=query.toUpperCase().replace(/\*$/,'');
+  const hits=Object.entries(cache.nodes).filter(([key,n])=>n&&key.startsWith(type+':')&&
+   (n.name.toUpperCase()===token||(type==='Y'&&!token.includes('-')&&n.name.split('-').at(-1).toUpperCase()===token)));
+  if(hits.length!==1)return;
+  summary.hidden=false;
+  summary.insertAdjacentHTML('beforeend',distributionHTML(hits[0][1],lang));
+ }catch{}
+}
 async function runSearch(value){
  const run=++revision,query=String(value||'').trim();resetResults();
  const parsed=dnaType==='Y'?snpFromInput(query):mtClade(query);
@@ -273,6 +282,7 @@ async function runSearch(value){
  status.textContent=t().loading;
  try{if(await packageSearch(dnaType,dnaType==='Y'?parsed.input:parsed,run))return}catch{}
  if(run!==revision)return;
+ cachedDistribution(dnaType,dnaType==='Y'?parsed.input:parsed,run);
  if(dnaType==='MT'){
   const found=findMtKin(people,parsed);document.getElementById('results-title').textContent=`${t().yourLine}: ${parsed}`;
   document.getElementById('results-count').textContent=found.matches.length?`${t().found}: ${found.matches.length}`:'';
