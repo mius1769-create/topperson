@@ -1,0 +1,27 @@
+body nav.history-nav [data-nav],body .person-nav div a{
+ font-size:clamp(17px,1.3vw,20px)!important;font-weight:700!important;line-height:1.3;
+ display:inline-flex;align-items:center;min-height:42px;white-space:nowrap
+}
+body .person-nav div a[aria-current],body .person-nav div a:hover{color:#115b4b;text-decoration:underline;text-underline-offset:6px}
+body .person-nav{max-width:1440px;padding-block:13px;gap:12px 28px}
+body .person-nav div,body nav.history-nav{flex:1;display:flex;justify-content:space-evenly;align-items:center;gap:6px clamp(12px,1.6vw,26px);flex-wrap:wrap}
+body.home-page .topbar nav.history-nav{display:flex;justify-content:space-evenly;gap:6px 14px;margin-left:0}
+body .tree-top{min-height:76px;height:auto;padding-block:12px}
+body .tree-top nav.history-nav{display:flex}
+@media(max-width:1150px){
+ body.home-page .topbar,body .tree-top,body .person-nav{height:auto;display:flex;flex-wrap:wrap;justify-content:space-between;padding:10px 18px;gap:6px;align-items:center}
+ body.home-page .topbar nav.history-nav,body .tree-top nav.history-nav,body .person-nav div{order:3;flex:1 0 100%;width:100%;margin:0;justify-content:space-evenly;gap:3px 14px}
+}
+@media(max-width:760px){
+ body nav.history-nav [data-nav],body .person-nav div a{font-size:16px!important;min-height:40px;justify-content:center}
+ body.home-page .topbar nav.history-nav,body .tree-top nav.history-nav,body main.collection nav.history-nav,body .person-nav div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px 6px;justify-items:center}
+ body nav.history-nav [data-nav="add"],body .person-nav div a:last-child{grid-column:span 2}
+ body nav.history-nav .language,body nav.history-nav #switch-lang{grid-column:3;grid-row:3}
+ body.home-page .topbar nav.history-nav [data-nav="add"],body main.collection nav.history-nav [data-nav="add"]{grid-column:1/3;grid-row:3}
+ body.home-page .topbar nav.history-nav [data-nav="about"],body main.collection nav.history-nav [data-nav="about"]{grid-column:2/4}
+ body .tree-top nav.history-nav,body .person-nav div{display:flex;gap:2px 14px}
+ body .person-nav{justify-content:center}
+}
+@media(max-width:650px){
+ body.home-page .topbar nav.history-nav [data-nav="add"]{grid-column:1/-1;justify-self:center}
+}

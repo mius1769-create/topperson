@@ -124,16 +124,28 @@ for(const filename of ['index.html','catalog.html','tree.html','cousins.html','m
 }
 const extraRoutes=['weekly/',...weeklyRoutes,'haplogroup/','collection/genopoisk/',...groupEntries.map(g=>groupRoute(g.type,g.group))];
 console.log('Generated '+groupEntries.length+' haplogroup pages; '+tested.length+' Genopoisk records');
-fs.writeFileSync(path.join(root,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+['','catalog.html','tree.html','cousins.html','faq.html','person/','methodology.html',...extraRoutes,...people.map(p=>'person/'+p.id+'/')].map(p=>'<url><loc>'+esc(base+p)+'</loc></url>').join('\n')+'</urlset>\n');
+fs.writeFileSync(path.join(root,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+['','catalog.html','tree.html','cousins.html','faq.html','about.html','person/','methodology.html',...extraRoutes,...people.map(p=>'person/'+p.id+'/')].map(p=>'<url><loc>'+esc(base+p)+'</loc></url>').join('\n')+'</urlset>\n');
 console.log('Generated '+people.length+' static person pages');
 
 fs.writeFileSync(path.join(root,'robots.txt'),'User-agent: *\nAllow: /\nSitemap: '+base+'sitemap.xml\n');
 
 // The analytics module is inert until a verified counter ID is configured.
-for(const filename of ['index.html','catalog.html','tree.html','cousins.html','compare.html','faq.html','methodology.html','person/index.html',...people.map(p=>'person/'+p.id+'/index.html'),...extraRoutes.map(r=>r+'index.html')]){
+for(const filename of ['index.html','catalog.html','tree.html','cousins.html','compare.html','faq.html','about.html','methodology.html','person/index.html',...people.map(p=>'person/'+p.id+'/index.html'),...extraRoutes.map(r=>r+'index.html')]){
  const file=path.join(root,filename);if(!fs.existsSync(file))continue;
  const prefix='../'.repeat(filename.split('/').length-1);
- const html=fs.readFileSync(file,'utf8');if(!html.includes('analytics.js'))fs.writeFileSync(file,html.replace('</body>','<script defer src="'+prefix+'analytics.js?v=discover-1"></script></body>'));
+ let html=fs.readFileSync(file,'utf8');
+ if(filename.includes('/')){
+  if(!html.includes('<header>')){
+   const shared=read('methodology.html').match(/<header>.*?<\/header>/s)[0];
+   const header=shared.replaceAll('href="./','href="').replaceAll('href="','href="'+prefix);
+   html=html.replace('<body>','<body>'+header);
+  }else{
+   html=html.replace('>Карта</a>','>Карта</a><a href="'+prefix+'about.html">О проекте</a>');
+  }
+  html=html.replace('</head>','<link rel="stylesheet" href="'+prefix+'menu.css?v=1"></head>');
+  fs.writeFileSync(file,html);
+ }
+ if(!html.includes('analytics.js'))fs.writeFileSync(file,html.replace('</body>','<script defer src="'+prefix+'analytics.js?v=discover-1"></script></body>'));
 }
 
 // Check the geography against exactly the records shown in the public catalog.

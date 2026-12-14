@@ -1,0 +1,20 @@
+.about{max-width:860px;padding:0 clamp(18px,4vw,36px) 60px;margin:auto;color:#193e37;font-size:clamp(16px,1.35vw,18px);line-height:1.65}
+.about .intro{padding:clamp(32px,6vw,68px) 0 32px;font-size:1.15em}
+.about h1,.about h2,.about h3{font:500 clamp(29px,3vw,38px)/1.18 Georgia,serif;margin:0 0 18px;text-wrap:balance}
+.about h1{font-size:clamp(48px,6vw,72px)}
+.about h3{font-size:26px}
+.about .eyeline{font:700 13px/1.6 Arial,sans-serif;text-transform:uppercase;color:#226c58;letter-spacing:.12em;margin:0 0 14px}
+.about nav,.about .links{display:flex;flex-wrap:wrap;gap:10px 20px;font-size:16px;margin-top:24px}
+.about a{color:#126853;font-weight:600;text-underline-offset:4px}
+.about nav a{padding:6px 13px;border-radius:20px;background:#e2f2eb;text-decoration:none}
+.about section{border-top:1px solid #c9dfd6;padding:36px 0;scroll-margin-top:12px}
+.about li{margin-bottom:16px;padding-left:6px}
+.about ol{padding-left:22px}
+.about li::marker{color:#13735f;font-weight:bold}
+.about aside{background:white;border:1px solid #c9dfd6;border-left:5px solid #1a8169;padding:clamp(16px,3vw,28px);border-radius:14px;margin:22px 0}
+.about .action{display:inline-block;padding:12px 18px;border-radius:10px;background:#126c59;color:white;text-decoration:none;font-size:16px}
+.about .action:hover{background:#144739}
+.about .privacy{color:#486359;font-size:15px}
+.about details{border-bottom:1px solid #c9dfd6}
+.about summary{font-weight:700;line-height:1.45;cursor:pointer;padding:17px 0;color:#185747}
+.about details p{margin:0 0 16px}
