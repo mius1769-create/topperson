@@ -422,5 +422,296 @@
       ],
       "source": "https://ru.wikipedia.org/wiki/Слободкин,_Павел_Яковлевич"
     }
+  },
+  {
+    "person": {
+      "id": 671,
+      "name": "Mikhail Boyarsky",
+      "years": "b. 1949",
+      "knownFor": "Stage and film actor, singer",
+      "type": "Y",
+      "group": "R1a",
+      "branch": "R-M420",
+      "method": "Broad haplogroup prediction from 18 Y-STR markers, as reported by the project editor. No confirmatory SNP result or deeper subclade is established.",
+      "sample": "",
+      "status": "Y-STR prediction",
+      "source": "Российские телевизионные генеалогические исследования (ок. 2010–2011), сведения редакции",
+      "urls": [],
+      "noPhoto": true
+    },
+    "translation": {
+      "name": "Михаил Сергеевич Боярский",
+      "knownFor": "актёр театра и кино, певец, народный артист РСФСР",
+      "method": "Предикция базовой гаплогруппы по 18 Y-STR-маркерам, по сведениям редакции. Подтверждающего SNP-теста нет; глубокий субклад не установлен.",
+      "sample": "",
+      "status": "предикция по Y-STR"
+    },
+    "biography": {
+      "ru": [
+        "Михаил Боярский — советский и российский актёр театра и кино, певец, известный ролью д’Артаньяна в музыкальном фильме «Д’Артаньян и три мушкетёра».",
+        "По сведениям редакции, в телевизионных генеалогических исследованиях указан результат Y-STR, соответствующий базовой гаплогруппе R1a. Более глубокая ветвь не определена."
+      ],
+      "en": [
+        "Mikhail Boyarsky is a Soviet and Russian actor and singer known for playing d’Artagnan in the musical film D’Artagnan and Three Musketeers.",
+        "The project editor attributes the broad haplogroup R1a to 18-marker Y-STR testing associated with television genealogy research. A deeper branch has not been established."
+      ],
+      "source": "https://mboyarskiy.ru/biography/"
+    }
+  },
+  {
+    "person": {
+      "id": 672,
+      "name": "Leonid Parfyonov",
+      "years": "b. 1960",
+      "knownFor": "Journalist, television presenter and documentary filmmaker",
+      "type": "Y",
+      "group": "R1a",
+      "branch": "R-M420",
+      "method": "Broad haplogroup prediction from 18 Y-STR markers, as reported by the project editor. No confirmatory SNP result or deeper subclade is established. His official site confirms participation in a genealogy programme but does not provide the haplotype.",
+      "sample": "",
+      "status": "Y-STR prediction",
+      "source": "Российские телевизионные генеалогические исследования (ок. 2010–2011), сведения редакции",
+      "urls": [
+        "https://leonidparfenov.ru/leonid-uznaet-svoyu-rodoslovnuyu/"
+      ],
+      "noPhoto": true
+    },
+    "translation": {
+      "name": "Леонид Геннадьевич Парфёнов",
+      "knownFor": "журналист, телеведущий, автор документальных проектов",
+      "method": "Предикция базовой гаплогруппы по 18 Y-STR-маркерам, по сведениям редакции. Подтверждающего SNP-теста нет; глубокий субклад не установлен. Официальный сайт подтверждает участие в генеалогической программе, но не публикует сам гаплотип.",
+      "sample": "",
+      "status": "предикция по Y-STR"
+    },
+    "biography": {
+      "ru": [
+        "Леонид Парфёнов — российский журналист и телеведущий, автор документального цикла «Намедни». Родился в Череповце.",
+        "По сведениям редакции, в телевизионных генеалогических исследованиях указан результат Y-STR, соответствующий базовой гаплогруппе R1a. Более глубокая ветвь не определена. Официальный сайт подтверждает участие в генеалогической программе, но не публикует сам гаплотип."
+      ],
+      "en": [
+        "Leonid Parfyonov is a Russian journalist, television presenter and documentary filmmaker, known for Namedni. He was born in Cherepovets.",
+        "The project editor attributes the broad haplogroup R1a to 18-marker Y-STR testing associated with television genealogy research. A deeper branch has not been established. His official site confirms participation in a genealogy programme but does not provide the haplotype."
+      ],
+      "source": "https://leonidparfenov.ru/biografiya/comment-page-1/"
+    }
+  },
+  {
+    "person": {
+      "id": 673,
+      "name": "Sergei Lukyanenko",
+      "years": "b. 1968",
+      "knownFor": "Science fiction and fantasy author",
+      "type": "Y",
+      "group": "I1",
+      "branch": "I-M253",
+      "method": "Broad haplogroup prediction from 18 Y-STR markers, as reported by the project editor. No confirmatory SNP result or deeper subclade is established.",
+      "sample": "",
+      "status": "Y-STR prediction",
+      "source": "Российские телевизионные генеалогические исследования (ок. 2010–2011), сведения редакции",
+      "urls": [],
+      "noPhoto": true
+    },
+    "translation": {
+      "name": "Сергей Васильевич Лукьяненко",
+      "knownFor": "писатель-фантаст, автор «Ночного дозора»",
+      "method": "Предикция базовой гаплогруппы по 18 Y-STR-маркерам, по сведениям редакции. Подтверждающего SNP-теста нет; глубокий субклад не установлен.",
+      "sample": "",
+      "status": "предикция по Y-STR"
+    },
+    "biography": {
+      "ru": [
+        "Сергей Лукьяненко — российский писатель-фантаст, автор серии романов «Дозоры». Родился в Каратау, Казахстан.",
+        "По сведениям редакции, в телевизионных генеалогических исследованиях указан результат Y-STR, соответствующий базовой гаплогруппе I1. Более глубокая ветвь не определена."
+      ],
+      "en": [
+        "Sergei Lukyanenko is a Russian science fiction and fantasy writer known for the Watch series. He was born in Karatau, Kazakhstan.",
+        "The project editor attributes the broad haplogroup I1 to 18-marker Y-STR testing associated with television genealogy research. A deeper branch has not been established."
+      ],
+      "source": "https://lukianenko.ru/about/"
+    }
+  },
+  {
+    "person": {
+      "id": 674,
+      "name": "Bohdan Stupka",
+      "years": "1941–2012",
+      "knownFor": "Ukrainian stage and film actor",
+      "type": "Y",
+      "group": "R1a",
+      "branch": "R-M420",
+      "method": "Broad haplogroup prediction from 18 Y-STR markers, as reported by the project editor. No confirmatory SNP result or deeper subclade is established. The identity of the tested sample is not specified.",
+      "sample": "",
+      "status": "Y-STR prediction",
+      "source": "Российские телевизионные генеалогические исследования (ок. 2010–2011), сведения редакции",
+      "urls": [],
+      "noPhoto": true
+    },
+    "translation": {
+      "name": "Богдан Сильвестрович Ступка",
+      "knownFor": "актёр театра и кино, народный артист СССР",
+      "method": "Предикция базовой гаплогруппы по 18 Y-STR-маркерам, по сведениям редакции. Подтверждающего SNP-теста нет; глубокий субклад не установлен. Конкретный протестированный образец не уточнён.",
+      "sample": "",
+      "status": "предикция по Y-STR"
+    },
+    "biography": {
+      "ru": [
+        "Богдан Ступка — советский и украинский актёр театра и кино, народный артист СССР. Родился в Куликове Львовской области.",
+        "По сведениям редакции, в телевизионных генеалогических исследованиях указан результат Y-STR, соответствующий базовой гаплогруппе R1a. Более глубокая ветвь не определена. Конкретный протестированный образец не уточнён."
+      ],
+      "en": [
+        "Bohdan Stupka was a prominent Ukrainian stage and film actor. He was born in Kulykiv, Lviv region.",
+        "The project editor attributes the broad haplogroup R1a to 18-marker Y-STR testing associated with television genealogy research. A deeper branch has not been established. The identity of the tested sample is not specified."
+      ],
+      "source": "https://ru.wikipedia.org/wiki/Ступка,_Богдан_Сильвестрович"
+    }
+  },
+  {
+    "person": {
+      "id": 675,
+      "name": "Valdis Pelsh",
+      "years": "b. 1967",
+      "knownFor": "Television presenter, musician and producer",
+      "type": "Y",
+      "group": "N",
+      "branch": "N-M231",
+      "method": "Broad haplogroup prediction from 18 Y-STR markers, as reported by the project editor. No confirmatory SNP result or deeper subclade is established. Public sources mention N1c1; without SNP confirmation the placement remains at N.",
+      "sample": "",
+      "status": "Y-STR prediction",
+      "source": "Российские телевизионные генеалогические исследования (ок. 2010–2011), сведения редакции",
+      "urls": [
+        "https://www.svrt.ru/smi/2017-01-02.pdf#page=8",
+        "https://forum.molgen.org/index.php?topic=273.105"
+      ],
+      "noPhoto": true
+    },
+    "translation": {
+      "name": "Валдис Эйженович Пельш",
+      "knownFor": "телеведущий, музыкант и телепродюсер",
+      "method": "Предикция базовой гаплогруппы по 18 Y-STR-маркерам, по сведениям редакции. Подтверждающего SNP-теста нет; глубокий субклад не установлен. В открытых источниках встречается обозначение N1c1; без SNP-подтверждения размещение оставлено на уровне N.",
+      "sample": "",
+      "status": "предикция по Y-STR"
+    },
+    "biography": {
+      "ru": [
+        "Валдис Пельш — российский телеведущий, музыкант и телепродюсер, известный по передаче «Угадай мелодию». Родился в Риге.",
+        "По сведениям редакции, в телевизионных генеалогических исследованиях указан результат Y-STR, соответствующий базовой гаплогруппе N. Более глубокая ветвь не определена. В открытых источниках встречается обозначение N1c1; без SNP-подтверждения размещение оставлено на уровне N."
+      ],
+      "en": [
+        "Valdis Pelsh is a Russian television presenter, musician and producer, known for Name That Tune. He was born in Riga.",
+        "The project editor attributes the broad haplogroup N to 18-marker Y-STR testing associated with television genealogy research. A deeper branch has not been established. Public sources mention N1c1; without SNP confirmation the placement remains at N."
+      ],
+      "source": "https://www.rbc.ru/person/6576de109a794778c658577c"
+    }
+  },
+  {
+    "person": {
+      "id": 676,
+      "name": "Georgy Khetagurov",
+      "years": "1903–1975",
+      "knownFor": "Soviet army general and Hero of the Soviet Union",
+      "type": "Y",
+      "group": "J2",
+      "branch": "J-M172",
+      "method": "Broad haplogroup prediction from 18 Y-STR markers, as reported by the project editor. No confirmatory SNP result or deeper subclade is established. The attribution concerns the paternal line; a direct test of the general is not established.",
+      "sample": "",
+      "status": "Y-STR prediction",
+      "source": "Российские телевизионные генеалогические исследования (ок. 2010–2011), сведения редакции",
+      "urls": [
+        "https://forum.molgen.org/index.php?topic=849.105"
+      ],
+      "noPhoto": true
+    },
+    "translation": {
+      "name": "Георгий Иванович Хетагуров",
+      "knownFor": "советский военачальник, генерал армии, Герой Советского Союза",
+      "method": "Предикция базовой гаплогруппы по 18 Y-STR-маркерам, по сведениям редакции. Подтверждающего SNP-теста нет; глубокий субклад не установлен. Атрибуция относится к мужской линии рода; прямой анализ самого генерала не установлен.",
+      "sample": "",
+      "status": "предикция по Y-STR"
+    },
+    "biography": {
+      "ru": [
+        "Георгий Хетагуров — советский военачальник, генерал армии, Герой Советского Союза. Родился в селе Зарамаг.",
+        "По сведениям редакции, в телевизионных генеалогических исследованиях указан результат Y-STR, соответствующий базовой гаплогруппе J2. Более глубокая ветвь не определена. Атрибуция относится к мужской линии рода; прямой анализ самого генерала не установлен."
+      ],
+      "en": [
+        "Georgy Khetagurov was a Soviet army general and Hero of the Soviet Union, born in Zaramag.",
+        "The project editor attributes the broad haplogroup J2 to 18-marker Y-STR testing associated with television genealogy research. A deeper branch has not been established. The attribution concerns the paternal line; a direct test of the general is not established."
+      ],
+      "source": "https://warheroes.ru/hero/hero.asp?Hero_id=3133"
+    }
+  },
+  {
+    "person": {
+      "id": 677,
+      "name": "Sergey Svetlakov",
+      "years": "b. 1977",
+      "knownFor": "Actor, comedian, presenter and screenwriter",
+      "type": "Y",
+      "group": "N",
+      "branch": "N-M231",
+      "method": "Broad haplogroup prediction from 18 Y-STR markers, as reported by the project editor. No confirmatory SNP result or deeper subclade is established. A discussion of the March 2010 genealogy programme reports DNA genealogy testing by Gentis.",
+      "sample": "",
+      "status": "Y-STR prediction",
+      "source": "Российские телевизионные генеалогические исследования (ок. 2010–2011), сведения редакции",
+      "urls": [
+        "https://genery.com/ru/forum/viewtopic.php?start=30&t=1405"
+      ],
+      "noPhoto": true
+    },
+    "translation": {
+      "name": "Сергей Юрьевич Светлаков",
+      "knownFor": "актёр, комик, телеведущий и сценарист",
+      "method": "Предикция базовой гаплогруппы по 18 Y-STR-маркерам, по сведениям редакции. Подтверждающего SNP-теста нет; глубокий субклад не установлен. В обсуждении выпуска «Моя родословная» от марта 2010 года сообщалось о ДНК-генеалогическом исследовании компании «Гентис».",
+      "sample": "",
+      "status": "предикция по Y-STR"
+    },
+    "biography": {
+      "ru": [
+        "Сергей Светлаков — российский актёр, комик и телеведущий, участник команды КВН «Уральские пельмени». Родился в Свердловске.",
+        "По сведениям редакции, в телевизионных генеалогических исследованиях указан результат Y-STR, соответствующий базовой гаплогруппе N. Более глубокая ветвь не определена. В обсуждении выпуска «Моя родословная» от марта 2010 года сообщалось о ДНК-генеалогическом исследовании компании «Гентис»."
+      ],
+      "en": [
+        "Sergey Svetlakov is a Russian actor, comedian and television presenter, born in Sverdlovsk.",
+        "The project editor attributes the broad haplogroup N to 18-marker Y-STR testing associated with television genealogy research. A deeper branch has not been established. A discussion of the March 2010 genealogy programme reports DNA genealogy testing by Gentis."
+      ],
+      "source": "https://www.rbc.ru/person/659d76039a7947456367e1d4"
+    }
+  },
+  {
+    "person": {
+      "id": 678,
+      "name": "Yuri Nikolaev",
+      "years": "1948–2025",
+      "knownFor": "Television presenter and actor",
+      "type": "Y",
+      "group": "R1a",
+      "branch": "R-M420",
+      "method": "Broad haplogroup prediction from 18 Y-STR markers, as reported by the project editor. No confirmatory SNP result or deeper subclade is established. An archive publication confirms preparation of the genealogy episode in 2009 but does not provide the STR report.",
+      "sample": "",
+      "status": "Y-STR prediction",
+      "source": "Российские телевизионные генеалогические исследования (ок. 2010–2011), сведения редакции",
+      "urls": [
+        "https://archive.od.gov.ua/wp-content/uploads/2026/05/2009_oa_411.pdf#page=42"
+      ],
+      "noPhoto": true
+    },
+    "translation": {
+      "name": "Юрий Александрович Николаев",
+      "knownFor": "телеведущий, актёр, народный артист России",
+      "method": "Предикция базовой гаплогруппы по 18 Y-STR-маркерам, по сведениям редакции. Подтверждающего SNP-теста нет; глубокий субклад не установлен. Архивная публикация подтверждает подготовку выпуска «Моя родословная» в 2009 году; точный протокол Y-STR в ней не приведён.",
+      "sample": "",
+      "status": "предикция по Y-STR"
+    },
+    "biography": {
+      "ru": [
+        "Юрий Николаев — советский и российский телеведущий, известный по музыкальным передачам «Утренняя почта» и «Утренняя звезда». Родился в Кишинёве.",
+        "По сведениям редакции, в телевизионных генеалогических исследованиях указан результат Y-STR, соответствующий базовой гаплогруппе R1a. Более глубокая ветвь не определена. Архивная публикация подтверждает подготовку выпуска «Моя родословная» в 2009 году; точный протокол Y-STR в ней не приведён."
+      ],
+      "en": [
+        "Yuri Nikolaev was a Soviet and Russian television presenter known for the music programmes Morning Mail and Morning Star. He was born in Chișinău.",
+        "The project editor attributes the broad haplogroup R1a to 18-marker Y-STR testing associated with television genealogy research. A deeper branch has not been established. An archive publication confirms preparation of the genealogy episode in 2009 but does not provide the STR report."
+      ],
+      "source": "https://www.interfax.ru/russia/1056308"
+    }
   }
 ]

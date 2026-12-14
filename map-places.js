@@ -3204,3 +3204,103 @@ places.push(...[
     "checked": "2026-12-14"
   }
 ]);
+
+// Television genealogy: broad Y-STR attributions approved by the editor.
+places.push(...[
+  {
+    "id": 671,
+    "lat": 59.9375,
+    "lon": 30.30861,
+    "ru": "Санкт-Петербург, Россия",
+    "en": "Saint Petersburg, Russia",
+    "precision": "city",
+    "kind": "birth",
+    "source": "https://www.rbc.ru/person/64e7e68e9a7947acd5793893",
+    "geoSource": "https://en.wikipedia.org/wiki/Saint_Petersburg",
+    "checked": "2026-12-14"
+  },
+  {
+    "id": 672,
+    "lat": 59.117,
+    "lon": 37.9,
+    "ru": "Череповец, Россия",
+    "en": "Cherepovets, Russia",
+    "precision": "city",
+    "kind": "birth",
+    "source": "https://leonidparfenov.ru/biografiya/comment-page-1/",
+    "geoSource": "https://en.wikipedia.org/wiki/Cherepovets",
+    "checked": "2026-12-14"
+  },
+  {
+    "id": 673,
+    "lat": 43.178,
+    "lon": 70.46,
+    "ru": "Каратау, Казахстан",
+    "en": "Karatau, Kazakhstan",
+    "precision": "city",
+    "kind": "birth",
+    "source": "https://lukianenko.ru/about/",
+    "geoSource": "https://mapcarta.com/15385554",
+    "checked": "2026-12-14"
+  },
+  {
+    "id": 674,
+    "lat": 49.98333,
+    "lon": 24.07611,
+    "ru": "Куликов, Украина",
+    "en": "Kulykiv, Ukraine",
+    "precision": "locality",
+    "kind": "birth",
+    "source": "https://ru.wikipedia.org/wiki/Ступка,_Богдан_Сильвестрович",
+    "geoSource": "https://en.wikipedia.org/wiki/Kulykiv",
+    "checked": "2026-12-14"
+  },
+  {
+    "id": 675,
+    "lat": 56.94889,
+    "lon": 24.10639,
+    "ru": "Рига, Латвия",
+    "en": "Riga, Latvia",
+    "precision": "city",
+    "kind": "birth",
+    "source": "https://www.rbc.ru/person/6576de109a794778c658577c",
+    "geoSource": "https://en.wikipedia.org/wiki/Riga",
+    "checked": "2026-12-14"
+  },
+  {
+    "id": 676,
+    "lat": 42.69444,
+    "lon": 43.96861,
+    "ru": "Зарамаг, Северная Осетия, Россия",
+    "en": "Zaramag, North Ossetia, Russia",
+    "precision": "region",
+    "kind": "birth",
+    "source": "https://warheroes.ru/hero/hero.asp?Hero_id=3133",
+    "geoSource": "https://ru.wikipedia.org/wiki/Нижний_Зарамаг",
+    "checked": "2026-12-14"
+  },
+  {
+    "id": 677,
+    "lat": 56.838,
+    "lon": 60.605,
+    "ru": "Екатеринбург, Россия",
+    "en": "Yekaterinburg, Russia",
+    "precision": "city",
+    "kind": "birth",
+    "source": "https://www.rbc.ru/person/659d76039a7947456367e1d4",
+    "geoSource": "https://www.geonames.org/1486209",
+    "checked": "2026-12-14"
+  },
+  {
+    "id": 678,
+    "lat": 47.02278,
+    "lon": 28.83528,
+    "ru": "Кишинёв, Молдова",
+    "en": "Chișinău, Moldova",
+    "precision": "city",
+    "kind": "birth",
+    "source": "https://www.vokrug.tv/person/show/yuriy_nickolaev/",
+    "geoSource": "https://en.wikipedia.org/wiki/Kishinev",
+    "checked": "2026-12-14"
+  }
+]);

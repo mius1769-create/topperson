@@ -28,3 +28,17 @@ test('tentative attribution never becomes an authoritative terminal branch',()=>
  assert.equal(rows.get(663).branch,'G-P303');
  assert.equal(rows.get(664).branch,'G-P303');
 });
+
+test('television Y-STR records use broad roots only, without implying SNP confirmation',()=>{
+ const expected={671:'R-M420',672:'R-M420',673:'I-M253',674:'R-M420',675:'N-M231',676:'J-M172',677:'N-M231',678:'R-M420'};
+ for(const [id,root] of Object.entries(expected)){
+  const p=rows.get(Number(id));
+  assert.equal(p.branch,root);
+  assert.equal(paths[id].at(-1),root);
+  assert.ok(!p.candidateBranch);
+  assert.match(p.method,/18 Y-STR/);
+  assert.match(p.method,/No confirmatory SNP/);
+  assert.equal(c.window.HAPLO_TRANSLATIONS.ru[id].status,'предикция по Y-STR');
+  assert.ok(places.some(x=>x.id===Number(id)));
+ }
+});

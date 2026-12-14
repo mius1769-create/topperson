@@ -19,3 +19,9 @@ paths[665]=[...u1Path,'G-Z29424','G-FGC31400'];
 paths[667]=[...paths[135]];
 paths[668]=[...paths[68]];
 // Eva Braun, Lakoba and Slobodkin remain without independently established personal tree anchors.
+
+// 18-marker Y-STR predictions: use only established root anchors; never assert a downstream SNP.
+for(const id of [671,672,674,678])paths[id]=[...paths[80]];
+paths[673]=[...paths[15]];
+for(const id of [675,677])paths[id]=[...paths[574]];
+paths[676]=[...paths[68]];
