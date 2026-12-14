@@ -8,3 +8,14 @@ paths[660]=[...paths[563], "R-YP351","R-Y24031","R-Y201632","R-Y9081","R-YP350",
 
 // YFull I-Y79653, sample YF072007.
 paths[661]=[...paths[274].slice(0,paths[274].indexOf('I-L813')+1),'I-Y515276','I-Y18927','I-Y21736','I-FT85121','I-Y79653'];
+
+// 2026-12-14 editorial additions. Candidate terminal branches are not used as tree anchors.
+// The reduced Khashirov and Vorster paths use the project publications and FTDNA branch hierarchy.
+const u1Path=paths[348].slice(0,paths[348].indexOf('G-U1')+1);
+paths[662]=[...u1Path,'G-L1264','G-BY109806','G-Y141995'];
+paths[663]=[...paths[5]];
+paths[664]=[...paths[5]];
+paths[665]=[...u1Path,'G-Z29424','G-FGC31400'];
+paths[667]=[...paths[135]];
+paths[668]=[...paths[68]];
+// Eva Braun, Lakoba and Slobodkin remain without independently established personal tree anchors.

@@ -3090,3 +3090,117 @@ places.push(
 
 import {reviewedPlaces} from './map-reviewed.js?v=coverage-1';
 places.push(...reviewedPlaces);
+
+// Reviewed editorial additions, 14 December 2026.
+places.push(...[
+  {
+    "id": 662,
+    "lat": 43.483,
+    "lon": 43.617,
+    "ru": "Вольный Аул (Нальчик), Россия",
+    "en": "Volny Aul (Nalchik), Russia",
+    "precision": "region",
+    "kind": "birth",
+    "source": "https://ru.wikipedia.org/wiki/Хаширов,_Килар",
+    "geoSource": "https://en.wikipedia.org/wiki/Nalchik",
+    "checked": "2026-12-14",
+    "basis": "Приблизительная привязка к Нальчику"
+  },
+  {
+    "id": 663,
+    "lat": 49.71,
+    "lon": 37.615,
+    "ru": "Купянский уезд, Украина",
+    "en": "Kupiansk district, Ukraine",
+    "precision": "region",
+    "kind": "birth",
+    "source": "https://ru.wikipedia.org/wiki/Туган-Барановский,_Михаил_Иванович",
+    "geoSource": "https://en.wikipedia.org/wiki/Kupiansk",
+    "checked": "2026-12-14",
+    "basis": "Историческая деревня Солёное; точное местоположение не установлено, указан центр уезда"
+  },
+  {
+    "id": 664,
+    "lat": 54.68722,
+    "lon": 25.28,
+    "ru": "Вильнюс, Литва",
+    "en": "Vilnius, Lithuania",
+    "precision": "city",
+    "kind": "birth",
+    "source": "https://www.svrt.ru/lib/gv-51.pdf#page=219",
+    "geoSource": "https://en.wikipedia.org/wiki/Vilnius",
+    "checked": "2026-12-14"
+  },
+  {
+    "id": 665,
+    "lat": -31.12512,
+    "lon": 26.80649,
+    "ru": "Джеймстаун, ЮАР",
+    "en": "Jamestown, South Africa",
+    "precision": "city",
+    "kind": "birth",
+    "source": "https://en.wikipedia.org/wiki/John_Vorster",
+    "geoSource": "https://mapcarta.com/14333798",
+    "checked": "2026-12-14"
+  },
+  {
+    "id": 666,
+    "lat": 48.137,
+    "lon": 11.575,
+    "ru": "Мюнхен, Германия",
+    "en": "Munich, Germany",
+    "precision": "city",
+    "kind": "birth",
+    "source": "https://en.wikipedia.org/wiki/Eva_Braun",
+    "geoSource": "https://en.wikipedia.org/wiki/Munich",
+    "checked": "2026-12-14"
+  },
+  {
+    "id": 667,
+    "lat": 48.2083,
+    "lon": 16.3725,
+    "ru": "Вена, Австрия",
+    "en": "Vienna, Austria",
+    "precision": "city",
+    "kind": "birth",
+    "source": "https://ru.wikipedia.org/wiki/Мария_Терезия",
+    "geoSource": "https://en.wikipedia.org/wiki/Vienna",
+    "checked": "2026-12-14"
+  },
+  {
+    "id": 668,
+    "lat": 42.92028,
+    "lon": 45.27444,
+    "ru": "Ялхорой, Чечня, Россия",
+    "en": "Yalkharoy, Chechnya, Russia",
+    "precision": "locality",
+    "kind": "birth",
+    "source": "https://en.wikipedia.org/wiki/Dzhokhar_Dudayev",
+    "geoSource": "https://en.wikipedia.org/wiki/Yalkharoy",
+    "checked": "2026-12-14"
+  },
+  {
+    "id": 669,
+    "lat": 43.15,
+    "lon": 40.617,
+    "ru": "Лыхны, Абхазия",
+    "en": "Lykhny, Abkhazia",
+    "precision": "locality",
+    "kind": "birth",
+    "source": "https://www.abaza.org/en/nestor-and-abkhazia",
+    "geoSource": "https://en.wikipedia.org/wiki/Lykhny",
+    "checked": "2026-12-14"
+  },
+  {
+    "id": 670,
+    "lat": 55.7558,
+    "lon": 37.6176,
+    "ru": "Москва, Россия",
+    "en": "Moscow, Russia",
+    "precision": "city",
+    "kind": "birth",
+    "source": "https://ru.wikipedia.org/wiki/Слободкин,_Павел_Яковлевич",
+    "geoSource": "https://en.wikipedia.org/wiki/Moscow",
+    "checked": "2026-12-14"
+  }
+]);

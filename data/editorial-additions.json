@@ -64,5 +64,363 @@
       ],
       "source": "https://ru.wikipedia.org/wiki/Ерофеев,_Венедикт_Васильевич"
     }
+  },
+  {
+    "person": {
+      "id": 662,
+      "name": "Kilar Khashirov",
+      "years": "1797–1859",
+      "knownFor": "First recorded climber of Elbrus’s eastern summit",
+      "type": "Y",
+      "group": "G2a",
+      "branch": "G-Y141995",
+      "method": "Testing of the Khashirov paternal surname line; no direct test of Kilar or published complete pedigree.",
+      "sample": "",
+      "status": "reported",
+      "reviewGrade": "B/C",
+      "source": "Адыго-абхазский ДНК-проект / FamilyTreeDNA / MolGen",
+      "urls": [
+        "https://forum.molgen.org/index.php?topic=1693.60",
+        "https://www.zolka.ru/dnk-genealogiya-i-adygskie-cherkesskie-familii/",
+        "https://aadna.ru/inapshba/",
+        "https://www.familytreedna.com/public/UbykhSochi?iframe=yresults"
+      ],
+      "noPhoto": true
+    },
+    "translation": {
+      "name": "Килар Хаширов",
+      "knownFor": "первовосходитель на восточную вершину Эльбруса",
+      "method": "Тест представителей мужской линии Хашировых. Прямого анализа останков Килара нет, документальная цепочка родства не опубликована.",
+      "sample": "",
+      "status": "линия подтверждена частично"
+    },
+    "biography": {
+      "ru": [
+        "Килар Хаширов — кабардинский проводник, первым документированно достигший восточной вершины Эльбруса в составе экспедиции 1829 года.",
+        "Адыго-абхазский ДНК-проект сообщает субклад G-Y141995 для фамилии Хашировых; это предполагаемая атрибуция по мужской линии рода, а не анализ останков первовосходителя."
+      ],
+      "en": [
+        "Kilar Khashirov was the guide who made the first documented ascent of Elbrus’s eastern summit in 1829.",
+        "The Circassian-Abkhaz DNA project reports G-Y141995 for the Khashirov surname line; the attribution is indirect."
+      ],
+      "source": "https://ru.wikipedia.org/wiki/Хаширов,_Килар"
+    }
+  },
+  {
+    "person": {
+      "id": 663,
+      "name": "Mikhail Tugan-Baranovsky",
+      "years": "1865–1919",
+      "knownFor": "Economist, historian and statesman",
+      "type": "Y",
+      "group": "G2a",
+      "branch": "G-P303",
+      "method": "Y-DNA of his paternal grandson Juchi; no direct test of the economist.",
+      "sample": "",
+      "status": "reported",
+      "reviewGrade": "B",
+      "source": "Думин, Волков, Сабитов (2016), Золотоордынская цивилизация № 9, с. 309–325",
+      "urls": [
+        "https://www.academia.edu/25695594/%D0%94%D1%83%D0%BC%D0%B8%D0%BD_%D0%A1_%D0%92_%D0%92%D0%BE%D0%BB%D0%BA%D0%BE%D0%B2_%D0%92_%D0%93_%D0%A1%D0%B0%D0%B1%D0%B8%D1%82%D0%BE%D0%B2_%D0%96_%D0%9C_%D0%AD%D1%82%D0%BD%D0%BE%D0%B3%D0%B5%D0%BD%D0%B5%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5_%D1%81%D0%B2%D1%8F%D0%B7%D0%B8_%D0%BB%D0%B8%D1%82%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D1%85_%D1%82%D0%B0%D1%82%D0%B0%D1%80_%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5_%D0%BA%D0%BE%D1%80%D0%BD%D0%B8_%D0%BB%D0%B8%D1%82%D0%BE%D0%B2%D1%81%D0%BA%D0%BE_%D1%82%D0%B0%D1%82%D0%B0%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B4%D0%B2%D0%BE%D1%80%D1%8F%D0%BD%D1%81%D1%82%D0%B2%D0%B0_%D0%97%D0%BE%D0%BB%D0%BE%D1%82%D0%BE%D0%BE%D1%80%D0%B4%D1%8B%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%A6%D0%B8%D0%B2%D0%B8%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F_9_2016_%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D1%8C_%D0%A1_309_325",
+        "https://sg.istmat.org/node/28077"
+      ],
+      "noPhoto": true
+    },
+    "translation": {
+      "name": "Михаил Иванович Туган-Барановский",
+      "knownFor": "экономист, историк, государственный деятель",
+      "method": "Тест внука по прямой мужской линии Джучи Михайловича; собственный образец экономиста не исследован.",
+      "sample": "",
+      "status": "по документированной линии"
+    },
+    "biography": {
+      "ru": [
+        "Михаил Туган-Барановский — экономист и историк, исследователь промышленных циклов и кооперации.",
+        "Гаплогруппа G-P303 реконструируется по результату его внука Джучи, опубликованному в исследовании литовско-татарских дворянских родов в 2016 году."
+      ],
+      "en": [
+        "Mikhail Tugan-Baranovsky was an economist and historian known for studies of industrial cycles and cooperation.",
+        "His paternal grandson Juchi was reported as G-P303 in a 2016 study of Lithuanian Tatar noble families."
+      ],
+      "source": "https://ru.wikipedia.org/wiki/Туган-Барановский,_Михаил_Иванович"
+    }
+  },
+  {
+    "person": {
+      "id": 664,
+      "name": "Juchi Tugan-Baranovsky",
+      "years": "1948–2015",
+      "knownFor": "Historian and professor at Volgograd State University",
+      "type": "Y",
+      "group": "G2a",
+      "branch": "G-P303",
+      "method": "Named as G2a3b (G-P303) in the study; precise SNP testing depth not specified.",
+      "sample": "",
+      "status": "reported",
+      "reviewGrade": "A/C",
+      "source": "Думин, Волков, Сабитов (2016), Золотоордынская цивилизация № 9, с. 309–325",
+      "urls": [
+        "https://www.academia.edu/25695594/%D0%94%D1%83%D0%BC%D0%B8%D0%BD_%D0%A1_%D0%92_%D0%92%D0%BE%D0%BB%D0%BA%D0%BE%D0%B2_%D0%92_%D0%93_%D0%A1%D0%B0%D0%B1%D0%B8%D1%82%D0%BE%D0%B2_%D0%96_%D0%9C_%D0%AD%D1%82%D0%BD%D0%BE%D0%B3%D0%B5%D0%BD%D0%B5%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5_%D1%81%D0%B2%D1%8F%D0%B7%D0%B8_%D0%BB%D0%B8%D1%82%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D1%85_%D1%82%D0%B0%D1%82%D0%B0%D1%80_%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5_%D0%BA%D0%BE%D1%80%D0%BD%D0%B8_%D0%BB%D0%B8%D1%82%D0%BE%D0%B2%D1%81%D0%BA%D0%BE_%D1%82%D0%B0%D1%82%D0%B0%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B4%D0%B2%D0%BE%D1%80%D1%8F%D0%BD%D1%81%D1%82%D0%B2%D0%B0_%D0%97%D0%BE%D0%BB%D0%BE%D1%82%D0%BE%D0%BE%D1%80%D0%B4%D1%8B%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%A6%D0%B8%D0%B2%D0%B8%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F_9_2016_%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D1%8C_%D0%A1_309_325",
+        "https://sg.istmat.org/node/28077"
+      ],
+      "noPhoto": true
+    },
+    "translation": {
+      "name": "Джучи Михайлович Туган-Барановский",
+      "knownFor": "историк, профессор Волгоградского государственного университета",
+      "method": "В научной публикации прямо назван носителем G2a3b (G-P303); глубина SNP-теста отдельно не уточнена.",
+      "sample": "",
+      "status": "частичный анализ, глубина не подтверждена"
+    },
+    "biography": {
+      "ru": [
+        "Джучи Туган-Барановский — историк, доктор исторических наук, исследователь бонапартизма.",
+        "В статье Думина, Волкова и Сабитова 2016 года он прямо указан среди носителей G-P303."
+      ],
+      "en": [
+        "Juchi Tugan-Baranovsky was a historian and professor who studied Bonapartism.",
+        "Dumin, Volkov and Sabitov explicitly list him among G-P303 carriers in their 2016 paper."
+      ],
+      "source": "https://sg.istmat.org/node/28077"
+    }
+  },
+  {
+    "person": {
+      "id": 665,
+      "name": "John Vorster",
+      "years": "1915–1983",
+      "knownFor": "South African prime minister and state president during apartheid",
+      "type": "Y",
+      "group": "G2a",
+      "branch": "G-FGC31400",
+      "method": "Paternal surname-line reconstruction from a kit with earliest ancestor Johannes Vorster of Bern; not a direct test of the politician.",
+      "sample": "N17628",
+      "status": "reported",
+      "reviewGrade": "B/C",
+      "source": "FamilyTreeDNA Foster Project / семейная генеалогия Vorster / Eupedia",
+      "urls": [
+        "https://www.familytreedna.com/public/foster?iframe=ysnp",
+        "https://vorster.net/genealogie/histories/A.%20Vorster%20Family%2023.2.pdf",
+        "https://www.eupedia.com/forum/threads/haplogroups-of-famous-afrikaners-boers.44698/",
+        "https://ftdnastat.github.io/en/clade/g-fgc31400/"
+      ],
+      "noPhoto": true
+    },
+    "translation": {
+      "name": "Балтазар Йоханнес Форстер",
+      "knownFor": "премьер-министр и государственный президент ЮАР в период апартеида",
+      "method": "Реконструкция по мужской линии рода Форстеров. Набор N17628 указывает общего предполагаемого предка Johannes Vorster из Берна, а не самого политика.",
+      "sample": "N17628",
+      "status": "линия подтверждена частично"
+    },
+    "biography": {
+      "ru": [
+        "Йоханнес Форстер — южноафриканский политик, премьер-министр в 1966–1978 годах и государственный президент в 1978–1979 годах, один из руководителей режима апартеида.",
+        "Семейная генеалогия связывает Форстера с Яном Форстером из Берна; проект FamilyTreeDNA публикует G-FGC31400 для набора с указанным предком Johannes Vorster. Атрибуция косвенная."
+      ],
+      "en": [
+        "John Vorster served as prime minister from 1966 to 1978 and state president from 1978 to 1979 during apartheid.",
+        "A family genealogy traces his paternal line to Jan Vorster of Bern. The FamilyTreeDNA project lists G-FGC31400 for a kit with a reported ancestor Johannes Vorster of Bern. The attribution is indirect."
+      ],
+      "source": "https://sahistory.org.za/dated-event/former-south-african-prime-minister-and-state-president-john-vorster-born"
+    }
+  },
+  {
+    "person": {
+      "id": 666,
+      "name": "Eva Braun",
+      "years": "1912–1945",
+      "knownFor": "Wife of Adolf Hitler",
+      "type": "MT",
+      "group": "N",
+      "branch": "N",
+      "method": "HVR analysis of hair attributed to Eva Braun; sample identity was not confirmed by comparison with maternal relatives.",
+      "sample": "",
+      "status": "reported",
+      "reviewGrade": "C",
+      "source": "Channel 4, Dead Famous DNA (2014)",
+      "urls": [
+        "https://www.channel4.com/press/news/does-dna-eva-brauns-hairbrush-prove-hitler-married-jew",
+        "https://www.itv.com/news/update/2014-04-05/hitlers-wife-had-jewish-ancestry-documentary-claims/"
+      ],
+      "noPhoto": true,
+      "candidateBranch": "N1b1"
+    },
+    "translation": {
+      "name": "Ева Браун",
+      "knownFor": "супруга Адольфа Гитлера",
+      "method": "Исследование гипервариабельного участка мтДНК волос, приписываемых Еве Браун; принадлежность волос ей не подтверждена сравнительным тестом.",
+      "sample": "",
+      "status": "кандидат, требуется проверка"
+    },
+    "biography": {
+      "ru": [
+        "Ева Браун — супруга Адольфа Гитлера, погибшая в Берлине в апреле 1945 года.",
+        "В 2014 году Channel 4 сообщил о N1b1 в волосах с приписываемой ей щётки. Образец не был подтверждён сравнением с родственниками, поэтому N1b1 остаётся предполагаемой атрибуцией."
+      ],
+      "en": [
+        "Eva Braun was Adolf Hitler’s wife and died in Berlin in April 1945.",
+        "Channel 4 reported N1b1 in hair from a brush attributed to Braun in 2014; no comparison with maternal relatives confirmed her identity."
+      ],
+      "source": "https://en.wikipedia.org/wiki/Eva_Braun"
+    }
+  },
+  {
+    "person": {
+      "id": 667,
+      "name": "Maria Theresa",
+      "years": "1717–1780",
+      "knownFor": "Archduchess of Austria, Queen of Hungary and Bohemia",
+      "type": "MT",
+      "group": "H",
+      "branch": "H",
+      "method": "Matrilineal reconstruction from tested descendants: haplogroup H with 152C, 194T, 263G; H3s is a proposed subclade.",
+      "sample": "",
+      "status": "reported",
+      "reviewGrade": "B/C",
+      "source": "Eupedia: Haplogroup H (mtDNA)",
+      "urls": [
+        "https://www.eupedia.com/europe/Haplogroup_H_mtDNA.shtml"
+      ],
+      "noPhoto": true,
+      "candidateBranch": "H3s"
+    },
+    "translation": {
+      "name": "Мария Терезия",
+      "knownFor": "эрцгерцогиня Австрии, королева Венгрии и Чехии",
+      "method": "Реконструкция по тестам потомков прямой материнской линии: H (152C, 194T, 263G), вероятный H3s, без доказанного полного митогенома самой Марии Терезии.",
+      "sample": "",
+      "status": "линия подтверждена частично"
+    },
+    "biography": {
+      "ru": [
+        "Мария Терезия — правительница владений Габсбургов в 1740–1780 годах, известная государственными реформами.",
+        "По сведениям Eupedia, тесты потомков по прямой материнской линии дали H с мутациями 152C, 194T и 263G. Субклад H3s предполагается, но не доказан полным митогеномом."
+      ],
+      "en": [
+        "Maria Theresa ruled the Habsburg possessions from 1740 to 1780 and introduced major reforms.",
+        "Eupedia reports H with mutations 152C, 194T and 263G in matrilineal descendants; H3s remains a proposed refinement."
+      ],
+      "source": "https://ru.wikipedia.org/wiki/Мария_Терезия"
+    }
+  },
+  {
+    "person": {
+      "id": 668,
+      "name": "Dzhokhar Dudayev",
+      "years": "1944–1996",
+      "knownFor": "Soviet air-force general and political leader",
+      "type": "Y",
+      "group": "J2",
+      "branch": "J-M172",
+      "method": "Reported STR test of a paternal relative (2016) and Big Y (2019); Y3640 predicted, FT18074 reported. The pedigree and current terminal placement are not independently confirmed.",
+      "sample": "",
+      "status": "reported",
+      "reviewGrade": "B/C",
+      "source": "MolGen / генеалогический проект Ваштарой",
+      "urls": [
+        "https://forum.molgen.org/index.php?topic=849.90",
+        "https://forum.molgen.org/index.php?topic=849.105",
+        "https://vashtaro.ru/news/2015-06-24-19"
+      ],
+      "noPhoto": true,
+      "candidateBranch": "J-FT18074"
+    },
+    "translation": {
+      "name": "Джохар Мусаевич Дудаев",
+      "knownFor": "советский генерал авиации и политический деятель",
+      "method": "Сообщения о STR-тесте родственника по Y-линии (2016) и Big Y (2019): первоначально прогноз J-Y3640, затем заявлен FT18074. Родственная цепочка и современное размещение не проверены независимо.",
+      "sample": "",
+      "status": "линия подтверждена частично"
+    },
+    "biography": {
+      "ru": [
+        "Джохар Дудаев — советский генерал авиации, позднее глава самопровозглашённой Чеченской Республики Ичкерия.",
+        "На MolGen опубликованы сообщения о тестировании родственника по отцовской линии: сначала прогноз J-Y3640, в 2019 году — результат Big Y с FT18074. Точную ветвь и цепочку родства необходимо дополнительно проверить."
+      ],
+      "en": [
+        "Dzhokhar Dudayev was a Soviet air-force general and later led the self-proclaimed Chechen Republic of Ichkeria.",
+        "MolGen reports a paternal relative’s STR test and later Big Y result FT18074; the precise pedigree and current placement remain to be verified."
+      ],
+      "source": "https://en.wikipedia.org/wiki/Dzhokhar_Dudayev"
+    }
+  },
+  {
+    "person": {
+      "id": 669,
+      "name": "Nestor Lakoba",
+      "years": "1893–1936",
+      "knownFor": "Soviet Abkhaz statesman",
+      "type": "Y",
+      "group": "G2a",
+      "branch": "G2a",
+      "method": "Forum report of a collateral relative’s test; L1266 is tentative, with no independently verified pedigree or lab result.",
+      "sample": "",
+      "status": "reported",
+      "reviewGrade": "C",
+      "source": "MolGen: Известные представители G2a (2021)",
+      "urls": [
+        "https://forum.molgen.org/index.php?topic=1693.60"
+      ],
+      "noPhoto": true,
+      "candidateBranch": "G-L1266"
+    },
+    "translation": {
+      "name": "Нестор Аполлонович Лакоба",
+      "knownFor": "государственный деятель советской Абхазии",
+      "method": "Форумное сообщение о тесте двоюродного внучатого племянника. G-L1266 предположен автором; лабораторное подтверждение и патернальная цепочка не опубликованы.",
+      "sample": "",
+      "status": "кандидат, требуется проверка"
+    },
+    "biography": {
+      "ru": [
+        "Нестор Лакоба — государственный деятель советской Абхазии, председатель Совнаркома и ЦИК Абхазской АССР.",
+        "На MolGen сообщается о тестировании родственника и предполагаемой принадлежности к G-L1266. Прямой анализ Лакобы и подтверждённая цепочка отцовского родства отсутствуют."
+      ],
+      "en": [
+        "Nestor Lakoba was a leading Soviet Abkhaz statesman.",
+        "A MolGen post reports the testing of a collateral relative and proposes G-L1266; neither the pedigree nor lab result is independently verified."
+      ],
+      "source": "https://www.abaza.org/en/nestor-and-abkhazia"
+    }
+  },
+  {
+    "person": {
+      "id": 670,
+      "name": "Pavel Slobodkin",
+      "years": "1945–2017",
+      "knownFor": "Composer, producer and founder of Vesyolye Rebyata",
+      "type": "Y",
+      "group": "G2a",
+      "branch": "G2a",
+      "method": "Forum report of a paternal relative’s test and G-PF3296; the underlying result and pedigree have not been independently verified.",
+      "sample": "",
+      "status": "reported",
+      "reviewGrade": "C",
+      "source": "MolGen: Известные представители G2a (2023)",
+      "urls": [
+        "https://forum.molgen.org/index.php?topic=1693.75"
+      ],
+      "noPhoto": true,
+      "candidateBranch": "G-PF3296"
+    },
+    "translation": {
+      "name": "Павел Яковлевич Слободкин",
+      "knownFor": "композитор, продюсер, основатель ВИА «Весёлые ребята»",
+      "method": "Сообщение о тесте патернального родственника и G-PF3296; лабораторный результат и родственная цепочка не опубликованы.",
+      "sample": "",
+      "status": "кандидат, требуется проверка"
+    },
+    "biography": {
+      "ru": [
+        "Павел Слободкин — советский и российский композитор, продюсер и руководитель ансамбля «Весёлые ребята» с 1966 года.",
+        "В сообщении MolGen от 6 июля 2023 года указан G-PF3296 со ссылкой на тест родственника по мужской линии. Атрибуция предварительная."
+      ],
+      "en": [
+        "Pavel Slobodkin was a composer, producer and leader of Vesyolye Rebyata from 1966.",
+        "A MolGen post of 6 July 2023 reports G-PF3296 from a paternal relative’s test. The attribution is preliminary."
+      ],
+      "source": "https://ru.wikipedia.org/wiki/Слободкин,_Павел_Яковлевич"
+    }
   }
 ]
