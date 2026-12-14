@@ -1,3 +1,4 @@
+import {cardSource} from './card-sources.js';
 const people=window.HAPLO_DISPLAY_RECORDS||[], translations=window.HAPLO_TRANSLATIONS||{};
 const view=new URLSearchParams(location.search).get('view');
 const mapMode=view==='map';
@@ -24,7 +25,7 @@ if(/politic|president|prime minister|senator|legislator|statesman|government|п�
 if(/actor|actress|singer|musician|composer|writer|poet|artist|director|novelist|painter|performer|акт[её]р|актрис|пев|музыкант|композитор|писател|поэт|художник|режисс[её]р/iu.test(v))t.push('arts');
 if(/king|queen|emperor|empress|dynasty|pharaoh|monarch|medieval|ancient|корол|император|цариц|царь|династи|фараон|средневеков|древн/iu.test(v))t.push('history');
 return t.length?t:['other']}
-function sourceLink(url,label){const a=el('a',label);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a}
+function sourceLink(url,label){if(!cardSource(url))return document.createDocumentFragment();const a=el('a',label);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a}
 function profileLink(p,label){const a=el('a',label);a.href='person/'+p.id+'/';return a}
 function selectOptions(node,rows,first){const old=node.value;node.replaceChildren(new Option(first,''),...rows.map(([key,label])=>new Option(label,key)));if(rows.some(([key])=>key===old))node.value=old}
 const inMode=p=>mapDna==='ALL'||p.type===mapDna;
@@ -163,7 +164,7 @@ const eras={old:['До 500 г.','Before 500'],middle:['500–1499','500–1499']
 function era(y){return y===null?'unknown':y<500?'old':y<1500?'middle':y<1800?'early':y<1900?'xix':'modern'}
 const fields={group:['Гаплогруппа','Haplogroup'],place:['Страна на карте','Map country'],era:['Год рождения','Birth year',eras],role:['Род занятий','Occupation',occupations],level:['Достоверность','Evidence level',levels],method:['Основание','Method',methods],order:['Сортировка','Sort by',{az:['По имени','Name'],early:['Сначала ранние','Earliest first'],late:['Сначала поздние','Latest first'],group:['По гаплогруппе','Haplogroup']}]};
 if(!mapMode){
- import('./compare.js?v=2').then(()=>{$('compare-panel').hidden=lang!=='ru'}).catch(()=>{});
+ import('./compare.js?v=3').then(()=>{$('compare-panel').hidden=lang!=='ru'}).catch(()=>{});
  panel.hidden=false;panel.open=matchMedia('(min-width: 850px)').matches;
  for(const k of Object.keys(fields)){
   const label=el('label'),select=el('select');select.id='by-'+k;
@@ -211,7 +212,7 @@ function refine(rows){
 function trust(p){
  const e=proof.get(p.id),block=el('div');block.className='proof';
  const badge=el('span',bilingual(...levels[e.level]));badge.className=e.level;
- block.append(badge,el('span',bilingual(...methods[e.method])),sourceLink(p.urls[0],bilingual('Источник ДНК ↗','DNA source ↗')),el('small',bilingual('Каталог на ','Catalog as of ')+updated));
+ block.append(badge,el('span',bilingual(...methods[e.method])),sourceLink(p.urls.find(cardSource),bilingual('Источник ДНК ↗','DNA source ↗')),el('small',bilingual('Каталог на ','Catalog as of ')+updated));
  return block;
 }
 function portrait(p,v){

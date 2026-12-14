@@ -1,3 +1,4 @@
+import {cardSource} from './card-sources.js';
 import {showMatchCard} from './match-share.js?v=1';
 import {loadTree,nodeAge,exactMatches,resolveAlias} from './ftdnastat-tree.js?v=1';
 import {snpFromInput,exactClade,parseCladePage,findCatalogKin,findBroadYKin,findMtKin,mtClade,displayLineage} from './cousins-core.js?v=lineage-2';
@@ -63,8 +64,8 @@ async function cladePage(slug,kind='clade'){
 const formatYears=n=>Number(n).toLocaleString(lang==='ru'?'ru-RU':'en-US',{maximumFractionDigits:0});
 const tr=(ru,en)=>lang==='ru'?ru:en;
 function sourceLink(info){
- if(!info?.url)return null;
- const a=el('a','timeline-source','FTDNAStat / Discover ↗');a.href=info.url;a.target='_blank';a.rel='noopener noreferrer';return a;
+ if(!cardSource(info?.url))return null;
+ const a=el('a','timeline-source','Discover ↗');a.href=info.url;a.target='_blank';a.rel='noopener noreferrer';return a;
 }
 function ageText(age){return formatYears(age.mean)+' '+t().years}
 function ageRange(age){return age.low!==null&&age.high!==null?tr('Диапазон: ','Range: ')+formatYears(age.low)+'–'+formatYears(age.high)+' '+t().years:null}
@@ -206,10 +207,9 @@ function renderMatch(match,ageInfo,userLine){
 
  }
  body.append(relation);
- if(match.anchorSource){const a=el('a','',lang==='ru'?'Источник сопоставления ветви ↗':'Branch placement source ↗');a.href=match.anchorSource;a.target='_blank';a.rel='noopener noreferrer';relation.append(a)}
+ if(cardSource(match.anchorSource)){const a=el('a','',lang==='ru'?'Источник сопоставления ветви ↗':'Branch placement source ↗');a.href=match.anchorSource;a.target='_blank';a.rel='noopener noreferrer';relation.append(a)}
  
  const links=el('div','kin-links'),profile=el('a','',t().open);profile.href=`person/${person.id}/`;links.append(profile);
- if(ageInfo?.url){const source=el('a','','FTDNAStat ↗');source.href=ageInfo.url;source.target='_blank';source.rel='noopener noreferrer';links.append(source)}
  const share=el('button','match-share-button',tr('Поделиться генетическим совпадением','Share genetic match'));share.type='button';share.onclick=async()=>{share.disabled=true;try{const age=!match.broad&&validAge(ageInfo?.age);await showMatchCard({lang,dna:dnaType==='Y'?'Y-ДНК / Y-DNA':'мтДНК / mtDNA',name:label(person),userLine,personLine:person.branch,shared,broad:!!match.broad,age:age?ageText(age):'',range:age?ageRange(age):''})}catch{share.textContent=tr('Не удалось создать PNG — повторить','Could not create PNG — retry')}finally{share.disabled=false}};links.append(share);
  body.append(links,window.HAPLO_CORRECTION_BUTTON({...person,name:translations[lang]?.[person.id]?.name||person.name},lang));card.append(photo,body);return card;
 }
@@ -238,7 +238,6 @@ async function packageSearch(type,query,run){
  if(Number.isFinite(node.kits))summary.append(el('small','',tr('Тестов непосредственно на ветви: ','Tests directly on branch: ')+formatYears(node.kits)+(Number.isFinite(node.bigY)?' · Big Y: '+formatYears(node.bigY):'')));
  const countries=Object.entries(node.countries||{}).filter(([k])=>k!=='Unknown Origin').sort((a,b)=>b[1]-a[1]).slice(0,5);
  if(countries.length)summary.append(el('small','',tr('Страны тестов на ветви: ','Test countries on branch: ')+countries.map(([k,v])=>k+' '+formatYears(v)).join(' · ')));
- const source=el('a','timeline-source','FTDNAStat · '+(tree.version||'data')+' ↗');source.href='https://ftdnastat.github.io/data/';source.target='_blank';source.rel='noopener noreferrer';summary.append(source);
  status.textContent=matches.length?t().noPersonal:(type==='Y'?t().emptyY:t().emptyMt);
  const entries=matches.map(match=>({match,info:ageInfo({age:nodeAge(match.sharedNode),updated:tree.version},match.sharedNode.name,'https://ftdnastat.github.io/data/')})); 
  renderTimeline(entries,node.name);for(const entry of entries)results.append(renderMatch(entry.match,entry.info,node.name));addMapLink(matches);return true;

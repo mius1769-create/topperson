@@ -34,6 +34,6 @@ document.querySelector('#compare-form').addEventListener('submit',async e=>{
  const steps=n=>tree.path(n).length-tree.path(shared).length;
  result.append(el('h2','Общая ветвь · '+shared.name),el('p','Число переходов до общей ветви по древу: '+name(p)+' — '+steps(x)+', '+name(q)+' — '+steps(y)+'. Это не число поколений.'));const age=nodeAge(shared);
  if(age){result.append(el('p','TMRCA: '+age.mean.toLocaleString('ru-RU')+' лет до 1950 года'+(Number.isFinite(age.low)&&Number.isFinite(age.high)?' (диапазон '+age.low.toLocaleString('ru-RU')+'–'+age.high.toLocaleString('ru-RU')+')':'')))}else result.append(el('p','Датировка узла отсутствует.'));
- result.append(el('p','Это оценка возраста ветви, а не доказательство близкого родства.'));const src=el('a','Источник: FTDNAStat · '+(tree.version||'данные'));src.href='https://ftdnastat.github.io/data/';result.append(src)
+ result.append(el('p','Это оценка возраста ветви, а не доказательство близкого родства.'));
  }catch{if(run===revision){pending.remove();if(local)return;result.append(el('p','Источник временно недоступен. Попробуйте позже.'))}}
 });

@@ -1,3 +1,4 @@
+import {cardSource} from '../card-sources.js';
 import fs from 'node:fs';
 import {groupKey,groupColor} from '../map-core.js';
 import {evidence,methods,levels} from '../evidence.js';
@@ -24,7 +25,8 @@ export function discovery({root,people,localized,subclade,esc,base,jsonld,tr,pat
  const items=people.map(p=>{
   const v=localized(p),dna=subclade(p),{method,level}=evidence(p,v);
   for(const s of [v.name,tr.en?.[p.id]?.name,p.group,dna,...(paths[p.id]||[])])if(s)names.add(s);
-  return '<article class="static-person"><a href="person/'+p.id+'/"><strong>'+esc(v.name)+'</strong><br>'+esc(p.type==='Y'?'Y-ДНК':'мтДНК')+' · '+esc([...new Set([p.group,dna])].join(' · '))+'</a><p>'+methods[method][0]+' · '+levels[level][0]+'</p><a href="'+esc(p.urls[0])+'">Источник ↗</a></article>';
+  const source=p.urls.find(cardSource);
+  return '<article class="static-person"><a href="person/'+p.id+'/"><strong>'+esc(v.name)+'</strong><br>'+esc(p.type==='Y'?'Y-ДНК':'мтДНК')+' · '+esc([...new Set([p.group,dna])].join(' · '))+'</a><p>'+methods[method][0]+' · '+levels[level][0]+'</p>'+(source?'<a href="'+esc(source)+'">Источник ↗</a>':'')+'</article>';
  });
  const list='<datalist id="suggestions">'+[...names].sort().map(s=>'<option value="'+esc(s)+'"></option>').join('')+'</datalist>';
  const schema=jsonld({'@context':'https://schema.org','@type':'Dataset',name:'Линии истории — каталог ДНК-записей',description:'Публичные сведения о генетических линиях известных людей с источниками и оценкой достоверности.',url:base+'catalog.html',dateModified:date,creator:{'@type':'Organization',name:'Генопоиск',url:'https://genopoisk.ru/'}});

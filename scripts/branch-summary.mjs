@@ -14,13 +14,11 @@ function details(key){
  (n.age?'<p>По оценке Discover общий предок ныне известных линий этой ветви жил примерно <strong>'+fmt(n.age)+' лет до 1950 года</strong> (TMRCA). Это не дата появления мутации и не возраст родства конкретных людей.</p>':'<p>Оценка возраста общего предка в выгрузке отсутствует.</p>')+
  '<p>В ветви и её ответвлениях учтено тестов FTDNA: <strong>'+fmt(n.kits)+'</strong>.</p>'+
  (known&&n.countries.length?'<figure style="margin:1em 0"><figcaption><strong>Наиболее частые указанные страны происхождения предков</strong></figcaption>'+n.countries.map(([name,count])=>'<div style="margin:.5em 0"><span>'+esc(country(name))+' — '+fmt(count)+'</span><meter style="display:block;width:100%;height:1em;accent-color:#197b68" min="0" max="'+known+'" value="'+count+'">'+count+'</meter></div>').join('')+'<small>Из '+fmt(known)+' записей с указанной географией; без географии — '+fmt(n.unknown)+'. Это состав базы, а не частоты среди населения.</small></figure>':'<p>Географических данных недостаточно для диаграммы.</p>')+
- (n.image?'<details><summary>Инфографика FTDNAStat</summary><figure style="margin:1em 0"><a href="https://ftdnastat.github.io/en/clade/'+encodeURIComponent(n.name.toLowerCase())+'/" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" style="width:100%;height:auto" src="'+esc(n.image)+'" alt="Инфографика FTDNAStat: '+esc(n.name)+'"></a><figcaption><small>FTDNAStat · оригинальная англоязычная карточка, данные могут обновляться отдельно.</small></figcaption></figure></details>':'')+
  (key.startsWith('Y:')?'<p><a href="https://discover.familytreedna.com/y-dna/'+encodeURIComponent(n.name)+'/story" target="_blank" rel="noopener noreferrer">Подробнее в FamilyTreeDNA Discover ↗</a></p>':'');
 }
-const credit='<p class="muted"><small>Источник статистики: <a href="https://ftdnastat.github.io/en/data/" target="_blank" rel="noopener noreferrer">FTDNAStat / FamilyTreeDNA</a>, сборка 13.12.2026. <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0 (компиляция)</a>.</small></p>';
 const noDetails='<p>Пока нет подробной информации</p>';
 function statistics(key){
- return key && data.nodes[key] ? details(key)+credit : noDetails;
+ return key && data.nodes[key] ? details(key) : noDetails;
 }
 export function groupSummary(type,group){
  const key=data.groups[type+':'+group];
