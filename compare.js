@@ -1,12 +1,25 @@
-import {paths,version} from './tree-paths.js?v=r1a-3';
+import {paths,version} from './tree-paths.js?v=audit-15';
 function localComparison(p,q){
  const left=paths[p.id]||[],right=paths[q.id]||[];
  let i=0;
  while(i<left.length&&left[i]===right[i])i++;
  if(!i)return null;
  const note=el('div','');
- note.append(el('h2','Общая ветвь · '+left[i-1]),el('p','Переходов от общей ветви до отметок на древе: '+name(p)+' — '+(left.length-i)+', '+name(q)+' — '+(right.length-i)+'. Это не число поколений.'),
- el('small','Древо проекта · FTDNAStat '+version+'. Совпадение ветви не доказывает близкого родства.'));
+ const shared=left[i-1];
+ const indirect=!acceptable(p)||!acceptable(q);
+ note.append(el('h2',(indirect?'Общая ветвь по данным карточек · ':'Общая ветвь · ')+shared));
+ const ids=new Set([p.id,q.id]);
+ if(ids.has(578)&&ids.has(429))note.append(el('p','Александр Невский принадлежал к династии Рюриковичей. Ветвь N-VL11 входит в N-Y10931, указанную для династии.'));
+ if(ids.has(578)&&ids.has(343))note.append(el('p','Дмитрий Александрович — сын Александра Невского. Обе карточки опираются на данные об одной отцовской линии.'));
+ for(const path of [left,right]){
+  if(path.length>i){
+   const row=el('p',path.slice(i-1).join(' → '));
+   row.style.overflowWrap='anywhere';note.append(row);
+  }
+ }
+ if(ids.has(578))note.append(el('p','Ветвь Невского указана предположительно, по опубликованным сведениям об исследовании останков его сына Дмитрия Александровича. Прямого результата теста Невского в проекте нет.'));
+ else if(indirect)note.append(el('p','Для одной или обеих записей принадлежность к ветви требует уточнения. Здесь показано их положение на древе проекта.'));
+ note.append(el('small','По общей ветви нельзя определить степень родства.'));
  return note;
 }
 import {loadTree,commonNode,nodeAge} from './ftdnastat-tree.js';
@@ -23,8 +36,11 @@ document.querySelector('#compare-form').addEventListener('submit',async e=>{
  e.preventDefault();const run=++revision,p=choices.get(a.value),q=choices.get(b.value),kind=type.value;
  result.replaceChildren();if(!p||!q||p.id===q.id){result.append(el('p','Выберите две разные записи из списка.'));return}
  for(const x of [p,q]){const link=el('a',name(x)+' — '+x.branch);link.href='person/'+x.id+'/';const line=el('p','');line.append(link);result.append(line)}
- if(!acceptable(p)||!acceptable(q)){result.append(el('p','Для одной или обеих записей недостаточно проверенных данных для расчёта общего узла. См. основания атрибуции в карточках.'));return}
  const local=localComparison(p,q);if(local)result.append(local);
+ if(!acceptable(p)||!acceptable(q)){
+  if(!local)result.append(el('p','Пока нет подробной информации'));
+  return;
+ }
  const pending=el('p','Уточняем возраст ветви…');result.append(pending);
  try{const tree=await loadTree(kind);if(run!==revision)return;pending.remove();
  const resolve=x=>{const n=tree.resolve(x.branch);return n&&(kind!=='Y'||n.name[0]===x.group[0])?n:null};

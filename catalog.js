@@ -166,7 +166,7 @@ const eras={old:['До 500 г.','Before 500'],middle:['500–1499','500–1499']
 function era(y){return y===null?'unknown':y<500?'old':y<1500?'middle':y<1800?'early':y<1900?'xix':'modern'}
 const fields={group:['Гаплогруппа','Haplogroup'],place:['Страна на карте','Map country'],era:['Год рождения','Birth year',eras],role:['Род занятий','Occupation',occupations],level:['Достоверность','Evidence level',levels],method:['Основание','Method',methods],order:['Сортировка','Sort by',{az:['По имени','Name'],early:['Сначала ранние','Earliest first'],late:['Сначала поздние','Latest first'],group:['По гаплогруппе','Haplogroup']}]};
 if(!mapMode){
- import('./compare.js?v=audit-15').then(()=>{$('compare-panel').hidden=lang!=='ru'}).catch(()=>{});
+ import('./compare.js?v=16').then(()=>{$('compare-panel').hidden=lang!=='ru'}).catch(()=>{});
  panel.hidden=false;panel.open=matchMedia('(min-width: 850px)').matches;
  for(const k of Object.keys(fields)){
   const label=el('label'),select=el('select');select.id='by-'+k;
@@ -182,9 +182,6 @@ function setupFilters(){
  if(mapMode||panelLang===lang)return;
  panelLang=lang;
  $('compare-panel').hidden=lang!=='ru'||!$('compare-options').children.length;
- const links=document.querySelectorAll('.resource-links a');
- const captions=lang==='ru'?['Скачать CSV','Персона недели · RSS','История изменений ↗','Мои заявки на GitHub ↗']:['Download CSV','Weekly profile · RSS','Change history ↗','My GitHub submissions ↗'];
- links.forEach((a,i)=>a.textContent=captions[i]);
  panel.querySelector('summary').textContent=bilingual('Фильтры и сортировка','Filters and sorting');
  controls.querySelector('button').textContent=bilingual('Сбросить всё','Reset all');
  for(const [k,s] of Object.entries(filters)){
