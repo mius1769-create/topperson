@@ -9,6 +9,11 @@ const genopoisk=JSON.parse(fs.readFileSync(path.join(root,'data/genopoisk-public
 const sourcePeople=[...originalPeople,...notable.map(entry=>entry.person),...genopoisk.records.map(entry=>entry.person)];
 const review=JSON.parse(fs.readFileSync(path.join(root,'data/subclade-review.json'),'utf8'));
 const biographies={...JSON.parse(fs.readFileSync(path.join(root,'data/biographies.json'),'utf8')),...Object.fromEntries(notable.map(entry=>[entry.person.id,entry.biography])),...Object.fromEntries(genopoisk.records.map(entry=>[entry.person.id,entry.biography])),...Object.fromEntries(Object.entries(genopoisk.updates).map(([id,entry])=>[id,entry.biography]))};
+const stories=JSON.parse(fs.readFileSync(path.join(root,'data/stories-ru.json'),'utf8'));
+for(const [id,ru] of Object.entries(stories)){
+ if(!biographies[id]||ru.length!==2)throw Error('Biography '+id);
+ biographies[id].ru=ru;
+}
 const byId=new Map(review.records.map(r=>[r.id,r]));
 const rootAudit=JSON.parse(fs.readFileSync(path.join(root,'data/root-audit.json'),'utf8'));
 const people=sourcePeople.map(p=>{

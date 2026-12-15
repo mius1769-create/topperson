@@ -1,0 +1,649 @@
+﻿ID;Имя;Линия;Прежний узел;Версия из карточки;На древе;Решение;Профиль
+2;Эци;Y;G-L166;G-L91;G-L166;Сохранена более точная ветвь;https://top.genopoisk.ru/person/2/
+3;Ричард III;Y;G-L89;;G-L89;Без изменений;https://top.genopoisk.ru/person/3/
+4;Иосиф Сталин;Y;G-Z6554;;G-Z6554;Без изменений;https://top.genopoisk.ru/person/4/
+5;Ал Капоне;Y;G-P303;;G-P303;Без изменений;https://top.genopoisk.ru/person/5/
+6;Ричард Стоктон;Y;G-P15;G-Z39863;G-P15;Спорная атрибуция;https://top.genopoisk.ru/person/6/
+7;Ричард Стоктон;Y;G-P15;G-Z39863;G-Z39863;Прогноз;https://top.genopoisk.ru/person/7/
+8;Роберт Ф. Стоктон;Y;G-P15;G-Z39863;G-Z39863;Прогноз;https://top.genopoisk.ru/person/8/
+9;Элис Купер;Y;G-P15;G-FT106898;G-FT106898;Прогноз;https://top.genopoisk.ru/person/9/
+10;Ларри Бирд;Y;G-M201;G-Z6748;G-Z6748;Прогноз;https://top.genopoisk.ru/person/10/
+11;Филип Хамман;Y;G-P15;G-P303;G-P303;Прогноз;https://top.genopoisk.ru/person/11/
+12;Нажиб Халаби;Y;G-M201;G-M201;G-M201;Без изменений;https://top.genopoisk.ru/person/12/
+13;Лейн Стейли;Y;G-P15;;G-P15;Без изменений;https://top.genopoisk.ru/person/13/
+14;Джейк Гилленхэл;Y;G-P15;;G-P15;Без изменений;https://top.genopoisk.ru/person/14/
+15;Биргер Ярл;Y;I-M253;;I-M253;Без изменений;https://top.genopoisk.ru/person/15/
+16;Эрик Биргерсон;Y;I-M253;;I-M253;Без изменений;https://top.genopoisk.ru/person/16/
+17;Якоб I, принц Монако;Y;I-S14887;;I-S14887;Без изменений;https://top.genopoisk.ru/person/17/
+18;Ричард Ли I;Y;I-BY70495;;I-BY70495;Без изменений;https://top.genopoisk.ru/person/18/
+19;Ричард Хенри Ли;Y;I-BY70495;;I-BY70495;Без изменений;https://top.genopoisk.ru/person/19/
+20;Роберт Э. Ли;Y;I-BY70495;;I-BY70495;Без изменений;https://top.genopoisk.ru/person/20/
+21;Джеймс Уильсон;Y;I-M253;I-M253;I-M253;Без изменений;https://top.genopoisk.ru/person/21/
+22;Александр Гамильтон;Y;I-Y47396;;I-Y47396;Без изменений;https://top.genopoisk.ru/person/22/
+23;Эндрю Джексон;Y;I-M253;I-M253;I-M253;Без изменений;https://top.genopoisk.ru/person/23/
+25;Людвиг ван Бетховен;Y;I-FT396000;;I-FT396000;Без изменений;https://top.genopoisk.ru/person/25/
+26;Сэмюэл Морс;Y;I-FT412956;;I-FT412956;Без изменений;https://top.genopoisk.ru/person/26/
+27;Лев Толстой;Y;I-FTC22908;;I-FTC22908;Без изменений;https://top.genopoisk.ru/person/27/
+28;Честер А. Артур;Y;I-M253;I-BY351;I-BY351;Прогноз;https://top.genopoisk.ru/person/28/
+29;Джон Харви Келлогг;Y;I-FTA24986;;I-FTA24986;Без изменений;https://top.genopoisk.ru/person/29/
+30;Вилл Кейт Келлогг;Y;I-FTA24986;;I-FTA24986;Без изменений;https://top.genopoisk.ru/person/30/
+31;Фрэнк Б. Келлогг;Y;I-A14623;;I-A14623;Без изменений;https://top.genopoisk.ru/person/31/
+32;Теодор Рузвельт;Y;I-M253;I-BY213758;I-BY213758;Прогноз;https://top.genopoisk.ru/person/32/
+33;Франклин Д. Рузвельт;Y;I-M253;I-BY213758;I-BY213758;Прогноз;https://top.genopoisk.ru/person/33/
+34;Корделл Хулл;Y;I-M253;I-BY2841;I-BY2841;Прогноз;https://top.genopoisk.ru/person/34/
+35;Калвин Кулидж;Y;I-M253;I-M253;I-M253;Без изменений;https://top.genopoisk.ru/person/35/
+36;Джордж К. Маршалл;Y;I-M253;I-Z138;I-Z138;Прогноз;https://top.genopoisk.ru/person/36/
+37;Рольф Неванлинна;Y;I-M253;I-M253;I-M253;Без изменений;https://top.genopoisk.ru/person/37/
+38;Уильям Фолкнер;Y;I-M253;I-Z141;I-M253;Спорная атрибуция;https://top.genopoisk.ru/person/38/
+39;Джимми Кэртер;Y;I-M253;I-M253;I-M253;Без изменений;https://top.genopoisk.ru/person/39/
+40;Уоррен Баффетт;Y;I-M253;I-M253;I-M253;Без изменений;https://top.genopoisk.ru/person/40/
+41;Джимми Баффетт;Y;I-M253;I-M253;I-M253;Без изменений;https://top.genopoisk.ru/person/41/
+42;Билл Клинтон;Y;I-M253;I-M253;I-M253;Без изменений;https://top.genopoisk.ru/person/42/
+43;Стинг;Y;I-M253;I-M253;I-M253;Без изменений;https://top.genopoisk.ru/person/43/
+44;Джеймс Монро;Y;I-A9877;;I-A9877;Без изменений;https://top.genopoisk.ru/person/44/
+45;Михаил Барклай-де-Толли;Y;I-BY68371;;I-BY68371;Без изменений;https://top.genopoisk.ru/person/45/
+46;Мартин Лютер;Y;I-FT80992;;I-FT80992;Без изменений;https://top.genopoisk.ru/person/46/
+47;Миклос Хорти;Y;I-P215;I-CTS10228;I-CTS10228;Прогноз;https://top.genopoisk.ru/person/47/
+48;Новак Джокович;Y;I-P215;I-PH908;I-PH908;Прогноз;https://top.genopoisk.ru/person/48/
+49;Генри Луц;Y;I-P215;I-L1193;I-L1193;Прогноз;https://top.genopoisk.ru/person/49/
+50;Билл Гейтс;Y;I-BY189611;;I-BY189611;Без изменений;https://top.genopoisk.ru/person/50/
+51;Винс Ваун;Y;I-P215;I-FT63416;I-FT63416;Прогноз;https://top.genopoisk.ru/person/51/
+52;Энда Кени;Y;I-P215;I-CTS616;I-CTS616;Прогноз;https://top.genopoisk.ru/person/52/
+53;Дэви Крокетт;Y;I-Y32632;;I-Y32632;Без изменений;https://top.genopoisk.ru/person/53/
+54;Джон Тайлер;Y;I-P215;I-CTS10148;I-CTS10148;Прогноз;https://top.genopoisk.ru/person/54/
+55;Ральф Уолдо Эмерсон;Y;I-BY27818;;I-BY27818;Без изменений;https://top.genopoisk.ru/person/55/
+56;Наполеон III;Y;I-P215;I-CTS6433;I-CTS6433;Прогноз;https://top.genopoisk.ru/person/56/
+57;Эндрю Джонсон;Y;I-P215;I-Y8831;I-Y8831;Прогноз;https://top.genopoisk.ru/person/57/
+58;Джордж Армстронг Кастер;Y;I-FTA17261;;I-FTA17261;Без изменений;https://top.genopoisk.ru/person/58/
+59;Ибрагим Паша Кватарагаси;Y;J-M267;J-Z640;J-Z640;Прогноз;https://top.genopoisk.ru/person/59/
+60;Алан Дершовиц;Y;J-M267;J-M267;J-M267;Без изменений;https://top.genopoisk.ru/person/60/
+61;Беннетт Гринспан;Y;J-L823;;J-L823;Без изменений;https://top.genopoisk.ru/person/61/
+62;Ноа Уэбстер-младший;Y;J-BY161126;;J-BY161126;Без изменений;https://top.genopoisk.ru/person/62/
+63;Дастин Хофман;Y;J-M267;J-Z18271;J-Z18271;Прогноз;https://top.genopoisk.ru/person/63/
+64;Мухаммад ибн Рашид Аль Мактум;Y;J-FGC4465;;J-FGC4465;Без изменений;https://top.genopoisk.ru/person/64/
+65;Милорад Додик;Y;J-M267;J-M267;J-M267;Без изменений;https://top.genopoisk.ru/person/65/
+66;Стивен Лангтон;Y;J-M319;;J-M319;Без изменений;https://top.genopoisk.ru/person/66/
+67;Винсент Ван Гог;Y;J-L26;;J-L26;Без изменений;https://top.genopoisk.ru/person/67/
+68;Джон Куртин;Y;J-M172;J-Y14698;J-FGC9962;Прогноз;https://top.genopoisk.ru/person/68/
+69;Берт Бахарах;Y;J-M172;J-L556;J-M172;Спорная атрибуция;https://top.genopoisk.ru/person/69/
+70;Майк Николс;Y;J-M172;J2a1b;J-M172;Нет однозначного узла прогноза;https://top.genopoisk.ru/person/70/
+71;Берни Сандерс;Y;J-M410;;J-M410;Без изменений;https://top.genopoisk.ru/person/71/
+72;Мэтт Луэр;Y;J-M172;J-M172;J-M172;Без изменений;https://top.genopoisk.ru/person/72/
+73;Адам Сандлер;Y;J-M172;J-Z30390;J-Z30390;Прогноз;https://top.genopoisk.ru/person/73/
+74;Бен Аффлек;Y;J-M319;;J-M319;Без изменений;https://top.genopoisk.ru/person/74/
+75;Кейси Аффлек;Y;J-M319;;J-M319;Без изменений;https://top.genopoisk.ru/person/75/
+76;Джон Стамос;Y;J-M172;J-Z631;J-Z631;Прогноз;https://top.genopoisk.ru/person/76/
+77;Иоанн Филд;Y;J-M172;J-Z8429;J-Z8429;Прогноз;https://top.genopoisk.ru/person/77/
+78;Иоанн Лоример Ворден;Y;J-FT381313;;J-FT381313;Без изменений;https://top.genopoisk.ru/person/78/
+79;Джон Энтони Попл;Y;J-M172;J-Y101509;J-Y101509;Прогноз;https://top.genopoisk.ru/person/79/
+80;Александр Можайский;Y;R-M420;R-M420;R-M420;Без изменений;https://top.genopoisk.ru/person/80/
+81;Николай Пржевальский;Y;R-M420;R-M420;R-M420;Без изменений;https://top.genopoisk.ru/person/81/
+82;Джесси Джеймс;Y;R-FTB35148;;R-FTB35148;Без изменений;https://top.genopoisk.ru/person/82/
+83;Владимир Арсеньев;Y;R-M420;R-M420;R-M420;Без изменений;https://top.genopoisk.ru/person/83/
+84;Никита Михалков;Y;R-M420;R-M420;R-M420;Без изменений;https://top.genopoisk.ru/person/84/
+85;Бен Карсон;Y;R-M420;R-M420;R-M420;Без изменений;https://top.genopoisk.ru/person/85/
+86;Тону Трубецкий;Y;R-M420;R-M420;R-M420;Без изменений;https://top.genopoisk.ru/person/86/
+87;Евгений Миронов;Y;R-M420;R-M420;R-M420;Без изменений;https://top.genopoisk.ru/person/87/
+88;Фрэнсис Дрейк;Y;R-M420;;R-M420;Спорная атрибуция;https://top.genopoisk.ru/person/88/
+89;Сомерлед из Аргилла;Y;R-YP326;;R-YP326;Без изменений;https://top.genopoisk.ru/person/89/
+90;Дэвид Хьюм;Y;R-CTS4179;;R-CTS4179;Без изменений;https://top.genopoisk.ru/person/90/
+91;Том Хэнкс;Y;R-BY172059;;R-BY172059;Без изменений;https://top.genopoisk.ru/person/91/
+92;Андерсон Купер;Y;R-M420;R-M420;R-M420;Без изменений;https://top.genopoisk.ru/person/92/
+93;Никола Тесла;Y;R-M420;R-YP417;R-YP417;Прогноз;https://top.genopoisk.ru/person/93/
+94;Рудольф Хесс;Y;R-M420;R-M458;R-M458;Прогноз;https://top.genopoisk.ru/person/94/
+95;Макс фон Сидов;Y;R-FT148920;;R-FT148920;Без изменений;https://top.genopoisk.ru/person/95/
+96;Вильям-Александр;Y;R-M420;R-S18681;R-S18681;Прогноз;https://top.genopoisk.ru/person/96/
+97;Александр Пушкин;Y;R-A11924;;R-A11924;Без изменений;https://top.genopoisk.ru/person/97/
+98;Биньямин Нетаньяху;Y;R-Y2630;;R-Y2630;Без изменений;https://top.genopoisk.ru/person/98/
+99;Бела III Венгерский;Y;R-ARP10;;R-ARP10;Без изменений;https://top.genopoisk.ru/person/99/
+100;Миколай «Красный» Радзивилл;Y;R-M420;;R-M420;Без изменений;https://top.genopoisk.ru/person/100/
+101;Миколай Радзивилл;Y;R-M420;;R-M420;Без изменений;https://top.genopoisk.ru/person/101/
+102;Дж. Роберт Оппенгеймер;Y;Q-L275;;Q-L275;Без изменений;https://top.genopoisk.ru/person/102/
+103;Дипак Чопра;Y;Q-L275;;Q-L275;Без изменений;https://top.genopoisk.ru/person/103/
+104;Ларри Дэвид;Y;Q-L275;Q-L275;Q-L275;Без изменений;https://top.genopoisk.ru/person/104/
+106;Рамесес III;Y;E-M2;E-M2;E-M2;Без изменений;https://top.genopoisk.ru/person/106/
+107;Нельсон Мандела;Y;E-M2;;E-M2;Без изменений;https://top.genopoisk.ru/person/107/
+108;Иоанн Корвинус;Y;E-BY4280;;E-BY4280;Без изменений;https://top.genopoisk.ru/person/108/
+109;Кристофер Корвинус;Y;E-BY4280;;E-BY4280;Без изменений;https://top.genopoisk.ru/person/109/
+110;Маттиас Корвинус;Y;E-COR1;;E-COR1;Без изменений;https://top.genopoisk.ru/person/110/
+111;Скандербег;Y;E-M215;E-Z17107;E-Z17107;Прогноз;https://top.genopoisk.ru/person/111/
+112;Джон К. Калхун;Y;E-M215;E-FTA41789;E-FTA41789;Прогноз;https://top.genopoisk.ru/person/112/
+114;Уилбер Райт;Y;E-M215;E-V13;E-V13;Прогноз;https://top.genopoisk.ru/person/114/
+115;Орвилл Райт;Y;E-M215;E-V13;E-V13;Прогноз;https://top.genopoisk.ru/person/115/
+116;Линдон Б. Джонсон;Y;E-M215;E-FT14641;E-FT14641;Прогноз;https://top.genopoisk.ru/person/116/
+118;Вильям Харви;Y;E-M215;E-M34;E-M34;Прогноз;https://top.genopoisk.ru/person/118/
+119;Наполеон Бонапарт;Y;E-BY36878;;E-BY36878;Без изменений;https://top.genopoisk.ru/person/119/
+121;Николас Кейдж;Y;E-Z21434;;E-Z21434;Без изменений;https://top.genopoisk.ru/person/121/
+122;Фрэнсис Форд Коппола;Y;E-Z21434;;E-Z21434;Без изменений;https://top.genopoisk.ru/person/122/
+123;Франц Кафка;Y;E-M215;E-Y161794;E-M215;Спорная атрибуция;https://top.genopoisk.ru/person/123/
+124;Зинедин Зидан;Y;E-M81;;E-M81;Без изменений;https://top.genopoisk.ru/person/124/
+127;Дэвид Аттенборо;Y;E-M215;E-M35;E-M35;Прогноз;https://top.genopoisk.ru/person/127/
+128;Ричард Аттенборо;Y;E-M215;E-M35;E-M35;Прогноз;https://top.genopoisk.ru/person/128/
+129;Эва Лонгория;MT;A2;;A2;Без изменений;https://top.genopoisk.ru/person/129/
+130;Элвис Пресли;MT;R;;R;Широкая группа;https://top.genopoisk.ru/person/130/
+131;Йо-Йо Ма;MT;C;;C;Без изменений;https://top.genopoisk.ru/person/131/
+132;Кристина Люиза из Оеттингена-Оеттингена;MT;H;;H;Без изменений;https://top.genopoisk.ru/person/132/
+133;Иосиф II;MT;H;;H;Без изменений;https://top.genopoisk.ru/person/133/
+134;Леопольд II;MT;H;;H;Без изменений;https://top.genopoisk.ru/person/134/
+135;Фердинанд I;MT;H;;H;Без изменений;https://top.genopoisk.ru/person/135/
+136;Фридрих Вильгельм II, король Пруссии;MT;H;;H;Без изменений;https://top.genopoisk.ru/person/136/
+137;Пётр II России;MT;H;;H;Без изменений;https://top.genopoisk.ru/person/137/
+139;Вильям I Нидерландов;MT;H;;H;Без изменений;https://top.genopoisk.ru/person/139/
+140;Виктор Эммануэль II Италии;MT;H;;H;Без изменений;https://top.genopoisk.ru/person/140/
+141;Леопольд II Бельгийский;MT;H;;H;Без изменений;https://top.genopoisk.ru/person/141/
+144;Анна из Баварии и Венгрии;MT;H;H1af2;H1af2;Прогноз;https://top.genopoisk.ru/person/144/
+145;Жан-Пол Марат;MT;H2a2a1f;;H2a2a1f;Без изменений;https://top.genopoisk.ru/person/145/
+146;Наполеон Бонапарт;MT;H;H15a1b;H15a1b;Прогноз;https://top.genopoisk.ru/person/146/
+147;Николай Коперник;MT;H27;;H27;Без изменений;https://top.genopoisk.ru/person/147/
+148;Уоррен Баффетт;MT;H4a;;H4a;Без изменений;https://top.genopoisk.ru/person/148/
+149;Джимми Баффетт;MT;H3;;H3;Без изменений;https://top.genopoisk.ru/person/149/
+150;Сьюзан Сарандон;MT;H;;H;Без изменений;https://top.genopoisk.ru/person/150/
+151;Мехмет Оз;MT;H2a1;;H2a1;Без изменений;https://top.genopoisk.ru/person/151/
+152;Лука, евангелист;MT;H2a2b;;H2a2b;Без изменений;https://top.genopoisk.ru/person/152/
+153;Свейн II из Дании;MT;H;;H;Без изменений;https://top.genopoisk.ru/person/153/
+154;Линда Айви;MT;H3;;H3;Без изменений;https://top.genopoisk.ru/person/154/
+155;Королева Нур из Иордании;MT;I2;;I2;Без изменений;https://top.genopoisk.ru/person/155/
+156;Франческо Петрарка;MT;J2;;J2;Без изменений;https://top.genopoisk.ru/person/156/
+158;Эдуард IV;MT;J1c2c;;J1c2c;Без изменений;https://top.genopoisk.ru/person/158/
+159;Томас Чосер;MT;J1c2c;;J1c2c;Без изменений;https://top.genopoisk.ru/person/159/
+160;Эстер Хокман Войцицки;MT;J1c;;J1c;Без изменений;https://top.genopoisk.ru/person/160/
+161;Энн Воджицки;MT;J1c;;J1c;Без изменений;https://top.genopoisk.ru/person/161/
+162;Марио Батали;MT;J1b3a;;J1b3a;Без изменений;https://top.genopoisk.ru/person/162/
+163;Химена Наваррете;MT;J;;J;Без изменений;https://top.genopoisk.ru/person/163/
+164;Эци;MT;K1f;;K1f;Без изменений;https://top.genopoisk.ru/person/164/
+165;Майк Николс;MT;K2a2a;;K2a2a;Без изменений;https://top.genopoisk.ru/person/165/
+166;Крейг Вентер;MT;K1a3a;;K1a3a;Без изменений;https://top.genopoisk.ru/person/166/
+167;Мерил Стрип;MT;K1b2b;;K1b2b;Без изменений;https://top.genopoisk.ru/person/167/
+168;Стивен Пинкер;MT;K2a2a;;K2a2a;Без изменений;https://top.genopoisk.ru/person/168/
+169;Ларри Дэвид;MT;K1a9;;K1a9;Без изменений;https://top.genopoisk.ru/person/169/
+170;Кейти Курик;MT;K;;K;Без изменений;https://top.genopoisk.ru/person/170/
+171;Стивен Кольбер;MT;K;;K;Без изменений;https://top.genopoisk.ru/person/171/
+172;Гарри Конник-младший;MT;K1a1b1a;;K1a1b1a;Без изменений;https://top.genopoisk.ru/person/172/
+173;Мэги Гилленхэл;MT;K1a1b1a;;K1a1b1a;Без изменений;https://top.genopoisk.ru/person/173/
+174;Джейк Гилленхэл;MT;K1a1b1a;;K1a1b1a;Без изменений;https://top.genopoisk.ru/person/174/
+175;Нельсон Мандела;MT;L0d;;L0d;Без изменений;https://top.genopoisk.ru/person/175/
+176;Кондолиза Райс;MT;RSRS;;RSRS;Широкая группа;https://top.genopoisk.ru/person/176/
+177;Малкольм Гладвелл;MT;L3f1;;L3f1;Без изменений;https://top.genopoisk.ru/person/177/
+178;Накх-Анх;MT;M1a1;;M1a1;Без изменений;https://top.genopoisk.ru/person/178/
+179;Хнум-Накх;MT;M1a1;;M1a1;Без изменений;https://top.genopoisk.ru/person/179/
+180;Диана, принцесса Уэльская;MT;R30b;;R30b;Без изменений;https://top.genopoisk.ru/person/180/
+181;Принц Уильям;MT;R30b;;R30b;Без изменений;https://top.genopoisk.ru/person/181/
+182;Гарри, принц;MT;R30b;;R30b;Без изменений;https://top.genopoisk.ru/person/182/
+183;Элизабет из Люксембурга;MT;T;T2a1a;T2a1a;Прогноз;https://top.genopoisk.ru/person/183/
+184;Николай II;MT;T2a1a;;T2a1a;Без изменений;https://top.genopoisk.ru/person/184/
+185;Карл I Английский;MT;T;T2a1a;T2a1a;Прогноз;https://top.genopoisk.ru/person/185/
+186;Георг I Великобритании;MT;T;T2a1a;T2a1a;Прогноз;https://top.genopoisk.ru/person/186/
+187;Георг III Великобритании;MT;T;T2a1a;T2a1a;Прогноз;https://top.genopoisk.ru/person/187/
+188;Георг V Великобритании;MT;T;T2a1a;T2a1a;Прогноз;https://top.genopoisk.ru/person/188/
+189;Джеймс Кэрни, 3-й дук Фифе;MT;T;T2a1a;T2a1a;Прогноз;https://top.genopoisk.ru/person/189/
+190;Маурисс Нассау, принц Оранж;MT;T;T2a1a;T2a1a;Прогноз;https://top.genopoisk.ru/person/190/
+191;Вильям IV, великий герцог Люксембурга;MT;T;T2a1a;T2a1a;Прогноз;https://top.genopoisk.ru/person/191/
+192;Принц Наполеон Бонапарт;MT;T;T2a1a;T2a1a;Прогноз;https://top.genopoisk.ru/person/192/
+193;Кристиан IV Дании;MT;T;T2a1a;T2a1a;Прогноз;https://top.genopoisk.ru/person/193/
+194;Кристиан VIII Дании;MT;T;T2a1a;T2a1a;Прогноз;https://top.genopoisk.ru/person/194/
+195;Фридрих VI Дании;MT;T;T2a1a;T2a1a;Прогноз;https://top.genopoisk.ru/person/195/
+196;Фридрих VIII Дании;MT;T;T2a1a;T2a1a;Прогноз;https://top.genopoisk.ru/person/196/
+197;Густав II Адольф Швеции;MT;T;T2a1a;T2a1a;Прогноз;https://top.genopoisk.ru/person/197/
+198;Карл X Густав Шведский;MT;T;T2a1a;T2a1a;Прогноз;https://top.genopoisk.ru/person/198/
+199;Олав V Норвежский;MT;T;T2a1a;T2a1a;Прогноз;https://top.genopoisk.ru/person/199/
+200;Георг I Греции;MT;T;T2a1a;T2a1a;Прогноз;https://top.genopoisk.ru/person/200/
+201;Джесси Джеймс;MT;T;T2;T2;Прогноз;https://top.genopoisk.ru/person/201/
+202;Генри Луис Гейтс;MT;T2b2;;T2b2;Без изменений;https://top.genopoisk.ru/person/202/
+203;Эдди Изард;MT;T2f1a1;;T2f1a1;Без изменений;https://top.genopoisk.ru/person/203/
+204;Бенджамин Франклин;MT;V;;V;Без изменений;https://top.genopoisk.ru/person/204/
+205;Боно;MT;V;;V;Без изменений;https://top.genopoisk.ru/person/205/
+206;Марта Стюарт;MT;W6;;W6;Без изменений;https://top.genopoisk.ru/person/206/
+207;Абрахам Линкольн;MT;X1c;;X1c;Без изменений;https://top.genopoisk.ru/person/207/
+208;Томми Ли;Y;A-BY31569;;A-BY31569;Без изменений;https://top.genopoisk.ru/person/208/
+209;Сергей Брин;Y;T-M70;;T-M70;Без изменений;https://top.genopoisk.ru/person/209/
+210;Томас Джефферсон;Y;T-FT78438;;T-FT78438;Без изменений;https://top.genopoisk.ru/person/210/
+211;Эдуард Колмановский;Y;T-M184;T-M70;T-M70;Прогноз;https://top.genopoisk.ru/person/211/
+212;Александр Колмановский;Y;T-M184;T-M70;T-M70;Прогноз;https://top.genopoisk.ru/person/212/
+213;Династия Аль-Халифа;Y;T-FT364053;;T-FT364053;Без изменений;https://top.genopoisk.ru/person/213/
+214;Карл Циммер;Y;E-M35;;E-M35;Без изменений;https://top.genopoisk.ru/person/214/
+215;Джузеппе Гарибальди;Y;E-M96;E-M35;E-M35;Прогноз;https://top.genopoisk.ru/person/215/
+216;Ларри Пейдж;Y;E-M96;E-BY172399;E-BY172399;Прогноз;https://top.genopoisk.ru/person/216/
+217;Теодор фон Карман;Y;E-M96;E-BY36678;E-BY7521;Прогноз;https://top.genopoisk.ru/person/217/
+219;Марко Милянов;Y;E-BY165837;;E-BY165837;Без изменений;https://top.genopoisk.ru/person/219/
+220;Сергей Эйзенштейн;Y;E-M96;E-Y15936;E-Y15936;Прогноз;https://top.genopoisk.ru/person/220/
+221;Арон Долгопольский;Y;E-M96;E-BY7521;E-BY7521;Прогноз;https://top.genopoisk.ru/person/221/
+222;Захир аль-Умар аз-Зейдани;Y;E-M96;E-FGC63283;E-FGC63283;Прогноз;https://top.genopoisk.ru/person/222/
+223;Габриэль ле Ру;Y;E-M96;E-FTC51151;E-FTC51151;Прогноз;https://top.genopoisk.ru/person/223/
+224;Евгений Гришковец;Y;G-S19451;;G-S19451;Уточнён путь;https://top.genopoisk.ru/person/224/
+225;Людовик XVI;Y;R-DF98;;R-DF98;Без изменений;https://top.genopoisk.ru/person/225/
+226;Александр Соколов;Y;G-M201;G-Y12975;G-BY764;Прогноз;https://top.genopoisk.ru/person/226/
+230;Егор Титов;Y;I-P215;;I-P215;Без изменений;https://top.genopoisk.ru/person/230/
+231;Алексей Булдаков;Y;I-P215;;I-P215;Без изменений;https://top.genopoisk.ru/person/231/
+233;Антон Вранчич;Y;I-P215;;I-P215;Без изменений;https://top.genopoisk.ru/person/233/
+234;Фауст Вранчич;Y;I-P215;;I-P215;Без изменений;https://top.genopoisk.ru/person/234/
+235;Ованес Туманян;Y;J-M267;J-M267;J-M267;Без изменений;https://top.genopoisk.ru/person/235/
+237;Роберт Трухильо;Y;Q-M242;Q-CTS1780;Q-Z780;Прогноз;https://top.genopoisk.ru/person/237/
+242;Николай Миклухо-Маклай;Y;R-M343;R-FT32400;R-M343;Спорная атрибуция;https://top.genopoisk.ru/person/242/
+243;Мухаммед Али;Y;R-M343;R-L1066;R-L1066;Прогноз;https://top.genopoisk.ru/person/243/
+244;Майкл Джексон;Y;R-M343;R-FT121274;R-M343;Спорная атрибуция;https://top.genopoisk.ru/person/244/
+245;Михаил Лермонтов;Y;R-FT28743;;R-FT28743;Без изменений;https://top.genopoisk.ru/person/245/
+247;Владимир Винокур;Y;E-M78;;E-M78;Без изменений;https://top.genopoisk.ru/person/247/
+249;Александра Фёдоровна;MT;H1af2;H1af2a;H1af2;Нет однозначного узла прогноза;https://top.genopoisk.ru/person/249/
+250;Мария Николаевна;MT;H1af2;;H1af2;Без изменений;https://top.genopoisk.ru/person/250/
+251;Алексей Николаевич;MT;H1af2;;H1af2;Без изменений;https://top.genopoisk.ru/person/251/
+252;Ричард III;MT;J1c2c3;;J1c2c3;Без изменений;https://top.genopoisk.ru/person/252/
+253;Галина Бурдонская;MT;J;;J;Без изменений;https://top.genopoisk.ru/person/253/
+255;Мария Антуанетта;MT;H;;H;Без изменений;https://top.genopoisk.ru/person/255/
+259;Королева Виктория;MT;H1af2;;H1af2;Без изменений;https://top.genopoisk.ru/person/259/
+261;Император Хигасияма;Y;D-Z1504;;D-Z1504;Без изменений;https://top.genopoisk.ru/person/261/
+262;Хаттори Хандзо;Y;O-FGC50540;;O-FGC50540;Без изменений;https://top.genopoisk.ru/person/262/
+263;Ричард Уоррен;Y;E-FTC19215;;E-FTC19215;Без изменений;https://top.genopoisk.ru/person/263/
+264;Патрик Сарсфилд;Y;E-Y111022;;E-Y111022;Без изменений;https://top.genopoisk.ru/person/264/
+265;Хайрам Ревелс;Y;E-BY149549;;E-BY149549;Без изменений;https://top.genopoisk.ru/person/265/
+266;Уильям Брюстер;Y;I-FT1754;;I-FT1754;Без изменений;https://top.genopoisk.ru/person/266/
+267;Фрэнсис Кук;Y;I-FGC57472;;I-FGC57472;Без изменений;https://top.genopoisk.ru/person/267/
+268;Уильям Брэдфорд;Y;I-FGC72882;;I-FGC72882;Без изменений;https://top.genopoisk.ru/person/268/
+269;Эммануил Сведенборг;Y;I-Y113353;;I-Y113353;Без изменений;https://top.genopoisk.ru/person/269/
+270;Бенджамин Раш;Y;I-BY114902;;I-BY114902;Без изменений;https://top.genopoisk.ru/person/270/
+271;Стивен Остин;Y;I-Z166;;I-Z166;Без изменений;https://top.genopoisk.ru/person/271/
+272;Оливер Винчестер;Y;I-BY186305;;I-BY186305;Без изменений;https://top.genopoisk.ru/person/272/
+273;Ивар Осен;Y;I-Y31088;;I-Y31088;Без изменений;https://top.genopoisk.ru/person/273/
+274;Алексис Киви;Y;I-FTA44407;;I-FTA44407;Без изменений;https://top.genopoisk.ru/person/274/
+275;Марк Твен;Y;I-S63;;I-S63;Без изменений;https://top.genopoisk.ru/person/275/
+276;Дикий Билл Хикок;Y;I-A1843;;I-A1843;Без изменений;https://top.genopoisk.ru/person/276/
+277;Джон Мортон;Y;N-FT145276;;N-FT145276;Без изменений;https://top.genopoisk.ru/person/277/
+278;Элиас Лённрот;Y;N-FT403557;;N-FT403557;Без изменений;https://top.genopoisk.ru/person/278/
+279;Генрик Сенкевич;Y;N-Tat;;N-Tat;Без изменений;https://top.genopoisk.ru/person/279/
+280;Мухаммад ибн Абд аль-Ваххаб;Y;J-ZS3887;;J-ZS3887;Без изменений;https://top.genopoisk.ru/person/280/
+281;Бриан Бору;Y;R-DC782;;R-DC782;Без изменений;https://top.genopoisk.ru/person/281/
+282;Оттон I Великий;Y;R-OTTO1;;R-OTTO1;Без изменений;https://top.genopoisk.ru/person/282/
+283;Роберт Брюс;Y;R-FTB15831;;R-FTB15831;Без изменений;https://top.genopoisk.ru/person/283/
+284;Сэмюэл Адамс;Y;R-Z4471;;R-Z4471;Без изменений;https://top.genopoisk.ru/person/284/
+285;Джордж Вашингтон;Y;R-FTE202;;R-FTE202;Без изменений;https://top.genopoisk.ru/person/285/
+286;Дэниел Бун;Y;R-FT385804;;R-FT385804;Без изменений;https://top.genopoisk.ru/person/286/
+287;Джон Адамс;Y;R-Z4471;;R-Z4471;Без изменений;https://top.genopoisk.ru/person/287/
+288;Роберт Бёрнс;Y;R-BY133097;;R-BY133097;Без изменений;https://top.genopoisk.ru/person/288/
+289;Мартин Ван Бюрен;Y;R-FTC36275;;R-FTC36275;Без изменений;https://top.genopoisk.ru/person/289/
+290;Вашингтон Ирвинг;Y;R-S8075;;R-S8075;Без изменений;https://top.genopoisk.ru/person/290/
+291;Джозеф Смит;Y;R-BY60318;;R-BY60318;Без изменений;https://top.genopoisk.ru/person/291/
+292;Чарлз Дарвин;Y;R-M269;;R-M269;Без изменений;https://top.genopoisk.ru/person/292/
+293;Грегор Мендель;Y;R-GJM7;;R-GJM7;Без изменений;https://top.genopoisk.ru/person/293/
+294;Улисс Грант;Y;R-BY16583;;R-BY16583;Без изменений;https://top.genopoisk.ru/person/294/
+295;Томас Эдисон;Y;R-S11625;;R-S11625;Без изменений;https://top.genopoisk.ru/person/295/
+296;Георг Шернъельм;Y;R-JN82;;R-JN82;Без изменений;https://top.genopoisk.ru/person/296/
+297;Майлз Стэндиш;Y;I-FT276480;;I-FT276480;Без изменений;https://top.genopoisk.ru/person/297/
+298;Джон Олден;Y;R-FTC62332;;R-FTC62332;Без изменений;https://top.genopoisk.ru/person/298/
+299;Александр Макгилливрей;Y;R-FT97453;;R-FT97453;Без изменений;https://top.genopoisk.ru/person/299/
+300;Фукуока Такачика;Y;D-FTJ51902;;D-FTJ51902;Без изменений;https://top.genopoisk.ru/person/300/
+301;Чеддерский человек;MT;U5b1;;U5b1;Без изменений;https://top.genopoisk.ru/person/301/
+302;Лошбурский человек;MT;U5b1a;;U5b1a;Без изменений;https://top.genopoisk.ru/person/302/
+303;Человек из Ла-Браньи;MT;U5b2c1;;U5b2c1;Без изменений;https://top.genopoisk.ru/person/303/
+304;Юноша из Бирсы;MT;U5b2c1;;U5b2c1;Без изменений;https://top.genopoisk.ru/person/304/
+305;Мумия из гробницы Джехутин ахта;MT;U5b2b;;U5b2b;Без изменений;https://top.genopoisk.ru/person/305/
+306;Костёнки 14 (Маркина гора);MT;U2;;U2;Без изменений;https://top.genopoisk.ru/person/306/
+307;Человек из пещеры Муерий 2;MT;U6;;U6;Без изменений;https://top.genopoisk.ru/person/307/
+308;Сунгирь 1;MT;U8c;;U8c;Без изменений;https://top.genopoisk.ru/person/308/
+309;Сунгирь 2;MT;U2;;U2;Без изменений;https://top.genopoisk.ru/person/309/
+310;Самарский охотник-собиратель;MT;U5a1d;;U5a1d;Без изменений;https://top.genopoisk.ru/person/310/
+311;Мутала 4;MT;U5a2d;;U5a2d;Без изменений;https://top.genopoisk.ru/person/311/
+312;Мутала 1;MT;U5a1;;U5a1;Без изменений;https://top.genopoisk.ru/person/312/
+313;Род Аба;Y;N-FTG22000;;N-FTG22000;Без изменений;https://top.genopoisk.ru/person/313/
+314;Авраам Линкольн;Y;R-BY56066;;R-BY56066;Без изменений;https://top.genopoisk.ru/person/314/
+315;Мумия Аконкагуа;Y;Q-Y166275;;Q-Y166275;Без изменений;https://top.genopoisk.ru/person/315/
+316;Аэрт ван Бетховен;Y;R-Z2567;;R-Z2567;Без изменений;https://top.genopoisk.ru/person/316/
+317;Александр Хьелланд;Y;R-BY94555;;R-BY94555;Без изменений;https://top.genopoisk.ru/person/317/
+318;Род Аминофф;Y;G-Z37375;;G-Z37375;Без изменений;https://top.genopoisk.ru/person/318/
+319;Андерс Буре;Y;R-FTE96153;;R-FTE96153;Без изменений;https://top.genopoisk.ru/person/319/
+320;Антонио Масео;Y;R-CTS2142;;R-CTS2142;Без изменений;https://top.genopoisk.ru/person/320/
+321;Асано Соичиро;Y;D-CTS4093;;D-CTS4093;Без изменений;https://top.genopoisk.ru/person/321/
+322;Ashby Man;Y;Q-Z780;;Q-Z780;Без изменений;https://top.genopoisk.ru/person/322/
+323;Династия Багратионов;Y;Q-FT284461;;Q-FT284461;Без изменений;https://top.genopoisk.ru/person/323/
+324;Род Беркли;Y;E-BY9750;;E-BY9750;Без изменений;https://top.genopoisk.ru/person/324/
+325;Birte and Benjamin;Y;R-L1335;;R-L1335;Без изменений;https://top.genopoisk.ru/person/325/
+326;Епископ Теодомир;Y;R-S18382;;R-S18382;Без изменений;https://top.genopoisk.ru/person/326/
+327;Семья Фьюгейт;Y;R-FTA50432;;R-FTA50432;Без изменений;https://top.genopoisk.ru/person/327/
+328;Блю Джекет;Y;Q-M3;;Q-M3;Без изменений;https://top.genopoisk.ru/person/328/
+329;Бела из Мачвы;Y;N-VL16;;N-VL16;Без изменений;https://top.genopoisk.ru/person/329/
+330;Карл Аксель Готтлунд;Y;I-FTE48904;;I-FTE48904;Без изменений;https://top.genopoisk.ru/person/330/
+331;Род Сесилов;Y;R-FGC51954;;R-FGC51954;Без изменений;https://top.genopoisk.ru/person/331/
+332;Чеддарский человек;Y;I-S2524;;I-S2524;Без изменений;https://top.genopoisk.ru/person/332/
+333;Клан Камерон;Y;R-A6138;;R-A6138;Без изменений;https://top.genopoisk.ru/person/333/
+334;Клан Кэмпбелл;Y;R-FGC10125;;R-FGC10125;Без изменений;https://top.genopoisk.ru/person/334/
+335;Клан Линдси;Y;I-FT11343;;I-FT11343;Без изменений;https://top.genopoisk.ru/person/335/
+336;Клан Маклауд;Y;R-BY3210;;R-BY3210;Без изменений;https://top.genopoisk.ru/person/336/
+337;Клан Максвелл;Y;R-A1273;;R-A1273;Без изменений;https://top.genopoisk.ru/person/337/
+338;Клан Макларен;Y;R-BY206760;;R-BY206760;Без изменений;https://top.genopoisk.ru/person/338/
+339;Клан Манро;Y;I-Y12073;;I-Y12073;Без изменений;https://top.genopoisk.ru/person/339/
+340;Коллин Маккинни;Y;R-FTG6998;;R-FTG6998;Без изменений;https://top.genopoisk.ru/person/340/
+341;Coryell family;Y;E-BY145801;;E-BY145801;Без изменений;https://top.genopoisk.ru/person/341/
+342;Ditchling man;Y;R-Z290;;R-Z290;Без изменений;https://top.genopoisk.ru/person/342/
+343;Дмитрий Александрович;Y;N-VL11;;N-VL11;Без изменений;https://top.genopoisk.ru/person/343/
+344;Эдвард Беннетт;Y;R-FTA7413;;R-FTA7413;Без изменений;https://top.genopoisk.ru/person/344/
+345;Эдвард Доти;Y;R-FT78842;;R-FT78842;Без изменений;https://top.genopoisk.ru/person/345/
+346;Эдвард Мозинго;Y;E-FTE13031;;E-FTE13031;Без изменений;https://top.genopoisk.ru/person/346/
+347;Эдвард Уинслоу;Y;I-FT334733;;I-FT334733;Без изменений;https://top.genopoisk.ru/person/347/
+348;Эрнест Вейхер;Y;G-Z2022;;G-Z2022;Без изменений;https://top.genopoisk.ru/person/348/
+349;Esko Uttermark;Y;N-BY28937;;N-BY28937;Без изменений;https://top.genopoisk.ru/person/349/
+350;Ferdinandùs Appel (Botha);Y;R-FTC93287;;R-FTC93287;Без изменений;https://top.genopoisk.ru/person/350/
+351;Francis Eaton;Y;R-FGC53179;;R-FGC53179;Без изменений;https://top.genopoisk.ru/person/351/
+352;Франсиско дель Росарио Санчес;Y;E-FT400496;;E-FT400496;Без изменений;https://top.genopoisk.ru/person/352/
+353;Galgedil man;Y;I-FTF38501;;I-FTF38501;Без изменений;https://top.genopoisk.ru/person/353/
+354;Galtung family;Y;R-BY68820;;R-BY68820;Без изменений;https://top.genopoisk.ru/person/354/
+355;Gamle Olof (Bure);Y;G-Z30728;;G-Z30728;Без изменений;https://top.genopoisk.ru/person/355/
+356;Гао Бинь;Y;O-F1881;;O-F1881;Без изменений;https://top.genopoisk.ru/person/356/
+357;Гаспар Поланко Борбон;Y;R-Y247139;;R-Y247139;Без изменений;https://top.genopoisk.ru/person/357/
+358;Gemayel family;Y;J-FTB97205;;J-FTB97205;Без изменений;https://top.genopoisk.ru/person/358/
+359;Жоффруа де Мандевиль;Y;I-BY82922;;I-BY82922;Без изменений;https://top.genopoisk.ru/person/359/
+360;George Soule;Y;I-A20032;;I-A20032;Без изменений;https://top.genopoisk.ru/person/360/
+361;Род Гротенфельт;Y;R-FTF71680;;R-FTF71680;Без изменений;https://top.genopoisk.ru/person/361/
+362;Gulle;Y;R-BY13832;;R-BY13832;Без изменений;https://top.genopoisk.ru/person/362/
+363;Gulsvik family;Y;I-FT57402;;I-FT57402;Без изменений;https://top.genopoisk.ru/person/363/
+364;Ханс Йонатан;Y;I-Z78;;I-Z78;Без изменений;https://top.genopoisk.ru/person/364/
+365;Династия Харфуш;Y;E-BY172871;;E-BY172871;Без изменений;https://top.genopoisk.ru/person/365/
+366;Влюблённые из Хасанлу;Y;R-M12149;;R-M12149;Без изменений;https://top.genopoisk.ru/person/366/
+367;Род Хелленшерна;Y;R-BY151181;;R-BY151181;Без изменений;https://top.genopoisk.ru/person/367/
+368;Henry Samson;Y;I-FTB4532;;I-FTB4532;Без изменений;https://top.genopoisk.ru/person/368/
+369;Род Горовиц;Y;R-YP268;;R-YP268;Без изменений;https://top.genopoisk.ru/person/369/
+370;Дом Бьельбу;Y;I-S63;;I-S63;Без изменений;https://top.genopoisk.ru/person/370/
+371;Династия Бурбонов;Y;R-DF98;;R-DF98;Без изменений;https://top.genopoisk.ru/person/371/
+372;Дом де Бург;Y;R-BY32575;;R-BY32575;Без изменений;https://top.genopoisk.ru/person/372/
+373;Род Батори;Y;R-BY18860;;R-BY18860;Без изменений;https://top.genopoisk.ru/person/373/
+374;Род Чавчавадзе;Y;R-FTF5399;;R-FTF5399;Без изменений;https://top.genopoisk.ru/person/374/
+375;Династия Гедиминовичей;Y;N-Y13978;;N-Y13978;Без изменений;https://top.genopoisk.ru/person/375/
+376;Династия Пястов;Y;R-FTJ51348;;R-FTJ51348;Без изменений;https://top.genopoisk.ru/person/376/
+377;Династия Саудитов;Y;J-FTT109;;J-FTT109;Без изменений;https://top.genopoisk.ru/person/377/
+378;Династия Стюартов;Y;R-FGC34909;;R-FGC34909;Без изменений;https://top.genopoisk.ru/person/378/
+379;Династия Веттинов;Y;R-S8350;;R-S8350;Без изменений;https://top.genopoisk.ru/person/379/
+380;Род Хуньяди;Y;E-COR1;;E-COR1;Без изменений;https://top.genopoisk.ru/person/380/
+381;Икабод Крейн;Y;I-L22;;I-L22;Без изменений;https://top.genopoisk.ru/person/381/
+382;Дж. А. Фолгер;Y;I-FGC87227;;I-FGC87227;Без изменений;https://top.genopoisk.ru/person/382/
+383;Джейкоб Лок;Y;H-BY67262;;H-BY67262;Без изменений;https://top.genopoisk.ru/person/383/
+384;Джаррахиды;Y;J-BY207634;;J-BY207634;Без изменений;https://top.genopoisk.ru/person/384/
+385;Ji Lizhi (季立之);Y;N-CTS1350;;N-CTS1350;Без изменений;https://top.genopoisk.ru/person/385/
+386;"John Barber ""The Griswold Vampire""";Y;R-FTG54720;;R-FTG54720;Без изменений;https://top.genopoisk.ru/person/386/
+387;Джон Биллингтон;Y;R-FTA18300;;R-FTA18300;Без изменений;https://top.genopoisk.ru/person/387/
+388;Джон Банч;Y;E-CTS10652;;E-CTS10652;Без изменений;https://top.genopoisk.ru/person/388/
+389;Джон Коттон;Y;R-BY17725;;R-BY17725;Без изменений;https://top.genopoisk.ru/person/389/
+390;John Evans;Y;R-A1289;;R-A1289;Без изменений;https://top.genopoisk.ru/person/390/
+391;Джон Хауленд;Y;R-FTA35340;;R-FTA35340;Без изменений;https://top.genopoisk.ru/person/391/
+392;John Smyer;Y;J-BY40935;;J-BY40935;Без изменений;https://top.genopoisk.ru/person/392/
+393;Джошуа «Олд Джок» Перкинс;Y;E-FT375579;;E-FT375579;Без изменений;https://top.genopoisk.ru/person/393/
+394;Йорг Йенач;Y;R-U152;;R-U152;Без изменений;https://top.genopoisk.ru/person/394/
+395;Katzenellenbogen Rabbinic Lineage;Y;J-FT116671;;J-FT116671;Без изменений;https://top.genopoisk.ru/person/395/
+396;Семья Келлог;Y;I-FTA24986;;I-FTA24986;Без изменений;https://top.genopoisk.ru/person/396/
+397;Кит Карсон;Y;I-FT18647;;I-FT18647;Без изменений;https://top.genopoisk.ru/person/397/
+398;Куйкка-Копонен;Y;N-Y129871;;N-Y129871;Без изменений;https://top.genopoisk.ru/person/398/
+399;Ларс Леви Лестадиус;Y;R-YP4451;;R-YP4451;Без изменений;https://top.genopoisk.ru/person/399/
+400;Род Ли;Y;I-BY70495;;I-BY70495;Без изменений;https://top.genopoisk.ru/person/400/
+401;Liangdao Man;Y;O-CTS5726;;O-CTS5726;Без изменений;https://top.genopoisk.ru/person/401/
+402;Род Лилльешёльд;Y;R-BY16549;;R-BY16549;Без изменений;https://top.genopoisk.ru/person/402/
+403;Лу Сюнь;Y;O-F3386;;O-F3386;Без изменений;https://top.genopoisk.ru/person/403/
+404;Magnús Jónsson;Y;I-FTD21693;;I-FTD21693;Без изменений;https://top.genopoisk.ru/person/404/
+405;Manx Viking Ancestor;Y;R-BY30726;;R-BY30726;Без изменений;https://top.genopoisk.ru/person/405/
+406;Marriner Wood Merrill;Y;R-FT63039;;R-FT63039;Без изменений;https://top.genopoisk.ru/person/406/
+407;Matthew Lowe;Y;J-L862;;J-L862;Без изменений;https://top.genopoisk.ru/person/407/
+408;Маттиас Калониус;Y;I-A6182;;I-A6182;Без изменений;https://top.genopoisk.ru/person/408/
+409;Mayflower Fuller Brothers;Y;R-Y85916;;R-Y85916;Без изменений;https://top.genopoisk.ru/person/409/
+410;Майлер Маграт;Y;R-FTC15936;;R-FTC15936;Без изменений;https://top.genopoisk.ru/person/410/
+411;Motala Man;Y;I-L596;;I-L596;Без изменений;https://top.genopoisk.ru/person/411/
+412;Нгуен Шы Мань;Y;D-FTF4;;D-FTF4;Без изменений;https://top.genopoisk.ru/person/412/
+413;Дом О’Конор;Y;R-BY18115;;R-BY18115;Без изменений;https://top.genopoisk.ru/person/413/
+414;Патрик Генри;Y;R-M269;;R-M269;Без изменений;https://top.genopoisk.ru/person/414/
+415;Педер Винструп;Y;R-BY54766;;R-BY54766;Без изменений;https://top.genopoisk.ru/person/415/
+416;Педру Кота да Малья;Y;R-BY46071;;R-BY46071;Без изменений;https://top.genopoisk.ru/person/416/
+417;Петер Гуннарссон Рамбо;Y;R-BY27440;;R-BY27440;Без изменений;https://top.genopoisk.ru/person/417/
+418;Петтер Дасс;Y;R-FGC28635;;R-FGC28635;Без изменений;https://top.genopoisk.ru/person/418/
+419;Пьер Террайль де Баярд;Y;R-M269;;R-M269;Без изменений;https://top.genopoisk.ru/person/419/
+420;Братья Пратт;Y;R-Z149;;R-Z149;Без изменений;https://top.genopoisk.ru/person/420/
+421;Private John Pumphrey;Y;R-FTH53428;;R-FTH53428;Без изменений;https://top.genopoisk.ru/person/421/
+422;Династия Каджаров;Y;J-FTA79725;;J-FTA79725;Без изменений;https://top.genopoisk.ru/person/422/
+423;Рахма ибн Джабир аль-Джалахима;Y;E-BY6700;;E-BY6700;Без изменений;https://top.genopoisk.ru/person/423/
+424;Reenstierna family;Y;R-FGC8507;;R-FGC8507;Без изменений;https://top.genopoisk.ru/person/424/
+425;Фрэнсис Даути;Y;R-FGC59779;;R-FGC59779;Без изменений;https://top.genopoisk.ru/person/425/
+426;Ричард де Перси;Y;R-FTA59435;;R-FTA59435;Без изменений;https://top.genopoisk.ru/person/426/
+427;Род Ротшильдов;Y;J-Y23457;J-Y23161;J-Y23457;Сохранена более точная ветвь;https://top.genopoisk.ru/person/427/
+428;Rothwell family;Y;I-FGC12097;;I-FGC12097;Без изменений;https://top.genopoisk.ru/person/428/
+429;Династия Рюриковичей;Y;N-Y10931;;N-Y10931;Без изменений;https://top.genopoisk.ru/person/429/
+430;Генрих II Святой;Y;R-OTTO1;;R-OTTO1;Без изменений;https://top.genopoisk.ru/person/430/
+431;Сэмюэл Беллами;Y;R-FGC14126;;R-FGC14126;Без изменений;https://top.genopoisk.ru/person/431/
+432;Сэмюэл Уордвелл;Y;R-BY153021;;R-BY153021;Без изменений;https://top.genopoisk.ru/person/432/
+433;Сайид Аджалл;Y;L-M76;;L-M76;Без изменений;https://top.genopoisk.ru/person/433/
+434;Segorbe Giant;Y;E-L19;;E-L19;Без изменений;https://top.genopoisk.ru/person/434/
+435;Шполер Зейде;Y;R-FT306415;;R-FT306415;Без изменений;https://top.genopoisk.ru/person/435/
+436;Сигюрдюр Арасон;Y;R-FTF101;;R-FTF101;Без изменений;https://top.genopoisk.ru/person/436/
+437;Sir Ferdinando Wenman;Y;I-S63;;I-S63;Без изменений;https://top.genopoisk.ru/person/437/
+438;Sir John Coe;Y;R-FTB15698;;R-FTB15698;Без изменений;https://top.genopoisk.ru/person/438/
+439;Джон Стюарт из Бонкила;Y;R-S781;;R-S781;Без изменений;https://top.genopoisk.ru/person/439/
+440;Slede Dall family;Y;I-JN65;;I-JN65;Без изменений;https://top.genopoisk.ru/person/440/
+441;Slonk Hill man;Y;R-CTS4528;;R-CTS4528;Без изменений;https://top.genopoisk.ru/person/441/
+442;Стивен Хопкинс;Y;R-FGC71615;;R-FGC71615;Без изменений;https://top.genopoisk.ru/person/442/
+443;Sverresborg Well Man;Y;I-A8581;;I-A8581;Без изменений;https://top.genopoisk.ru/person/443/
+444;Коэны;Y;J-Z18271;;J-Z18271;Без изменений;https://top.genopoisk.ru/person/444/
+445;Theo the Pipe Smoker;Y;R-BY126769;;R-BY126769;Без изменений;https://top.genopoisk.ru/person/445/
+446;Томас Поуис;Y;R-FT287223;;R-FT287223;Без изменений;https://top.genopoisk.ru/person/446/
+447;Томас Роджерс;Y;R-FT260099;;R-FT260099;Без изменений;https://top.genopoisk.ru/person/447/
+448;Тутанхамон;Y;R-M343;;R-M343;Без изменений;https://top.genopoisk.ru/person/448/
+449;Улисес Франсиско Эспайльят;Y;G-FTE24482;;G-FTE24482;Без изменений;https://top.genopoisk.ru/person/449/
+450;Уи Бриуйн;Y;R-A259;;R-A259;Без изменений;https://top.genopoisk.ru/person/450/
+451;Verdun family;Y;R-FT66305;;R-FT66305;Без изменений;https://top.genopoisk.ru/person/451/
+452;Vistegutten;Y;I-M423;;I-M423;Без изменений;https://top.genopoisk.ru/person/452/
+453;Уилфорд Вудрафф;Y;R-FT247085;;R-FT247085;Без изменений;https://top.genopoisk.ru/person/453/
+454;Уильям Фаррар;Y;R-YP5905;;R-YP5905;Без изменений;https://top.genopoisk.ru/person/454/
+455;Уильям Уайт;Y;R-FTC28001;;R-FTC28001;Без изменений;https://top.genopoisk.ru/person/455/
+456;Банда братьев Янгер;Y;J-BY56545;;J-BY56545;Без изменений;https://top.genopoisk.ru/person/456/
+457;Юя;Y;G-P15;;G-P15;Без изменений;https://top.genopoisk.ru/person/457/
+458;Закари Маколей;Y;R-BY95766;;R-BY95766;Без изменений;https://top.genopoisk.ru/person/458/
+459;Зебулон Пайк;Y;R-YP5462;;R-YP5462;Без изменений;https://top.genopoisk.ru/person/459/
+460;Династия Арпадов;Y;R-ARP11;;R-ARP11;Без изменений;https://top.genopoisk.ru/person/460/
+461;Цао Цао;Y;O-K18;;O-K18;Без изменений;https://top.genopoisk.ru/person/461/
+462;Нурхаци;Y;C-F10283;;C-F10283;Без изменений;https://top.genopoisk.ru/person/462/
+463;Династия Габсбургов;Y;R-L2;;R-L2;Без изменений;https://top.genopoisk.ru/person/463/
+464;Аргуная Шервашидзе (Чачба);Y;R-Z93;;R-Z93;Без изменений;https://top.genopoisk.ru/person/464/
+465;Вардан Дадиани;Y;G-M201;;G-M201;Без изменений;https://top.genopoisk.ru/person/465/
+466;Бежан Микадзе;Y;G-M201;;G-M201;Без изменений;https://top.genopoisk.ru/person/466/
+467;Гела Геловани;Y;G-M201;;G-M201;Без изменений;https://top.genopoisk.ru/person/467/
+468;Гамлет Ачба;Y;G-U1;;G-U1;Без изменений;https://top.genopoisk.ru/person/468/
+469;Тлабган Кецба;Y;G-PF3299;;G-PF3299;Без изменений;https://top.genopoisk.ru/person/469/
+470;Евстат Бибилури;Y;J-CTS1460;;J-CTS1460;Без изменений;https://top.genopoisk.ru/person/470/
+471;Ваче Донаури;Y;I-L596;;I-L596;Без изменений;https://top.genopoisk.ru/person/471/
+472;Османская династия;Y;J-PF5058;;J-PF5058;Без изменений;https://top.genopoisk.ru/person/472/
+473;Мария Сербская;MT;T2b2b1;;T2b2b1;Без изменений;https://top.genopoisk.ru/person/473/
+474;Урош II;MT;T2b2b1;;T2b2b1;Без изменений;https://top.genopoisk.ru/person/474/
+475;Белош;MT;T2b2b1;;T2b2b1;Без изменений;https://top.genopoisk.ru/person/475/
+476;Деса;MT;T2b2b1;;T2b2b1;Без изменений;https://top.genopoisk.ru/person/476/
+477;Елена Сербская;MT;T2b2b1;;T2b2b1;Без изменений;https://top.genopoisk.ru/person/477/
+478;Елена Зноемская;MT;T2b2b1;;T2b2b1;Без изменений;https://top.genopoisk.ru/person/478/
+479;Конрад II Ота;MT;T2b2b1;;T2b2b1;Без изменений;https://top.genopoisk.ru/person/479/
+480;Конрад I Мазовецкий;MT;T2b2b1;;T2b2b1;Без изменений;https://top.genopoisk.ru/person/480/
+481;Лешек Белый;MT;T2b2b1;;T2b2b1;Без изменений;https://top.genopoisk.ru/person/481/
+482;Геза II;MT;T2b2b1;;T2b2b1;Без изменений;https://top.genopoisk.ru/person/482/
+483;Ласло II;MT;T2b2b1;;T2b2b1;Без изменений;https://top.genopoisk.ru/person/483/
+484;Иштван IV;MT;T2b2b1;;T2b2b1;Без изменений;https://top.genopoisk.ru/person/484/
+485;Елизавета Венгерская;MT;T2b2b1;;T2b2b1;Без изменений;https://top.genopoisk.ru/person/485/
+486;Одон Великопольский;MT;T2b2b1;;T2b2b1;Без изменений;https://top.genopoisk.ru/person/486/
+487;Евфросиния Мстиславна;MT;H1b;;H1b;Без изменений;https://top.genopoisk.ru/person/487/
+488;Анна Антиохийская;MT;H7b1;;H7b1;Без изменений;https://top.genopoisk.ru/person/488/
+489;Бела III;MT;H1b;;H1b;Без изменений;https://top.genopoisk.ru/person/489/
+490;Иштван III;MT;H1b;;H1b;Без изменений;https://top.genopoisk.ru/person/490/
+491;Андраш II;MT;H7b1;;H7b1;Без изменений;https://top.genopoisk.ru/person/491/
+492;Имре;MT;H7b1;;H7b1;Без изменений;https://top.genopoisk.ru/person/492/
+493;Констанция Венгерская;MT;H7b1;;H7b1;Без изменений;https://top.genopoisk.ru/person/493/
+494;Вацлав I;MT;H7b1;;H7b1;Без изменений;https://top.genopoisk.ru/person/494/
+495;Владислав Моравский;MT;H7b1;;H7b1;Без изменений;https://top.genopoisk.ru/person/495/
+496;Пржемысл Моравский;MT;H7b1;;H7b1;Без изменений;https://top.genopoisk.ru/person/496/
+497;Агнесса Чешская;MT;H7b1;;H7b1;Без изменений;https://top.genopoisk.ru/person/497/
+498;Анна Чешская;MT;H7b1;;H7b1;Без изменений;https://top.genopoisk.ru/person/498/
+499;Елизавета Вроцлавская;MT;H7b1;;H7b1;Без изменений;https://top.genopoisk.ru/person/499/
+500;Болеслав II Рогатка;MT;H7b1;;H7b1;Без изменений;https://top.genopoisk.ru/person/500/
+501;Генрих III Белый;MT;H7b1;;H7b1;Без изменений;https://top.genopoisk.ru/person/501/
+502;Конрад I Глогувский;MT;H7b1;;H7b1;Без изменений;https://top.genopoisk.ru/person/502/
+503;Владислав Зальцбургский;MT;H7b1;;H7b1;Без изменений;https://top.genopoisk.ru/person/503/
+504;Констанция Вроцлавская;MT;H7b1;;H7b1;Без изменений;https://top.genopoisk.ru/person/504/
+505;Лешек Чёрный;MT;H7b1;;H7b1;Без изменений;https://top.genopoisk.ru/person/505/
+506;Земомысл Иновроцлавский;MT;H7b1;;H7b1;Без изменений;https://top.genopoisk.ru/person/506/
+507;Пшемысл II;MT;H7b1;;H7b1;Без изменений;https://top.genopoisk.ru/person/507/
+508;Мария Ласкарина;MT;B4b1a3a;;B4b1a3a;Без изменений;https://top.genopoisk.ru/person/508/
+509;Констанция Венгерская (†1287);MT;B4b1a3a;;B4b1a3a;Без изменений;https://top.genopoisk.ru/person/509/
+510;Кинга Польская;MT;B4b1a3a;;B4b1a3a;Без изменений;https://top.genopoisk.ru/person/510/
+511;Анна Венгерская (†1270);MT;B4b1a3a;;B4b1a3a;Без изменений;https://top.genopoisk.ru/person/511/
+512;Маргарита Венгерская;MT;B4b1a3a;;B4b1a3a;Без изменений;https://top.genopoisk.ru/person/512/
+513;Иштван V;MT;B4b1a3a;;B4b1a3a;Без изменений;https://top.genopoisk.ru/person/513/
+514;Иоланда Венгерская;MT;B4b1a3a;;B4b1a3a;Без изменений;https://top.genopoisk.ru/person/514/
+515;Ядвига Калишская;MT;B4b1a3a;;B4b1a3a;Без изменений;https://top.genopoisk.ru/person/515/
+516;Болеслав III Расточитель;MT;B4b1a3a;;B4b1a3a;Без изменений;https://top.genopoisk.ru/person/516/
+517;Генрих VI Добрый;MT;B4b1a3a;;B4b1a3a;Без изменений;https://top.genopoisk.ru/person/517/
+518;Кунигунда Ростиславна;MT;B4b1a3a;;B4b1a3a;Без изменений;https://top.genopoisk.ru/person/518/
+519;Грифина;MT;B4b1a3a;;B4b1a3a;Без изменений;https://top.genopoisk.ru/person/519/
+520;Агнесса Чешская (†1296);MT;B4b1a3a;;B4b1a3a;Без изменений;https://top.genopoisk.ru/person/520/
+521;Вацлав II;MT;B4b1a3a;;B4b1a3a;Без изменений;https://top.genopoisk.ru/person/521/
+522;Вацлав Плоцкий;MT;B4b1a3a;;B4b1a3a;Без изменений;https://top.genopoisk.ru/person/522/
+523;Евфросиния Мазовецкая;MT;B4b1a3a;;B4b1a3a;Без изменений;https://top.genopoisk.ru/person/523/
+524;Ян I Схоластик;MT;B4b1a3a;;B4b1a3a;Без изменений;https://top.genopoisk.ru/person/524/
+525;Иоганн Паррицида;MT;B4b1a3a;;B4b1a3a;Без изменений;https://top.genopoisk.ru/person/525/
+526;Кунигунда Польская;MT;B4b1a3a;;B4b1a3a;Без изменений;https://top.genopoisk.ru/person/526/
+527;Казимир III Великий;MT;B4b1a3a;;B4b1a3a;Без изменений;https://top.genopoisk.ru/person/527/
+528;Лайош I Великий;MT;B4b1a3a;;B4b1a3a;Без изменений;https://top.genopoisk.ru/person/528/
+529;Андрей Венгерский;MT;B4b1a3a;;B4b1a3a;Без изменений;https://top.genopoisk.ru/person/529/
+530;Иштван Анжуйский;MT;B4b1a3a;;B4b1a3a;Без изменений;https://top.genopoisk.ru/person/530/
+531;Болько II Малый;MT;B4b1a3a;;B4b1a3a;Без изменений;https://top.genopoisk.ru/person/531/
+532;Владислав Опольчик;MT;B4b1a3a;;B4b1a3a;Без изменений;https://top.genopoisk.ru/person/532/
+533;Болько III Опольский;MT;B4b1a3a;;B4b1a3a;Без изменений;https://top.genopoisk.ru/person/533/
+534;Анна (супруга Даниила Галицкого);MT;H3s;;H3s;Без изменений;https://top.genopoisk.ru/person/534/
+535;Ираклий Данилович;MT;H3s;;H3s;Без изменений;https://top.genopoisk.ru/person/535/
+536;Роман Данилович;MT;H3s;;H3s;Без изменений;https://top.genopoisk.ru/person/536/
+537;Переяслава Даниловна;MT;H3s;;H3s;Без изменений;https://top.genopoisk.ru/person/537/
+538;Шварн Данилович;MT;H3s;;H3s;Без изменений;https://top.genopoisk.ru/person/538/
+539;Лев Данилович;MT;H3s;;H3s;Без изменений;https://top.genopoisk.ru/person/539/
+540;Конрад II Мазовецкий;MT;H3s;;H3s;Без изменений;https://top.genopoisk.ru/person/540/
+541;Болеслав II Мазовецкий;MT;H3s;;H3s;Без изменений;https://top.genopoisk.ru/person/541/
+542;Данило Тиронов;Y;N-BY21912;;N-BY21912;Без изменений;https://top.genopoisk.ru/person/542/
+543;Лидия Грот;MT;J1c;;J1c;Без изменений;https://top.genopoisk.ru/person/543/
+544;Юрий Богатырёв;Y;N-Z1936;;N-Z1936;Без изменений;https://top.genopoisk.ru/person/544/
+545;Иван Бунин;Y;N-B211;;N-B211;Без изменений;https://top.genopoisk.ru/person/545/
+546;Павел Флоренский;Y;N-Z1936;;N-Z1936;Без изменений;https://top.genopoisk.ru/person/546/
+547;Михаил Фрунзе;Y;R-L1029;;R-L1029;Без изменений;https://top.genopoisk.ru/person/547/
+548;Егор Летов;Y;I-Y6340;;I-Y6340;Без изменений;https://top.genopoisk.ru/person/548/
+549;Михаил Шолохов;Y;J-Z1828;;J-Z1828;Без изменений;https://top.genopoisk.ru/person/549/
+550;Илья Глазунов;Y;R-Z280;;R-Z280;Без изменений;https://top.genopoisk.ru/person/550/
+551;Иван Хорват;Y;I-PH908;;I-PH908;Без изменений;https://top.genopoisk.ru/person/551/
+552;Иван Ткаченко;Y;E-V13;;E-V13;Без изменений;https://top.genopoisk.ru/person/552/
+553;Георгий Мосолов;Y;R-Y4135;;R-Y4135;Без изменений;https://top.genopoisk.ru/person/553/
+554;Прокофий Яковлев;Y;R-S9891;;R-S9891;Без изменений;https://top.genopoisk.ru/person/554/
+555;Герман Артамонов;Y;R-YP569;;R-YP569;Без изменений;https://top.genopoisk.ru/person/555/
+556;Анатолий Асаул;Y;I-PH908;;I-PH908;Без изменений;https://top.genopoisk.ru/person/556/
+557;Бай-Солтан сын Юнуса;Y;J-FTC22925;;J-FTC22925;Без изменений;https://top.genopoisk.ru/person/557/
+558;Александр Баширов;Y;R-YP569;;R-YP569;Без изменений;https://top.genopoisk.ru/person/558/
+559;Григорий Базлов;Y;R-YP234;;R-YP234;Без изменений;https://top.genopoisk.ru/person/559/
+560;Павел Брычков;Y;I-Y4882;;I-Y4882;Без изменений;https://top.genopoisk.ru/person/560/
+561;Фёдор Говердовский;Y;T-L131;;T-L131;Без изменений;https://top.genopoisk.ru/person/561/
+562;Георгий Хижа;Y;J-FGC37476;;J-FGC37476;Без изменений;https://top.genopoisk.ru/person/562/
+563;Владимир Кулаков;Y;R-YP270;;R-YP270;Без изменений;https://top.genopoisk.ru/person/563/
+564;Артём Лебеденко;Y;R-YP569;;R-YP569;Без изменений;https://top.genopoisk.ru/person/564/
+565;Владимир Липунов;Y;Q-YP5097;;Q-YP5097;Без изменений;https://top.genopoisk.ru/person/565/
+566;Тотраз Лолаев;Y;G-FGC719;;G-FGC719;Без изменений;https://top.genopoisk.ru/person/566/
+567;Борис Лузин;Y;O-Z39506;;O-Z39506;Без изменений;https://top.genopoisk.ru/person/567/
+568;Степан Майнагашев;Y;N-VL67;;N-VL67;Без изменений;https://top.genopoisk.ru/person/568/
+569;Олег Матвейчев;Y;R-YP418;;R-YP418;Без изменений;https://top.genopoisk.ru/person/569/
+570;Владимир Побединский;Y;I-S63;;I-S63;Без изменений;https://top.genopoisk.ru/person/570/
+571;Захар Прилепин;Y;N-L550;;N-L550;Без изменений;https://top.genopoisk.ru/person/571/
+572;Дмитрий Самусев;Y;R-YP4772;;R-YP4772;Без изменений;https://top.genopoisk.ru/person/572/
+573;Виктор Власов;Y;R-Y1392;;R-Y1392;Без изменений;https://top.genopoisk.ru/person/573/
+574;Бартломей Сенкевич;Y;N-M231;;N-M231;Без изменений;https://top.genopoisk.ru/person/574/
+575;Династия Блуа-Шампань;Y;E-SK698;;E-SK698;Без изменений;https://top.genopoisk.ru/person/575/
+576;Род Апдеграф;Y;E-CTS9320;;E-CTS9320;Без изменений;https://top.genopoisk.ru/person/576/
+577;Лотфи Заде;Y;E-V22;;E-V22;Без изменений;https://top.genopoisk.ru/person/577/
+578;Александр Невский;Y;N-VL11;;N-VL11;Без изменений;https://top.genopoisk.ru/person/578/
+579;Владимир Ворошилов;Y;E-Y134415;;E-Y134415;Без изменений;https://top.genopoisk.ru/person/579/
+580;Бертольд Визнер;Y;E-FT41690;;E-FT41690;Без изменений;https://top.genopoisk.ru/person/580/
+581;Луи-Пьер де Монбрен;Y;E-FTC75225;;E-FTC75225;Без изменений;https://top.genopoisk.ru/person/581/
+582;Уолтер Крайслер;Y;E-S3003;;E-S3003;Без изменений;https://top.genopoisk.ru/person/582/
+583;Гамаль Абдель Насер;Y;J-FGC30293;;J-FGC30293;Без изменений;https://top.genopoisk.ru/person/583/
+584;Баал Шем Тов;Y;J-Z43501;;J-Z43501;Без изменений;https://top.genopoisk.ru/person/584/
+585;Марьян Пецюкевич;Y;N-BY32559;;N-BY32559;Без изменений;https://top.genopoisk.ru/person/585/
+586;Адам Мицкевич;Y;N-Y24022;;N-Y24022;Без изменений;https://top.genopoisk.ru/person/586/
+587;Бёрье Сальминг;Y;N-CTS2929;;N-CTS2929;Без изменений;https://top.genopoisk.ru/person/587/
+588;Ян Сибелиус;Y;N-CTS2929;;N-CTS2929;Без изменений;https://top.genopoisk.ru/person/588/
+589;Алексей Глызин;Y;N-M231;;N-M231;Без изменений;https://top.genopoisk.ru/person/589/
+590;Абрам Иоффе;Y;E-V13;;E-V13;Без изменений;https://top.genopoisk.ru/person/590/
+591;Герман Гандельман;Y;E-PF1952;;E-PF1952;Без изменений;https://top.genopoisk.ru/person/591/
+592;Гарри Каспаров;Y;E-L795;;E-L795;Без изменений;https://top.genopoisk.ru/person/592/
+593;Тимур Вайнштейн;Y;E-L795;;E-L795;Без изменений;https://top.genopoisk.ru/person/593/
+594;Валерий Гергиев;Y;E-BY184773;;E-BY184773;Без изменений;https://top.genopoisk.ru/person/594/
+595;Аркадий Инин;Y;E-M35;;E-M35;Без изменений;https://top.genopoisk.ru/person/595/
+596;Амин аль-Хусейни;Y;E-SK903;;E-SK903;Без изменений;https://top.genopoisk.ru/person/596/
+597;Брюс Спрингстин;Y;E-FT12541;;E-FT12541;Без изменений;https://top.genopoisk.ru/person/597/
+598;Амирхан Хавпачев;Y;E-Y99171;;E-Y99171;Без изменений;https://top.genopoisk.ru/person/598/
+599;Филипп Миус де Энтремон;Y;E-Y260948;;E-Y260948;Без изменений;https://top.genopoisk.ru/person/599/
+600;Зураб Церетели;Y;E-FTB83219;;E-FTB83219;Без изменений;https://top.genopoisk.ru/person/600/
+601;Джозеф Барбера;Y;E-BY76951;;E-BY76951;Без изменений;https://top.genopoisk.ru/person/601/
+602;Халид Буларуз;Y;E-FT76699;;E-FT76699;Без изменений;https://top.genopoisk.ru/person/602/
+603;Рахма ибн Джабир аль-Джалхами;Y;E-BY6700;;E-BY6700;Без изменений;https://top.genopoisk.ru/person/603/
+604;Хаким Зиеш;Y;E-CTS12227;;E-CTS12227;Без изменений;https://top.genopoisk.ru/person/604/
+605;Семья Гамбино;Y;E-PF2546;;E-PF2546;Без изменений;https://top.genopoisk.ru/person/605/
+606;Адем Яшари;Y;E-Y30588;;E-Y30588;Без изменений;https://top.genopoisk.ru/person/606/
+607;Хашим Тачи;Y;E-Y30588;;E-Y30588;Без изменений;https://top.genopoisk.ru/person/607/
+608;Джеймс Хэтфилд;Y;E-FT363333;;E-FT363333;Без изменений;https://top.genopoisk.ru/person/608/
+609;Семья Кюриэль;Y;E-BY145801;;E-BY145801;Без изменений;https://top.genopoisk.ru/person/609/
+610;Марин Буше;Y;E-FTC72910;;E-FTC72910;Без изменений;https://top.genopoisk.ru/person/610/
+611;Кемаль Кылычдароглу;Y;E-Y83929;;E-Y83929;Без изменений;https://top.genopoisk.ru/person/611/
+612;Уинстон Черчилль;Y;E-BY56509;;E-BY56509;Без изменений;https://top.genopoisk.ru/person/612/
+613;Звиад Гамсахурдия;Y;E-S2979;;E-S2979;Без изменений;https://top.genopoisk.ru/person/613/
+614;Хакан Шукюр;Y;E-V13;;E-V13;Без изменений;https://top.genopoisk.ru/person/614/
+615;Муаммар Каддафи;Y;E-MZ3;;E-MZ3;Без изменений;https://top.genopoisk.ru/person/615/
+616;Династия Абами Бибитекерезо;Y;E-FT157365;;E-FT157365;Без изменений;https://top.genopoisk.ru/person/616/
+617;Мидхат Фрашери;Y;E-BY4463;;E-BY4463;Без изменений;https://top.genopoisk.ru/person/617/
+618;Владимир Яшвиль;Y;E-M35;;E-M35;Без изменений;https://top.genopoisk.ru/person/618/
+619;Род Исленьевых;Y;E-FT127579;;E-FT127579;Без изменений;https://top.genopoisk.ru/person/619/
+620;Хью Хефнер;Y;E-Y145455;;E-Y145455;Без изменений;https://top.genopoisk.ru/person/620/
+621;Анастас Микоян;Y;E-BY9849;;E-BY9849;Без изменений;https://top.genopoisk.ru/person/621/
+622;Артём Микоян;Y;E-BY9849;;E-BY9849;Без изменений;https://top.genopoisk.ru/person/622/
+623;Стас Намин;Y;E-BY9849;;E-BY9849;Без изменений;https://top.genopoisk.ru/person/623/
+624;Барри Бэриш;Y;E-L791;;E-L791;Без изменений;https://top.genopoisk.ru/person/624/
+625;Хишам эль-Герруж;Y;E-M81;;E-M81;Без изменений;https://top.genopoisk.ru/person/625/
+626;Билял Махов;Y;J-Z39975;;J-Z39975;Без изменений;https://top.genopoisk.ru/person/626/
+627;Ази Асланов;Y;J-FGC56143;;J-FGC56143;Без изменений;https://top.genopoisk.ru/person/627/
+628;Эдгар Аллан По;Y;J-FT63319;;J-FT63319;Без изменений;https://top.genopoisk.ru/person/628/
+629;Талышхановы;Y;J-FGC30640;;J-FGC30640;Без изменений;https://top.genopoisk.ru/person/629/
+630;Хабиб Нурмагомедов;Y;J-M172;;J-M172;Без изменений;https://top.genopoisk.ru/person/630/
+631;Амурхан Яндиев;Y;J-Y30092;;J-Y30092;Без изменений;https://top.genopoisk.ru/person/631/
+632;Никита Демидов;Y;R-CTS11962;;R-CTS11962;Без изменений;https://top.genopoisk.ru/person/632/
+633;Акинфий Демидов;Y;R-CTS11962;;R-CTS11962;Без изменений;https://top.genopoisk.ru/person/633/
+634;Пётр Демидов;Y;R-CTS11962;;R-CTS11962;Без изменений;https://top.genopoisk.ru/person/634/
+635;Игорь Сахаров;Y;E-Y6940;;E-Y6940;Без изменений;https://top.genopoisk.ru/person/635/
+636;Александр Селезнёв;Y;E-Y109256;;E-Y109256;Без изменений;https://top.genopoisk.ru/person/636/
+637;Янош Хуньяди;Y;E-COR1;;E-COR1;Без изменений;https://top.genopoisk.ru/person/637/
+638;Элвис Пресли;Y;I-F2044;;I-F2044;Без изменений;https://top.genopoisk.ru/person/638/
+639;Алексей Щусев;Y;R-YP1363;;R-YP1363;Без изменений;https://top.genopoisk.ru/person/639/
+640;Ринат Фахретдинов;Y;R-L1029;;R-L1029;Без изменений;https://top.genopoisk.ru/person/640/
+641;Станислав Дробышевский;Y;R-YP6048;;R-YP6048;Без изменений;https://top.genopoisk.ru/person/641/
+642;Николай Янковский;Y;R-L260;;R-L260;Без изменений;https://top.genopoisk.ru/person/642/
+643;Сослан Джанаев;Y;J-Z6049;;J-Z6049;Без изменений;https://top.genopoisk.ru/person/643/
+644;Род Барди;Y;J-Z631;;J-Z631;Без изменений;https://top.genopoisk.ru/person/644/
+645;Династия карабахских ханов;Y;J-Z2444;;J-Z2444;Без изменений;https://top.genopoisk.ru/person/645/
+646;Царский дом Западной Чжоу;Y;N-CTS1350;;N-CTS1350;Без изменений;https://top.genopoisk.ru/person/646/
+647;Леонардо да Винчи;Y;E-M81;;E-M81;Без изменений;https://top.genopoisk.ru/person/647/
+648;Мика Хаккинен;Y;N-CTS3103;;N-CTS3103;Без изменений;https://top.genopoisk.ru/person/648/
+649;Адлан Вараев;Y;J-M172;;J-M172;Без изменений;https://top.genopoisk.ru/person/649/
+650;Александр Винокуров;Y;I-S11003;;I-S11003;Без изменений;https://top.genopoisk.ru/person/650/
+651;Павел Деревянко;Y;R-M417;;R-M417;Без изменений;https://top.genopoisk.ru/person/651/
+652;Михаил Кожухов;Y;J-PF1292;;J-PF1292;Уточнён путь;https://top.genopoisk.ru/person/652/
+654;Нина Бакланова;MT;R0;;R0;Без изменений;https://top.genopoisk.ru/person/654/
+655;Евгений Норин;Y;N-L1026;;N-L1026;Без изменений;https://top.genopoisk.ru/person/655/
+656;Денис Григорьев (Карандаш);Y;R-M420;;R-M420;Без изменений;https://top.genopoisk.ru/person/656/
+657;Павел Реутов;Y;R-YP728;;R-YP728;Без изменений;https://top.genopoisk.ru/person/657/
+658;Илларион Шаховской;Y;N-Y10932;;N-Y10932;Уточнён путь;https://top.genopoisk.ru/person/658/
+659;Егор Холмогоров;Y;N-CTS8173;;N-CTS8173;Уточнён путь;https://top.genopoisk.ru/person/659/
+660;Джон Рональд Руэл Толкин (Толкиен);Y;R-Y42738;;R-Y42738;Уточнён путь;https://top.genopoisk.ru/person/660/
+661;Венедикт Васильевич Ерофеев;Y;I-Y79653;;I-Y79653;Уточнён путь;https://top.genopoisk.ru/person/661/
+662;Килар Хаширов;Y;G-Y141995;;G-Y141995;Уточнён путь;https://top.genopoisk.ru/person/662/
+663;Михаил Иванович Туган-Барановский;Y;G-P303;;G-P303;Без изменений;https://top.genopoisk.ru/person/663/
+664;Джучи Михайлович Туган-Барановский;Y;G-P303;;G-P303;Без изменений;https://top.genopoisk.ru/person/664/
+665;Балтазар Йоханнес Форстер;Y;G-FGC31400;;G-FGC31400;Уточнён путь;https://top.genopoisk.ru/person/665/
+666;Ева Браун;MT;;N1b1;N1b1;Прогноз;https://top.genopoisk.ru/person/666/
+667;Мария Терезия;MT;H;H3s;H3s;Прогноз;https://top.genopoisk.ru/person/667/
+668;Джохар Мусаевич Дудаев;Y;J-M172;J-FT18074;J-M172;Без изменений;https://top.genopoisk.ru/person/668/
+669;Нестор Аполлонович Лакоба;Y;G-P15;G-L1266;G-L1266;Прогноз;https://top.genopoisk.ru/person/669/
+670;Павел Яковлевич Слободкин;Y;G-P15;G-PF3296;G-PF3296;Прогноз;https://top.genopoisk.ru/person/670/
+671;Михаил Сергеевич Боярский;Y;R-M420;;R-M420;Без изменений;https://top.genopoisk.ru/person/671/
+672;Леонид Геннадьевич Парфёнов;Y;R-M420;;R-M420;Без изменений;https://top.genopoisk.ru/person/672/
+673;Сергей Васильевич Лукьяненко;Y;I-M253;;I-M253;Без изменений;https://top.genopoisk.ru/person/673/
+674;Богдан Сильвестрович Ступка;Y;R-M420;;R-M420;Без изменений;https://top.genopoisk.ru/person/674/
+675;Валдис Эйженович Пельш;Y;N-M231;;N-M231;Без изменений;https://top.genopoisk.ru/person/675/
+676;Георгий Иванович Хетагуров;Y;J-M172;;J-M172;Без изменений;https://top.genopoisk.ru/person/676/
+677;Сергей Юрьевич Светлаков;Y;N-M231;;N-M231;Без изменений;https://top.genopoisk.ru/person/677/
+678;Юрий Александрович Николаев;Y;R-M420;;R-M420;Без изменений;https://top.genopoisk.ru/person/678/

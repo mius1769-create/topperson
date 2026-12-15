@@ -21,3 +21,21 @@ test('every visible person has one or two paragraphs in Russian and English',()=
   if(person.biography.source)assert.equal(new URL(person.biography.source).protocol,'https:');
  }
 });
+test('two Russian paragraphs per public profile and one parent per displayed branch',async()=>{
+ const {paths,tentativePaths}=await import('../tree-paths.js');
+ const parents=new Map();
+ for(const p of shown){
+  assert.equal(p.biography.ru.length,2,String(p.id));
+  const path=tentativePaths[p.id]||paths[p.id];
+  assert.ok(path?.length,p.id+' missing');
+  if(tentativePaths[p.id]){
+   assert.ok(p.candidateBranch);
+   assert.deepEqual(path.slice(0,paths[p.id].length),paths[p.id]);
+  }
+  for(let i=1;i<path.length;i++){
+   const key=p.type+':'+path[i];
+   if(parents.has(key))assert.equal(parents.get(key),path[i-1],key);
+   parents.set(key,path[i-1]);
+  }
+ }
+});
