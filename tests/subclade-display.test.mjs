@@ -12,7 +12,7 @@ test('subclade labels preserve candidates without changing authoritative tree an
  assert.equal(w.HAPLO_SUBCLADE_LABEL({group:'H',branch:'H',candidateBranch:'H1af2'}),'H1af2');
  assert.match(read('person/10/index.html'),/Субклад<\/small><strong>G-Z6748/);
  for(const p of w.HAPLO_DISPLAY_RECORDS)assert.notEqual(w.HAPLO_SUBCLADE_LABEL(p),'Субклад не установлен',p.name);
- assert.equal(w.HAPLO_SUBCLADE_LABEL(w.HAPLO_DISPLAY_RECORDS.find(p=>p.id===13)),'G2a');
+ assert.equal(w.HAPLO_SUBCLADE_LABEL(w.HAPLO_DISPLAY_RECORDS.find(p=>p.id===13)),'G-P15');
  assert.equal(w.HAPLO_SUBCLADE_LABEL(w.HAPLO_DISPLAY_RECORDS.find(p=>p.id===14)),'G-FGC46568');
 });
 test('root audit distinguishes T-M70 from T-M184 and retains cautious H anchors',()=>{

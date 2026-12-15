@@ -63,3 +63,6 @@ paths[648]=["A-PR2921","A-L1098","A-V168","A-V221","BT-M42","CT-M168","CF-P143",
 
 // Promoted Discover attributions replace prior candidate display paths.
 for(const id of [9,33,77,116])delete tentativePaths[id];
+
+// Catalog correction: the primary publication establishes G-L91, not a downstream SNP.
+paths[2]=paths[2].slice(0,paths[2].indexOf('G-L91')+1);

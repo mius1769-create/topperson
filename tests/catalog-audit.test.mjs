@@ -1,0 +1,23 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import vm from 'node:vm';
+import {evidence} from '../evidence.js';
+import {paths} from '../tree-paths.js';
+const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
+const c={window:{}};for(const f of ['data.js','translations.js','display-records.js'])vm.runInNewContext(read(f),c);
+const w=c.window,rows=w.HAPLO_DISPLAY_RECORDS,get=id=>rows.find(p=>p.id===id),proof=id=>evidence(get(id),{...get(id),...w.HAPLO_TRANSLATIONS.ru[id]});
+test('distinct Stocktons are retained and Rahmah duplicate is merged',()=>{
+ assert.ok(get(6)&&get(7));assert.notEqual(w.HAPLO_TRANSLATIONS.ru[6].name,w.HAPLO_TRANSLATIONS.ru[7].name);
+ assert.ok(get(423)&&!get(603));assert.match(get(423).contextRu,/E-A1831/);assert.equal(rows.length,647);
+ assert.equal(rows.filter(p=>p.type==='Y').length,480);
+});
+test('canonical markers and evidence distinguish direct samples, lineage and disputed attribution',()=>{
+ for(const [id,branch] of [[2,'G-L91'],[5,'G-P303'],[64,'J-FGC4465'],[103,'Q-L275'],[124,'E-M81']])assert.equal(w.HAPLO_SUBCLADE_LABEL(get(id)),branch);
+ assert.equal(paths[2].at(-1),'G-L91');assert.equal(proof(2).method,'remains');assert.equal(proof(2).level,'reviewed');
+ for(const id of [152,448,647]){assert.equal(proof(id).level,'uncertain');assert.ok(get(id).excludeFromKin);}
+ assert.equal(proof(25).method,'remains');assert.equal(proof(316).method,'paternal');
+ assert.match(read('person/25/index.html'),/1572 и 1770/);
+ assert.match(read('person/184/index.html'),/дочерняя ветвь/);
+ assert.match(read('index.html'),/мтДНК · T2a1a\*/);
+});

@@ -17,6 +17,7 @@ for(const [id,ru] of Object.entries(stories)){
 const byId=new Map(review.records.map(r=>[r.id,r]));
 const rootAudit=JSON.parse(fs.readFileSync(path.join(root,'data/root-audit.json'),'utf8'));
 const discoverReview=JSON.parse(fs.readFileSync(path.join(root,'data/discover-review.json'),'utf8')).records;
+const catalogAudit=JSON.parse(fs.readFileSync(path.join(root,"data/catalog-audit.json"),"utf8"));
 const people=sourcePeople.map(p=>{
  const reviewed={...applyReview(p,byId.get(p.id)),...(genopoisk.updates[p.id]?.person||{})};
  const audit=rootAudit[String(p.id)];
@@ -27,6 +28,8 @@ const people=sourcePeople.map(p=>{
   Object.assign(reviewed,{previousSource:reviewed.source,source:'FTDNA Discover',reviewGrade:discover.grade,reviewSuggested:discover.reportedBranch,reviewVerdict:discover.methodRu,method:discover.methodEn,status:predicted?'Discover prediction':'Published by FTDNA Discover',discoverAttribution:true,discoverPredicted:predicted,group:discover.group,branch:predicted?reviewed.branch:discover.reportedBranch,candidateBranch:predicted?discover.reportedBranch:null,urls:[...new Set([discover.url,...reviewed.urls])],reviewUrls:[discover.url]});
   if(predicted)delete reviewed.treeUrl;else reviewed.treeUrl=discover.url.replace('/notable','/tree');
  }
+ const fix=catalogAudit[p.id];
+ if(fix){Object.assign(reviewed,fix.fields);if(fix.noteRu){reviewed.contextRu=fix.noteRu;reviewed.contextEn=fix.noteEn;if(fix.fields.reviewGrade)reviewed.reviewVerdict=fix.noteRu;}if(fix.urls)reviewed.urls=[...new Set([...reviewed.urls,...fix.urls])];}
  return biographies[p.id]?{...reviewed,biography:biographies[p.id]}:reviewed;
 });
 const translations=JSON.parse(fs.readFileSync(path.join(root,'data/translations.json'),'utf8'));
@@ -39,6 +42,7 @@ for(const [id,d] of Object.entries(discoverReview)){
  translations.ru[id]={...translations.ru[id],method:d.methodRu,status:predicted?'предикция по данным FTDNA Discover':'по данным FTDNA Discover'};
  translations.en[id]={...translations.en[id],method:d.methodEn,status:predicted?'Discover prediction':'Published by FTDNA Discover'};
 }
+for(const [id,a] of Object.entries(catalogAudit)){if(a.nameRu){translations.ru[id]={...translations.ru[id],name:a.nameRu};translations.en[id]={...translations.en[id],name:a.nameEn};}}
 const photos=JSON.parse(fs.readFileSync(path.join(root,'data/photos.json'),'utf8'));
 const ids=new Set();
 for(const p of people){

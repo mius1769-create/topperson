@@ -35,7 +35,7 @@ export function discovery({root,people,localized,subclade,esc,base,jsonld,tr,pat
   const p=people.find(p=>p.id===id);
   if(!p)return '';
   const v=localized(p);
-  return '<a class="sample" style="--branch:'+groupColor(groupKey(p))+'" href="person/'+id+'/"><span class="sample-face">'+esc(v.name[0])+(p.photo?'<img alt="" src="'+esc(p.photo)+'">':'')+'</span><span><b data-en="'+esc(tr.en?.[id]?.name||p.name)+'">'+esc(v.name)+'</b><small data-en="Haplogroup '+esc(p.group)+'">Гаплогруппа '+esc(p.group)+'</small></span></a>';
+  return '<a class="sample" style="--branch:'+groupColor(groupKey(p))+'" href="person/'+id+'/"><span class="sample-face">'+esc(v.name[0])+(p.photo?'<img alt="" src="'+esc(p.photo)+'">':'')+'</span><span><b data-en="'+esc(tr.en?.[id]?.name||p.name)+'">'+esc(v.name)+'</b><small data-en="'+(p.type==='Y'?'Y-DNA':'mtDNA')+' · '+esc(subclade(p))+'">'+(p.type==='Y'?'Y-ДНК':'мтДНК')+' · '+esc(subclade(p))+'</small></span></a>';
  }).join('');
  sections('index.html','EXAMPLES','<div class="samples">'+cards+'</div>'+list);
  const home=root+'/index.html';

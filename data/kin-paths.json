@@ -2,8 +2,8 @@
   "retrieved": "2026-12-09",
   "records": {
     "2": {
-      "reportedBranch": "G-L166",
-      "matchedBranch": "G-L166",
+      "reportedBranch": "G-L91",
+      "matchedBranch": "G-L91",
       "path": [
         {
           "name": "G-M201",
@@ -28,18 +28,6 @@
           "url": "https://ftdnastat.github.io/en/clade/g-l91/",
           "snp": "L91",
           "years": 13000
-        },
-        {
-          "name": "G-PF3178",
-          "url": "https://ftdnastat.github.io/en/clade/g-pf3178/",
-          "snp": "PF3178",
-          "years": 8100
-        },
-        {
-          "name": "G-L166",
-          "url": null,
-          "snp": "L166",
-          "years": null
         }
       ]
     },
