@@ -11,7 +11,7 @@ const base='https://ftdnastat.github.io';
 const people=window.HAPLO_DISPLAY_RECORDS||[];
 const translations=window.HAPLO_TRANSLATIONS||{ru:{},en:{}};
 const loadPaths=url=>fetch(url).then(r=>r.ok?r.json():{records:{}}).catch(()=>({records:{}}));
-const kinPathsPromise=Promise.all([loadPaths('data/kin-paths.json'),loadPaths('data/kin-anchors.json')]).then(([full,partial])=>({records:{...partial.records,...full.records}}));
+const kinPathsPromise=Promise.all([loadPaths('data/kin-paths.json'),loadPaths('data/kin-anchors.json'),loadPaths('data/discover-review.json')]).then(([full,partial,discover])=>({records:{...partial.records,...full.records,...Object.fromEntries(Object.entries(discover.records||{}).filter(([,r])=>r.grade!=='P'&&/^[A-Z]-/.test(r.reportedBranch)).map(([id,r])=>[id,{reportedBranch:r.reportedBranch,matchedBranch:r.reportedBranch,source:r.url,path:r.path.filter(n=>/^[A-Z]+-/.test(n)).map(name=>({name,snp:name.split('-').at(-1).toUpperCase(),years:null}))}]))}}));
 const snapshotPromise=loadPaths('data/kin-tmrca.json?v=tmrca-1').then(data=>data.pages||{});
 const timeline=document.querySelector('#kin-timeline-overview');
 const form=document.querySelector('#subclade-form');

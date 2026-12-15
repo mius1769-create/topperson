@@ -31,7 +31,7 @@ let choices=new Map(),revision=0;
 const el=(tag,txt)=>{const n=document.createElement(tag);n.textContent=txt;return n};
 function refresh(){revision++;choices=new Map(people.filter(p=>p.type===type.value).sort((a,b)=>name(a).localeCompare(name(b),'ru')).map(p=>[label(p),p]));options.replaceChildren(...[...choices.keys()].map(k=>{const n=document.createElement('option');n.value=k;return n}));a.value=b.value='';result.replaceChildren()}
 type.addEventListener('change',refresh);refresh();
-const acceptable=p=>['A','B','A/B'].includes(p.reviewGrade)||p.source==='FTDNAStat'||p.source==='Scientific research'||p.genopoiskTested;
+const acceptable=p=>['A','B','A/B','F'].includes(p.reviewGrade)||p.source==='FTDNAStat'||p.source==='Scientific research'||p.genopoiskTested;
 document.querySelector('#compare-form').addEventListener('submit',async e=>{
  e.preventDefault();const run=++revision,p=choices.get(a.value),q=choices.get(b.value),kind=type.value;
  result.replaceChildren();if(!p||!q||p.id===q.id){result.append(el('p','Выберите две разные записи из списка.'));return}

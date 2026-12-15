@@ -16,10 +16,17 @@ for(const [id,ru] of Object.entries(stories)){
 }
 const byId=new Map(review.records.map(r=>[r.id,r]));
 const rootAudit=JSON.parse(fs.readFileSync(path.join(root,'data/root-audit.json'),'utf8'));
+const discoverReview=JSON.parse(fs.readFileSync(path.join(root,'data/discover-review.json'),'utf8')).records;
 const people=sourcePeople.map(p=>{
  const reviewed={...applyReview(p,byId.get(p.id)),...(genopoisk.updates[p.id]?.person||{})};
  const audit=rootAudit[String(p.id)];
  if(audit){const {urls=[],methodEn,...fields}=audit;Object.assign(reviewed,fields);if(methodEn)reviewed.method=methodEn;reviewed.urls=[...new Set(methodEn?[...urls,...reviewed.urls]:[...reviewed.urls,...urls])];}
+ const discover=discoverReview[p.id];
+ if(discover){
+  const predicted=discover.grade==='P';
+  Object.assign(reviewed,{previousSource:reviewed.source,source:'FTDNA Discover',reviewGrade:discover.grade,reviewSuggested:discover.reportedBranch,reviewVerdict:discover.methodRu,method:discover.methodEn,status:predicted?'Discover prediction':'Published by FTDNA Discover',discoverAttribution:true,discoverPredicted:predicted,group:discover.group,branch:predicted?reviewed.branch:discover.reportedBranch,candidateBranch:predicted?discover.reportedBranch:null,urls:[...new Set([discover.url,...reviewed.urls])],reviewUrls:[discover.url]});
+  if(predicted)delete reviewed.treeUrl;else reviewed.treeUrl=discover.url.replace('/notable','/tree');
+ }
  return biographies[p.id]?{...reviewed,biography:biographies[p.id]}:reviewed;
 });
 const translations=JSON.parse(fs.readFileSync(path.join(root,'data/translations.json'),'utf8'));
@@ -27,6 +34,11 @@ for(const entry of notable){translations.ru[entry.person.id]=entry.translation;t
 for(const entry of genopoisk.records){translations.ru[entry.person.id]=entry.translation;translations.en[entry.person.id]={name:entry.person.name,knownFor:entry.person.knownFor,method:entry.person.method,sample:'',status:entry.person.status}}
 for(const [id,entry] of Object.entries(genopoisk.updates)){translations.ru[id]={...translations.ru[id],...entry.translation};translations.en[id]={...translations.en[id],method:entry.person.method,sample:entry.person.sample,status:entry.person.status}}
 for(const [id,audit] of Object.entries(rootAudit)){if(audit.methodEn)translations.en[id]={...translations.en[id],method:audit.methodEn};if(audit.method||audit.sample){const previous=translations.ru[id]||{};translations.ru[id]={...previous,...(audit.method?{method:audit.method}:{}),...(audit.sample?{sample:audit.sample}:{})};}}
+for(const [id,d] of Object.entries(discoverReview)){
+ const predicted=d.grade==='P';
+ translations.ru[id]={...translations.ru[id],method:d.methodRu,status:predicted?'предикция по данным FTDNA Discover':'по данным FTDNA Discover'};
+ translations.en[id]={...translations.en[id],method:d.methodEn,status:predicted?'Discover prediction':'Published by FTDNA Discover'};
+}
 const photos=JSON.parse(fs.readFileSync(path.join(root,'data/photos.json'),'utf8'));
 const ids=new Set();
 for(const p of people){

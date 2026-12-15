@@ -38,7 +38,7 @@ export function exactMatches(tree,people,user){
  const path=tree.path(user),depths=new Map(path.map((n,i)=>[n.id,i])),matches=[];
  for(const person of people){
   if(person.type!==tree.type||person.unpublished)continue;
-  if(tree.type==='Y'&&!(['A','B','A/B'].includes(person.reviewGrade)||person.source==='FTDNAStat'||person.source==='Scientific research'))continue;
+  if(tree.type==='Y'&&!(['A','B','A/B','F'].includes(person.reviewGrade)||person.source==='FTDNAStat'||person.source==='Scientific research'))continue;
   if(tree.type==='MT'&&person.reviewGrade==='C')continue;
   const branch=String(person.branch||'').trim();
   // Only an unambiguous reported terminal variant; do not infer from group names.

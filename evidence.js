@@ -10,7 +10,7 @@ export const levels={reviewed:['Проверено','Reviewed'],uncertain:['Пр
 export function evidence(p,v){
  const m=(v.method||'').trim().toLowerCase();
  const grade=p.reviewGrade||'';
- const uncertain=grade.includes('C')||/предполож|спорно|гипотез|вероятн|предикци|не подтвержден|кандидат|probable|disputed/i.test([v.status,p.status,m].join(' '));
+ const uncertain=p.discoverAttribution?Boolean(p.discoverPredicted):grade.includes('C')||/предполож|спорно|гипотез|вероятн|предикци|не подтвержден|кандидат|probable|disputed/i.test([v.status,p.status,m].join(' '));
  let method='reported';
  if(/^личный тест(?:$|[,; ])/u.test(m))method='personal';
  else if(p.genopoiskTested)method='project';
