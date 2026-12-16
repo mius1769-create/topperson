@@ -5604,6 +5604,127 @@
           "years": null
         }
       ]
+    },
+    "679": {
+      "reportedBranch": "G-FT30134",
+      "matchedBranch": "G-FT30134",
+      "source": "https://ftdnastat.github.io/data/",
+      "path": [
+        {
+          "name": "G-M201",
+          "url": null,
+          "snp": "M201",
+          "years": 27644
+        },
+        {
+          "name": "G-L89",
+          "url": null,
+          "snp": "L89",
+          "years": 25960
+        },
+        {
+          "name": "G-L156",
+          "url": null,
+          "snp": "L156",
+          "years": 22033
+        },
+        {
+          "name": "G-P15",
+          "url": null,
+          "snp": "P15",
+          "years": 18415
+        },
+        {
+          "name": "G-L1259",
+          "url": null,
+          "snp": "L1259",
+          "years": 18279
+        },
+        {
+          "name": "G-L30",
+          "url": null,
+          "snp": "L30",
+          "years": 15420
+        },
+        {
+          "name": "G-CTS574",
+          "url": null,
+          "snp": "CTS574",
+          "years": 15171
+        },
+        {
+          "name": "G-M406",
+          "url": null,
+          "snp": "M406",
+          "years": 11877
+        },
+        {
+          "name": "G-PF3299",
+          "url": null,
+          "snp": "PF3299",
+          "years": 9135
+        },
+        {
+          "name": "G-PF3293",
+          "url": null,
+          "snp": "PF3293",
+          "years": 8261
+        },
+        {
+          "name": "G-PF3296",
+          "url": null,
+          "snp": "PF3296",
+          "years": 7488
+        },
+        {
+          "name": "G-Z30814",
+          "url": null,
+          "snp": "Z30814",
+          "years": 6268
+        },
+        {
+          "name": "G-FGC41427",
+          "url": null,
+          "snp": "FGC41427",
+          "years": 6206
+        },
+        {
+          "name": "G-S11415",
+          "url": null,
+          "snp": "S11415",
+          "years": 3535
+        },
+        {
+          "name": "G-Y82047",
+          "url": null,
+          "snp": "Y82047",
+          "years": 3510
+        },
+        {
+          "name": "G-BY75675",
+          "url": null,
+          "snp": "BY75675",
+          "years": 3414
+        },
+        {
+          "name": "G-FT29873",
+          "url": null,
+          "snp": "FT29873",
+          "years": 3273
+        },
+        {
+          "name": "G-FT31230",
+          "url": null,
+          "snp": "FT31230",
+          "years": 3137
+        },
+        {
+          "name": "G-FT30134",
+          "url": null,
+          "snp": "FT30134",
+          "years": 1504
+        }
+      ]
     }
   }
 }

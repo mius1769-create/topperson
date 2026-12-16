@@ -1,13 +1,23 @@
 [
   {
     "person": {
-      "id": 660, "name": "J. R. R. Tolkien", "years": "1892–1973",
+      "id": 660,
+      "name": "J. R. R. Tolkien",
+      "years": "1892–1973",
       "knownFor": "English writer and philologist, author of The Hobbit and The Lord of the Rings",
-      "type": "Y", "group": "R1a", "branch": "R-Y42738",
+      "type": "Y",
+      "group": "R1a",
+      "branch": "R-Y42738",
       "method": "Big Y test of a documented distant paternal relative; not a direct test of the writer",
-      "sample": "", "status": "reported", "reviewGrade": "B",
+      "sample": "",
+      "status": "reported",
+      "reviewGrade": "B",
       "source": "Tolkien Ancestry research / FamilyTreeDNA Big Y",
-      "urls": ["https://tolkniety.blogspot.com/2021/08/tolkien-confirmed-haplogroup-is-y42738.html", "https://www.yfull.com/tree/R-Y42738/", "https://discover.familytreedna.com/y-dna/R-Y42738/tree"],
+      "urls": [
+        "https://tolkniety.blogspot.com/2021/08/tolkien-confirmed-haplogroup-is-y42738.html",
+        "https://www.yfull.com/tree/R-Y42738/",
+        "https://discover.familytreedna.com/y-dna/R-Y42738/tree"
+      ],
       "treeUrl": "https://discover.familytreedna.com/y-dna/R-Y42738/tree",
       "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d4/J._R._R._Tolkien%2C_ca._1925.jpg",
       "photoCredit": "https://commons.wikimedia.org/wiki/File:J._R._R._Tolkien,_ca._1925.jpg",
@@ -16,13 +26,21 @@
       "photoAttributionEn": "Unknown studio, 1925–1926. Public domain"
     },
     "translation": {
-      "name": "Джон Рональд Руэл Толкин (Толкиен)", "knownFor": "английский писатель и филолог, автор «Хоббита» и «Властелина колец»",
+      "name": "Джон Рональд Руэл Толкин (Толкиен)",
+      "knownFor": "английский писатель и филолог, автор «Хоббита» и «Властелина колец»",
       "method": "Big Y дальнего родственника по документированной мужской линии; сам писатель не тестировался",
-      "sample": "", "status": "по документированной линии"
+      "sample": "",
+      "status": "по документированной линии"
     },
     "biography": {
-      "ru": ["Джон Рональд Руэл Толкин (1892–1973) — английский писатель, филолог и профессор, автор «Хоббита» и «Властелина колец». Родился в Блумфонтейне (ныне ЮАР).", "В 2021 году исследователь родословной Толкинов опубликовал результат Big Y родственника писателя по мужской линии. Общий документированный предок — Христиан Толкин (1706–1791). Приписываемый писателю субклад R-Y42738 основан на этой реконструкции."],
-      "en": ["J. R. R. Tolkien was an English writer and philologist born in Bloemfontein. He wrote The Hobbit and The Lord of the Rings.", "The reported R-Y42738 assignment is based on a Big Y test of a documented paternal relative, published in 2021."],
+      "ru": [
+        "Джон Рональд Руэл Толкин (1892–1973) — английский писатель, филолог и профессор, автор «Хоббита» и «Властелина колец». Родился в Блумфонтейне (ныне ЮАР).",
+        "В 2021 году исследователь родословной Толкинов опубликовал результат Big Y родственника писателя по мужской линии. Общий документированный предок — Христиан Толкин (1706–1791). Приписываемый писателю субклад R-Y42738 основан на этой реконструкции."
+      ],
+      "en": [
+        "J. R. R. Tolkien was an English writer and philologist born in Bloemfontein. He wrote The Hobbit and The Lord of the Rings.",
+        "The reported R-Y42738 assignment is based on a Big Y test of a documented paternal relative, published in 2021."
+      ],
       "source": "https://www.tolkienestate.com/life/biography/"
     }
   },
@@ -713,6 +731,49 @@
         "The project editor attributes the broad haplogroup R1a to 18-marker Y-STR testing associated with television genealogy research. A deeper branch has not been established. An archive publication confirms preparation of the genealogy episode in 2009 but does not provide the STR report."
       ],
       "source": "https://www.interfax.ru/russia/1056308"
+    }
+  },
+  {
+    "person": {
+      "id": 679,
+      "name": "Dmitry Ivanovich Masurenkov",
+      "years": "1939–",
+      "knownFor": "Cinematographer, educator and stereoscopic cinema specialist",
+      "type": "Y",
+      "group": "G2a",
+      "branch": "G-FT30134",
+      "method": "Test of a direct paternal-line descendant; G-FT30134 reported by the project editor. No personal test of Dmitry Masurenkov is claimed.",
+      "sample": "",
+      "status": "Reported by project editor",
+      "source": "Сведения редакции проекта",
+      "urls": [
+        "https://discover.familytreedna.com/y-dna/G-FT30134/tree",
+        "https://ftdnastat.github.io/data/"
+      ],
+      "treeUrl": "https://discover.familytreedna.com/y-dna/G-FT30134/tree",
+      "reviewGrade": "B",
+      "reviewVerdict": "Субклад и способ атрибуции предоставлены владельцем проекта. Наличие ветви G-FT30134 независимо проверено по дереву FTDNAStat; открытый протокол тестирования потомка не предоставлен.",
+      "evidenceMethod": "paternal",
+      "contextRu": "Субклад и способ атрибуции предоставлены владельцем проекта. Наличие ветви G-FT30134 независимо проверено по дереву FTDNAStat; открытый протокол тестирования потомка не предоставлен.",
+      "contextEn": "The subclade and attribution method were provided by the project owner. The G-FT30134 branch was independently checked against the FTDNAStat tree; a public test report for the descendant was not provided."
+    },
+    "translation": {
+      "name": "Дмитрий Иванович Масуренков",
+      "knownFor": "Кинооператор, педагог, специалист по стереоскопическому кино",
+      "method": "Тест потомка по прямой мужской линии; результат G-FT30134 предоставлен редакцией проекта. Личный тест Дмитрия Масуренкова не заявлен.",
+      "sample": "",
+      "status": "По сведениям редакции"
+    },
+    "biography": {
+      "ru": [
+        "Дмитрий Иванович Масуренков родился 21 декабря 1939 года в Москве. Советский и российский кинооператор, работавший в игровом, документальном и научно-популярном кино.",
+        "Специализируется на стереоскопическом кино и истории кинотехнологий. Преподаватель и публицист, автор монографии «Кинотехника и изобразительное решение фильма (исторический очерк)» (ВГИК, 2023)."
+      ],
+      "en": [
+        "Dmitry Ivanovich Masurenkov was born on 21 December 1939 in Moscow. He is a Soviet and Russian cinematographer who worked in fiction, documentary and popular science films.",
+        "He specialises in stereoscopic cinema and the history of film technology. An educator and author, he published a monograph on film technology and visual design (VGIK, 2023)."
+      ],
+      "source": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%81%D1%83%D1%80%D0%B5%D0%BD%D0%BA%D0%BE%D0%B2%2C_%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B9_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87"
     }
   }
 ]

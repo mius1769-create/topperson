@@ -42,3 +42,18 @@ test('television Y-STR records use broad roots only, without implying SNP confir
   assert.ok(places.some(x=>x.id===Number(id)));
  }
 });
+
+test('Masurenkov has an owner-reported paternal descendant result and verified Y-tree path',()=>{
+ const p=rows.get(679);
+ assert.equal(p.branch,'G-FT30134');
+ assert.equal(p.evidenceMethod,'paternal');
+ assert.ok(!p.genopoiskTested);
+ assert.match(p.contextRu,/открытый протокол/);
+ assert.equal(paths[679].at(-1),'G-FT30134');
+ assert.ok(paths[679].includes('G-M406'));
+ assert.ok(places.some(x=>x.id===679&&x.ru.includes('Москва')));
+ const html=fs.readFileSync(new URL('../person/679/index.html',import.meta.url),'utf8');
+ assert.match(html,/Дмитрий Иванович Масуренков/);
+ assert.match(html,/Тест по мужской линии/);
+ assert.match(html,/manual-679.webp/);
+});

@@ -3301,5 +3301,6 @@ places.push(...[
     "source": "https://www.vokrug.tv/person/show/yuriy_nickolaev/",
     "geoSource": "https://en.wikipedia.org/wiki/Kishinev",
     "checked": "2026-12-14"
-  }
+  },
+  {"id": 679, "lat": 55.75583, "lon": 37.61778, "ru": "Москва, Россия", "en": "Moscow, Russia", "precision": "city", "kind": "birth", "source": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%81%D1%83%D1%80%D0%B5%D0%BD%D0%BA%D0%BE%D0%B2%2C_%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B9_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87", "geoSource": "https://en.wikipedia.org/wiki/Moscow", "checked": "2026-12-16"}
 ]);

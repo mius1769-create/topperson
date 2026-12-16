@@ -66,3 +66,6 @@ for(const id of [9,33,77,116])delete tentativePaths[id];
 
 // Catalog correction: the primary publication establishes G-L91, not a downstream SNP.
 paths[2]=paths[2].slice(0,paths[2].indexOf('G-L91')+1);
+
+// Masurenkov: terminal branch verified in FTDNAStat snapshot (2026-12-16).
+paths[679]=["A-PR2921", "A-L1098", "A-V168", "A-V221", "BT-M42", "CT-M168", "CF-P143", "F-M89", "GHIJK-F1329", "G-M201", "G-L89", "G-L156", "G-P15", "G-L1259", "G-L30", "G-CTS574", "G-M406", "G-PF3299", "G-PF3293", "G-PF3296", "G-Z30814", "G-FGC41427", "G-S11415", "G-Y82047", "G-BY75675", "G-FT29873", "G-FT31230", "G-FT30134"];
