@@ -4338,7 +4338,8 @@
     "654": "assets/manual-654.webp",
     "655": "assets/manual-655.webp",
     "657": "assets/manual-657.webp",
-    "679": "assets/manual-679.webp"
+    "679": "assets/manual-679.webp",
+    "680": "assets/manual-680.webp"
   },
   "manual": {
     "6": {
@@ -5010,6 +5011,13 @@
       "attributionEn": "Image provided by the project owner",
       "publicationAuthorized": true,
       "original": "image(20261216-122322).webp",
+      "match": "owner-supplied"
+    },
+    "680": {
+      "attribution": "Изображение предоставлено владельцем проекта",
+      "attributionEn": "Image provided by the project owner",
+      "publicationAuthorized": true,
+      "original": "image(20261216-180916).webp",
       "match": "owner-supplied"
     }
   }

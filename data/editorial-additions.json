@@ -775,5 +775,51 @@
       ],
       "source": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%81%D1%83%D1%80%D0%B5%D0%BD%D0%BA%D0%BE%D0%B2%2C_%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B9_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87"
     }
+  },
+  {
+    "person": {
+      "id": 680,
+      "name": "Anatole Alexeyevich Klyosov",
+      "years": "1946–",
+      "knownFor": "Biochemist, author and president of the Academy of DNA Genealogy",
+      "type": "Y",
+      "group": "R1a",
+      "branch": "R-Y35265",
+      "method": "Personal test: Klyosov explicitly reports his own Y35265 SNP and Y-STR haplotype in a published article.",
+      "sample": "",
+      "status": "Self-reported personal Y-DNA result",
+      "source": "Собственные публикации А. А. Клёсова",
+      "urls": [
+        "https://dna-genealogy.profile.ru/v_poiskah_rodstva",
+        "https://www.anatole-klyosov.com/15_8_2022.pdf#page=31",
+        "https://discover.familytreedna.com/y-dna/R-Y35265/tree",
+        "https://discover.familytreedna.com/y-dna/R-BY66249/tree",
+        "https://www.yfull.com/tree/R-Y35265/"
+      ],
+      "treeUrl": "https://discover.familytreedna.com/y-dna/R-Y35265/tree",
+      "reviewGrade": "A",
+      "reviewVerdict": "В дереве FTDNA ветвь R-Y35265 ведёт к R-Y35267 → R-BY66249. По сведениям редакции, комплект FTDNA 55450 (Big Y-700, предок Иван Клёсов, ок. 1575, Курск) имеет R-BY66249; принадлежность этого комплекта именно А. А. Клёсову пока независимо не подтверждена. Идентификатор YFull YF002711 также требует подтверждения. В каталоге используется подтверждённая собственным сообщением ветвь R-Y35265. Y2902 — синоним Y1392 в дереве FTDNA.",
+      "evidenceMethod": "personal",
+      "contextRu": "В дереве FTDNA ветвь R-Y35265 ведёт к R-Y35267 → R-BY66249. По сведениям редакции, комплект FTDNA 55450 (Big Y-700, предок Иван Клёсов, ок. 1575, Курск) имеет R-BY66249; принадлежность этого комплекта именно А. А. Клёсову пока независимо не подтверждена. Идентификатор YFull YF002711 также требует подтверждения. В каталоге используется подтверждённая собственным сообщением ветвь R-Y35265. Y2902 — синоним Y1392 в дереве FTDNA.",
+      "contextEn": "The FTDNA tree places R-Y35267 → R-BY66249 below R-Y35265. The project editor reports FTDNA kit 55450 (Big Y-700; ancestor Ivan Klyosov, c. 1575, Kursk) at R-BY66249, but attribution of that kit to A. A. Klyosov has not been independently verified. YFull ID YF002711 also requires confirmation. The catalog uses the personally reported R-Y35265 branch. Y2902 is an alias of Y1392 in the FTDNA tree."
+    },
+    "translation": {
+      "name": "Анатолий Алексеевич Клёсов",
+      "knownFor": "Доктор химических наук, популяризатор ДНК-генеалогии, президент Академии ДНК-генеалогии",
+      "method": "Личный тест: в собственной публикации Клёсов прямо указывает Y35265 как свой SNP и описывает собственный Y-STR-гаплотип.",
+      "sample": "",
+      "status": "Личный результат, опубликованный автором"
+    },
+    "biography": {
+      "ru": [
+        "Анатолий Алексеевич Клёсов родился 20 ноября 1946 года в Черняховске Калининградской области. Биохимик, доктор химических наук с 1977 года, выпускник МГУ. Работал в области ферментативного катализа; лауреат Государственной премии СССР (1984).",
+        "Автор книг и публикаций о ДНК-генеалогии, президент основанной им Академии ДНК-генеалогии. Его авторская концепция не является общепринятой методологией популяционной генетики."
+      ],
+      "en": [
+        "Anatole Alexeyevich Klyosov was born on 20 November 1946 in Chernyakhovsk, Kaliningrad Oblast. A biochemist and Moscow State University graduate, he earned a doctorate in chemistry in 1977 and received the USSR State Prize in 1984 for work on biological catalysis.",
+        "He has written books and articles promoting DNA genealogy and serves as president of the Academy of DNA Genealogy he founded. His particular framework is not a generally accepted population-genetics methodology."
+      ],
+      "source": "https://letopis.msu.ru/peoples/4652"
+    }
   }
 ]

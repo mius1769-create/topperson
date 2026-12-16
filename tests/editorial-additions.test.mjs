@@ -57,3 +57,19 @@ test('Masurenkov has an owner-reported paternal descendant result and verified Y
  assert.match(html,/Тест по мужской линии/);
  assert.match(html,/manual-679.webp/);
 });
+
+test('Klyosov uses his published personal Y35265 result, not an unverified deeper kit',()=>{
+ const p=rows.get(680);
+ assert.equal(p.branch,'R-Y35265');
+ assert.equal(p.evidenceMethod,'personal');
+ assert.match(p.contextRu,/R-BY66249/);
+ assert.match(p.contextRu,/независимо не подтверждена/);
+ assert.equal(paths[680].at(-1),'R-Y35265');
+ assert.ok(paths[680].includes('R-Y1392'));
+ assert.ok(!paths[680].includes('R-BY66249'));
+ assert.ok(places.some(x=>x.id===680&&x.ru.includes('Черняховск')));
+ const html=fs.readFileSync(new URL('../person/680/index.html',import.meta.url),'utf8');
+ assert.match(html,/Анатолий Алексеевич Клёсов/);
+ assert.match(html,/Личный тест/);
+ assert.match(html,/manual-680.webp/);
+});

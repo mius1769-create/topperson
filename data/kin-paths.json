@@ -5725,6 +5725,163 @@
           "years": 1504
         }
       ]
+    },
+    "680": {
+      "reportedBranch": "R-Y35265",
+      "matchedBranch": "R-Y35265",
+      "source": "https://ftdnastat.github.io/data/",
+      "path": [
+        {
+          "name": "R-M207",
+          "url": null,
+          "snp": "M207",
+          "years": 27361
+        },
+        {
+          "name": "R-M173",
+          "url": null,
+          "snp": "M173",
+          "years": 20984
+        },
+        {
+          "name": "R-M420",
+          "url": null,
+          "snp": "M420",
+          "years": 16756
+        },
+        {
+          "name": "R-M459",
+          "url": null,
+          "snp": "M459",
+          "years": 14104
+        },
+        {
+          "name": "R-CTS7500",
+          "url": null,
+          "snp": "CTS7500",
+          "years": 13381
+        },
+        {
+          "name": "R-CTS5437",
+          "url": null,
+          "snp": "CTS5437",
+          "years": 12849
+        },
+        {
+          "name": "R-M515",
+          "url": null,
+          "snp": "M515",
+          "years": 11777
+        },
+        {
+          "name": "R-M198",
+          "url": null,
+          "snp": "M198",
+          "years": 8433
+        },
+        {
+          "name": "R-M417",
+          "url": null,
+          "snp": "M417",
+          "years": 5210
+        },
+        {
+          "name": "R-PF6162",
+          "url": null,
+          "snp": "PF6162",
+          "years": 4904
+        },
+        {
+          "name": "R-Z283",
+          "url": null,
+          "snp": "Z283",
+          "years": 4725
+        },
+        {
+          "name": "R-Z282",
+          "url": null,
+          "snp": "Z282",
+          "years": 4673
+        },
+        {
+          "name": "R-Z280",
+          "url": null,
+          "snp": "Z280",
+          "years": 4651
+        },
+        {
+          "name": "R-CTS1211",
+          "url": null,
+          "snp": "CTS1211",
+          "years": 4363
+        },
+        {
+          "name": "R-Y35",
+          "url": null,
+          "snp": "Y35",
+          "years": 4182
+        },
+        {
+          "name": "R-CTS3402",
+          "url": null,
+          "snp": "CTS3402",
+          "years": 3941
+        },
+        {
+          "name": "R-Y2364",
+          "url": null,
+          "snp": "Y2364",
+          "years": 3923
+        },
+        {
+          "name": "R-Y33",
+          "url": null,
+          "snp": "Y33",
+          "years": 3785
+        },
+        {
+          "name": "R-CTS8816",
+          "url": null,
+          "snp": "CTS8816",
+          "years": 3659
+        },
+        {
+          "name": "R-Y2898",
+          "url": null,
+          "snp": "Y2898",
+          "years": 3633
+        },
+        {
+          "name": "R-Y1392",
+          "url": null,
+          "snp": "Y1392",
+          "years": 2213
+        },
+        {
+          "name": "R-YP1447",
+          "url": null,
+          "snp": "YP1447",
+          "years": 1917
+        },
+        {
+          "name": "R-FTB61795",
+          "url": null,
+          "snp": "FTB61795",
+          "years": 1863
+        },
+        {
+          "name": "R-Y35272",
+          "url": null,
+          "snp": "Y35272",
+          "years": 1630
+        },
+        {
+          "name": "R-Y35265",
+          "url": null,
+          "snp": "Y35265",
+          "years": 1158
+        }
+      ]
     }
   }
 }

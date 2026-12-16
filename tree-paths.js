@@ -69,3 +69,6 @@ paths[2]=paths[2].slice(0,paths[2].indexOf('G-L91')+1);
 
 // Masurenkov: terminal branch verified in FTDNAStat snapshot (2026-12-16).
 paths[679]=["A-PR2921", "A-L1098", "A-V168", "A-V221", "BT-M42", "CT-M168", "CF-P143", "F-M89", "GHIJK-F1329", "G-M201", "G-L89", "G-L156", "G-P15", "G-L1259", "G-L30", "G-CTS574", "G-M406", "G-PF3299", "G-PF3293", "G-PF3296", "G-Z30814", "G-FGC41427", "G-S11415", "G-Y82047", "G-BY75675", "G-FT29873", "G-FT31230", "G-FT30134"];
+
+// Klyosov: verified R-Y35265 placement; downstream attribution remains unverified.
+paths[680]=["A-PR2921", "A-L1098", "A-V168", "A-V221", "BT-M42", "CT-M168", "CF-P143", "F-M89", "GHIJK-F1329", "HIJK-PF3494", "IJK-L15", "K-M9", "K-M526", "K-YSC0000186", "P-PF5850", "P-P295", "P-M45", "P-P284", "P-P226", "R-M207", "R-M173", "R-M420", "R-M459", "R-CTS7500", "R-CTS5437", "R-M515", "R-M198", "R-M417", "R-PF6162", "R-Z283", "R-Z282", "R-Z280", "R-CTS1211", "R-Y35", "R-CTS3402", "R-Y2364", "R-Y33", "R-CTS8816", "R-Y2898", "R-Y1392", "R-YP1447", "R-FTB61795", "R-Y35272", "R-Y35265"];
