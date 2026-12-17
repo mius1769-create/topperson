@@ -21,3 +21,17 @@ test('canonical markers and evidence distinguish direct samples, lineage and dis
  assert.match(read('person/184/index.html'),/дочерняя ветвь/);
  assert.match(read('index.html'),/мтДНК · T2a1a\*/);
 });
+
+test('Stalin refined paternal-line attribution uses the equivalent SNP block',()=>{
+ const p=get(4);
+ assert.equal(p.branch,'G-Y346578');
+ assert.equal(p.treeUrl,'https://www.yfull.com/tree/G-Y346578/');
+ assert.equal(proof(4).method,'paternal');
+ assert.equal(paths[4].at(-1),'G-FTC6004');
+ const kin=JSON.parse(read('data/kin-paths.json')).records['4'];
+ assert.equal(kin.reportedBranch,p.branch);
+ assert.equal(kin.matchedBranch,'G-FTC6004');
+ assert.equal(kin.path.at(-1).snp,'FTC6004');
+ assert.match(read('person/4/index.html'),/G-Y346578/);
+ assert.match(p.contextRu,/не анализ ДНК самого Сталина/);
+});

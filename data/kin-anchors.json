@@ -10,14 +10,6 @@
       "note": "King et al. 2014 directly established G-P287; FTDNAStat maps YFull G-P287 to G-L156. Discover listing uses G-L89, not a proven physical synonym of P287.",
       "primary": "https://doi.org/10.1038/ncomms6631"
     },
-    "4": {
-      "reportedBranch": "G-FGC595",
-      "anchor": "G-Z6554",
-      "source": "https://ftdnastat.github.io/en/clade/g-z6554/",
-      "kind": "SNP block",
-      "note": "ISOGG associates Stalin with FGC595/Z6553; FTDNAStat lists FGC595 in G-Z6554 SNP block. Not a claim that the SNPs are physically identical.",
-      "primary": "https://isogg.org/tree/ISOGG_HapgrpG.html"
-    },
     "27": {
       "reportedBranch": "I-FTC22908",
       "anchor": "I-Z382",

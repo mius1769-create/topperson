@@ -290,11 +290,19 @@
   },
   "4": {
     "fields": {
-      "evidenceMethod": "paternal"
+      "evidenceMethod": "paternal",
+      "branch": "G-Y346578",
+      "treeUrl": "https://www.yfull.com/tree/G-Y346578/",
+      "source": "YFull",
+      "method": "Reported paternal grandson test; YFull YF105437 placement",
+      "status": "Reported paternal lineage result"
     },
-    "noteRu": "Атрибуция G-FGC595 основана на сообщении о тесте внука по отцовской линии и перечне ISOGG. Первичный протокол не найден; это не результат анализа самого Сталина.",
-    "noteEn": "G-FGC595 is based on a reported paternal grandson test and the ISOGG listing. The primary test report was not located; this is not Stalin’s own DNA result.",
-    "urls": []
+    "noteRu": "Уточнение по YFull YTree v14.08.00 (16.12.2026): образец YF105437 находится в G-Y346578; на предоставленном редакции скриншоте он подписан Dzhugashvili. Атрибуция Сталину основана на сообщении о тесте внука по прямой мужской линии; первичный протокол и документальная связь этого образца с ним независимо не проверены. Это не анализ ДНК самого Сталина. В FTDNA тот же SNP-блок обозначен G-FTC6004 (FTC6008, Y346578). По YFull возраст формирования ветви — около 1100 лет, TMRCA — около 650 лет (95% ДИ 300–1200 лет).",
+    "noteEn": "Updated from YFull YTree v14.08.00 (16 Dec 2026): sample YF105437 is assigned to G-Y346578; the screenshot provided to the editors labels it Dzhugashvili. Attribution to Stalin is based on a reported test of a paternal grandson; the original report and documentary connection between the sample and that grandson have not been independently verified. This is not analysis of Stalin’s own DNA. FTDNA names this SNP block G-FTC6004 (FTC6008, Y346578). YFull estimates branch formation at 1100 years ago and TMRCA at 650 years ago (95% CI 300–1200 years).",
+    "urls": [
+      "https://www.yfull.com/tree/G-Y346578/",
+      "https://discover.familytreedna.com/y-dna/G-FTC6004/tree"
+    ]
   },
   "97": {
     "fields": {

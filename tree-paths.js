@@ -72,3 +72,7 @@ paths[679]=["A-PR2921", "A-L1098", "A-V168", "A-V221", "BT-M42", "CT-M168", "CF-
 
 // Klyosov: verified R-Y35265 placement; downstream attribution remains unverified.
 paths[680]=["A-PR2921", "A-L1098", "A-V168", "A-V221", "BT-M42", "CT-M168", "CF-P143", "F-M89", "GHIJK-F1329", "HIJK-PF3494", "IJK-L15", "K-M9", "K-M526", "K-YSC0000186", "P-PF5850", "P-P295", "P-M45", "P-P284", "P-P226", "R-M207", "R-M173", "R-M420", "R-M459", "R-CTS7500", "R-CTS5437", "R-M515", "R-M198", "R-M417", "R-PF6162", "R-Z283", "R-Z282", "R-Z280", "R-CTS1211", "R-Y35", "R-CTS3402", "R-Y2364", "R-Y33", "R-CTS8816", "R-Y2898", "R-Y1392", "R-YP1447", "R-FTB61795", "R-Y35272", "R-Y35265"];
+
+// YFull G-Y346578 = FTDNA G-FTC6004 SNP block, verified 2026-12-17.
+paths[4]=["A-PR2921", "A-L1098", "A-V168", "A-V221", "BT-M42", "CT-M168", "CF-P143", "F-M89", "GHIJK-F1329", "G-M201", "G-L89", "G-L156", "G-P15", "G-Z6552", "G-Z6647", "G-Z6554", "G-Z6744", "G-FGC693", "G-SK1108", "G-Z6700", "G-Z6702", "G-FGC715", "G-Z6643", "G-Z6706", "G-Z6638", "G-Z6654", "G-FGC671", "G-FGC713", "G-FGC766", "G-Z7958", "G-Z7962", "G-Z7940", "G-Z7961", "G-FGC719", "G-FGC677", "G-FGC729", "G-FGC672", "G-GG332", "G-FTC6004"];
+labels["G-FTC6004"]="G-Y346578 (G-FTC6004)";

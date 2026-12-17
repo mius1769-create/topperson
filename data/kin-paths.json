@@ -5882,6 +5882,246 @@
           "years": 1158
         }
       ]
+    },
+    "4": {
+      "reportedBranch": "G-Y346578",
+      "matchedBranch": "G-FTC6004",
+      "path": [
+        {
+          "name": "A-PR2921",
+          "url": null,
+          "snp": "PR2921",
+          "years": 233753
+        },
+        {
+          "name": "A-L1098",
+          "url": null,
+          "snp": "L1098",
+          "years": 153724
+        },
+        {
+          "name": "A-V168",
+          "url": null,
+          "snp": "V168",
+          "years": 128448
+        },
+        {
+          "name": "A-V221",
+          "url": null,
+          "snp": "V221",
+          "years": 123694
+        },
+        {
+          "name": "BT-M42",
+          "url": null,
+          "snp": "M42",
+          "years": 87933
+        },
+        {
+          "name": "CT-M168",
+          "url": null,
+          "snp": "M168",
+          "years": 65398
+        },
+        {
+          "name": "CF-P143",
+          "url": null,
+          "snp": "P143",
+          "years": 64905
+        },
+        {
+          "name": "F-M89",
+          "url": null,
+          "snp": "M89",
+          "years": 48102
+        },
+        {
+          "name": "GHIJK-F1329",
+          "url": null,
+          "snp": "F1329",
+          "years": 47591
+        },
+        {
+          "name": "G-M201",
+          "url": null,
+          "snp": "M201",
+          "years": 27672
+        },
+        {
+          "name": "G-L89",
+          "url": null,
+          "snp": "L89",
+          "years": 25980
+        },
+        {
+          "name": "G-L156",
+          "url": null,
+          "snp": "L156",
+          "years": 22042
+        },
+        {
+          "name": "G-P15",
+          "url": null,
+          "snp": "P15",
+          "years": 18419
+        },
+        {
+          "name": "G-Z6552",
+          "url": null,
+          "snp": "Z6552",
+          "years": 16935
+        },
+        {
+          "name": "G-Z6647",
+          "url": null,
+          "snp": "Z6647",
+          "years": 16048
+        },
+        {
+          "name": "G-Z6554",
+          "url": null,
+          "snp": "Z6554",
+          "years": 9769
+        },
+        {
+          "name": "G-Z6744",
+          "url": null,
+          "snp": "Z6744",
+          "years": 9640
+        },
+        {
+          "name": "G-FGC693",
+          "url": null,
+          "snp": "FGC693",
+          "years": 8056
+        },
+        {
+          "name": "G-SK1108",
+          "url": null,
+          "snp": "SK1108",
+          "years": 7811
+        },
+        {
+          "name": "G-Z6700",
+          "url": null,
+          "snp": "Z6700",
+          "years": 6194
+        },
+        {
+          "name": "G-Z6702",
+          "url": null,
+          "snp": "Z6702",
+          "years": 6057
+        },
+        {
+          "name": "G-FGC715",
+          "url": null,
+          "snp": "FGC715",
+          "years": 5748
+        },
+        {
+          "name": "G-Z6643",
+          "url": null,
+          "snp": "Z6643",
+          "years": 5475
+        },
+        {
+          "name": "G-Z6706",
+          "url": null,
+          "snp": "Z6706",
+          "years": 5456
+        },
+        {
+          "name": "G-Z6638",
+          "url": null,
+          "snp": "Z6638",
+          "years": 5006
+        },
+        {
+          "name": "G-Z6654",
+          "url": null,
+          "snp": "Z6654",
+          "years": 4892
+        },
+        {
+          "name": "G-FGC671",
+          "url": null,
+          "snp": "FGC671",
+          "years": 4786
+        },
+        {
+          "name": "G-FGC713",
+          "url": null,
+          "snp": "FGC713",
+          "years": 4640
+        },
+        {
+          "name": "G-FGC766",
+          "url": null,
+          "snp": "FGC766",
+          "years": 4435
+        },
+        {
+          "name": "G-Z7958",
+          "url": null,
+          "snp": "Z7958",
+          "years": 4332
+        },
+        {
+          "name": "G-Z7962",
+          "url": null,
+          "snp": "Z7962",
+          "years": 4216
+        },
+        {
+          "name": "G-Z7940",
+          "url": null,
+          "snp": "Z7940",
+          "years": 4067
+        },
+        {
+          "name": "G-Z7961",
+          "url": null,
+          "snp": "Z7961",
+          "years": 3833
+        },
+        {
+          "name": "G-FGC719",
+          "url": null,
+          "snp": "FGC719",
+          "years": 3660
+        },
+        {
+          "name": "G-FGC677",
+          "url": null,
+          "snp": "FGC677",
+          "years": 3416
+        },
+        {
+          "name": "G-FGC729",
+          "url": null,
+          "snp": "FGC729",
+          "years": 2543
+        },
+        {
+          "name": "G-FGC672",
+          "url": null,
+          "snp": "FGC672",
+          "years": 1156
+        },
+        {
+          "name": "G-GG332",
+          "url": null,
+          "snp": "GG332",
+          "years": 1005
+        },
+        {
+          "name": "G-FTC6004",
+          "url": null,
+          "snp": "FTC6004",
+          "years": 595
+        }
+      ]
     }
   }
 }
