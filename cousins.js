@@ -397,3 +397,9 @@ document.querySelectorAll('[data-example]').forEach(button=>button.addEventListe
 document.querySelectorAll('[data-lang]').forEach(button=>button.addEventListener('click',()=>{lang=button.dataset.lang;localStorage.setItem('haplo-lang',lang);localize();if(input.value.trim())search(input.value)}));
 document.querySelectorAll('[data-dna-type]').forEach(button=>button.addEventListener('click',()=>{dnaType=button.dataset.dnaType;revision++;input.value='';resetResults();history.replaceState(null,'',`?type=${dnaType.toLowerCase()}`);localize()}));
 localize();const initial=new URLSearchParams(location.search).get('clade');if(initial){input.value=initial;search(initial)}
+else{
+ const draft=new URLSearchParams(location.hash.slice(1)).get('input');
+ if(draft&&draft.length<=40){
+  input.value=draft;history.replaceState(null,'',location.pathname+location.search);input.focus();
+ }
+}

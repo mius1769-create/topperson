@@ -1,3 +1,4 @@
+import {normalize,suggestions} from "./lookup.js";
 import {cardSource} from './card-sources.js';
 const people=window.HAPLO_DISPLAY_RECORDS||[], translations=window.HAPLO_TRANSLATIONS||{};
 const view=new URLSearchParams(location.search).get('view');
@@ -224,17 +225,32 @@ function portrait(p,v){
 
 function noHits(){
  const box=el('div');box.id='no-hits';box.setAttribute('role','status');
+ box.style.cssText='display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:16px 0';
  const reset=el('button',bilingual('Сбросить поиск и фильтры','Clear search and filters'));reset.type='button';
  reset.onclick=()=>{(mapMode?$('map-reset'):controls.querySelector('button')).click();$('filter').focus()};
  box.append(el('p',bilingual('Попробуйте указать только фамилию или убрать часть фильтров.','Try a surname alone or remove some filters.')),reset);
+ const raw=$('filter').value.trim();
+ const names=people.flatMap(p=>[translations.ru[p.id]?.name,translations.en[p.id]?.name]).filter(Boolean);
+ for(const name of suggestions(raw,names)){
+  const b=el('button',bilingual('Возможно, ','Did you mean ')+name+'?');b.type='button';
+  b.onclick=()=>{$('filter').value=name;render()};box.append(b);
+ }
+ const marker=/^[a-zа-я][a-zа-я0-9 ‑–—-]{1,39}$/i.test(raw)&&/\d/.test(raw);
+ if(marker){
+  box.append(el('p',bilingual('В каталоге может не быть точного обозначения. Проверьте общую ветвь в разделе «Моя линия».','Try looking up a shared branch in My lineage.')));
+  const line=el('a',bilingual('Найти общую ветвь →','Find a shared branch →'));
+  const type=(mapMode?mapDna:$('dna').value)==='MT'?'mt':'y';
+  line.href='cousins.html?type='+type+'#input='+encodeURIComponent(raw);box.append(line);
+ }
+ const tree=el('a',bilingual('Открыть древо →','Open tree →'));tree.href='tree.html';tree.style.marginInlineStart='12px';box.append(tree);
  $('count').after(box);
 }
 function render(){setupFilters();const t=labels[lang],m=mapCopy[lang];document.documentElement.lang=lang;document.querySelectorAll('[data-t]').forEach(n=>n.textContent=t[n.dataset.t]);$('switch-lang').textContent=lang==='ru'?'EN':'RU';$('page-title').textContent=mapMode?t.mapTitle:(lang==='ru'?'Известные личности':'Notable people');$('intro').textContent=mapMode?t.mapIntro:t.intro;$('filter').placeholder=t.search;$('note').textContent=mapMode?'':t.note;$('map-note').textContent=t.mapNote+(lang==='ru'?' Границы указаны по современной карте. Число на метке показывает, сколько ДНК-записей объединено в этой точке.':' Countries reflect present-day geography. Marker counts are DNA records, not unique people.');
  $('categories').replaceChildren();for(const k of ['all','science','russia','politics','arts','history','other']){const b=el('button',t[k]);b.type='button';b.setAttribute('aria-pressed',String(category===k));b.onclick=()=>{category=k;render()};$('categories').append(b)}
  mapControls();
  document.getElementById('no-hits')?.remove();
- const q=$('filter').value.toLowerCase().trim(),dna=mapMode?mapDna:$('dna').value;
- let rows=people.filter(p=>(!dna||dna==='ALL'||p.type===dna)&&(category==='all'||tags(p).includes(category))&&[p.name,p.branch,...(paths[p.id]||[]),p.knownFor,translations.ru[p.id]?.knownFor,p.candidateBranch,window.HAPLO_SUBCLADE_LABEL(p,lang),p.group,translations.ru?.[p.id]?.name,translations.en?.[p.id]?.name].some(s=>String(s||'').toLowerCase().includes(q)));
+ const q=normalize($('filter').value),dna=mapMode?mapDna:$('dna').value;
+ let rows=people.filter(p=>(!dna||dna==='ALL'||p.type===dna)&&(category==='all'||tags(p).includes(category))&&[p.name,p.branch,...(paths[p.id]||[]),p.knownFor,translations.ru[p.id]?.knownFor,p.candidateBranch,window.HAPLO_SUBCLADE_LABEL(p,lang),p.group,translations.ru?.[p.id]?.name,translations.en?.[p.id]?.name].some(s=>normalize(s).includes(q)));
  if(!mapMode)rows=refine(rows);
  $('map-panel').hidden=!mapMode;$('grid').hidden=mapMode;$('grid').replaceChildren();$('places').replaceChildren();$('unmapped-places').replaceChildren();$('unmapped-section').hidden=true;
  if(mapMode){
