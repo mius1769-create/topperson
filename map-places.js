@@ -3305,3 +3305,10 @@ places.push(...[
   {"id": 679, "lat": 55.75583, "lon": 37.61778, "ru": "Москва, Россия", "en": "Moscow, Russia", "precision": "city", "kind": "birth", "source": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%81%D1%83%D1%80%D0%B5%D0%BD%D0%BA%D0%BE%D0%B2%2C_%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B9_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87", "geoSource": "https://en.wikipedia.org/wiki/Moscow", "checked": "2026-12-16"},
   {"id": 680, "lat": 54.63345, "lon": 21.81557, "ru": "Черняховск, Калининградская область, Россия", "en": "Chernyakhovsk, Kaliningrad Oblast, Russia", "precision": "city", "kind": "birth", "source": "https://letopis.msu.ru/peoples/4652", "geoSource": "https://www.geonames.org/568595/chernyakhovsk.html", "checked": "2026-12-16"}
 ]);
+
+// Same burial site for the Y-DNA and mtDNA entries of Béla of Macsó.
+places.push({...places.find(p=>p.id===329),id:681});
+places.push({...places.find(p=>p.id===83),id:682,source:"https://encspb.ru/object/2804019961?dv=2853872334&lc=en",checked:"2026-12-17"});
+places.push({...places.find(p=>p.id===133),id:683,source:"https://austria-forum.org/af/AEIOU/Franz_Joseph_I./Franz_Joseph_I._english",checked:"2026-12-17"});
+places.push({...places.find(p=>p.id===666),id:684,source:"https://www.habsburger.net/en/chapter/elisabeths-childhood",checked:"2026-12-17"});
+places.push({...places.find(p=>p.id===208),id:685,source:"https://encyclopedia.1914-1918-online.net/wp-content/uploads/2023/01/ams/957614/pdf/1914-1918-Online-constantine_i_king_of_greece-2014-10-08.pdf",checked:"2026-12-17"});

@@ -67,7 +67,7 @@ const formatYears=n=>Number(n).toLocaleString(lang==='ru'?'ru-RU':'en-US',{maxim
 const tr=(ru,en)=>lang==='ru'?ru:en;
 function sourceLink(info){
  if(!cardSource(info?.url))return null;
- const a=el('a','timeline-source','Discover ↗');a.href=info.url;a.target='_blank';a.rel='noopener noreferrer';return a;
+ const a=el('a','timeline-source',info.url.includes('yfull.com')?'YFull ↗':'Discover ↗');a.href=info.url;a.target='_blank';a.rel='noopener noreferrer';return a;
 }
 function ageText(age){
  const n=Math.round(age.mean);
@@ -76,6 +76,7 @@ function ageText(age){
 }
 function ageRange(age){return age.low!==null&&age.high!==null?tr('Диапазон: ','Range: ')+formatYears(age.low)+'–'+formatYears(age.high)+' '+t().years:null}
 function ageProvenance(info){
+ if(info?.url?.includes('yfull.com'))return tr('Оценка YFull MTree','YFull MTree estimate')+' · '+(info.updated||'');
  return [info.rounded?tr('Округлённая оценка из пути дерева','Rounded estimate from tree path'):tr('Оценка FTDNA Discover','FTDNA Discover estimate'),info.snapshot?tr('сохранённые данные','saved data'):null,info.updated].filter(Boolean).join(' · ');
 }
 function calendarLabel(year){
@@ -212,6 +213,7 @@ function renderMatch(match,ageInfo,userLine){
   relation.append(metric);
 
  }
+ if(person.reviewGrade==='C')relation.append(el('p','kin-method',tr('Спорная атрибуция; см. обоснование в карточке.','Disputed attribution; see the profile for evidence.')));
  body.append(relation);
  if(cardSource(match.anchorSource)){const a=el('a','',lang==='ru'?'Источник сопоставления ветви ↗':'Branch placement source ↗');a.href=match.anchorSource;a.target='_blank';a.rel='noopener noreferrer';relation.append(a)}
  
@@ -329,6 +331,18 @@ async function runSearch(value){
  offer.querySelector('a').textContent=tr('Заказать ДНК-тест ↗','Order a DNA test ↗');
  offer.querySelector('[data-test-person]').textContent=tr('Хочу протестировать персону ↗','Suggest a person for testing ↗');
  history.replaceState(null,'',`?type=${dnaType.toLowerCase()}&clade=${encodeURIComponent(dnaType==='Y'?parsed.input:parsed)}`);
+ // U3b3c1 and its two documented YFull descendants are not present in the bundled FTDNA mt tree.
+ if(dnaType==='MT'&&/^U3B3C1(?:A1?)?$/.test(parsed)){
+  const matches=people.filter(p=>p.type==='MT'&&p.branch==='U3b3c1').map(person=>({person,shared:'U3b3c1',anchorSource:'https://www.yfull.com/mtree/U3b3c1/'}));
+  if(matches.length){
+   const info={branch:'U3b3c1',age:{mean:2700,low:null,high:null},url:'https://www.yfull.com/mtree/U3b3c1/',updated:'2026-12-08'};
+   document.getElementById('results-title').textContent=t().yourLine+': '+parsed;
+   document.getElementById('results-count').textContent=t().found+': '+matches.length;
+   status.textContent=tr('Общий узел по YFull MTree. Реконструкции спорных линий отмечены отдельно; прямое совпадение не доказывает близкого родства.','Shared node in YFull MTree. Disputed reconstructed lines are marked; a shared haplogroup does not prove close kinship.');
+   summary.hidden=false;summary.append(el('strong','',t().chain+': '),el('span','','U → U3 → U3b → U3b3 → U3b3c → U3b3c1'));
+   const entries=matches.map(match=>({match,info}));renderTimeline(entries,parsed);for(const entry of entries)results.append(renderMatch(entry.match,entry.info,parsed));addMapLink(matches);return;
+  }
+ }
  status.textContent=t().loading;
  try{if(await packageSearch(dnaType,dnaType==='Y'?parsed.input:parsed,run))return}catch{}
  if(run!==revision)return;
@@ -403,3 +417,4 @@ else{
   input.value=draft;history.replaceState(null,'',location.pathname+location.search);input.focus();
  }
 }
+

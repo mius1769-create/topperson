@@ -4247,6 +4247,38 @@
       "attribution": "Government.ru / Wikimedia Commons (CC BY 4.0)",
       "attributionEn": "Government.ru / Wikimedia Commons (CC BY 4.0)",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "682": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Tsar_Alexander_III_c._1885.jpg/500px-Tsar_Alexander_III_c._1885.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "https://commons.wikimedia.org/wiki/File:Tsar_Alexander_III_c._1885.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "source": "Wikimedia Commons",
+      "local": "assets/commons-682.jpg"
+    },
+    "683": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Franz_Joseph_I_of_Austria.1910_%28cropped%29.jpg/500px-Franz_Joseph_I_of_Austria.1910_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "https://commons.wikimedia.org/wiki/File:Franz_Joseph_I_of_Austria.1910_(cropped).jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "source": "Wikimedia Commons",
+      "local": "assets/commons-683.jpg"
+    },
+    "684": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Isabel_da_%C3%81ustria_1867.jpg/500px-Isabel_da_%C3%81ustria_1867.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "https://commons.wikimedia.org/wiki/File:Isabel_da_%C3%81ustria_1867.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "source": "Wikimedia Commons",
+      "local": "assets/commons-684.jpg"
+    },
+    "685": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/BASA-237K-1-361-4-Constantine_I_of_Greece.jpg/500px-BASA-237K-1-361-4-Constantine_I_of_Greece.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credit": "https://commons.wikimedia.org/wiki/File:BASA-237K-1-361-4-Constantine_I_of_Greece.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "source": "Wikimedia Commons",
+      "local": "assets/commons-685.jpg"
     }
   },
   "local": {

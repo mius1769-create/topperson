@@ -76,3 +76,8 @@ paths[680]=["A-PR2921", "A-L1098", "A-V168", "A-V221", "BT-M42", "CT-M168", "CF-
 // YFull G-Y346578 = FTDNA G-FTC6004 SNP block, verified 2026-12-17.
 paths[4]=["A-PR2921", "A-L1098", "A-V168", "A-V221", "BT-M42", "CT-M168", "CF-P143", "F-M89", "GHIJK-F1329", "G-M201", "G-L89", "G-L156", "G-P15", "G-Z6552", "G-Z6647", "G-Z6554", "G-Z6744", "G-FGC693", "G-SK1108", "G-Z6700", "G-Z6702", "G-FGC715", "G-Z6643", "G-Z6706", "G-Z6638", "G-Z6654", "G-FGC671", "G-FGC713", "G-FGC766", "G-Z7958", "G-Z7962", "G-Z7940", "G-Z7961", "G-FGC719", "G-FGC677", "G-FGC729", "G-FGC672", "G-GG332", "G-FTC6004"];
 labels["G-FTC6004"]="G-Y346578 (G-FTC6004)";
+
+// BPDOM01: FTDNA backbone and YFull MTree extension, verified 2026-12-17.
+for (const id of [508, 509, 510, 511, 512, 513, 514, 515, 516, 517, 518, 519, 520, 521, 523, 524, 525, 526, 527, 528, 529, 530, 531, 532, 533, 681]) paths[id]=["RSRS", "L1'2'3'4'5'6'7", "L2'3'4'5'6'7", "L2'3'4'6", "L3'4'6", "L3'4", "L3", "N", "R", "U", "U2'3'4'7'8'9", "U3", "U3b", "U3b3", "U3b3c", "U3b3c1"];
+
+for (const id of [682,683,684,685]) paths[id]=paths[681].slice();

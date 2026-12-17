@@ -104,14 +104,46 @@
     "nameEn": "Agnes (d. 1282)"
   },
   "509": {
-    "fields": {},
-    "nameRu": "Констанция Венгерская (ум. 1287)",
-    "nameEn": "Constance (d. 1287)"
+    "fields": {
+      "group": "U",
+      "branch": "U3b3c1",
+      "source": "Hajdu et al. (2026); YFull MTree",
+      "method": "Maternal-line genealogical reconstruction from BPDOM01; conflicting published assignment",
+      "status": "Disputed genealogical reconstruction",
+      "reviewGrade": "C",
+      "evidenceMethod": "line",
+      "treeUrl": "https://www.yfull.com/mtree/U3b3c1/"
+    },
+    "noteRu": "Уточнение материнской линии Марии Ласкарины по древней ДНК её внука Белы Ростиславича (BPDOM01): исследование Hajdu et al. (2026), уточнение YFull MTree — U3b3c1*. В работе Zenczak et al. (2026) для этой родословной предложена B4b1a3a по образцу PIAST11, отождествлённому с Вацлавом Плоцким. Результаты несовместимы при непрерывной материнской родословной; U3b3c1 принимается как предпочтительная реконструкция, а не личный тест. Противоречие остаётся нерешённым.",
+    "noteEn": "Maternal-line refinement for Maria Laskarina based on the ancient DNA of her grandson Béla of Macsó (BPDOM01): Hajdu et al. (2026), refined to U3b3c1* in YFull MTree. Zenczak et al. (2026) proposed B4b1a3a for this pedigree based on PIAST11, attributed to Wacław of Płock. The results are incompatible if the maternal pedigree is uninterrupted; U3b3c1 is the preferred reconstruction, not a personal test. The discrepancy remains unresolved.",
+    "urls": [
+      "https://doi.org/10.1016/j.fsigen.2025.103381",
+      "https://www.biorxiv.org/content/10.1101/2025.07.25.666716v2",
+      "https://www.yfull.com/mtree/U3b3c1/",
+      "https://doi.org/10.1038/s41467-026-71457-1",
+      "https://forum.molgen.org/index.php?topic=2474.60"
+    ]
   },
   "520": {
-    "fields": {},
-    "nameRu": "Агнесса Чешская (ум. 1296)",
-    "nameEn": "Agnes (d. 1296)"
+    "fields": {
+      "group": "U",
+      "branch": "U3b3c1",
+      "source": "Hajdu et al. (2026); YFull MTree",
+      "method": "Maternal-line genealogical reconstruction from BPDOM01; conflicting published assignment",
+      "status": "Disputed genealogical reconstruction",
+      "reviewGrade": "C",
+      "evidenceMethod": "line",
+      "treeUrl": "https://www.yfull.com/mtree/U3b3c1/"
+    },
+    "noteRu": "Уточнение материнской линии Марии Ласкарины по древней ДНК её внука Белы Ростиславича (BPDOM01): исследование Hajdu et al. (2026), уточнение YFull MTree — U3b3c1*. В работе Zenczak et al. (2026) для этой родословной предложена B4b1a3a по образцу PIAST11, отождествлённому с Вацлавом Плоцким. Результаты несовместимы при непрерывной материнской родословной; U3b3c1 принимается как предпочтительная реконструкция, а не личный тест. Противоречие остаётся нерешённым.",
+    "noteEn": "Maternal-line refinement for Maria Laskarina based on the ancient DNA of her grandson Béla of Macsó (BPDOM01): Hajdu et al. (2026), refined to U3b3c1* in YFull MTree. Zenczak et al. (2026) proposed B4b1a3a for this pedigree based on PIAST11, attributed to Wacław of Płock. The results are incompatible if the maternal pedigree is uninterrupted; U3b3c1 is the preferred reconstruction, not a personal test. The discrepancy remains unresolved.",
+    "urls": [
+      "https://doi.org/10.1016/j.fsigen.2025.103381",
+      "https://www.biorxiv.org/content/10.1101/2025.07.25.666716v2",
+      "https://www.yfull.com/mtree/U3b3c1/",
+      "https://doi.org/10.1038/s41467-026-71457-1",
+      "https://forum.molgen.org/index.php?topic=2474.60"
+    ]
   },
   "249": {
     "fields": {
@@ -318,5 +350,504 @@
     },
     "noteRu": "В источнике указано старое обозначение J2a1b. Без установленного соответствия конкретному SNP оставлен базовый узел J-M172; глубокая ветвь требует уточнения.",
     "noteEn": "The source uses the historical label J2a1b. Without a verified SNP equivalence, the conservative anchor is J-M172; deeper placement needs review."
+  },
+  "508": {
+    "fields": {
+      "group": "U",
+      "branch": "U3b3c1",
+      "source": "Hajdu et al. (2026); YFull MTree",
+      "method": "Maternal-line genealogical reconstruction from BPDOM01; conflicting published assignment",
+      "status": "Disputed genealogical reconstruction",
+      "reviewGrade": "C",
+      "evidenceMethod": "line",
+      "treeUrl": "https://www.yfull.com/mtree/U3b3c1/"
+    },
+    "noteRu": "Уточнение материнской линии Марии Ласкарины по древней ДНК её внука Белы Ростиславича (BPDOM01): исследование Hajdu et al. (2026), уточнение YFull MTree — U3b3c1*. В работе Zenczak et al. (2026) для этой родословной предложена B4b1a3a по образцу PIAST11, отождествлённому с Вацлавом Плоцким. Результаты несовместимы при непрерывной материнской родословной; U3b3c1 принимается как предпочтительная реконструкция, а не личный тест. Противоречие остаётся нерешённым.",
+    "noteEn": "Maternal-line refinement for Maria Laskarina based on the ancient DNA of her grandson Béla of Macsó (BPDOM01): Hajdu et al. (2026), refined to U3b3c1* in YFull MTree. Zenczak et al. (2026) proposed B4b1a3a for this pedigree based on PIAST11, attributed to Wacław of Płock. The results are incompatible if the maternal pedigree is uninterrupted; U3b3c1 is the preferred reconstruction, not a personal test. The discrepancy remains unresolved.",
+    "urls": [
+      "https://doi.org/10.1016/j.fsigen.2025.103381",
+      "https://www.biorxiv.org/content/10.1101/2025.07.25.666716v2",
+      "https://www.yfull.com/mtree/U3b3c1/",
+      "https://doi.org/10.1038/s41467-026-71457-1",
+      "https://forum.molgen.org/index.php?topic=2474.60"
+    ]
+  },
+  "510": {
+    "fields": {
+      "group": "U",
+      "branch": "U3b3c1",
+      "source": "Hajdu et al. (2026); YFull MTree",
+      "method": "Maternal-line genealogical reconstruction from BPDOM01; conflicting published assignment",
+      "status": "Disputed genealogical reconstruction",
+      "reviewGrade": "C",
+      "evidenceMethod": "line",
+      "treeUrl": "https://www.yfull.com/mtree/U3b3c1/"
+    },
+    "noteRu": "Уточнение материнской линии Марии Ласкарины по древней ДНК её внука Белы Ростиславича (BPDOM01): исследование Hajdu et al. (2026), уточнение YFull MTree — U3b3c1*. В работе Zenczak et al. (2026) для этой родословной предложена B4b1a3a по образцу PIAST11, отождествлённому с Вацлавом Плоцким. Результаты несовместимы при непрерывной материнской родословной; U3b3c1 принимается как предпочтительная реконструкция, а не личный тест. Противоречие остаётся нерешённым.",
+    "noteEn": "Maternal-line refinement for Maria Laskarina based on the ancient DNA of her grandson Béla of Macsó (BPDOM01): Hajdu et al. (2026), refined to U3b3c1* in YFull MTree. Zenczak et al. (2026) proposed B4b1a3a for this pedigree based on PIAST11, attributed to Wacław of Płock. The results are incompatible if the maternal pedigree is uninterrupted; U3b3c1 is the preferred reconstruction, not a personal test. The discrepancy remains unresolved.",
+    "urls": [
+      "https://doi.org/10.1016/j.fsigen.2025.103381",
+      "https://www.biorxiv.org/content/10.1101/2025.07.25.666716v2",
+      "https://www.yfull.com/mtree/U3b3c1/",
+      "https://doi.org/10.1038/s41467-026-71457-1",
+      "https://forum.molgen.org/index.php?topic=2474.60"
+    ]
+  },
+  "511": {
+    "fields": {
+      "group": "U",
+      "branch": "U3b3c1",
+      "source": "Hajdu et al. (2026); YFull MTree",
+      "method": "Maternal-line genealogical reconstruction from BPDOM01; conflicting published assignment",
+      "status": "Disputed genealogical reconstruction",
+      "reviewGrade": "C",
+      "evidenceMethod": "line",
+      "treeUrl": "https://www.yfull.com/mtree/U3b3c1/"
+    },
+    "noteRu": "Уточнение материнской линии Марии Ласкарины по древней ДНК её внука Белы Ростиславича (BPDOM01): исследование Hajdu et al. (2026), уточнение YFull MTree — U3b3c1*. В работе Zenczak et al. (2026) для этой родословной предложена B4b1a3a по образцу PIAST11, отождествлённому с Вацлавом Плоцким. Результаты несовместимы при непрерывной материнской родословной; U3b3c1 принимается как предпочтительная реконструкция, а не личный тест. Противоречие остаётся нерешённым.",
+    "noteEn": "Maternal-line refinement for Maria Laskarina based on the ancient DNA of her grandson Béla of Macsó (BPDOM01): Hajdu et al. (2026), refined to U3b3c1* in YFull MTree. Zenczak et al. (2026) proposed B4b1a3a for this pedigree based on PIAST11, attributed to Wacław of Płock. The results are incompatible if the maternal pedigree is uninterrupted; U3b3c1 is the preferred reconstruction, not a personal test. The discrepancy remains unresolved.",
+    "urls": [
+      "https://doi.org/10.1016/j.fsigen.2025.103381",
+      "https://www.biorxiv.org/content/10.1101/2025.07.25.666716v2",
+      "https://www.yfull.com/mtree/U3b3c1/",
+      "https://doi.org/10.1038/s41467-026-71457-1",
+      "https://forum.molgen.org/index.php?topic=2474.60"
+    ]
+  },
+  "512": {
+    "fields": {
+      "group": "U",
+      "branch": "U3b3c1",
+      "source": "Hajdu et al. (2026); YFull MTree",
+      "method": "Maternal-line genealogical reconstruction from BPDOM01; conflicting published assignment",
+      "status": "Disputed genealogical reconstruction",
+      "reviewGrade": "C",
+      "evidenceMethod": "line",
+      "treeUrl": "https://www.yfull.com/mtree/U3b3c1/"
+    },
+    "noteRu": "Уточнение материнской линии Марии Ласкарины по древней ДНК её внука Белы Ростиславича (BPDOM01): исследование Hajdu et al. (2026), уточнение YFull MTree — U3b3c1*. В работе Zenczak et al. (2026) для этой родословной предложена B4b1a3a по образцу PIAST11, отождествлённому с Вацлавом Плоцким. Результаты несовместимы при непрерывной материнской родословной; U3b3c1 принимается как предпочтительная реконструкция, а не личный тест. Противоречие остаётся нерешённым.",
+    "noteEn": "Maternal-line refinement for Maria Laskarina based on the ancient DNA of her grandson Béla of Macsó (BPDOM01): Hajdu et al. (2026), refined to U3b3c1* in YFull MTree. Zenczak et al. (2026) proposed B4b1a3a for this pedigree based on PIAST11, attributed to Wacław of Płock. The results are incompatible if the maternal pedigree is uninterrupted; U3b3c1 is the preferred reconstruction, not a personal test. The discrepancy remains unresolved.",
+    "urls": [
+      "https://doi.org/10.1016/j.fsigen.2025.103381",
+      "https://www.biorxiv.org/content/10.1101/2025.07.25.666716v2",
+      "https://www.yfull.com/mtree/U3b3c1/",
+      "https://doi.org/10.1038/s41467-026-71457-1",
+      "https://forum.molgen.org/index.php?topic=2474.60"
+    ]
+  },
+  "513": {
+    "fields": {
+      "group": "U",
+      "branch": "U3b3c1",
+      "source": "Hajdu et al. (2026); YFull MTree",
+      "method": "Maternal-line genealogical reconstruction from BPDOM01; conflicting published assignment",
+      "status": "Disputed genealogical reconstruction",
+      "reviewGrade": "C",
+      "evidenceMethod": "line",
+      "treeUrl": "https://www.yfull.com/mtree/U3b3c1/"
+    },
+    "noteRu": "Уточнение материнской линии Марии Ласкарины по древней ДНК её внука Белы Ростиславича (BPDOM01): исследование Hajdu et al. (2026), уточнение YFull MTree — U3b3c1*. В работе Zenczak et al. (2026) для этой родословной предложена B4b1a3a по образцу PIAST11, отождествлённому с Вацлавом Плоцким. Результаты несовместимы при непрерывной материнской родословной; U3b3c1 принимается как предпочтительная реконструкция, а не личный тест. Противоречие остаётся нерешённым.",
+    "noteEn": "Maternal-line refinement for Maria Laskarina based on the ancient DNA of her grandson Béla of Macsó (BPDOM01): Hajdu et al. (2026), refined to U3b3c1* in YFull MTree. Zenczak et al. (2026) proposed B4b1a3a for this pedigree based on PIAST11, attributed to Wacław of Płock. The results are incompatible if the maternal pedigree is uninterrupted; U3b3c1 is the preferred reconstruction, not a personal test. The discrepancy remains unresolved.",
+    "urls": [
+      "https://doi.org/10.1016/j.fsigen.2025.103381",
+      "https://www.biorxiv.org/content/10.1101/2025.07.25.666716v2",
+      "https://www.yfull.com/mtree/U3b3c1/",
+      "https://doi.org/10.1038/s41467-026-71457-1",
+      "https://forum.molgen.org/index.php?topic=2474.60"
+    ]
+  },
+  "514": {
+    "fields": {
+      "group": "U",
+      "branch": "U3b3c1",
+      "source": "Hajdu et al. (2026); YFull MTree",
+      "method": "Maternal-line genealogical reconstruction from BPDOM01; conflicting published assignment",
+      "status": "Disputed genealogical reconstruction",
+      "reviewGrade": "C",
+      "evidenceMethod": "line",
+      "treeUrl": "https://www.yfull.com/mtree/U3b3c1/"
+    },
+    "noteRu": "Уточнение материнской линии Марии Ласкарины по древней ДНК её внука Белы Ростиславича (BPDOM01): исследование Hajdu et al. (2026), уточнение YFull MTree — U3b3c1*. В работе Zenczak et al. (2026) для этой родословной предложена B4b1a3a по образцу PIAST11, отождествлённому с Вацлавом Плоцким. Результаты несовместимы при непрерывной материнской родословной; U3b3c1 принимается как предпочтительная реконструкция, а не личный тест. Противоречие остаётся нерешённым.",
+    "noteEn": "Maternal-line refinement for Maria Laskarina based on the ancient DNA of her grandson Béla of Macsó (BPDOM01): Hajdu et al. (2026), refined to U3b3c1* in YFull MTree. Zenczak et al. (2026) proposed B4b1a3a for this pedigree based on PIAST11, attributed to Wacław of Płock. The results are incompatible if the maternal pedigree is uninterrupted; U3b3c1 is the preferred reconstruction, not a personal test. The discrepancy remains unresolved.",
+    "urls": [
+      "https://doi.org/10.1016/j.fsigen.2025.103381",
+      "https://www.biorxiv.org/content/10.1101/2025.07.25.666716v2",
+      "https://www.yfull.com/mtree/U3b3c1/",
+      "https://doi.org/10.1038/s41467-026-71457-1",
+      "https://forum.molgen.org/index.php?topic=2474.60"
+    ]
+  },
+  "515": {
+    "fields": {
+      "group": "U",
+      "branch": "U3b3c1",
+      "source": "Hajdu et al. (2026); YFull MTree",
+      "method": "Maternal-line genealogical reconstruction from BPDOM01; conflicting published assignment",
+      "status": "Disputed genealogical reconstruction",
+      "reviewGrade": "C",
+      "evidenceMethod": "line",
+      "treeUrl": "https://www.yfull.com/mtree/U3b3c1/"
+    },
+    "noteRu": "Уточнение материнской линии Марии Ласкарины по древней ДНК её внука Белы Ростиславича (BPDOM01): исследование Hajdu et al. (2026), уточнение YFull MTree — U3b3c1*. В работе Zenczak et al. (2026) для этой родословной предложена B4b1a3a по образцу PIAST11, отождествлённому с Вацлавом Плоцким. Результаты несовместимы при непрерывной материнской родословной; U3b3c1 принимается как предпочтительная реконструкция, а не личный тест. Противоречие остаётся нерешённым.",
+    "noteEn": "Maternal-line refinement for Maria Laskarina based on the ancient DNA of her grandson Béla of Macsó (BPDOM01): Hajdu et al. (2026), refined to U3b3c1* in YFull MTree. Zenczak et al. (2026) proposed B4b1a3a for this pedigree based on PIAST11, attributed to Wacław of Płock. The results are incompatible if the maternal pedigree is uninterrupted; U3b3c1 is the preferred reconstruction, not a personal test. The discrepancy remains unresolved.",
+    "urls": [
+      "https://doi.org/10.1016/j.fsigen.2025.103381",
+      "https://www.biorxiv.org/content/10.1101/2025.07.25.666716v2",
+      "https://www.yfull.com/mtree/U3b3c1/",
+      "https://doi.org/10.1038/s41467-026-71457-1",
+      "https://forum.molgen.org/index.php?topic=2474.60"
+    ]
+  },
+  "516": {
+    "fields": {
+      "group": "U",
+      "branch": "U3b3c1",
+      "source": "Hajdu et al. (2026); YFull MTree",
+      "method": "Maternal-line genealogical reconstruction from BPDOM01; conflicting published assignment",
+      "status": "Disputed genealogical reconstruction",
+      "reviewGrade": "C",
+      "evidenceMethod": "line",
+      "treeUrl": "https://www.yfull.com/mtree/U3b3c1/"
+    },
+    "noteRu": "Уточнение материнской линии Марии Ласкарины по древней ДНК её внука Белы Ростиславича (BPDOM01): исследование Hajdu et al. (2026), уточнение YFull MTree — U3b3c1*. В работе Zenczak et al. (2026) для этой родословной предложена B4b1a3a по образцу PIAST11, отождествлённому с Вацлавом Плоцким. Результаты несовместимы при непрерывной материнской родословной; U3b3c1 принимается как предпочтительная реконструкция, а не личный тест. Противоречие остаётся нерешённым.",
+    "noteEn": "Maternal-line refinement for Maria Laskarina based on the ancient DNA of her grandson Béla of Macsó (BPDOM01): Hajdu et al. (2026), refined to U3b3c1* in YFull MTree. Zenczak et al. (2026) proposed B4b1a3a for this pedigree based on PIAST11, attributed to Wacław of Płock. The results are incompatible if the maternal pedigree is uninterrupted; U3b3c1 is the preferred reconstruction, not a personal test. The discrepancy remains unresolved.",
+    "urls": [
+      "https://doi.org/10.1016/j.fsigen.2025.103381",
+      "https://www.biorxiv.org/content/10.1101/2025.07.25.666716v2",
+      "https://www.yfull.com/mtree/U3b3c1/",
+      "https://doi.org/10.1038/s41467-026-71457-1",
+      "https://forum.molgen.org/index.php?topic=2474.60"
+    ]
+  },
+  "517": {
+    "fields": {
+      "group": "U",
+      "branch": "U3b3c1",
+      "source": "Hajdu et al. (2026); YFull MTree",
+      "method": "Maternal-line genealogical reconstruction from BPDOM01; conflicting published assignment",
+      "status": "Disputed genealogical reconstruction",
+      "reviewGrade": "C",
+      "evidenceMethod": "line",
+      "treeUrl": "https://www.yfull.com/mtree/U3b3c1/"
+    },
+    "noteRu": "Уточнение материнской линии Марии Ласкарины по древней ДНК её внука Белы Ростиславича (BPDOM01): исследование Hajdu et al. (2026), уточнение YFull MTree — U3b3c1*. В работе Zenczak et al. (2026) для этой родословной предложена B4b1a3a по образцу PIAST11, отождествлённому с Вацлавом Плоцким. Результаты несовместимы при непрерывной материнской родословной; U3b3c1 принимается как предпочтительная реконструкция, а не личный тест. Противоречие остаётся нерешённым.",
+    "noteEn": "Maternal-line refinement for Maria Laskarina based on the ancient DNA of her grandson Béla of Macsó (BPDOM01): Hajdu et al. (2026), refined to U3b3c1* in YFull MTree. Zenczak et al. (2026) proposed B4b1a3a for this pedigree based on PIAST11, attributed to Wacław of Płock. The results are incompatible if the maternal pedigree is uninterrupted; U3b3c1 is the preferred reconstruction, not a personal test. The discrepancy remains unresolved.",
+    "urls": [
+      "https://doi.org/10.1016/j.fsigen.2025.103381",
+      "https://www.biorxiv.org/content/10.1101/2025.07.25.666716v2",
+      "https://www.yfull.com/mtree/U3b3c1/",
+      "https://doi.org/10.1038/s41467-026-71457-1",
+      "https://forum.molgen.org/index.php?topic=2474.60"
+    ]
+  },
+  "518": {
+    "fields": {
+      "group": "U",
+      "branch": "U3b3c1",
+      "source": "Hajdu et al. (2026); YFull MTree",
+      "method": "Maternal-line genealogical reconstruction from BPDOM01; conflicting published assignment",
+      "status": "Disputed genealogical reconstruction",
+      "reviewGrade": "C",
+      "evidenceMethod": "line",
+      "treeUrl": "https://www.yfull.com/mtree/U3b3c1/"
+    },
+    "noteRu": "Уточнение материнской линии Марии Ласкарины по древней ДНК её внука Белы Ростиславича (BPDOM01): исследование Hajdu et al. (2026), уточнение YFull MTree — U3b3c1*. В работе Zenczak et al. (2026) для этой родословной предложена B4b1a3a по образцу PIAST11, отождествлённому с Вацлавом Плоцким. Результаты несовместимы при непрерывной материнской родословной; U3b3c1 принимается как предпочтительная реконструкция, а не личный тест. Противоречие остаётся нерешённым.",
+    "noteEn": "Maternal-line refinement for Maria Laskarina based on the ancient DNA of her grandson Béla of Macsó (BPDOM01): Hajdu et al. (2026), refined to U3b3c1* in YFull MTree. Zenczak et al. (2026) proposed B4b1a3a for this pedigree based on PIAST11, attributed to Wacław of Płock. The results are incompatible if the maternal pedigree is uninterrupted; U3b3c1 is the preferred reconstruction, not a personal test. The discrepancy remains unresolved.",
+    "urls": [
+      "https://doi.org/10.1016/j.fsigen.2025.103381",
+      "https://www.biorxiv.org/content/10.1101/2025.07.25.666716v2",
+      "https://www.yfull.com/mtree/U3b3c1/",
+      "https://doi.org/10.1038/s41467-026-71457-1",
+      "https://forum.molgen.org/index.php?topic=2474.60"
+    ]
+  },
+  "519": {
+    "fields": {
+      "group": "U",
+      "branch": "U3b3c1",
+      "source": "Hajdu et al. (2026); YFull MTree",
+      "method": "Maternal-line genealogical reconstruction from BPDOM01; conflicting published assignment",
+      "status": "Disputed genealogical reconstruction",
+      "reviewGrade": "C",
+      "evidenceMethod": "line",
+      "treeUrl": "https://www.yfull.com/mtree/U3b3c1/"
+    },
+    "noteRu": "Уточнение материнской линии Марии Ласкарины по древней ДНК её внука Белы Ростиславича (BPDOM01): исследование Hajdu et al. (2026), уточнение YFull MTree — U3b3c1*. В работе Zenczak et al. (2026) для этой родословной предложена B4b1a3a по образцу PIAST11, отождествлённому с Вацлавом Плоцким. Результаты несовместимы при непрерывной материнской родословной; U3b3c1 принимается как предпочтительная реконструкция, а не личный тест. Противоречие остаётся нерешённым.",
+    "noteEn": "Maternal-line refinement for Maria Laskarina based on the ancient DNA of her grandson Béla of Macsó (BPDOM01): Hajdu et al. (2026), refined to U3b3c1* in YFull MTree. Zenczak et al. (2026) proposed B4b1a3a for this pedigree based on PIAST11, attributed to Wacław of Płock. The results are incompatible if the maternal pedigree is uninterrupted; U3b3c1 is the preferred reconstruction, not a personal test. The discrepancy remains unresolved.",
+    "urls": [
+      "https://doi.org/10.1016/j.fsigen.2025.103381",
+      "https://www.biorxiv.org/content/10.1101/2025.07.25.666716v2",
+      "https://www.yfull.com/mtree/U3b3c1/",
+      "https://doi.org/10.1038/s41467-026-71457-1",
+      "https://forum.molgen.org/index.php?topic=2474.60"
+    ]
+  },
+  "521": {
+    "fields": {
+      "group": "U",
+      "branch": "U3b3c1",
+      "source": "Hajdu et al. (2026); YFull MTree",
+      "method": "Maternal-line genealogical reconstruction from BPDOM01; conflicting published assignment",
+      "status": "Disputed genealogical reconstruction",
+      "reviewGrade": "C",
+      "evidenceMethod": "line",
+      "treeUrl": "https://www.yfull.com/mtree/U3b3c1/"
+    },
+    "noteRu": "Уточнение материнской линии Марии Ласкарины по древней ДНК её внука Белы Ростиславича (BPDOM01): исследование Hajdu et al. (2026), уточнение YFull MTree — U3b3c1*. В работе Zenczak et al. (2026) для этой родословной предложена B4b1a3a по образцу PIAST11, отождествлённому с Вацлавом Плоцким. Результаты несовместимы при непрерывной материнской родословной; U3b3c1 принимается как предпочтительная реконструкция, а не личный тест. Противоречие остаётся нерешённым.",
+    "noteEn": "Maternal-line refinement for Maria Laskarina based on the ancient DNA of her grandson Béla of Macsó (BPDOM01): Hajdu et al. (2026), refined to U3b3c1* in YFull MTree. Zenczak et al. (2026) proposed B4b1a3a for this pedigree based on PIAST11, attributed to Wacław of Płock. The results are incompatible if the maternal pedigree is uninterrupted; U3b3c1 is the preferred reconstruction, not a personal test. The discrepancy remains unresolved.",
+    "urls": [
+      "https://doi.org/10.1016/j.fsigen.2025.103381",
+      "https://www.biorxiv.org/content/10.1101/2025.07.25.666716v2",
+      "https://www.yfull.com/mtree/U3b3c1/",
+      "https://doi.org/10.1038/s41467-026-71457-1",
+      "https://forum.molgen.org/index.php?topic=2474.60"
+    ]
+  },
+  "523": {
+    "fields": {
+      "group": "U",
+      "branch": "U3b3c1",
+      "source": "Hajdu et al. (2026); YFull MTree",
+      "method": "Maternal-line genealogical reconstruction from BPDOM01; conflicting published assignment",
+      "status": "Disputed genealogical reconstruction",
+      "reviewGrade": "C",
+      "evidenceMethod": "line",
+      "treeUrl": "https://www.yfull.com/mtree/U3b3c1/"
+    },
+    "noteRu": "Уточнение материнской линии Марии Ласкарины по древней ДНК её внука Белы Ростиславича (BPDOM01): исследование Hajdu et al. (2026), уточнение YFull MTree — U3b3c1*. В работе Zenczak et al. (2026) для этой родословной предложена B4b1a3a по образцу PIAST11, отождествлённому с Вацлавом Плоцким. Результаты несовместимы при непрерывной материнской родословной; U3b3c1 принимается как предпочтительная реконструкция, а не личный тест. Противоречие остаётся нерешённым.",
+    "noteEn": "Maternal-line refinement for Maria Laskarina based on the ancient DNA of her grandson Béla of Macsó (BPDOM01): Hajdu et al. (2026), refined to U3b3c1* in YFull MTree. Zenczak et al. (2026) proposed B4b1a3a for this pedigree based on PIAST11, attributed to Wacław of Płock. The results are incompatible if the maternal pedigree is uninterrupted; U3b3c1 is the preferred reconstruction, not a personal test. The discrepancy remains unresolved.",
+    "urls": [
+      "https://doi.org/10.1016/j.fsigen.2025.103381",
+      "https://www.biorxiv.org/content/10.1101/2025.07.25.666716v2",
+      "https://www.yfull.com/mtree/U3b3c1/",
+      "https://doi.org/10.1038/s41467-026-71457-1",
+      "https://forum.molgen.org/index.php?topic=2474.60"
+    ]
+  },
+  "524": {
+    "fields": {
+      "group": "U",
+      "branch": "U3b3c1",
+      "source": "Hajdu et al. (2026); YFull MTree",
+      "method": "Maternal-line genealogical reconstruction from BPDOM01; conflicting published assignment",
+      "status": "Disputed genealogical reconstruction",
+      "reviewGrade": "C",
+      "evidenceMethod": "line",
+      "treeUrl": "https://www.yfull.com/mtree/U3b3c1/"
+    },
+    "noteRu": "Уточнение материнской линии Марии Ласкарины по древней ДНК её внука Белы Ростиславича (BPDOM01): исследование Hajdu et al. (2026), уточнение YFull MTree — U3b3c1*. В работе Zenczak et al. (2026) для этой родословной предложена B4b1a3a по образцу PIAST11, отождествлённому с Вацлавом Плоцким. Результаты несовместимы при непрерывной материнской родословной; U3b3c1 принимается как предпочтительная реконструкция, а не личный тест. Противоречие остаётся нерешённым.",
+    "noteEn": "Maternal-line refinement for Maria Laskarina based on the ancient DNA of her grandson Béla of Macsó (BPDOM01): Hajdu et al. (2026), refined to U3b3c1* in YFull MTree. Zenczak et al. (2026) proposed B4b1a3a for this pedigree based on PIAST11, attributed to Wacław of Płock. The results are incompatible if the maternal pedigree is uninterrupted; U3b3c1 is the preferred reconstruction, not a personal test. The discrepancy remains unresolved.",
+    "urls": [
+      "https://doi.org/10.1016/j.fsigen.2025.103381",
+      "https://www.biorxiv.org/content/10.1101/2025.07.25.666716v2",
+      "https://www.yfull.com/mtree/U3b3c1/",
+      "https://doi.org/10.1038/s41467-026-71457-1",
+      "https://forum.molgen.org/index.php?topic=2474.60"
+    ]
+  },
+  "525": {
+    "fields": {
+      "group": "U",
+      "branch": "U3b3c1",
+      "source": "Hajdu et al. (2026); YFull MTree",
+      "method": "Maternal-line genealogical reconstruction from BPDOM01; conflicting published assignment",
+      "status": "Disputed genealogical reconstruction",
+      "reviewGrade": "C",
+      "evidenceMethod": "line",
+      "treeUrl": "https://www.yfull.com/mtree/U3b3c1/"
+    },
+    "noteRu": "Уточнение материнской линии Марии Ласкарины по древней ДНК её внука Белы Ростиславича (BPDOM01): исследование Hajdu et al. (2026), уточнение YFull MTree — U3b3c1*. В работе Zenczak et al. (2026) для этой родословной предложена B4b1a3a по образцу PIAST11, отождествлённому с Вацлавом Плоцким. Результаты несовместимы при непрерывной материнской родословной; U3b3c1 принимается как предпочтительная реконструкция, а не личный тест. Противоречие остаётся нерешённым.",
+    "noteEn": "Maternal-line refinement for Maria Laskarina based on the ancient DNA of her grandson Béla of Macsó (BPDOM01): Hajdu et al. (2026), refined to U3b3c1* in YFull MTree. Zenczak et al. (2026) proposed B4b1a3a for this pedigree based on PIAST11, attributed to Wacław of Płock. The results are incompatible if the maternal pedigree is uninterrupted; U3b3c1 is the preferred reconstruction, not a personal test. The discrepancy remains unresolved.",
+    "urls": [
+      "https://doi.org/10.1016/j.fsigen.2025.103381",
+      "https://www.biorxiv.org/content/10.1101/2025.07.25.666716v2",
+      "https://www.yfull.com/mtree/U3b3c1/",
+      "https://doi.org/10.1038/s41467-026-71457-1",
+      "https://forum.molgen.org/index.php?topic=2474.60"
+    ]
+  },
+  "526": {
+    "fields": {
+      "group": "U",
+      "branch": "U3b3c1",
+      "source": "Hajdu et al. (2026); YFull MTree",
+      "method": "Maternal-line genealogical reconstruction from BPDOM01; conflicting published assignment",
+      "status": "Disputed genealogical reconstruction",
+      "reviewGrade": "C",
+      "evidenceMethod": "line",
+      "treeUrl": "https://www.yfull.com/mtree/U3b3c1/"
+    },
+    "noteRu": "Уточнение материнской линии Марии Ласкарины по древней ДНК её внука Белы Ростиславича (BPDOM01): исследование Hajdu et al. (2026), уточнение YFull MTree — U3b3c1*. В работе Zenczak et al. (2026) для этой родословной предложена B4b1a3a по образцу PIAST11, отождествлённому с Вацлавом Плоцким. Результаты несовместимы при непрерывной материнской родословной; U3b3c1 принимается как предпочтительная реконструкция, а не личный тест. Противоречие остаётся нерешённым.",
+    "noteEn": "Maternal-line refinement for Maria Laskarina based on the ancient DNA of her grandson Béla of Macsó (BPDOM01): Hajdu et al. (2026), refined to U3b3c1* in YFull MTree. Zenczak et al. (2026) proposed B4b1a3a for this pedigree based on PIAST11, attributed to Wacław of Płock. The results are incompatible if the maternal pedigree is uninterrupted; U3b3c1 is the preferred reconstruction, not a personal test. The discrepancy remains unresolved.",
+    "urls": [
+      "https://doi.org/10.1016/j.fsigen.2025.103381",
+      "https://www.biorxiv.org/content/10.1101/2025.07.25.666716v2",
+      "https://www.yfull.com/mtree/U3b3c1/",
+      "https://doi.org/10.1038/s41467-026-71457-1",
+      "https://forum.molgen.org/index.php?topic=2474.60"
+    ]
+  },
+  "527": {
+    "fields": {
+      "group": "U",
+      "branch": "U3b3c1",
+      "source": "Hajdu et al. (2026); YFull MTree",
+      "method": "Maternal-line genealogical reconstruction from BPDOM01; conflicting published assignment",
+      "status": "Disputed genealogical reconstruction",
+      "reviewGrade": "C",
+      "evidenceMethod": "line",
+      "treeUrl": "https://www.yfull.com/mtree/U3b3c1/"
+    },
+    "noteRu": "Уточнение материнской линии Марии Ласкарины по древней ДНК её внука Белы Ростиславича (BPDOM01): исследование Hajdu et al. (2026), уточнение YFull MTree — U3b3c1*. В работе Zenczak et al. (2026) для этой родословной предложена B4b1a3a по образцу PIAST11, отождествлённому с Вацлавом Плоцким. Результаты несовместимы при непрерывной материнской родословной; U3b3c1 принимается как предпочтительная реконструкция, а не личный тест. Противоречие остаётся нерешённым.",
+    "noteEn": "Maternal-line refinement for Maria Laskarina based on the ancient DNA of her grandson Béla of Macsó (BPDOM01): Hajdu et al. (2026), refined to U3b3c1* in YFull MTree. Zenczak et al. (2026) proposed B4b1a3a for this pedigree based on PIAST11, attributed to Wacław of Płock. The results are incompatible if the maternal pedigree is uninterrupted; U3b3c1 is the preferred reconstruction, not a personal test. The discrepancy remains unresolved.",
+    "urls": [
+      "https://doi.org/10.1016/j.fsigen.2025.103381",
+      "https://www.biorxiv.org/content/10.1101/2025.07.25.666716v2",
+      "https://www.yfull.com/mtree/U3b3c1/",
+      "https://doi.org/10.1038/s41467-026-71457-1",
+      "https://forum.molgen.org/index.php?topic=2474.60"
+    ]
+  },
+  "528": {
+    "fields": {
+      "group": "U",
+      "branch": "U3b3c1",
+      "source": "Hajdu et al. (2026); YFull MTree",
+      "method": "Maternal-line genealogical reconstruction from BPDOM01; conflicting published assignment",
+      "status": "Disputed genealogical reconstruction",
+      "reviewGrade": "C",
+      "evidenceMethod": "line",
+      "treeUrl": "https://www.yfull.com/mtree/U3b3c1/"
+    },
+    "noteRu": "Уточнение материнской линии Марии Ласкарины по древней ДНК её внука Белы Ростиславича (BPDOM01): исследование Hajdu et al. (2026), уточнение YFull MTree — U3b3c1*. В работе Zenczak et al. (2026) для этой родословной предложена B4b1a3a по образцу PIAST11, отождествлённому с Вацлавом Плоцким. Результаты несовместимы при непрерывной материнской родословной; U3b3c1 принимается как предпочтительная реконструкция, а не личный тест. Противоречие остаётся нерешённым.",
+    "noteEn": "Maternal-line refinement for Maria Laskarina based on the ancient DNA of her grandson Béla of Macsó (BPDOM01): Hajdu et al. (2026), refined to U3b3c1* in YFull MTree. Zenczak et al. (2026) proposed B4b1a3a for this pedigree based on PIAST11, attributed to Wacław of Płock. The results are incompatible if the maternal pedigree is uninterrupted; U3b3c1 is the preferred reconstruction, not a personal test. The discrepancy remains unresolved.",
+    "urls": [
+      "https://doi.org/10.1016/j.fsigen.2025.103381",
+      "https://www.biorxiv.org/content/10.1101/2025.07.25.666716v2",
+      "https://www.yfull.com/mtree/U3b3c1/",
+      "https://doi.org/10.1038/s41467-026-71457-1",
+      "https://forum.molgen.org/index.php?topic=2474.60"
+    ]
+  },
+  "529": {
+    "fields": {
+      "group": "U",
+      "branch": "U3b3c1",
+      "source": "Hajdu et al. (2026); YFull MTree",
+      "method": "Maternal-line genealogical reconstruction from BPDOM01; conflicting published assignment",
+      "status": "Disputed genealogical reconstruction",
+      "reviewGrade": "C",
+      "evidenceMethod": "line",
+      "treeUrl": "https://www.yfull.com/mtree/U3b3c1/"
+    },
+    "noteRu": "Уточнение материнской линии Марии Ласкарины по древней ДНК её внука Белы Ростиславича (BPDOM01): исследование Hajdu et al. (2026), уточнение YFull MTree — U3b3c1*. В работе Zenczak et al. (2026) для этой родословной предложена B4b1a3a по образцу PIAST11, отождествлённому с Вацлавом Плоцким. Результаты несовместимы при непрерывной материнской родословной; U3b3c1 принимается как предпочтительная реконструкция, а не личный тест. Противоречие остаётся нерешённым.",
+    "noteEn": "Maternal-line refinement for Maria Laskarina based on the ancient DNA of her grandson Béla of Macsó (BPDOM01): Hajdu et al. (2026), refined to U3b3c1* in YFull MTree. Zenczak et al. (2026) proposed B4b1a3a for this pedigree based on PIAST11, attributed to Wacław of Płock. The results are incompatible if the maternal pedigree is uninterrupted; U3b3c1 is the preferred reconstruction, not a personal test. The discrepancy remains unresolved.",
+    "urls": [
+      "https://doi.org/10.1016/j.fsigen.2025.103381",
+      "https://www.biorxiv.org/content/10.1101/2025.07.25.666716v2",
+      "https://www.yfull.com/mtree/U3b3c1/",
+      "https://doi.org/10.1038/s41467-026-71457-1",
+      "https://forum.molgen.org/index.php?topic=2474.60"
+    ]
+  },
+  "530": {
+    "fields": {
+      "group": "U",
+      "branch": "U3b3c1",
+      "source": "Hajdu et al. (2026); YFull MTree",
+      "method": "Maternal-line genealogical reconstruction from BPDOM01; conflicting published assignment",
+      "status": "Disputed genealogical reconstruction",
+      "reviewGrade": "C",
+      "evidenceMethod": "line",
+      "treeUrl": "https://www.yfull.com/mtree/U3b3c1/"
+    },
+    "noteRu": "Уточнение материнской линии Марии Ласкарины по древней ДНК её внука Белы Ростиславича (BPDOM01): исследование Hajdu et al. (2026), уточнение YFull MTree — U3b3c1*. В работе Zenczak et al. (2026) для этой родословной предложена B4b1a3a по образцу PIAST11, отождествлённому с Вацлавом Плоцким. Результаты несовместимы при непрерывной материнской родословной; U3b3c1 принимается как предпочтительная реконструкция, а не личный тест. Противоречие остаётся нерешённым.",
+    "noteEn": "Maternal-line refinement for Maria Laskarina based on the ancient DNA of her grandson Béla of Macsó (BPDOM01): Hajdu et al. (2026), refined to U3b3c1* in YFull MTree. Zenczak et al. (2026) proposed B4b1a3a for this pedigree based on PIAST11, attributed to Wacław of Płock. The results are incompatible if the maternal pedigree is uninterrupted; U3b3c1 is the preferred reconstruction, not a personal test. The discrepancy remains unresolved.",
+    "urls": [
+      "https://doi.org/10.1016/j.fsigen.2025.103381",
+      "https://www.biorxiv.org/content/10.1101/2025.07.25.666716v2",
+      "https://www.yfull.com/mtree/U3b3c1/",
+      "https://doi.org/10.1038/s41467-026-71457-1",
+      "https://forum.molgen.org/index.php?topic=2474.60"
+    ]
+  },
+  "531": {
+    "fields": {
+      "group": "U",
+      "branch": "U3b3c1",
+      "source": "Hajdu et al. (2026); YFull MTree",
+      "method": "Maternal-line genealogical reconstruction from BPDOM01; conflicting published assignment",
+      "status": "Disputed genealogical reconstruction",
+      "reviewGrade": "C",
+      "evidenceMethod": "line",
+      "treeUrl": "https://www.yfull.com/mtree/U3b3c1/"
+    },
+    "noteRu": "Уточнение материнской линии Марии Ласкарины по древней ДНК её внука Белы Ростиславича (BPDOM01): исследование Hajdu et al. (2026), уточнение YFull MTree — U3b3c1*. В работе Zenczak et al. (2026) для этой родословной предложена B4b1a3a по образцу PIAST11, отождествлённому с Вацлавом Плоцким. Результаты несовместимы при непрерывной материнской родословной; U3b3c1 принимается как предпочтительная реконструкция, а не личный тест. Противоречие остаётся нерешённым.",
+    "noteEn": "Maternal-line refinement for Maria Laskarina based on the ancient DNA of her grandson Béla of Macsó (BPDOM01): Hajdu et al. (2026), refined to U3b3c1* in YFull MTree. Zenczak et al. (2026) proposed B4b1a3a for this pedigree based on PIAST11, attributed to Wacław of Płock. The results are incompatible if the maternal pedigree is uninterrupted; U3b3c1 is the preferred reconstruction, not a personal test. The discrepancy remains unresolved.",
+    "urls": [
+      "https://doi.org/10.1016/j.fsigen.2025.103381",
+      "https://www.biorxiv.org/content/10.1101/2025.07.25.666716v2",
+      "https://www.yfull.com/mtree/U3b3c1/",
+      "https://doi.org/10.1038/s41467-026-71457-1",
+      "https://forum.molgen.org/index.php?topic=2474.60"
+    ]
+  },
+  "532": {
+    "fields": {
+      "group": "U",
+      "branch": "U3b3c1",
+      "source": "Hajdu et al. (2026); YFull MTree",
+      "method": "Maternal-line genealogical reconstruction from BPDOM01; conflicting published assignment",
+      "status": "Disputed genealogical reconstruction",
+      "reviewGrade": "C",
+      "evidenceMethod": "line",
+      "treeUrl": "https://www.yfull.com/mtree/U3b3c1/"
+    },
+    "noteRu": "Уточнение материнской линии Марии Ласкарины по древней ДНК её внука Белы Ростиславича (BPDOM01): исследование Hajdu et al. (2026), уточнение YFull MTree — U3b3c1*. В работе Zenczak et al. (2026) для этой родословной предложена B4b1a3a по образцу PIAST11, отождествлённому с Вацлавом Плоцким. Результаты несовместимы при непрерывной материнской родословной; U3b3c1 принимается как предпочтительная реконструкция, а не личный тест. Противоречие остаётся нерешённым.",
+    "noteEn": "Maternal-line refinement for Maria Laskarina based on the ancient DNA of her grandson Béla of Macsó (BPDOM01): Hajdu et al. (2026), refined to U3b3c1* in YFull MTree. Zenczak et al. (2026) proposed B4b1a3a for this pedigree based on PIAST11, attributed to Wacław of Płock. The results are incompatible if the maternal pedigree is uninterrupted; U3b3c1 is the preferred reconstruction, not a personal test. The discrepancy remains unresolved.",
+    "urls": [
+      "https://doi.org/10.1016/j.fsigen.2025.103381",
+      "https://www.biorxiv.org/content/10.1101/2025.07.25.666716v2",
+      "https://www.yfull.com/mtree/U3b3c1/",
+      "https://doi.org/10.1038/s41467-026-71457-1",
+      "https://forum.molgen.org/index.php?topic=2474.60"
+    ]
+  },
+  "533": {
+    "fields": {
+      "group": "U",
+      "branch": "U3b3c1",
+      "source": "Hajdu et al. (2026); YFull MTree",
+      "method": "Maternal-line genealogical reconstruction from BPDOM01; conflicting published assignment",
+      "status": "Disputed genealogical reconstruction",
+      "reviewGrade": "C",
+      "evidenceMethod": "line",
+      "treeUrl": "https://www.yfull.com/mtree/U3b3c1/"
+    },
+    "noteRu": "Уточнение материнской линии Марии Ласкарины по древней ДНК её внука Белы Ростиславича (BPDOM01): исследование Hajdu et al. (2026), уточнение YFull MTree — U3b3c1*. В работе Zenczak et al. (2026) для этой родословной предложена B4b1a3a по образцу PIAST11, отождествлённому с Вацлавом Плоцким. Результаты несовместимы при непрерывной материнской родословной; U3b3c1 принимается как предпочтительная реконструкция, а не личный тест. Противоречие остаётся нерешённым.",
+    "noteEn": "Maternal-line refinement for Maria Laskarina based on the ancient DNA of her grandson Béla of Macsó (BPDOM01): Hajdu et al. (2026), refined to U3b3c1* in YFull MTree. Zenczak et al. (2026) proposed B4b1a3a for this pedigree based on PIAST11, attributed to Wacław of Płock. The results are incompatible if the maternal pedigree is uninterrupted; U3b3c1 is the preferred reconstruction, not a personal test. The discrepancy remains unresolved.",
+    "urls": [
+      "https://doi.org/10.1016/j.fsigen.2025.103381",
+      "https://www.biorxiv.org/content/10.1101/2025.07.25.666716v2",
+      "https://www.yfull.com/mtree/U3b3c1/",
+      "https://doi.org/10.1038/s41467-026-71457-1",
+      "https://forum.molgen.org/index.php?topic=2474.60"
+    ]
+  },
+  "522": {
+    "fields": {
+      "reviewGrade": "C",
+      "evidenceMethod": "remains",
+      "excludeFromKin": true
+    },
+    "noteRu": "B4b1a3a — непосредственно измеренная мтДНК образца PIAST11 (Zenczak et al., 2026), который авторы отождествили с Вацлавом Плоцким. По документированной материнской линии он должен иметь общую мтДНК с Марией Ласкариной; её внук Бела Ростиславич (BPDOM01) имеет U3b3c1*. Атрибуция останков или непрерывность родословной требует дополнительной проверки. Генотип образца не заменён реконструкцией.",
+    "noteEn": "B4b1a3a is the measured mtDNA of sample PIAST11 (Zenczak et al., 2026), attributed to Wacław of Płock. His documented maternal pedigree links him to Maria Laskarina, whose grandson Béla of Macsó (BPDOM01) carries U3b3c1*. Identification of the remains or continuity of the pedigree requires further review. The measured genotype has not been overwritten by reconstruction.",
+    "urls": [
+      "https://doi.org/10.1016/j.fsigen.2025.103381",
+      "https://www.biorxiv.org/content/10.1101/2025.07.25.666716v2",
+      "https://www.yfull.com/mtree/U3b3c1/",
+      "https://doi.org/10.1038/s41467-026-71457-1",
+      "https://forum.molgen.org/index.php?topic=2474.60"
+    ]
   }
 }

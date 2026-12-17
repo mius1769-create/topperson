@@ -821,5 +821,242 @@
       ],
       "source": "https://letopis.msu.ru/peoples/4652"
     }
+  },
+  {
+    "person": {
+      "id": 681,
+      "name": "Béla of Macsó",
+      "years": "1245–1272",
+      "knownFor": "Duke of Macsó, grandson of Béla IV and Maria Laskarina",
+      "type": "MT",
+      "group": "U",
+      "branch": "U3b3c1",
+      "method": "Ancient DNA of identified remains, BPDOM01; YFull MTree refinement",
+      "sample": "BPDOM01",
+      "status": "Ancient DNA",
+      "source": "Hajdu et al. (2026); YFull MTree",
+      "urls": [
+        "https://doi.org/10.1016/j.fsigen.2025.103381",
+        "https://www.biorxiv.org/content/10.1101/2025.07.25.666716v2",
+        "https://www.yfull.com/mtree/U3b3c1/",
+        "https://doi.org/10.1038/s41467-026-71457-1",
+        "https://forum.molgen.org/index.php?topic=2474.60"
+      ],
+      "treeUrl": "https://www.yfull.com/mtree/U3b3c1/",
+      "reviewGrade": "A",
+      "evidenceMethod": "remains",
+      "contextRu": "Древняя ДНК BPDOM01: отождествление с Белой Ростиславичем подтверждено междисциплинарным исследованием. В YFull MTree образец расположен в U3b3c1*. Его мать Анна Венгерская — дочь Марии Ласкарины. Эта линия противоречит реконструкции B4b1a3a, опубликованной по PIAST11.",
+      "contextEn": "BPDOM01 was identified as Béla of Macsó in a multidisciplinary study. YFull MTree places the sample at U3b3c1*. His mother Anna of Hungary was Maria Laskarina’s daughter. This lineage conflicts with the B4b1a3a reconstruction based on PIAST11."
+    },
+    "translation": {
+      "name": "Бела Ростиславич (герцог Мачвы)",
+      "knownFor": "Венгерский князь, внук Белы IV и Марии Ласкарины",
+      "method": "Древняя ДНК идентифицированных останков BPDOM01; уточнение YFull MTree",
+      "sample": "BPDOM01",
+      "status": "Прямой анализ останков"
+    },
+    "biography": {
+      "ru": [
+        "Бела Ростиславич (ок. 1245–1272) — герцог Мачвы, сын Ростислава Михайловича и Анны Венгерской, внук короля Белы IV и Марии Ласкарины.",
+        "Его останки обнаружены в средневековом монастыре на острове Маргит в Будапеште. Генетическое и археологическое исследование подтвердило их идентификацию."
+      ],
+      "en": [
+        "Béla of Macsó (c. 1245–1272) was the son of Rostislav Mikhailovich and Anna of Hungary, and the grandson of King Béla IV and Maria Laskarina.",
+        "His remains were found in a medieval monastery on Margaret Island, Budapest. Genetic and archaeological research supported their identification."
+      ],
+      "source": "https://doi.org/10.1016/j.fsigen.2025.103381"
+    }
+  },
+  {
+    "person": {
+      "id": 682,
+      "name": "Alexander III",
+      "years": "1845–1894",
+      "knownFor": "Emperor of Russia",
+      "type": "MT",
+      "group": "U",
+      "branch": "U3b3c1",
+      "method": "Maternal-line genealogical reconstruction from BPDOM01; conflicting published assignment",
+      "sample": "",
+      "status": "Disputed genealogical reconstruction",
+      "source": "Hajdu et al. (2026); YFull MTree",
+      "urls": [
+        "https://doi.org/10.1016/j.fsigen.2025.103381",
+        "https://www.biorxiv.org/content/10.1101/2025.07.25.666716v2",
+        "https://www.yfull.com/mtree/U3b3c1/",
+        "https://doi.org/10.1038/s41467-026-71457-1",
+        "https://forum.molgen.org/index.php?topic=2474.60",
+        "https://encspb.ru/object/2804019961?dv=2853872334&lc=en",
+        "https://www.wikidata.org/wiki/Q120180",
+        "https://www.wikidata.org/wiki/Q237076"
+      ],
+      "treeUrl": "https://www.yfull.com/mtree/U3b3c1/",
+      "reviewGrade": "C",
+      "evidenceMethod": "line",
+      "contextRu": "Генеалогическая реконструкция прямой материнской линии до Марии Ласкарины, сверенная по связям мать–ребёнок в Wikidata и биографическим источникам. В его материнской родословной Мария Александровна, Вильгельмина Баденская и Амалия Гессен-Дармштадтская. Древний образец BPDOM01 (Бела Ростиславич) отнесён к U3b3c1*; альтернативная реконструкция B4b1a3a по PIAST11 противоречит этому результату. Личного теста нет; атрибуция остаётся спорной.",
+      "contextEn": "Maternal pedigree to Maria Laskarina cross-checked against mother–child links in Wikidata and biographical sources: Alexander III of Russia → Maria Alexandrovna of Russia (Marie of Hesse) → Princess Wilhelmine of Baden → Landgravine Amalie of Hesse-Darmstadt → Countess Palatine Caroline of Zweibrücken → Caroline of Nassau-Saarbrücken → Philippine Henriette zu Hohenlohe-Langenburg → Juliana Dorotea of Castell-Remlingen → Sophie Juliane of Hohenlohe-Pfedelbach → Dorothea of Erbach → Mary of Barby and Mühlingen → Mary of Anhalt-Zerbst → Margaret of Brandenburg → Elizabeth of Denmark, Electress of Brandenburg → Christina of Saxony → Elisabeth of Bavaria, Electress of Saxony → Anna of Brunswick-Grubenhagen-Einbeck → Elisabeth of Brunswick-Göttingen → Margaret of Julich-Berg → Anna of Palatinate → Beatrice of Sicily → Elizabeth of Carinthia, Queen of Sicily → Euphemia of Silesia-Liegnitz → Elisabeth of Kalisz → Yolanda of Poland → Maria Laskarina. BPDOM01 (Béla of Macsó) belongs to U3b3c1*; the B4b1a3a reconstruction based on PIAST11 conflicts with this result. No personal DNA test; attribution remains disputed."
+    },
+    "translation": {
+      "name": "Александр III",
+      "knownFor": "Император Российской империи",
+      "method": "Реконструкция материнской линии по древней ДНК BPDOM01; спорная атрибуция",
+      "sample": "",
+      "status": "Спорная генеалогическая реконструкция"
+    },
+    "biography": {
+      "ru": [
+        "Александр III — российский император с 1881 года, сын Александра II и Марии Александровны.",
+        "В его материнской родословной Мария Александровна, Вильгельмина Баденская и Амалия Гессен-Дармштадтская."
+      ],
+      "en": [
+        "Alexander III was Emperor of Russia from 1881, the son of Alexander II and Maria Alexandrovna.",
+        "His maternal ancestors include Maria Alexandrovna, Wilhelmine of Baden and Amalie of Hesse-Darmstadt."
+      ],
+      "source": "https://encspb.ru/object/2804019961?dv=2853872334&lc=en"
+    }
+  },
+  {
+    "person": {
+      "id": 683,
+      "name": "Franz Joseph I",
+      "years": "1830–1916",
+      "knownFor": "Emperor of Austria and King of Hungary",
+      "type": "MT",
+      "group": "U",
+      "branch": "U3b3c1",
+      "method": "Maternal-line genealogical reconstruction from BPDOM01; conflicting published assignment",
+      "sample": "",
+      "status": "Disputed genealogical reconstruction",
+      "source": "Hajdu et al. (2026); YFull MTree",
+      "urls": [
+        "https://doi.org/10.1016/j.fsigen.2025.103381",
+        "https://www.biorxiv.org/content/10.1101/2025.07.25.666716v2",
+        "https://www.yfull.com/mtree/U3b3c1/",
+        "https://doi.org/10.1038/s41467-026-71457-1",
+        "https://forum.molgen.org/index.php?topic=2474.60",
+        "https://austria-forum.org/af/AEIOU/Franz_Joseph_I./Franz_Joseph_I._english",
+        "https://www.wikidata.org/wiki/Q51056",
+        "https://www.wikidata.org/wiki/Q237076"
+      ],
+      "treeUrl": "https://www.yfull.com/mtree/U3b3c1/",
+      "reviewGrade": "C",
+      "evidenceMethod": "line",
+      "contextRu": "Генеалогическая реконструкция прямой материнской линии до Марии Ласкарины, сверенная по связям мать–ребёнок в Wikidata и биографическим источникам. Его мать София Баварская и мать императрицы Елизаветы Людовика Баварская были родными сёстрами, дочерьми Каролины Баденской. Древний образец BPDOM01 (Бела Ростиславич) отнесён к U3b3c1*; альтернативная реконструкция B4b1a3a по PIAST11 противоречит этому результату. Личного теста нет; атрибуция остаётся спорной.",
+      "contextEn": "Maternal pedigree to Maria Laskarina cross-checked against mother–child links in Wikidata and biographical sources: Franz Joseph I → Princess Sophie of Bavaria → Caroline of Baden → Landgravine Amalie of Hesse-Darmstadt → Countess Palatine Caroline of Zweibrücken → Caroline of Nassau-Saarbrücken → Philippine Henriette zu Hohenlohe-Langenburg → Juliana Dorotea of Castell-Remlingen → Sophie Juliane of Hohenlohe-Pfedelbach → Dorothea of Erbach → Mary of Barby and Mühlingen → Mary of Anhalt-Zerbst → Margaret of Brandenburg → Elizabeth of Denmark, Electress of Brandenburg → Christina of Saxony → Elisabeth of Bavaria, Electress of Saxony → Anna of Brunswick-Grubenhagen-Einbeck → Elisabeth of Brunswick-Göttingen → Margaret of Julich-Berg → Anna of Palatinate → Beatrice of Sicily → Elizabeth of Carinthia, Queen of Sicily → Euphemia of Silesia-Liegnitz → Elisabeth of Kalisz → Yolanda of Poland → Maria Laskarina. BPDOM01 (Béla of Macsó) belongs to U3b3c1*; the B4b1a3a reconstruction based on PIAST11 conflicts with this result. No personal DNA test; attribution remains disputed."
+    },
+    "translation": {
+      "name": "Франц Иосиф I",
+      "knownFor": "Император Австрии, король Венгрии",
+      "method": "Реконструкция материнской линии по древней ДНК BPDOM01; спорная атрибуция",
+      "sample": "",
+      "status": "Спорная генеалогическая реконструкция"
+    },
+    "biography": {
+      "ru": [
+        "Франц Иосиф I — император Австрии с 1848 года, король Венгрии с 1867 года.",
+        "Его мать София Баварская и мать императрицы Елизаветы Людовика Баварская были родными сёстрами, дочерьми Каролины Баденской."
+      ],
+      "en": [
+        "Franz Joseph I was Emperor of Austria from 1848 and King of Hungary from 1867.",
+        "His mother Sophie and Empress Elisabeth’s mother Ludovika were sisters, daughters of Caroline of Baden."
+      ],
+      "source": "https://austria-forum.org/af/AEIOU/Franz_Joseph_I./Franz_Joseph_I._english"
+    }
+  },
+  {
+    "person": {
+      "id": 684,
+      "name": "Empress Elisabeth of Austria",
+      "years": "1837–1898",
+      "knownFor": "Empress of Austria and Queen of Hungary",
+      "type": "MT",
+      "group": "U",
+      "branch": "U3b3c1",
+      "method": "Maternal-line genealogical reconstruction from BPDOM01; conflicting published assignment",
+      "sample": "",
+      "status": "Disputed genealogical reconstruction",
+      "source": "Hajdu et al. (2026); YFull MTree",
+      "urls": [
+        "https://doi.org/10.1016/j.fsigen.2025.103381",
+        "https://www.biorxiv.org/content/10.1101/2025.07.25.666716v2",
+        "https://www.yfull.com/mtree/U3b3c1/",
+        "https://doi.org/10.1038/s41467-026-71457-1",
+        "https://forum.molgen.org/index.php?topic=2474.60",
+        "https://www.habsburger.net/en/chapter/elisabeths-childhood",
+        "https://www.wikidata.org/wiki/Q150782",
+        "https://www.wikidata.org/wiki/Q237076"
+      ],
+      "treeUrl": "https://www.yfull.com/mtree/U3b3c1/",
+      "reviewGrade": "C",
+      "evidenceMethod": "line",
+      "contextRu": "Генеалогическая реконструкция прямой материнской линии до Марии Ласкарины, сверенная по связям мать–ребёнок в Wikidata и биографическим источникам. Её мать Людовика Баварская была дочерью Каролины Баденской; материнские линии Франца Иосифа и Елизаветы сходятся у Каролины. Древний образец BPDOM01 (Бела Ростиславич) отнесён к U3b3c1*; альтернативная реконструкция B4b1a3a по PIAST11 противоречит этому результату. Личного теста нет; атрибуция остаётся спорной.",
+      "contextEn": "Maternal pedigree to Maria Laskarina cross-checked against mother–child links in Wikidata and biographical sources: Empress Elisabeth of Austria → Princess Ludovika of Bavaria → Caroline of Baden → Landgravine Amalie of Hesse-Darmstadt → Countess Palatine Caroline of Zweibrücken → Caroline of Nassau-Saarbrücken → Philippine Henriette zu Hohenlohe-Langenburg → Juliana Dorotea of Castell-Remlingen → Sophie Juliane of Hohenlohe-Pfedelbach → Dorothea of Erbach → Mary of Barby and Mühlingen → Mary of Anhalt-Zerbst → Margaret of Brandenburg → Elizabeth of Denmark, Electress of Brandenburg → Christina of Saxony → Elisabeth of Bavaria, Electress of Saxony → Anna of Brunswick-Grubenhagen-Einbeck → Elisabeth of Brunswick-Göttingen → Margaret of Julich-Berg → Anna of Palatinate → Beatrice of Sicily → Elizabeth of Carinthia, Queen of Sicily → Euphemia of Silesia-Liegnitz → Elisabeth of Kalisz → Yolanda of Poland → Maria Laskarina. BPDOM01 (Béla of Macsó) belongs to U3b3c1*; the B4b1a3a reconstruction based on PIAST11 conflicts with this result. No personal DNA test; attribution remains disputed."
+    },
+    "translation": {
+      "name": "Елизавета Баварская (Сиси)",
+      "knownFor": "Императрица Австрии и королева Венгрии",
+      "method": "Реконструкция материнской линии по древней ДНК BPDOM01; спорная атрибуция",
+      "sample": "",
+      "status": "Спорная генеалогическая реконструкция"
+    },
+    "biography": {
+      "ru": [
+        "Елизавета Баварская, известная как Сиси, — супруга Франца Иосифа I, императрица Австрии и королева Венгрии.",
+        "Её мать Людовика Баварская была дочерью Каролины Баденской; материнские линии Франца Иосифа и Елизаветы сходятся у Каролины."
+      ],
+      "en": [
+        "Elisabeth of Bavaria, known as Sisi, was the wife of Franz Joseph I, Empress of Austria and Queen of Hungary.",
+        "Her mother Ludovika of Bavaria was a daughter of Caroline of Baden; Elisabeth and Franz Joseph share that maternal ancestor."
+      ],
+      "source": "https://www.habsburger.net/en/chapter/elisabeths-childhood"
+    }
+  },
+  {
+    "person": {
+      "id": 685,
+      "name": "Constantine I of Greece",
+      "years": "1868–1923",
+      "knownFor": "King of Greece",
+      "type": "MT",
+      "group": "U",
+      "branch": "U3b3c1",
+      "method": "Maternal-line genealogical reconstruction from BPDOM01; conflicting published assignment",
+      "sample": "",
+      "status": "Disputed genealogical reconstruction",
+      "source": "Hajdu et al. (2026); YFull MTree",
+      "urls": [
+        "https://doi.org/10.1016/j.fsigen.2025.103381",
+        "https://www.biorxiv.org/content/10.1101/2025.07.25.666716v2",
+        "https://www.yfull.com/mtree/U3b3c1/",
+        "https://doi.org/10.1038/s41467-026-71457-1",
+        "https://forum.molgen.org/index.php?topic=2474.60",
+        "https://royal.myorigins.org/p/Princess_Alexandra_of_Saxe-Altenburg/3/",
+        "https://www.wikidata.org/wiki/Q152099",
+        "https://www.wikidata.org/wiki/Q237076"
+      ],
+      "treeUrl": "https://www.yfull.com/mtree/U3b3c1/",
+      "reviewGrade": "C",
+      "evidenceMethod": "line",
+      "contextRu": "Генеалогическая реконструкция прямой материнской линии до Марии Ласкарины, сверенная по связям мать–ребёнок в Wikidata и биографическим источникам. Материнская линия через Ольгу Константиновну, Александру Саксен-Альтенбургскую и последующих прародительниц восходит к Марии Ласкарине. Древний образец BPDOM01 (Бела Ростиславич) отнесён к U3b3c1*; альтернативная реконструкция B4b1a3a по PIAST11 противоречит этому результату. Личного теста нет; атрибуция остаётся спорной.",
+      "contextEn": "Maternal pedigree to Maria Laskarina cross-checked against mother–child links in Wikidata and biographical sources: Constantine I of Greece → Olga Constantinovna of Russia → Princess Alexandra of Saxe-Altenburg → Duchess Amelia of Württemberg → Henriette of Nassau-Weilburg → Caroline of Orange-Nassau → Anne, Princess Royal and Princess of Orange → Caroline of Ansbach → Princess Eleonore Erdmuthe of Saxe-Eisenach → Johannetta of Sayn-Wittgenstein → Louise Juliane of Erbach → Mary of Barby and Mühlingen → Mary of Anhalt-Zerbst → Margaret of Brandenburg → Elizabeth of Denmark, Electress of Brandenburg → Christina of Saxony → Elisabeth of Bavaria, Electress of Saxony → Anna of Brunswick-Grubenhagen-Einbeck → Elisabeth of Brunswick-Göttingen → Margaret of Julich-Berg → Anna of Palatinate → Beatrice of Sicily → Elizabeth of Carinthia, Queen of Sicily → Euphemia of Silesia-Liegnitz → Elisabeth of Kalisz → Yolanda of Poland → Maria Laskarina. BPDOM01 (Béla of Macsó) belongs to U3b3c1*; the B4b1a3a reconstruction based on PIAST11 conflicts with this result. No personal DNA test; attribution remains disputed."
+    },
+    "translation": {
+      "name": "Константин I Греческий",
+      "knownFor": "Король Греции",
+      "method": "Реконструкция материнской линии по древней ДНК BPDOM01; спорная атрибуция",
+      "sample": "",
+      "status": "Спорная генеалогическая реконструкция"
+    },
+    "biography": {
+      "ru": [
+        "Константин I — греческий король, сын Георга I и великой княгини Ольги Константиновны.",
+        "Материнская линия через Ольгу Константиновну, Александру Саксен-Альтенбургскую и последующих прародительниц восходит к Марии Ласкарине."
+      ],
+      "en": [
+        "Constantine I was King of Greece, the son of George I and Grand Duchess Olga Constantinovna of Russia.",
+        "His maternal line through Olga Constantinovna and Alexandra of Saxe-Altenburg leads to Maria Laskarina."
+      ],
+      "source": "https://royal.myorigins.org/p/Princess_Alexandra_of_Saxe-Altenburg/3/"
+    }
   }
 ]
