@@ -2906,6 +2906,204 @@ export const places = [
     "source": "https://en.wikipedia.org/wiki/Fukuoka_Takachika",
     "kind": "birth",
     "checked": "2026-12-11"
+  },
+  {
+    "id": 686,
+    "lat": 34.34,
+    "lon": 108.71,
+    "ru": "Сяньян, Китай",
+    "en": "Xianyang, China",
+    "source": "https://doi.org/10.1111/jse.12938",
+    "kind": "burial",
+    "precision": "region",
+    "checked": "2026-12-17"
+  },
+  {
+    "id": 687,
+    "lat": 47.687,
+    "lon": 17.635,
+    "ru": "Дьёр, Венгрия (реликвия)",
+    "en": "Győr, Hungary (relic)",
+    "source": "https://doi.org/10.1016/j.jgg.2022.06.008",
+    "kind": "relic",
+    "precision": "locality",
+    "checked": "2026-12-17"
+  },
+  {
+    "id": 688,
+    "lat": 47.687,
+    "lon": 17.635,
+    "ru": "Дьёр, Венгрия (реликвия)",
+    "en": "Győr, Hungary (relic)",
+    "source": "https://doi.org/10.1016/j.jgg.2022.06.008",
+    "kind": "relic",
+    "precision": "locality",
+    "checked": "2026-12-17"
+  },
+  {
+    "id": 689,
+    "lat": 47.19,
+    "lon": 18.41,
+    "ru": "Секешфехервар, Венгрия",
+    "en": "Székesfehérvár, Hungary",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13276751/",
+    "kind": "burial",
+    "precision": "locality",
+    "checked": "2026-12-17"
+  },
+  {
+    "id": 690,
+    "lat": 40.713,
+    "lon": -74.006,
+    "ru": "Нью-Йорк, США",
+    "en": "New York City, United States",
+    "source": "https://www.pulitzer.org/winners/amy-harmon",
+    "kind": "birth",
+    "precision": "locality",
+    "checked": "2026-12-17"
+  },
+  {
+    "id": 691,
+    "lat": 56.736,
+    "lon": 38.85,
+    "ru": "Переславль-Залесский, Россия",
+    "en": "Pereslavl-Zalessky, Russia",
+    "source": "https://journals.rcsi.science/2075-8251/article/view/253489",
+    "kind": "burial",
+    "precision": "locality",
+    "checked": "2026-12-17"
+  },
+  {
+    "id": 692,
+    "lat": 56.13,
+    "lon": 40.4,
+    "ru": "Владимир, Россия",
+    "en": "Vladimir, Russia",
+    "source": "https://land.lib33.ru/site/publication/4348",
+    "kind": "burial",
+    "precision": "locality",
+    "checked": "2026-12-17"
+  },
+  {
+    "id": 693,
+    "lat": 32.715,
+    "lon": -117.161,
+    "ru": "Сан-Диего, США",
+    "en": "San Diego, United States",
+    "source": "https://www.televisionacademy.com/bios/mayim-bialik",
+    "kind": "birth",
+    "precision": "locality",
+    "checked": "2026-12-17"
+  },
+  {
+    "id": 694,
+    "lat": 40.244,
+    "lon": -73.998,
+    "ru": "Дил, Нью-Джерси, США",
+    "en": "Deal, New Jersey, United States",
+    "source": "https://en.wikipedia.org/wiki/Nadine_Epstein",
+    "kind": "birth",
+    "precision": "locality",
+    "checked": "2026-12-17"
+  },
+  {
+    "id": 695,
+    "lat": 51.31,
+    "lon": 17.06,
+    "ru": "Тшебница, Польша",
+    "en": "Trzebnica, Poland",
+    "source": "https://en.wikipedia.org/wiki/Marie_Leszczy%C5%84ska",
+    "kind": "birth",
+    "precision": "locality",
+    "checked": "2026-12-17"
+  },
+  {
+    "id": 696,
+    "lat": 53.195,
+    "lon": 50.101,
+    "ru": "Самара, Россия",
+    "en": "Samara, Russia",
+    "source": "https://en.wikipedia.org/wiki/Alexander_Burdonsky",
+    "kind": "birth",
+    "precision": "locality",
+    "checked": "2026-12-17"
+  },
+  {
+    "id": 697,
+    "lat": 54.59,
+    "lon": -1.8,
+    "ru": "Замок Рэби, Великобритания",
+    "en": "Raby Castle, United Kingdom",
+    "source": "https://en.wikipedia.org/wiki/Cecily_Neville,_Duchess_of_York",
+    "kind": "birth",
+    "precision": "locality",
+    "checked": "2026-12-17"
+  },
+  {
+    "id": 698,
+    "lat": 53.234,
+    "lon": -0.536,
+    "ru": "Линкольн, Великобритания",
+    "en": "Lincoln, United Kingdom",
+    "source": "https://en.wikipedia.org/wiki/Joan_Beaufort,_Countess_of_Westmorland",
+    "kind": "burial",
+    "precision": "locality",
+    "checked": "2026-12-17"
+  },
+  {
+    "id": 699,
+    "lat": 53.234,
+    "lon": -0.536,
+    "ru": "Линкольн, Великобритания",
+    "en": "Lincoln, United Kingdom",
+    "source": "https://en.wikipedia.org/wiki/Katherine_Swynford",
+    "kind": "burial",
+    "precision": "locality",
+    "checked": "2026-12-17"
+  },
+  {
+    "id": 700,
+    "lat": 52.0,
+    "lon": 19.0,
+    "ru": "Польша (происхождение)",
+    "en": "Poland (origin)",
+    "source": "https://en.wikipedia.org/wiki/Richeza_of_Poland,_Queen_of_Hungary",
+    "kind": "origin",
+    "precision": "country",
+    "checked": "2026-12-17"
+  },
+  {
+    "id": 701,
+    "lat": 52.0,
+    "lon": 19.0,
+    "ru": "Польша (место рождения, приблизительно)",
+    "en": "Poland (approximate birthplace)",
+    "source": "https://en.wikipedia.org/wiki/G%C3%A9za_I_of_Hungary",
+    "kind": "birth",
+    "precision": "country",
+    "checked": "2026-12-17"
+  },
+  {
+    "id": 702,
+    "lat": 48.006,
+    "lon": 0.199,
+    "ru": "Ле-Ман, Франция",
+    "en": "Le Mans, France",
+    "source": "https://en.wikipedia.org/wiki/Henry_II_of_England",
+    "kind": "birth",
+    "precision": "locality",
+    "checked": "2026-12-17"
+  },
+  {
+    "id": 703,
+    "lat": 51.677,
+    "lon": -4.917,
+    "ru": "Пембрук, Великобритания",
+    "en": "Pembroke, United Kingdom",
+    "source": "https://en.wikipedia.org/wiki/Henry_VII_of_England",
+    "kind": "birth",
+    "precision": "locality",
+    "checked": "2026-12-17"
   }
 ];
 

@@ -177,22 +177,28 @@
   },
   "158": {
     "fields": {
-      "evidenceMethod": "line"
+      "evidenceMethod": "line",
+      "branch": "J1c2c3",
+      "reviewGrade": "B"
     },
-    "noteRu": "Эдуард IV и Ричард III — братья по матери. J1c2c — родительская ветвь J1c2c3. Ричард III исследован непосредственно, Эдуард IV отнесён к линии по общей матери.",
-    "noteEn": "Edward IV and Richard III shared a mother. J1c2c is ancestral to J1c2c3. Richard III was tested directly; Edward IV is assigned through their shared mother.",
+    "noteRu": "J1c2c3 по документированной общей матери с Ричардом III. Личного теста Эдуарда IV нет; перенос субклада по родословной.",
+    "noteEn": "J1c2c3 inferred through his documented shared mother with Richard III; no direct test.",
     "urls": [
-      "https://doi.org/10.1038/ncomms6631"
+      "https://doi.org/10.1038/ncomms6631",
+      "https://doi.org/10.24240/23992964.2017.030102"
     ]
   },
   "252": {
     "fields": {
-      "evidenceMethod": "remains"
+      "evidenceMethod": "remains",
+      "branch": "J1c2c3",
+      "reviewGrade": "A"
     },
-    "noteRu": "Эдуард IV и Ричард III — братья по матери. J1c2c — родительская ветвь J1c2c3. Ричард III исследован непосредственно, Эдуард IV отнесён к линии по общей матери.",
-    "noteEn": "Edward IV and Richard III shared a mother. J1c2c is ancestral to J1c2c3. Richard III was tested directly; Edward IV is assigned through their shared mother.",
+    "noteRu": "J1c2c3 по анализу останков и последующему уточнению филогении (Logan и Brinkman, 2017).",
+    "noteEn": "J1c2c3 from analysis of remains and subsequent phylogenetic refinement (Logan and Brinkman, 2017).",
     "urls": [
-      "https://doi.org/10.1038/ncomms6631"
+      "https://doi.org/10.1038/ncomms6631",
+      "https://doi.org/10.24240/23992964.2017.030102"
     ]
   },
   "25": {
@@ -848,6 +854,22 @@
       "https://www.yfull.com/mtree/U3b3c1/",
       "https://doi.org/10.1038/s41467-026-71457-1",
       "https://forum.molgen.org/index.php?topic=2474.60"
+    ]
+  },
+  "666": {
+    "fields": {
+      "branch": "N1b1",
+      "candidateBranch": null,
+      "reviewGrade": "C",
+      "evidenceMethod": "reported",
+      "excludeFromKin": true,
+      "method": "HVR sequencing of hair attributed to Eva Braun"
+    },
+    "noteRu": "Channel 4 (2014) сообщает N1b1 по волосам с расчёски. Принадлежность волос самой Еве Браун не доказана.",
+    "noteEn": "Channel 4 (2014) reports N1b1 from hair attributed to Eva Braun; ownership of the hair remains unverified.",
+    "urls": [
+      "https://www.channel4.com/press/news/does-dna-eva-brauns-hairbrush-prove-hitler-married-jew",
+      "https://forum.molgen.org/index.php/topic,7254.0.html"
     ]
   }
 }

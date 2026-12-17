@@ -1,12 +1,11 @@
-import {normalize,suggestions} from "./lookup.js";
 import {cardSource} from './card-sources.js';
 const people=window.HAPLO_DISPLAY_RECORDS||[], translations=window.HAPLO_TRANSLATIONS||{};
 const view=new URLSearchParams(location.search).get('view');
 const mapMode=view==='map';
 // Keep old collection bookmarks working by showing the people catalog.
 if(view==='collections'){const url=new URL(location.href);url.searchParams.delete('view');history.replaceState(null,'',url);}
-import {places} from './map-places.js?v=coverage-1';
-import {birthYear,groupKey,groupColor,countryKey,countryName,matchesMap,clusterPoints,mapDnaMode,clusterGroups,mapYears,formatMapYear} from './map-core.js?v=coverage-1';
+import {places} from './map-places.js?v=molgen-17';
+import {birthYear,groupKey,groupColor,countryKey,countryName,matchesMap,clusterPoints,mapDnaMode,clusterGroups,mapYears,formatMapYear} from './map-core.js?v=molgen-17';
 const labels={ru:{home:'Главная',mine:'Моя линия',tree:'Древо',people:'Персоны',map:'Карта',all:'Все известные личности',science:'Учёные',russia:'Россия и российская история',politics:'Политики',arts:'Творческие люди',history:'Исторические личности',other:'Другие',title:'Коллекции персон',mapTitle:'Карта известных людей',intro:'Найдите персону по профессии, имени или генетической ветви.',mapIntro:'Места рождения, находок и другие связи с местностью. Координаты приблизительные. Нажмите на метку, чтобы увидеть записи.',note:'Коллекции предварительно составлены по описаниям каталога; одна персона может входить в несколько коллекций. Одна персона может иметь две записи (Y-ДНК и мтДНК). Числа отражают состав каталога, а не частоту гаплогрупп в населении. † — предикция или спорная атрибуция; * — дочерняя ветвь не установлена в источнике.',mapNote:'Место находки не указывает на место рождения.',search:'Имя или субклад',source:'Источник места',empty:'Нет записей по фильтру',count:'Записей',fallback:'Карта недоступна, смотрите список мест.'},en:{home:'Home',mine:'My lineage',tree:'Tree',people:'People',map:'Map',all:'All notable people',science:'Scientists',russia:'Russia and Russian history',politics:'Politicians',arts:'Arts and culture',history:'Historical figures',other:'Other',title:'People collections',mapTitle:'Notable people map',intro:'Explore by occupation, name or genetic branch.',mapIntro:'Birthplaces, findspots and other geographic ties. Coordinates are approximate. Select a marker for details.',note:'Preliminary collections based on catalog descriptions; people can belong to several collections. A person may have two records (Y-DNA and mtDNA). Counts describe the catalog, not population frequencies. † — prediction or disputed attribution; * — no downstream branch established in the source.',mapNote:'A findspot does not establish a birthplace.',search:'Name or subclade',source:'Location source',empty:'No matching records',count:'Records',fallback:'Map unavailable; see the list of places.'}};
 let lang=localStorage.getItem('haplo-lang')==='en'?'en':'ru',category=(['science','russia','politics','arts','history','other'].includes(new URLSearchParams(location.search).get('category'))?new URLSearchParams(location.search).get('category'):'all'),map,layer,initialMap=true,visibleRows=[];
 const locById=new Map(places.map(x=>[x.id,x]));
@@ -225,32 +224,17 @@ function portrait(p,v){
 
 function noHits(){
  const box=el('div');box.id='no-hits';box.setAttribute('role','status');
- box.style.cssText='display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:16px 0';
  const reset=el('button',bilingual('Сбросить поиск и фильтры','Clear search and filters'));reset.type='button';
  reset.onclick=()=>{(mapMode?$('map-reset'):controls.querySelector('button')).click();$('filter').focus()};
  box.append(el('p',bilingual('Попробуйте указать только фамилию или убрать часть фильтров.','Try a surname alone or remove some filters.')),reset);
- const raw=$('filter').value.trim();
- const names=people.flatMap(p=>[translations.ru[p.id]?.name,translations.en[p.id]?.name]).filter(Boolean);
- for(const name of suggestions(raw,names)){
-  const b=el('button',bilingual('Возможно, ','Did you mean ')+name+'?');b.type='button';
-  b.onclick=()=>{$('filter').value=name;render()};box.append(b);
- }
- const marker=/^[a-zа-я][a-zа-я0-9 ‑–—-]{1,39}$/i.test(raw)&&/\d/.test(raw);
- if(marker){
-  box.append(el('p',bilingual('В каталоге может не быть точного обозначения. Проверьте общую ветвь в разделе «Моя линия».','Try looking up a shared branch in My lineage.')));
-  const line=el('a',bilingual('Найти общую ветвь →','Find a shared branch →'));
-  const type=(mapMode?mapDna:$('dna').value)==='MT'?'mt':'y';
-  line.href='cousins.html?type='+type+'#input='+encodeURIComponent(raw);box.append(line);
- }
- const tree=el('a',bilingual('Открыть древо →','Open tree →'));tree.href='tree.html';tree.style.marginInlineStart='12px';box.append(tree);
  $('count').after(box);
 }
 function render(){setupFilters();const t=labels[lang],m=mapCopy[lang];document.documentElement.lang=lang;document.querySelectorAll('[data-t]').forEach(n=>n.textContent=t[n.dataset.t]);$('switch-lang').textContent=lang==='ru'?'EN':'RU';$('page-title').textContent=mapMode?t.mapTitle:(lang==='ru'?'Известные личности':'Notable people');$('intro').textContent=mapMode?t.mapIntro:t.intro;$('filter').placeholder=t.search;$('note').textContent=mapMode?'':t.note;$('map-note').textContent=t.mapNote+(lang==='ru'?' Границы указаны по современной карте. Число на метке показывает, сколько ДНК-записей объединено в этой точке.':' Countries reflect present-day geography. Marker counts are DNA records, not unique people.');
  $('categories').replaceChildren();for(const k of ['all','science','russia','politics','arts','history','other']){const b=el('button',t[k]);b.type='button';b.setAttribute('aria-pressed',String(category===k));b.onclick=()=>{category=k;render()};$('categories').append(b)}
  mapControls();
  document.getElementById('no-hits')?.remove();
- const q=normalize($('filter').value),dna=mapMode?mapDna:$('dna').value;
- let rows=people.filter(p=>(!dna||dna==='ALL'||p.type===dna)&&(category==='all'||tags(p).includes(category))&&[p.name,p.branch,...(paths[p.id]||[]),p.knownFor,translations.ru[p.id]?.knownFor,p.candidateBranch,window.HAPLO_SUBCLADE_LABEL(p,lang),p.group,translations.ru?.[p.id]?.name,translations.en?.[p.id]?.name].some(s=>normalize(s).includes(q)));
+ const q=$('filter').value.toLowerCase().trim(),dna=mapMode?mapDna:$('dna').value;
+ let rows=people.filter(p=>(!dna||dna==='ALL'||p.type===dna)&&(category==='all'||tags(p).includes(category))&&[p.name,p.branch,...(paths[p.id]||[]),p.knownFor,translations.ru[p.id]?.knownFor,p.candidateBranch,window.HAPLO_SUBCLADE_LABEL(p,lang),p.group,translations.ru?.[p.id]?.name,translations.en?.[p.id]?.name].some(s=>String(s||'').toLowerCase().includes(q)));
  if(!mapMode)rows=refine(rows);
  $('map-panel').hidden=!mapMode;$('grid').hidden=mapMode;$('grid').replaceChildren();$('places').replaceChildren();$('unmapped-places').replaceChildren();$('unmapped-section').hidden=true;
  if(mapMode){

@@ -81,3 +81,20 @@ labels["G-FTC6004"]="G-Y346578 (G-FTC6004)";
 for (const id of [508, 509, 510, 511, 512, 513, 514, 515, 516, 517, 518, 519, 520, 521, 523, 524, 525, 526, 527, 528, 529, 530, 531, 532, 533, 681]) paths[id]=["RSRS", "L1'2'3'4'5'6'7", "L2'3'4'5'6'7", "L2'3'4'6", "L3'4'6", "L3'4", "L3", "N", "R", "U", "U2'3'4'7'8'9", "U3", "U3b", "U3b3", "U3b3c", "U3b3c1"];
 
 for (const id of [682,683,684,685]) paths[id]=paths[681].slice();
+
+// Molgen review, 2026-12-17. Use the existing tree backbone; the F1b1-a3a2a
+// extension follows Malyarchuk et al., Fig. 2 (PMC12457712).
+const mtF=paths[144].slice(0,paths[144].indexOf('R')+1).concat('R9','F','F1');
+paths[686]=mtF.concat('F1d');
+paths[687]=paths[487].slice(0,paths[487].indexOf('H1')+1).concat('H1u','H1u2');
+for(const id of [688,689])paths[id]=paths[99].slice(0,paths[99].indexOf('R-ARP11')+1);
+for(const id of [690,694])paths[id]=paths[165].slice();
+for(const id of [691,692])paths[id]=mtF.concat('F1-T16189C!','F1b','F1b1','F1b1-a3a','F1b1-a3a2a');
+paths[693]=paths[169].slice();
+paths[695]=paths[207].slice(0,paths[207].indexOf("X1'2'3")+1).concat('X2','X2b','X2b+226C','X2b11');
+paths[696]=paths[253].slice();
+for(const id of [158,697,698,699])paths[id]=paths[252].slice();
+for(const id of [700,701])paths[id]=paths[687].slice();
+for(const id of [702,703])paths[id]=paths[681].slice(0,paths[681].indexOf('U')+1).concat('U5');
+paths[666]=paths[155].slice(0,paths[155].indexOf('N1')+1).concat('N1b1');
+delete tentativePaths[666];

@@ -3,7 +3,7 @@ import {distribution,distributionHTML} from './distribution.js';
 import {cardSource} from './card-sources.js';
 import {showMatchCard} from './match-share.js?v=1';
 import {loadTree,nodeAge,exactMatches,variantChoices} from './ftdnastat-tree.js?v=snp17';
-import {snpFromInput,exactClade,parseCladePage,findCatalogKin,findBroadYKin,findMtKin,mtClade,displayLineage} from './cousins-core.js?v=snp17';
+import {snpFromInput,exactClade,parseCladePage,findCatalogKin,findBroadYKin,findMtKin,mtClade,displayLineage} from './cousins-core.js?v=molgen-17';
 
 import {validAge,timelineGroups,ageInfo,lookupSnapshot,historicalYear,historyDate,historicalScale,lookupCatalogPath} from './timeline-core.js?v=era-2';
 import {places} from './map-places.js';

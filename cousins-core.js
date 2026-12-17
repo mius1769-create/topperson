@@ -79,7 +79,7 @@ export function findCatalogKin(people,userSnp,path,kinPaths={},maxSharedYears=50
 
 export function mtClade(value){
  const token=String(value||'').toUpperCase().replace(/^MT-?/,'').trim().split(/[\s(>/*]/)[0];
- return /^[A-Z]{1,3}[0-9A-Z]*$/.test(token)?token:null;
+ return /^[A-Z]{1,3}[0-9A-Z]*(?:-[A-Z0-9]+)*$/.test(token)?token:null;
 }
 
 export function findMtKin(people,input){

@@ -1058,5 +1058,769 @@
       ],
       "source": "https://royal.myorigins.org/p/Princess_Alexandra_of_Saxe-Altenburg/3/"
     }
+  },
+  {
+    "person": {
+      "id": 686,
+      "name": "Empress Ashina",
+      "years": "551–582",
+      "knownFor": "Empress of Northern Zhou, daughter of Muqan Qaghan",
+      "type": "MT",
+      "group": "F",
+      "branch": "F1d",
+      "method": "Ancient DNA sequenced from her remains; Yang et al. (2023) report F1d.",
+      "sample": "",
+      "status": "Source-reviewed",
+      "reviewGrade": "A",
+      "evidenceMethod": "remains",
+      "source": "Yang et al. (2023)",
+      "urls": [
+        "https://doi.org/10.1111/jse.12938",
+        "https://forum.molgen.org/index.php/topic,15019.0.html"
+      ],
+      "contextRu": "Исследование древней ДНК останков. Yang и соавторы (2023) установили F1d.",
+      "contextEn": "Ancient DNA sequenced from her remains; Yang et al. (2023) report F1d.",
+      "treeUrl": "https://www.yfull.com/mtree/F1d/"
+    },
+    "translation": {
+      "name": "Императрица Ашина",
+      "knownFor": "Императрица Северной Чжоу, дочь Мукан-кагана",
+      "method": "Исследование древней ДНК останков. Yang и соавторы (2023) установили F1d.",
+      "sample": "",
+      "status": "Проверено по источнику"
+    },
+    "biography": {
+      "ru": [
+        "Императрица Северной Чжоу, дочь Мукан-кагана.",
+        "Исследование древней ДНК останков. Yang и соавторы (2023) установили F1d."
+      ],
+      "en": [
+        "Empress of Northern Zhou, daughter of Muqan Qaghan.",
+        "Ancient DNA sequenced from her remains; Yang et al. (2023) report F1d."
+      ],
+      "source": "https://doi.org/10.1111/jse.12938"
+    }
+  },
+  {
+    "person": {
+      "id": 687,
+      "name": "Ladislaus I of Hungary",
+      "years": "c. 1046–1095",
+      "knownFor": "King of Hungary",
+      "type": "MT",
+      "group": "H",
+      "branch": "H1u2",
+      "method": "Ancient DNA from the skull relic; Varga et al. (2023), mitochondrial lineage H1u2.",
+      "sample": "SZTL",
+      "status": "Source-reviewed",
+      "reviewGrade": "A",
+      "evidenceMethod": "remains",
+      "source": "Varga et al.; Molgen",
+      "urls": [
+        "https://doi.org/10.1016/j.jgg.2022.06.008",
+        "https://forum.molgen.org/index.php/topic,17044.0.html",
+        "https://www.valaszonline.hu/2026/11/17/ismeretlen-szent-laszlo-ereklye-mezokovesd-plebaniai-archeogenomikai-kutatointezet/"
+      ],
+      "contextRu": "Древняя ДНК из реликвии черепа; исследование Varga и соавторов (2023), материнская линия H1u2.",
+      "contextEn": "Ancient DNA from the skull relic; Varga et al. (2023), mitochondrial lineage H1u2.",
+      "treeUrl": "https://www.yfull.com/mtree/H1u2/"
+    },
+    "translation": {
+      "name": "Ласло I Святой",
+      "knownFor": "Король Венгрии",
+      "method": "Древняя ДНК из реликвии черепа; исследование Varga и соавторов (2023), материнская линия H1u2.",
+      "sample": "SZTL",
+      "status": "Проверено по источнику"
+    },
+    "biography": {
+      "ru": [
+        "Король Венгрии.",
+        "Древняя ДНК из реликвии черепа; исследование Varga и соавторов (2023), материнская линия H1u2."
+      ],
+      "en": [
+        "King of Hungary.",
+        "Ancient DNA from the skull relic; Varga et al. (2023), mitochondrial lineage H1u2."
+      ],
+      "source": "https://doi.org/10.1016/j.jgg.2022.06.008"
+    }
+  },
+  {
+    "person": {
+      "id": 688,
+      "name": "Ladislaus I of Hungary",
+      "years": "c. 1046–1095",
+      "knownFor": "King of Hungary",
+      "type": "Y",
+      "group": "R1a",
+      "branch": "R-ARP11",
+      "method": "Ancient DNA from the skull relic; 2026 study Table 1 places SZTL at R-ARP11.",
+      "sample": "SZTL",
+      "status": "Source-reviewed",
+      "reviewGrade": "A",
+      "evidenceMethod": "remains",
+      "source": "Arpad dynasty genetic identification (2026)",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13276751/",
+        "https://doi.org/10.1016/j.jgg.2022.06.008"
+      ],
+      "contextRu": "Древняя ДНК реликвии черепа. Таблица 1 исследования 2026 года: SZTL положителен по ARP11 и отрицателен по ARP10.",
+      "contextEn": "Ancient DNA from the skull relic; 2026 study Table 1 places SZTL at R-ARP11."
+    },
+    "translation": {
+      "name": "Ласло I Святой",
+      "knownFor": "Король Венгрии",
+      "method": "Древняя ДНК реликвии черепа. Таблица 1 исследования 2026 года: SZTL положителен по ARP11 и отрицателен по ARP10.",
+      "sample": "SZTL",
+      "status": "Проверено по источнику"
+    },
+    "biography": {
+      "ru": [
+        "Король Венгрии.",
+        "Древняя ДНК реликвии черепа. Таблица 1 исследования 2026 года: SZTL положителен по ARP11 и отрицателен по ARP10."
+      ],
+      "en": [
+        "King of Hungary.",
+        "Ancient DNA from the skull relic; 2026 study Table 1 places SZTL at R-ARP11."
+      ],
+      "source": "https://doi.org/10.1016/j.jgg.2022.06.008"
+    }
+  },
+  {
+    "person": {
+      "id": 689,
+      "name": "Béla II of Hungary",
+      "years": "c. 1108–1141",
+      "knownFor": "King of Hungary",
+      "type": "Y",
+      "group": "R1a",
+      "branch": "R-ARP11",
+      "method": "Ancient DNA and kinship identification of SZKB277; Table 1 reports ARP11 derived and ARP10 ancestral.",
+      "sample": "SZKB277",
+      "status": "Source-reviewed",
+      "reviewGrade": "A",
+      "evidenceMethod": "remains",
+      "source": "Arpad dynasty genetic identification (2026)",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13276751/"
+      ],
+      "contextRu": "Идентификация останков SZKB277 по генетическому родству. Таблица 1: ARP11 производный, ARP10 предковый.",
+      "contextEn": "Ancient DNA and kinship identification of SZKB277; Table 1 reports ARP11 derived and ARP10 ancestral."
+    },
+    "translation": {
+      "name": "Бела II Слепой",
+      "knownFor": "Король Венгрии",
+      "method": "Идентификация останков SZKB277 по генетическому родству. Таблица 1: ARP11 производный, ARP10 предковый.",
+      "sample": "SZKB277",
+      "status": "Проверено по источнику"
+    },
+    "biography": {
+      "ru": [
+        "Король Венгрии.",
+        "Идентификация останков SZKB277 по генетическому родству. Таблица 1: ARP11 производный, ARP10 предковый."
+      ],
+      "en": [
+        "King of Hungary.",
+        "Ancient DNA and kinship identification of SZKB277; Table 1 reports ARP11 derived and ARP10 ancestral."
+      ],
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13276751/"
+    }
+  },
+  {
+    "person": {
+      "id": 690,
+      "name": "Amy Harmon",
+      "years": "b. 1968",
+      "knownFor": "American journalist, Pulitzer Prize winner",
+      "type": "MT",
+      "group": "K",
+      "branch": "K2a2a",
+      "method": "Personal cheek-swab test described by Harmon in The New York Times, 22 January 2006.",
+      "sample": "",
+      "status": "Source-reviewed",
+      "reviewGrade": "A",
+      "evidenceMethod": "personal",
+      "source": "Amy Harmon (2006)",
+      "urls": [
+        "https://www.csueastbay.edu/museum/files/docs/exhibit/dna/dna-love-you-k2a2a.pdf",
+        "https://forum.molgen.org/index.php/topic,15454.0.html"
+      ],
+      "contextRu": "Личный тест буккального эпителия, результат опубликован самой Хармон в New York Times 22 января 2006 года.",
+      "contextEn": "Personal cheek-swab test described by Harmon in The New York Times, 22 January 2006.",
+      "treeUrl": "https://www.yfull.com/mtree/K2a2a/"
+    },
+    "translation": {
+      "name": "Эми Хармон",
+      "knownFor": "Американская журналистка, лауреат Пулитцеровской премии",
+      "method": "Личный тест буккального эпителия, результат опубликован самой Хармон в New York Times 22 января 2006 года.",
+      "sample": "",
+      "status": "Проверено по источнику"
+    },
+    "biography": {
+      "ru": [
+        "Американская журналистка, лауреат Пулитцеровской премии.",
+        "Личный тест буккального эпителия, результат опубликован самой Хармон в New York Times 22 января 2006 года."
+      ],
+      "en": [
+        "American journalist, Pulitzer Prize winner.",
+        "Personal cheek-swab test described by Harmon in The New York Times, 22 January 2006."
+      ],
+      "source": "https://www.pulitzer.org/winners/amy-harmon"
+    }
+  },
+  {
+    "person": {
+      "id": 691,
+      "name": "Dmitry Alexandrovich",
+      "years": "c. 1250–1294",
+      "knownFor": "Prince of Vladimir, son of Alexander Nevsky",
+      "type": "MT",
+      "group": "F",
+      "branch": "F1b1-a3a2a",
+      "method": "NEV2.3 remains provisionally identified as Dmitry; F1b1 in the original study, refined to F1b1-a3a2a in Malyarchuk et al., Fig. 2.",
+      "sample": "NEV2.3",
+      "status": "Attribution needs verification",
+      "reviewGrade": "C",
+      "evidenceMethod": "direct",
+      "source": "Acta Naturae; Malyarchuk et al.",
+      "urls": [
+        "https://journals.rcsi.science/2075-8251/article/view/253489",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12457712/",
+        "https://forum.molgen.org/index.php/topic,15019.0.html"
+      ],
+      "contextRu": "Образец NEV2.3 предположительно принадлежит князю. Первичная статья указала F1b1; схема 2 в работе Малярчука и соавторов уточняет F1b1-a3a2a. Идентификация останков вероятная.",
+      "contextEn": "NEV2.3 remains provisionally identified as Dmitry; F1b1 in the original study, refined to F1b1-a3a2a in Malyarchuk et al., Fig. 2.",
+      "treeUrl": "https://www.yfull.com/mtree/F1b1-a3a2a/"
+    },
+    "translation": {
+      "name": "Дмитрий Александрович",
+      "knownFor": "Великий князь Владимирский, сын Александра Невского",
+      "method": "Образец NEV2.3 предположительно принадлежит князю. Первичная статья указала F1b1; схема 2 в работе Малярчука и соавторов уточняет F1b1-a3a2a. Идентификация останков вероятная.",
+      "sample": "NEV2.3",
+      "status": "Требуется проверка атрибуции"
+    },
+    "biography": {
+      "ru": [
+        "Великий князь Владимирский, сын Александра Невского.",
+        "Образец NEV2.3 предположительно принадлежит князю. Первичная статья указала F1b1; схема 2 в работе Малярчука и соавторов уточняет F1b1-a3a2a. Идентификация останков вероятная."
+      ],
+      "en": [
+        "Prince of Vladimir, son of Alexander Nevsky.",
+        "NEV2.3 remains provisionally identified as Dmitry; F1b1 in the original study, refined to F1b1-a3a2a in Malyarchuk et al., Fig. 2."
+      ],
+      "source": "https://journals.rcsi.science/2075-8251/article/view/253489"
+    }
+  },
+  {
+    "person": {
+      "id": 692,
+      "name": "Alexandra Bryachislavna",
+      "years": "13th century",
+      "knownFor": "Princess, wife of Alexander Nevsky",
+      "type": "MT",
+      "group": "F",
+      "branch": "F1b1-a3a2a",
+      "method": "Maternal reconstruction from the NEV2.3 sample attributed to her son; no direct test of the princess.",
+      "sample": "",
+      "status": "Attribution needs verification",
+      "reviewGrade": "C",
+      "evidenceMethod": "line",
+      "source": "Malyarchuk et al.; Molgen",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12457712/",
+        "https://journals.rcsi.science/2075-8251/article/view/253489",
+        "https://forum.molgen.org/index.php/topic,15019.0.html"
+      ],
+      "contextRu": "Реконструкция материнской линии по образцу NEV2.3, предположительно принадлежащему её сыну Дмитрию Александровичу. Личного теста княгини нет.",
+      "contextEn": "Maternal reconstruction from the NEV2.3 sample attributed to her son; no direct test of the princess.",
+      "treeUrl": "https://www.yfull.com/mtree/F1b1-a3a2a/"
+    },
+    "translation": {
+      "name": "Александра Брячиславна",
+      "knownFor": "Княгиня, супруга Александра Невского",
+      "method": "Реконструкция материнской линии по образцу NEV2.3, предположительно принадлежащему её сыну Дмитрию Александровичу. Личного теста княгини нет.",
+      "sample": "",
+      "status": "Требуется проверка атрибуции"
+    },
+    "biography": {
+      "ru": [
+        "Княгиня, супруга Александра Невского.",
+        "Реконструкция материнской линии по образцу NEV2.3, предположительно принадлежащему её сыну Дмитрию Александровичу. Личного теста княгини нет."
+      ],
+      "en": [
+        "Princess, wife of Alexander Nevsky.",
+        "Maternal reconstruction from the NEV2.3 sample attributed to her son; no direct test of the princess."
+      ],
+      "source": "https://land.lib33.ru/site/publication/4348"
+    }
+  },
+  {
+    "person": {
+      "id": 693,
+      "name": "Mayim Bialik",
+      "years": "b. 1975",
+      "knownFor": "American actress and neuroscientist",
+      "type": "MT",
+      "group": "K",
+      "branch": "K1a9",
+      "method": "Personal testing reported in Moment Magazine; exact K1a9 designation is reported on Molgen and has not been independently checked in the original results image.",
+      "sample": "",
+      "status": "Attribution needs verification",
+      "reviewGrade": "C",
+      "evidenceMethod": "personal",
+      "source": "Moment Magazine; Molgen",
+      "urls": [
+        "https://momentmag.com/the-moment-magazine-great-dna-experiment/",
+        "https://forum.molgen.org/index.php/topic,15454.0.html",
+        "https://groknation.com/video/my-dna-results-revealed-23andme/"
+      ],
+      "contextRu": "Личное тестирование в проекте Moment Magazine. Субклад K1a9 сообщён на Molgen; оригинальное изображение результата независимо не проверено.",
+      "contextEn": "Personal testing reported in Moment Magazine; exact K1a9 designation is reported on Molgen and has not been independently checked in the original results image.",
+      "treeUrl": "https://www.yfull.com/mtree/K1a9/"
+    },
+    "translation": {
+      "name": "Майим Бялик",
+      "knownFor": "Американская актриса и нейробиолог",
+      "method": "Личное тестирование в проекте Moment Magazine. Субклад K1a9 сообщён на Molgen; оригинальное изображение результата независимо не проверено.",
+      "sample": "",
+      "status": "Требуется проверка атрибуции"
+    },
+    "biography": {
+      "ru": [
+        "Американская актриса и нейробиолог.",
+        "Личное тестирование в проекте Moment Magazine. Субклад K1a9 сообщён на Molgen; оригинальное изображение результата независимо не проверено."
+      ],
+      "en": [
+        "American actress and neuroscientist.",
+        "Personal testing reported in Moment Magazine; exact K1a9 designation is reported on Molgen and has not been independently checked in the original results image."
+      ],
+      "source": "https://www.televisionacademy.com/bios/mayim-bialik"
+    }
+  },
+  {
+    "person": {
+      "id": 694,
+      "name": "Nadine Epstein",
+      "years": "b. 1956",
+      "knownFor": "Journalist and editor-in-chief of Moment Magazine",
+      "type": "MT",
+      "group": "K",
+      "branch": "K2a2a",
+      "method": "Personal testing in Moment Magazine; exact K2a2a designation reported on Molgen; original results image not independently checked.",
+      "sample": "",
+      "status": "Attribution needs verification",
+      "reviewGrade": "C",
+      "evidenceMethod": "personal",
+      "source": "Moment Magazine; Molgen",
+      "urls": [
+        "https://momentmag.com/the-moment-magazine-great-dna-experiment/",
+        "https://forum.molgen.org/index.php/topic,15454.0.html"
+      ],
+      "contextRu": "Личное тестирование в проекте Moment Magazine. Субклад K2a2a сообщён на Molgen; оригинальное изображение результата независимо не проверено.",
+      "contextEn": "Personal testing in Moment Magazine; exact K2a2a designation reported on Molgen; original results image not independently checked.",
+      "treeUrl": "https://www.yfull.com/mtree/K2a2a/"
+    },
+    "translation": {
+      "name": "Надин Эпштейн",
+      "knownFor": "Журналистка и главный редактор Moment Magazine",
+      "method": "Личное тестирование в проекте Moment Magazine. Субклад K2a2a сообщён на Molgen; оригинальное изображение результата независимо не проверено.",
+      "sample": "",
+      "status": "Требуется проверка атрибуции"
+    },
+    "biography": {
+      "ru": [
+        "Журналистка и главный редактор Moment Magazine.",
+        "Личное тестирование в проекте Moment Magazine. Субклад K2a2a сообщён на Molgen; оригинальное изображение результата независимо не проверено."
+      ],
+      "en": [
+        "Journalist and editor-in-chief of Moment Magazine.",
+        "Personal testing in Moment Magazine; exact K2a2a designation reported on Molgen; original results image not independently checked."
+      ],
+      "source": "https://en.wikipedia.org/wiki/Nadine_Epstein"
+    }
+  },
+  {
+    "person": {
+      "id": 695,
+      "name": "Marie Leszczyńska",
+      "years": "1703–1768",
+      "knownFor": "Queen of France, wife of Louis XV",
+      "type": "MT",
+      "group": "X",
+      "branch": "X2b11",
+      "method": "Forum report of a matrilineal descendant test; the pedigree and test report were not independently verified.",
+      "sample": "",
+      "status": "Attribution needs verification",
+      "reviewGrade": "C",
+      "evidenceMethod": "maternal",
+      "source": "Molgen",
+      "urls": [
+        "https://forum.molgen.org/index.php/topic,13835.0.html"
+      ],
+      "contextRu": "Сообщение форума о тесте потомка по прямой женской линии. Документальная цепочка и протокол независимо не проверены.",
+      "contextEn": "Forum report of a matrilineal descendant test; the pedigree and test report were not independently verified.",
+      "excludeFromKin": true,
+      "treeUrl": "https://www.yfull.com/mtree/X2b11/"
+    },
+    "translation": {
+      "name": "Мария Лещинская",
+      "knownFor": "Королева Франции, супруга Людовика XV",
+      "method": "Сообщение форума о тесте потомка по прямой женской линии. Документальная цепочка и протокол независимо не проверены.",
+      "sample": "",
+      "status": "Требуется проверка атрибуции"
+    },
+    "biography": {
+      "ru": [
+        "Королева Франции, супруга Людовика XV.",
+        "Сообщение форума о тесте потомка по прямой женской линии. Документальная цепочка и протокол независимо не проверены."
+      ],
+      "en": [
+        "Queen of France, wife of Louis XV.",
+        "Forum report of a matrilineal descendant test; the pedigree and test report were not independently verified."
+      ],
+      "source": "https://en.wikipedia.org/wiki/Marie_Leszczy%C5%84ska"
+    }
+  },
+  {
+    "person": {
+      "id": 696,
+      "name": "Alexander Burdonsky",
+      "years": "1941–2017",
+      "knownFor": "Russian theatre director, son of Galina Burdonskaya",
+      "type": "MT",
+      "group": "J",
+      "branch": "J",
+      "method": "Personal result reported on Molgen; no independently checked test record.",
+      "sample": "",
+      "status": "Attribution needs verification",
+      "reviewGrade": "C",
+      "evidenceMethod": "personal",
+      "source": "Molgen",
+      "urls": [
+        "https://forum.molgen.org/index.php/topic,5323.0.html"
+      ],
+      "contextRu": "На Molgen сообщён результат личного теста. Независимо проверенный протокол отсутствует.",
+      "contextEn": "Personal result reported on Molgen; no independently checked test record.",
+      "excludeFromKin": true
+    },
+    "translation": {
+      "name": "Александр Бурдонский",
+      "knownFor": "Российский театральный режиссёр, сын Галины Бурдонской",
+      "method": "На Molgen сообщён результат личного теста. Независимо проверенный протокол отсутствует.",
+      "sample": "",
+      "status": "Требуется проверка атрибуции"
+    },
+    "biography": {
+      "ru": [
+        "Российский театральный режиссёр, сын Галины Бурдонской.",
+        "На Molgen сообщён результат личного теста. Независимо проверенный протокол отсутствует."
+      ],
+      "en": [
+        "Russian theatre director, son of Galina Burdonskaya.",
+        "Personal result reported on Molgen; no independently checked test record."
+      ],
+      "source": "https://en.wikipedia.org/wiki/Alexander_Burdonsky"
+    }
+  },
+  {
+    "person": {
+      "id": 697,
+      "name": "Cecily Neville",
+      "years": "1415–1495",
+      "knownFor": "Duchess of York, mother of Edward IV and Richard III",
+      "type": "MT",
+      "group": "J",
+      "branch": "J1c2c3",
+      "method": "Maternal-line pedigree to directly tested Richard III; inferred at the documented lineage resolution. No personal DNA test.",
+      "sample": "",
+      "status": "Source-reviewed",
+      "reviewGrade": "B",
+      "evidenceMethod": "line",
+      "source": "Richard III DNA study; genealogy",
+      "urls": [
+        "https://doi.org/10.24240/23992964.2017.030102",
+        "https://doi.org/10.1038/ncomms6631",
+        "https://forum.molgen.org/index.php/topic,5323.0.html",
+        "https://en.wikipedia.org/wiki/Cecily_Neville,_Duchess_of_York"
+      ],
+      "contextRu": "Реконструкция по документированной материнской линии Ричарда III. Личного анализа нет; субклад перенесён с учётом возможных индивидуальных последующих мутаций.",
+      "contextEn": "Maternal-line pedigree to directly tested Richard III; inferred at the documented lineage resolution. No personal DNA test.",
+      "treeUrl": "https://www.yfull.com/mtree/J1c2c3/"
+    },
+    "translation": {
+      "name": "Сесилия Невилл",
+      "knownFor": "Герцогиня Йоркская, мать Эдуарда IV и Ричарда III",
+      "method": "Реконструкция по документированной материнской линии Ричарда III. Личного анализа нет; субклад перенесён с учётом возможных индивидуальных последующих мутаций.",
+      "sample": "",
+      "status": "Проверено по источнику"
+    },
+    "biography": {
+      "ru": [
+        "Герцогиня Йоркская, мать Эдуарда IV и Ричарда III.",
+        "Реконструкция по документированной материнской линии Ричарда III. Личного анализа нет; субклад перенесён с учётом возможных индивидуальных последующих мутаций."
+      ],
+      "en": [
+        "Duchess of York, mother of Edward IV and Richard III.",
+        "Maternal-line pedigree to directly tested Richard III; inferred at the documented lineage resolution. No personal DNA test."
+      ],
+      "source": "https://en.wikipedia.org/wiki/Cecily_Neville,_Duchess_of_York"
+    }
+  },
+  {
+    "person": {
+      "id": 698,
+      "name": "Joan Beaufort",
+      "years": "c. 1379–1440",
+      "knownFor": "Countess of Westmorland, maternal grandmother of Richard III",
+      "type": "MT",
+      "group": "J",
+      "branch": "J1c2c3",
+      "method": "Maternal-line pedigree to directly tested Richard III; inferred at the documented lineage resolution. No personal DNA test.",
+      "sample": "",
+      "status": "Source-reviewed",
+      "reviewGrade": "B",
+      "evidenceMethod": "line",
+      "source": "Richard III DNA study; genealogy",
+      "urls": [
+        "https://doi.org/10.24240/23992964.2017.030102",
+        "https://doi.org/10.1038/ncomms6631",
+        "https://forum.molgen.org/index.php/topic,5323.0.html",
+        "https://en.wikipedia.org/wiki/Joan_Beaufort,_Countess_of_Westmorland"
+      ],
+      "contextRu": "Реконструкция по документированной материнской линии Ричарда III. Личного анализа нет; субклад перенесён с учётом возможных индивидуальных последующих мутаций.",
+      "contextEn": "Maternal-line pedigree to directly tested Richard III; inferred at the documented lineage resolution. No personal DNA test.",
+      "treeUrl": "https://www.yfull.com/mtree/J1c2c3/"
+    },
+    "translation": {
+      "name": "Джоан Бофорт",
+      "knownFor": "Графиня Уэстморленд, бабушка Ричарда III по матери",
+      "method": "Реконструкция по документированной материнской линии Ричарда III. Личного анализа нет; субклад перенесён с учётом возможных индивидуальных последующих мутаций.",
+      "sample": "",
+      "status": "Проверено по источнику"
+    },
+    "biography": {
+      "ru": [
+        "Графиня Уэстморленд, бабушка Ричарда III по матери.",
+        "Реконструкция по документированной материнской линии Ричарда III. Личного анализа нет; субклад перенесён с учётом возможных индивидуальных последующих мутаций."
+      ],
+      "en": [
+        "Countess of Westmorland, maternal grandmother of Richard III.",
+        "Maternal-line pedigree to directly tested Richard III; inferred at the documented lineage resolution. No personal DNA test."
+      ],
+      "source": "https://en.wikipedia.org/wiki/Joan_Beaufort,_Countess_of_Westmorland"
+    }
+  },
+  {
+    "person": {
+      "id": 699,
+      "name": "Katherine Swynford",
+      "years": "c. 1350–1403",
+      "knownFor": "Duchess of Lancaster, maternal great-grandmother of Richard III",
+      "type": "MT",
+      "group": "J",
+      "branch": "J1c2c3",
+      "method": "Maternal-line pedigree to directly tested Richard III; inferred at the documented lineage resolution. No personal DNA test.",
+      "sample": "",
+      "status": "Source-reviewed",
+      "reviewGrade": "B",
+      "evidenceMethod": "line",
+      "source": "Richard III DNA study; genealogy",
+      "urls": [
+        "https://doi.org/10.24240/23992964.2017.030102",
+        "https://doi.org/10.1038/ncomms6631",
+        "https://forum.molgen.org/index.php/topic,5323.0.html",
+        "https://en.wikipedia.org/wiki/Katherine_Swynford"
+      ],
+      "contextRu": "Реконструкция по документированной материнской линии Ричарда III. Личного анализа нет; субклад перенесён с учётом возможных индивидуальных последующих мутаций.",
+      "contextEn": "Maternal-line pedigree to directly tested Richard III; inferred at the documented lineage resolution. No personal DNA test.",
+      "treeUrl": "https://www.yfull.com/mtree/J1c2c3/"
+    },
+    "translation": {
+      "name": "Екатерина Суинфорд",
+      "knownFor": "Герцогиня Ланкастерская, прабабушка Ричарда III по матери",
+      "method": "Реконструкция по документированной материнской линии Ричарда III. Личного анализа нет; субклад перенесён с учётом возможных индивидуальных последующих мутаций.",
+      "sample": "",
+      "status": "Проверено по источнику"
+    },
+    "biography": {
+      "ru": [
+        "Герцогиня Ланкастерская, прабабушка Ричарда III по матери.",
+        "Реконструкция по документированной материнской линии Ричарда III. Личного анализа нет; субклад перенесён с учётом возможных индивидуальных последующих мутаций."
+      ],
+      "en": [
+        "Duchess of Lancaster, maternal great-grandmother of Richard III.",
+        "Maternal-line pedigree to directly tested Richard III; inferred at the documented lineage resolution. No personal DNA test."
+      ],
+      "source": "https://en.wikipedia.org/wiki/Katherine_Swynford"
+    }
+  },
+  {
+    "person": {
+      "id": 700,
+      "name": "Richeza of Poland",
+      "years": "11th century",
+      "knownFor": "Traditionally identified wife of Béla I and mother of Ladislaus I",
+      "type": "MT",
+      "group": "H",
+      "branch": "H1u2",
+      "method": "Maternal-line reconstruction based on the traditional genealogy and Ladislaus I result; historical attribution of the mother requires caution.",
+      "sample": "",
+      "status": "Attribution needs verification",
+      "reviewGrade": "C",
+      "evidenceMethod": "line",
+      "source": "Varga et al.; genealogy",
+      "urls": [
+        "https://doi.org/10.1016/j.jgg.2022.06.008",
+        "https://forum.molgen.org/index.php/topic,17044.0.html",
+        "https://en.wikipedia.org/wiki/Richeza_of_Poland,_Queen_of_Hungary"
+      ],
+      "contextRu": "Реконструкция по традиционной родословной и результату Ласло I; историческая идентификация матери требует осторожности. Личного теста нет.",
+      "contextEn": "Maternal-line reconstruction based on the traditional genealogy and Ladislaus I result; historical attribution of the mother requires caution.",
+      "excludeFromKin": true,
+      "treeUrl": "https://www.yfull.com/mtree/H1u2/"
+    },
+    "translation": {
+      "name": "Рихеза Польская",
+      "knownFor": "Предполагаемая супруга Белы I и мать Ласло I",
+      "method": "Реконструкция по традиционной родословной и результату Ласло I; историческая идентификация матери требует осторожности. Личного теста нет.",
+      "sample": "",
+      "status": "Требуется проверка атрибуции"
+    },
+    "biography": {
+      "ru": [
+        "Предполагаемая супруга Белы I и мать Ласло I.",
+        "Реконструкция по традиционной родословной и результату Ласло I; историческая идентификация матери требует осторожности. Личного теста нет."
+      ],
+      "en": [
+        "Traditionally identified wife of Béla I and mother of Ladislaus I.",
+        "Maternal-line reconstruction based on the traditional genealogy and Ladislaus I result; historical attribution of the mother requires caution."
+      ],
+      "source": "https://en.wikipedia.org/wiki/Richeza_of_Poland,_Queen_of_Hungary"
+    }
+  },
+  {
+    "person": {
+      "id": 701,
+      "name": "Géza I of Hungary",
+      "years": "c. 1040–1077",
+      "knownFor": "King of Hungary, brother of Ladislaus I",
+      "type": "MT",
+      "group": "H",
+      "branch": "H1u2",
+      "method": "Maternal-line reconstruction based on the traditional genealogy and Ladislaus I result; historical attribution of the mother requires caution.",
+      "sample": "",
+      "status": "Attribution needs verification",
+      "reviewGrade": "C",
+      "evidenceMethod": "line",
+      "source": "Varga et al.; genealogy",
+      "urls": [
+        "https://doi.org/10.1016/j.jgg.2022.06.008",
+        "https://forum.molgen.org/index.php/topic,17044.0.html",
+        "https://en.wikipedia.org/wiki/G%C3%A9za_I_of_Hungary"
+      ],
+      "contextRu": "Реконструкция по традиционной родословной и результату Ласло I; историческая идентификация матери требует осторожности. Личного теста нет.",
+      "contextEn": "Maternal-line reconstruction based on the traditional genealogy and Ladislaus I result; historical attribution of the mother requires caution.",
+      "excludeFromKin": true,
+      "treeUrl": "https://www.yfull.com/mtree/H1u2/"
+    },
+    "translation": {
+      "name": "Геза I",
+      "knownFor": "Король Венгрии, брат Ласло I",
+      "method": "Реконструкция по традиционной родословной и результату Ласло I; историческая идентификация матери требует осторожности. Личного теста нет.",
+      "sample": "",
+      "status": "Требуется проверка атрибуции"
+    },
+    "biography": {
+      "ru": [
+        "Король Венгрии, брат Ласло I.",
+        "Реконструкция по традиционной родословной и результату Ласло I; историческая идентификация матери требует осторожности. Личного теста нет."
+      ],
+      "en": [
+        "King of Hungary, brother of Ladislaus I.",
+        "Maternal-line reconstruction based on the traditional genealogy and Ladislaus I result; historical attribution of the mother requires caution."
+      ],
+      "source": "https://en.wikipedia.org/wiki/G%C3%A9za_I_of_Hungary"
+    }
+  },
+  {
+    "person": {
+      "id": 702,
+      "name": "Henry II of England",
+      "years": "1133–1189",
+      "knownFor": "King of England",
+      "type": "MT",
+      "group": "U",
+      "branch": "U5",
+      "method": "Forum-level candidate from partial HVR1 testing; no independently verified pedigree or original DNA result.",
+      "sample": "",
+      "status": "Attribution needs verification",
+      "reviewGrade": "C",
+      "evidenceMethod": "line",
+      "source": "Molgen",
+      "urls": [
+        "https://forum.molgen.org/index.php/topic,9459.0.html"
+      ],
+      "contextRu": "Кандидат по сообщению форума о частичном тесте HVR1. Родословная и оригинальный результат независимо не проверены; точная ветвь не установлена.",
+      "contextEn": "Forum-level candidate from partial HVR1 testing; no independently verified pedigree or original DNA result.",
+      "excludeFromKin": true
+    },
+    "translation": {
+      "name": "Генрих II Плантагенет",
+      "knownFor": "Король Англии",
+      "method": "Кандидат по сообщению форума о частичном тесте HVR1. Родословная и оригинальный результат независимо не проверены; точная ветвь не установлена.",
+      "sample": "",
+      "status": "Требуется проверка атрибуции"
+    },
+    "biography": {
+      "ru": [
+        "Король Англии.",
+        "Кандидат по сообщению форума о частичном тесте HVR1. Родословная и оригинальный результат независимо не проверены; точная ветвь не установлена."
+      ],
+      "en": [
+        "King of England.",
+        "Forum-level candidate from partial HVR1 testing; no independently verified pedigree or original DNA result."
+      ],
+      "source": "https://en.wikipedia.org/wiki/Henry_II_of_England"
+    }
+  },
+  {
+    "person": {
+      "id": 703,
+      "name": "Henry VII of England",
+      "years": "1457–1509",
+      "knownFor": "King of England",
+      "type": "MT",
+      "group": "U",
+      "branch": "U5",
+      "method": "Forum-level candidate from partial HVR1 testing; no independently verified pedigree or original DNA result.",
+      "sample": "",
+      "status": "Attribution needs verification",
+      "reviewGrade": "C",
+      "evidenceMethod": "line",
+      "source": "Molgen",
+      "urls": [
+        "https://forum.molgen.org/index.php/topic,9459.0.html"
+      ],
+      "contextRu": "Кандидат по сообщению форума о частичном тесте HVR1. Родословная и оригинальный результат независимо не проверены; точная ветвь не установлена.",
+      "contextEn": "Forum-level candidate from partial HVR1 testing; no independently verified pedigree or original DNA result.",
+      "excludeFromKin": true
+    },
+    "translation": {
+      "name": "Генрих VII Тюдор",
+      "knownFor": "Король Англии",
+      "method": "Кандидат по сообщению форума о частичном тесте HVR1. Родословная и оригинальный результат независимо не проверены; точная ветвь не установлена.",
+      "sample": "",
+      "status": "Требуется проверка атрибуции"
+    },
+    "biography": {
+      "ru": [
+        "Король Англии.",
+        "Кандидат по сообщению форума о частичном тесте HVR1. Родословная и оригинальный результат независимо не проверены; точная ветвь не установлена."
+      ],
+      "en": [
+        "King of England.",
+        "Forum-level candidate from partial HVR1 testing; no independently verified pedigree or original DNA result."
+      ],
+      "source": "https://en.wikipedia.org/wiki/Henry_VII_of_England"
+    }
   }
 ]
