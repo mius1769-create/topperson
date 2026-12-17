@@ -1,8 +1,9 @@
+import {lookup} from './snp-lookup.js';
 import {distribution,distributionHTML} from './distribution.js';
 import {cardSource} from './card-sources.js';
 import {showMatchCard} from './match-share.js?v=1';
-import {loadTree,nodeAge,exactMatches,resolveAlias} from './ftdnastat-tree.js?v=1';
-import {snpFromInput,exactClade,parseCladePage,findCatalogKin,findBroadYKin,findMtKin,mtClade,displayLineage} from './cousins-core.js?v=lineage-2';
+import {loadTree,nodeAge,exactMatches,variantChoices} from './ftdnastat-tree.js?v=snp17';
+import {snpFromInput,exactClade,parseCladePage,findCatalogKin,findBroadYKin,findMtKin,mtClade,displayLineage} from './cousins-core.js?v=snp17';
 
 import {validAge,timelineGroups,ageInfo,lookupSnapshot,historicalYear,historyDate,historicalScale,lookupCatalogPath} from './timeline-core.js?v=era-2';
 import {places} from './map-places.js';
@@ -68,7 +69,11 @@ function sourceLink(info){
  if(!cardSource(info?.url))return null;
  const a=el('a','timeline-source','Discover ↗');a.href=info.url;a.target='_blank';a.rel='noopener noreferrer';return a;
 }
-function ageText(age){return formatYears(age.mean)+' '+t().years}
+function ageText(age){
+ const n=Math.round(age.mean);
+ const unit=lang==='ru'?({one:'год',few:'года',many:'лет'}[new Intl.PluralRules('ru').select(n)]+' назад'):t().years;
+ return formatYears(n)+' '+unit;
+}
 function ageRange(age){return age.low!==null&&age.high!==null?tr('Диапазон: ','Range: ')+formatYears(age.low)+'–'+formatYears(age.high)+' '+t().years:null}
 function ageProvenance(info){
  return [info.rounded?tr('Округлённая оценка из пути дерева','Rounded estimate from tree path'):tr('Оценка FTDNA Discover','FTDNA Discover estimate'),info.snapshot?tr('сохранённые данные','saved data'):null,info.updated].filter(Boolean).join(' · ');
@@ -221,9 +226,37 @@ function addMapLink(matches){
  const a=el('a','kin-test-link',lang==='ru'?'Показать на карте ('+n+' из '+ids.length+') ↗':'Show on map ('+n+' of '+ids.length+') ↗');
  a.href='catalog.html?view=map&ids='+ids.join(',');results.prepend(a);
 }
+function chooseBranch(tree,nodes,query){
+ document.getElementById('results-title').textContent=tr('Уточните ветвь','Choose a branch');
+ status.textContent=tr('Маркер '+query+' встречается в нескольких ветвях. Выберите ту, у которой совпадает путь в вашем результате теста.','The marker '+query+' occurs on multiple branches. Choose the path shown in your test results.');
+ for(const n of nodes){
+  const button=el('button','branch-choice',tree.path(n).slice(-4).map(x=>x.name).join(' → '));
+  button.type='button';
+  button.onclick=()=>{input.value=n.name;search(n.name)};
+  status.append(button);
+ }
+}
 async function packageSearch(type,query,run){
- const tree=await loadTree(type);let node=tree.resolve(query);
- if(!node&&type==='Y')node=await resolveAlias(tree,query);
+ let tree,node,local=false;
+ if(type==='Y'){
+  const indexed=await lookup(query).catch(()=>null);
+  if(run!==revision)return true;
+  if(indexed?.nodes.length){
+   tree=indexed.tree;local=true;
+   if(indexed.nodes.length>1){chooseBranch(tree,indexed.nodes,query);return true}
+   node=indexed.nodes[0];
+  }
+ }
+ if(!node){
+  tree=await loadTree(type);
+  node=tree.resolve(query);
+  if(type==='Y'&&(!node||tree.variantsFor(query.split('-').at(-1)).length>1)){
+   const choices=await variantChoices(tree,query);
+   if(run!==revision)return true;
+   if(choices.length>1){chooseBranch(tree,choices,query);return true}
+   node=choices[0];
+  }
+ }
  if(!node)return false;
  if(run!==revision)return true;
  const matches=exactMatches(tree,people,node);
@@ -231,8 +264,25 @@ async function packageSearch(type,query,run){
  document.getElementById('results-count').textContent=matches.length?t().found+': '+matches.length:'';
  summary.hidden=false;
  summary.append(el('strong','',t().chain+': '),el('span','',displayLineage(tree.path(node),type).join(' → ')));
- summary.insertAdjacentHTML('beforeend',distributionHTML(distribution(node,tree.byId),lang));
+ if(local){
+  const geo=el('div','branch-geo');
+  summary.append(geo);
+  loadTree('Y').then(full=>{
+   if(run!==revision)return;
+   const source=full.resolve(node.name);
+   if(source?.name===node.name)geo.innerHTML=distributionHTML(distribution(source,full.byId),lang);
+  }).catch(()=>{});
+ }else summary.insertAdjacentHTML('beforeend',distributionHTML(distribution(node,tree.byId),lang));
  status.textContent=matches.length?t().noPersonal:(type==='Y'?t().emptyY:t().emptyMt);
+ if(type==='Y'&&matches.length){
+  const top=matches[0],near=matches.filter(m=>m.depth===top.depth);
+  const names=near.slice(0,3).map(m=>label(m.person)).join(', ')+(near.length>3?'…':'');
+  const lead=el('div','nearest-branch');
+  lead.append(el('strong','',tr('Ближайшая общая ветвь','Closest shared branch')+' · '+top.shared));
+  lead.append(el('p','',names+(top.sharedYears!=null?' · '+ageText(nodeAge(top.sharedNode)):'')));
+  if(top.sharedYears!=null)lead.append(el('small','',tr('Указан возраст общей ветви. По нему нельзя определить степень родства.','The age of the shared branch does not establish a degree of kinship.')));
+  status.replaceChildren(lead);
+ }
  const entries=matches.map(match=>({match,info:ageInfo({age:nodeAge(match.sharedNode),updated:tree.version},match.sharedNode.name,'https://ftdnastat.github.io/data/')})); 
  renderTimeline(entries,node.name);for(const entry of entries)results.append(renderMatch(entry.match,entry.info,node.name));addMapLink(matches);return true;
 }

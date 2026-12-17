@@ -20,6 +20,14 @@ export async function refresh(people){
   const bytes=await read(file);
   if('sha256:'+createHash('sha256').update(bytes).digest('hex')!==manifest.resources.find(r=>r.path===file).hash)throw Error('Inconsistent release');
   const tree=buildTree(JSON.parse(gunzipSync(bytes)),type);
+  if(type==='Y'){
+   try{
+    const index=await read('snp_index.tsv.gz');
+    if('sha256:'+createHash('sha256').update(index).digest('hex')!==manifest.resources.find(r=>r.path==='snp_index.tsv.gz').hash)throw Error('Inconsistent index');
+    const {generateLookup}=await import('./lookup.mjs');
+    generateLookup(tree,manifest.version,gunzipSync(index).toString('utf8'),people);
+   }catch(e){if(process.env.TREE_DIR)throw e;console.warn('Live SNP lookup only',e.message)}
+  }
   function record(node){
    const key=type+':'+node.name;
    if(!(key in data.nodes))data.nodes[key]=distribution(node,tree.byId);

@@ -1,3 +1,4 @@
+import {aliasRows,candidates,markerKey} from './snp-lookup.js';
 // ftdnastat data package, CC BY 4.0 for compilation; original source terms apply.
 // https://ftdnastat.github.io/data/ — fetch upstream, do not redistribute raw exports.
 const base='https://ftdnastat.github.io/data/latest/';
@@ -19,7 +20,8 @@ export function buildTree(rows,type,version=null){
   return hits.length===1?byId.get(hits[0]):null;
  };
  const path=node=>{const out=[],seen=new Set();while(node&&!seen.has(node.id)){out.push(node);seen.add(node.id);node=byId.get(node.parent)}return out.reverse()};
- return {type,version,byId,resolve,path};
+ const variantsFor=key=>[...(variants.get(key)||[])].map(id=>byId.get(id));
+ return {type,version,byId,resolve,path,variantsFor};
 }
 export function nodeAge(n){
  if(!Number.isFinite(n?.tmrca))return null;
@@ -61,16 +63,25 @@ export function loadTree(type){
  return pending.get(type);
 }
 let aliasPromise;
+export async function variantChoices(tree,input){
+ if(tree.type!=='Y')return [];
+ const q=input.toUpperCase(),key=markerKey(q);
+ const direct=tree.resolve(q);
+ if(direct?.name.toUpperCase()===q)return [direct];
+ if(!aliasPromise)aliasPromise=readGzip('snp_index.tsv.gz').then(r=>r.text()).then(text=>{
+  const index=new Map();
+  aliasRows(text,(alias,id,name)=>{
+   if(!index.has(alias))index.set(alias,[]);
+   index.get(alias).push({id,name});
+  });
+  return index;
+ }).catch(e=>{aliasPromise=null;throw e});
+ const aliases=(await aliasPromise).get(key)||[];
+ return candidates([direct,...tree.variantsFor(key),...aliases.map(({id,name})=>{
+  const n=tree.byId.get(id);return n?.name===name?n:null;
+ })],q);
+}
 export async function resolveAlias(tree,input){
- if(tree.type!=='Y')return null;
- if(!aliasPromise)aliasPromise=readGzip('snp_index.tsv.gz').then(r=>r.text()).catch(e=>{aliasPromise=null;throw e});
- const q=input.toUpperCase(),snp=q.split('-').at(-1),prefix=q.includes('-')?q[0]:null,ids=new Set();
- for(const line of (await aliasPromise).split('\n')){
-  if(!line.startsWith('y\t'))continue;
-  const [,id,name,variant,,aliases]=line.split('\t',6);
-  if(prefix&&name[0]!==prefix)continue;
-  let a=[];if(aliases)try{a=JSON.parse(aliases)}catch{}
-  if(variant.toUpperCase()===snp||a.some(x=>String(x).toUpperCase()===snp))ids.add(Number(id));
- }
- return ids.size===1?tree.byId.get([...ids][0]):null;
+ const hits=await variantChoices(tree,input);
+ return hits.length===1?hits[0]:null;
 }

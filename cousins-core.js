@@ -1,7 +1,7 @@
 const baseUrl='https://ftdnastat.github.io';
 export function snpFromInput(value){
- const input=String(value||'').trim().toUpperCase().replace(/\*$/,'');
- const m=/^(?:([A-Z]{1,3}\d*[A-Z]?)-)?([A-Z]{1,5}\d[A-Z0-9._-]*)$/.exec(input);
+ const input=String(value||'').trim().toUpperCase().replace(/[‐‑‒–—−]/g,'-').replace(/\*$/,'');
+ const m=/^(?:(?!IMS-|DYS[0-9])([A-Z]{1,5}\d*[A-Z]?)-)?([A-Z]{1,5}\d[A-Z0-9._-]*|IMS-JST\d+[A-Z0-9-]*|YAP|TAT|APT|REC|D|50F2\(P\)|\d{7,8})$/.exec(input);
  if(!m)return null;
  return {input,prefix:m[1]||'',snp:m[2]};
 }
