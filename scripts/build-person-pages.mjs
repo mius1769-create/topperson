@@ -27,6 +27,13 @@ for(const [a,b] of [[3,252],[41,149],[70,165],[82,201],[107,175],[119,146],[638,
  if(y.type!=='Y'||mt.type!=='MT'||localized(y).name!==localized(mt).name||y.years!==mt.years)throw Error('Check linked profiles '+a);
  linked.set(a,mt);linked.set(b,y);
 }
+// Explicitly reviewed pairs with different spellings or date formats.
+for(const [a,b] of [[99,489],[343,691],[104,169],[14,174],[40,148],[314,207],[2,164],[329,681]]){
+ const y=people.find(p=>p.id===a),mt=people.find(p=>p.id===b);
+ if(!y||!mt)continue;
+ if(y.type!=='Y'||mt.type!=='MT'||linked.has(a)||linked.has(b))throw Error('Invalid paired records '+a);
+ linked.set(a,mt);linked.set(b,y);
+}
 const snapshot=people.map(p=>{
  const tr=localized(p);
  return {id:p.id,name:tr.name,years:p.years||'',role:tr.knownFor||'',type:p.type,group:p.group||'',branch:p.branch||'',bio:p.biography?.ru?.join('\n\n')||'',source:p.urls?.[0]||''}
@@ -79,7 +86,7 @@ const groupEntries=[...groups.values()].sort((a,b)=>a.type===b.type?a.group.loca
 const listPage=(route,title,description,body,items,depth)=>{
  const prefix='../'.repeat(depth), href=base+route;
  const schema=jsonld({'@context':'https://schema.org','@graph':[{'@type':'CollectionPage',url:href,name:title,description,mainEntity:{'@type':'ItemList',numberOfItems:items.length,itemListElement:items.map((p,i)=>({'@type':'ListItem',position:i+1,name:p.listName||localized(p).name,url:p.listUrl||personUrl(p)}))}},breadcrumb([['Главная',base],[title,href]])]});
- const html='<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(title)+' | Линии истории</title><meta name="description" content="'+esc(description)+'"><link rel="canonical" href="'+esc(href)+'"><meta property="og:type" content="website"><meta property="og:title" content="'+esc(title)+'"><meta property="og:description" content="'+esc(description)+'"><meta property="og:url" content="'+esc(href)+'"><meta property="og:site_name" content="Линии истории"><meta name="twitter:card" content="summary">'+schema+'<link rel="stylesheet" href="'+prefix+'person.css"><link rel="stylesheet" href="'+prefix+'weekly.css"></head><body><header><nav class="person-nav"><a class="brand" href="'+prefix+'"><img class="gp-brand-logo" src="https://static.tildacdn.com/tild3332-3037-4665-a364-333561366235/f4dd8464-941f-4403-a.png" alt="Генопоиск" width="36" height="36"> ЛИНИИ <span>ИСТОРИИ</span></a><div><a href="'+prefix+'cousins.html">Моя линия</a><a href="'+prefix+'tree.html">Древо</a><a href="'+prefix+'catalog.html">Персоны</a><a href="'+prefix+'catalog.html?view=map">Карта</a><a href="'+prefix+'?add=1">Добавить персону</a></div></nav></header><main><div class="crumb"><a href="'+prefix+'">Главная</a> / <a href="'+prefix+'haplogroup/">Гаплогруппы</a></div><h1>'+esc(title)+'</h1><p class="role">'+esc(description)+'</p>'+body+'</main><footer>Линии истории · Проект генетической генеалогии</footer></body></html>';
+ const html='<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(title)+' | Линии истории</title><meta name="description" content="'+esc(description)+'"><link rel="canonical" href="'+esc(href)+'"><meta property="og:type" content="website"><meta property="og:title" content="'+esc(title)+'"><meta property="og:description" content="'+esc(description)+'"><meta property="og:url" content="'+esc(href)+'"><meta property="og:site_name" content="Линии истории"><meta name="twitter:card" content="summary">'+schema+'<link rel="stylesheet" href="'+prefix+'person.css"><link rel="stylesheet" href="'+prefix+'weekly.css"><link rel="stylesheet" href="'+prefix+'collection.css"></head><body><header><nav class="person-nav"><a class="brand" href="'+prefix+'"><img class="gp-brand-logo" src="https://static.tildacdn.com/tild3332-3037-4665-a364-333561366235/f4dd8464-941f-4403-a.png" alt="Генопоиск" width="36" height="36"> ЛИНИИ <span>ИСТОРИИ</span></a><div><a href="'+prefix+'cousins.html">Моя линия</a><a href="'+prefix+'tree.html">Древо</a><a href="'+prefix+'catalog.html">Персоны</a><a href="'+prefix+'catalog.html?view=map">Карта</a><a href="'+prefix+'?add=1">Добавить персону</a></div></nav></header><main><div class="crumb"><a href="'+prefix+'">Главная</a> / <a href="'+prefix+'haplogroup/">Гаплогруппы</a></div><h1>'+esc(title)+'</h1><p class="role">'+esc(description)+'</p>'+body+'</main><footer>Линии истории · Проект генетической генеалогии</footer></body></html>';
  const dir=path.join(root,route);fs.mkdirSync(dir,{recursive:true});fs.writeFileSync(path.join(dir,'index.html'),html);
 };
 const cards=(records,prefix)=>'<div class="group-grid">'+[...records].sort((a,b)=>localized(a).name.localeCompare(localized(b).name,'ru')).map(p=>{const v=localized(p),img=photo(p),status=env.window.HAPLO_REVIEW_STATUS(p.reviewGrade,'ru')||v.status;return '<a class="group-card" href="'+prefix+'person/'+p.id+'/">'+(img?'<img loading="lazy" src="'+esc(img)+'" alt="'+esc(v.name)+'" width="72" height="72">':'<span class="group-initial">'+esc(v.name.slice(0,1))+'</span>')+'<strong>'+esc(v.name)+'</strong><small>'+esc(p.years)+'</small><p>'+esc(v.knownFor)+'</p><b>'+esc(p.group)+' · '+esc(subclade(p))+'</b><small>'+esc(status)+'</small>'+(p.genopoiskTested?'<span class="badge">✓ Протестированы в Генопоиске</span>':'')+'</a>'}).join('')+'</div>';
@@ -106,7 +113,7 @@ for(const g of groupEntries){
  fs.writeFileSync(path.join(root,route,'feed.xml'),'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>'+esc(feedTitle)+'</title><link>'+esc(base+route)+'</link><description>Персоны этой гаплогруппы</description>'+feedItems.join('')+'</channel></rss>');
 }
 const tested=people.filter(p=>p.genopoiskTested);
-listPage('collection/genopoisk/','Протестированы в Генопоиске','Официально отмеченные в каталоге результаты генеалогического ДНК-тестирования Генопоиска: '+tested.length+' ДНК-записей.','<p class="muted">В коллекцию включены только записи, отмеченные как протестированные в Генопоиске.</p>'+cards(tested,'../../'),tested,2);
+
 
 // Weekly editorial feature: stable dated articles and an archive, using only existing sourced catalog records.
 const weeklyStart=Date.UTC(2026,11,7), weekMs=7*86400000;
@@ -140,15 +147,41 @@ for(const filename of ['index.html','catalog.html','tree.html','cousins.html','m
  fs.writeFileSync(file,html);
 }
 const shelves=[
- ['writers','От Пушкина до Твена','Писатели по обе стороны Атлантики. Откройте карточку автора и проверьте, как установлена его линия.',[97,27,275,290,224]],
- ['science','Учёные и изобретатели','От астрономии до электричества. Узнайте, что известно о прямых линиях исследователей.',[147,292,93,295,204]],
- ['rulers','Монархи Европы','У одного монарха могут быть две записи. Y-ДНК описывает прямую отцовскую линию, мтДНК — материнскую.',[3,252,119,146,56,184]]
+ ['writers','От Пушкина до Твена','Писатели, поэты, драматурги, сценаристы и публицисты разных стран.',[27,38,55,73,85,97,104,122,123,156,165,203,206,214,219,224,233,235,245,273,274,275,279,288,290,296,317,330,418,449,461,545,549,560,571,574,586,595,598,617,628,655,657,659,660,661,673,677]],
+ ['science','Учёные и изобретатели','Исследователи природы и общества, учёные, инженеры и изобретатели.',[26,37,77,79,83,90,93,102,118,127,147,154,156,161,166,168,202,204,217,221,233,234,269,273,278,292,293,295,296,330,543,555,556,559,563,565,566,567,573,577,580,590,624,642,647,655,657,659,660,663,664,693]],
+ ['rulers','Монархи Европы','Короли, императоры, правящие князья и их супруги с королевским или императорским титулом. Выберите линию, чтобы открыть её источники.',[3,56,96,99,110,111,119,133,134,135,136,137,139,140,141,144,153,158,183,184,185,186,187,188,191,193,194,195,196,197,198,199,200,225,249,255,259,281,282,283,343,430,476,477,479,480,481,482,483,484,486,487,488,490,491,492,493,494,500,501,502,505,506,507,508,513,515,516,517,518,521,522,524,527,528,531,532,533,538,539,540,541,578,667,682,683,684,685,688,689,695,701,702,703]]
 ];
+function collection(slug,title,desc,records){
+ const unique=new Map();
+ for(const r of records){
+  const pair=linked.get(r.id);
+  const primary=pair&&r.type==='MT'?pair:r;
+  unique.set(primary.id,primary);
+ }
+ const rows=[...unique.values()].sort((a,b)=>Number(linked.has(b.id))-Number(linked.has(a.id))||localized(a).name.localeCompare(localized(b).name,'ru'));
+ const count=rows.filter(p=>linked.has(p.id)).length;
+ const linkRow=p=>{
+  const y=p.type==='Y';
+  const status=env.window.HAPLO_REVIEW_STATUS(p.reviewGrade,'ru')||localized(p).status;
+  const branch=[...new Set([p.group,subclade(p)].filter(Boolean))].join(' · ');
+  return '<a class="strand '+(y?'y':'mt')+'" href="../../person/'+p.id+'/"><span>'+(y?'Y-ДНК · Отцовская линия':'мтДНК · Материнская линия')+' ↗</span><b>'+esc(branch)+'</b><small>'+esc(status)+'</small></a>'
+ };
+ const items=rows.map(p=>{
+  const v=localized(p),pair=linked.get(p.id),image=photo(p)||(pair&&photo(pair));
+  return '<article class="group-card" data-person="'+p.id+'"><a class="identity" href="../../person/'+p.id+'/">'+(image?'<img loading="lazy" src="'+esc(image)+'" alt="">':'<span class="group-initial">'+esc(v.name[0])+'</span>')+'<span><strong>'+esc(v.name)+'</strong><small>'+esc(p.years.replace(/^b\. (\d+)$/,'$1–'))+'</small></span></a><p>'+esc(v.knownFor)+'</p>'+linkRow(p)+(pair?linkRow(pair):'')+'</article>'
+ }).join('');
+ const links=shelves.filter(([s])=>s!==slug).map(([s,t])=>'<a href="../'+s+'/">'+esc(t)+'</a>').join(' · ');
+ const controls='<div class="shelf-tools"><b>Персон: '+rows.length+' · ДНК-записей: '+(rows.length+count)+'</b><input type="search" aria-label="Поиск в коллекции" placeholder="Имя или гаплогруппа"><select aria-label="Тип линии"><option value="">Все линии</option><option value="y">Y-ДНК</option><option value="mt">мтДНК</option>'+(count?'<option value="both">Обе линии ('+count+')</option>':'')+'</select><output aria-live="polite"></output></div>';
+ listPage('collection/'+slug+'/',title,desc,controls+'<div class="group-grid">'+items+'</div><p>'+links+'</p><script defer src="../../collection.js"></script>',rows,2);
+ console.log(slug,rows.length,count)
+}
+collection('genopoisk','Протестированы в Генопоиске','Персоны, для которых в каталоге отмечено тестирование в Генопоиске.',tested);
 for(const [slug,title,desc,ids] of shelves){
  const rows=people.filter(p=>ids.includes(p.id));
- const links=shelves.filter(([s])=>s!==slug).map(([s,t])=>'<a href="../'+s+'/">'+esc(t)+'</a>').join(' · ');
- listPage('collection/'+slug+'/',title,desc,cards(rows,'../../')+'<p>'+links+'</p>',rows,2);
+ if(rows.length!==ids.length)throw Error('Missing profile in '+slug+': '+ids.filter(id=>!rows.some(r=>r.id===id)));
+ collection(slug,title,desc,rows);
 }
+
 const extraRoutes=[...shelves.map(([slug])=>'collection/'+slug+'/'),'weekly/',...weeklyRoutes,'haplogroup/','collection/genopoisk/',...groupEntries.map(g=>groupRoute(g.type,g.group))];
 console.log('Generated '+groupEntries.length+' haplogroup pages; '+tested.length+' Genopoisk records');
 fs.writeFileSync(path.join(root,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+['','guide.html','catalog.html','tree.html','cousins.html','faq.html','about.html','person/','methodology.html',...extraRoutes,...people.map(p=>'person/'+p.id+'/')].map(p=>'<url><loc>'+esc(base+p)+'</loc></url>').join('\n')+'</urlset>\n');

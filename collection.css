@@ -1,0 +1,15 @@
+.shelf-tools{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:22px 0}
+.shelf-tools b{margin-right:auto}.shelf-tools input,.shelf-tools select{background:white;border:1px solid #bbd4c9;border-radius:12px;padding:12px;font:inherit;color:#153e37;max-width:100%;min-width:0}
+.shelf-tools input{flex:1 1 210px;max-width:360px}.shelf-tools output:empty{display:none}
+.group-card[data-person]{align-items:stretch;gap:12px;padding:18px;min-width:0}
+.group-card[data-person][hidden]{display:none}
+.identity{display:flex;gap:14px;align-items:center;color:#183d39;text-decoration:none}
+.identity strong,.identity small,.strand span,.strand b,.strand small{display:block}
+.identity strong{font-size:1.13rem;line-height:1.2}.identity small{margin-top:5px}
+.identity img,.identity .group-initial{flex:none}
+.strand{border-radius:10px;padding:12px 14px;text-decoration:none;color:#154d43;background:#ebf6f1}
+.strand.y{background:#edf4fa;color:#214e77}
+.strand span{font-size:13px;font-weight:600}.strand b{margin:5px 0;font-size:17px}
+.strand:hover,.strand:focus-visible{outline:2px solid currentColor}.identity:hover strong{text-decoration:underline}
+.group-card[data-person] p{margin:0 0 auto}.group-card[data-person] .strand small{color:#405957}
+@media(max-width:600px){.shelf-tools input,.shelf-tools select{width:100%;max-width:none}.shelf-tools+.group-grid{grid-template-columns:1fr}}
