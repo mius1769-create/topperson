@@ -25,3 +25,9 @@ test('both G2a reports are placed conservatively on G-P15',()=>{
   assert.match(html,/География субклада · G-P15/);
  }
 });
+
+test('legacy Macedonia label is localized without changing the source',()=>{
+ const d=distribution({name:'N-L550',kits:8,countries:{Macedonia:1,Finland:7}},new Map());
+ assert.match(distributionHTML(d),/>Македония</);
+ assert.match(distributionHTML(d,'en'),/>Macedonia</);
+});
