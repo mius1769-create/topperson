@@ -40,3 +40,44 @@ form.addEventListener('input',()=>formResult.replaceChildren());
 document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',updateStep));
 document.querySelectorAll('.sample img').forEach(img=>{img.onerror=()=>img.remove();if(img.complete&&!img.naturalWidth)img.remove()});
 updateStep();
+
+;(()=>{
+const letters={'а':'a','в':'b','е':'e','к':'k','м':'m','н':'h','о':'o','р':'r','с':'c','т':'t','у':'y','х':'x'};
+function normalize(text){
+ const s=String(text||'').trim().toLowerCase().replace(/ё/g,'е').replace(/\s+/g,' ');
+ if(!/\d/.test(s)|| !/^[a-zа-я][a-zа-я0-9 ‑–—-]*$/i.test(s))return s;
+ return s.replace(/[ ‑–—-]/g,'').replace(/[авекмнорстух]/g,c=>letters[c]);
+}
+function near(a,b){
+ if(a===b||Math.abs(a.length-b.length)>1)return false;
+ if(a.length>b.length)return near(b,a);
+ let i=0;while(i<a.length&&a[i]===b[i])i++;
+ if(a.length!==b.length)return a.slice(i)===b.slice(i+1);
+ return a.slice(i+1)===b.slice(i+1)||(a[i]===b[i+1]&&a[i+1]===b[i]&&a.slice(i+2)===b.slice(i+2));
+}
+function suggestions(query,names){
+ const q=normalize(query);
+ if(!/^[a-zа-я]{4,}$/i.test(q))return [];
+ return [...new Set(names.filter(name=>normalize(name).split(/[ -]/).some(word=>near(q,word))))].slice(0,3);
+}
+
+const field=document.getElementById('hero-query');
+if(!field?.list)return;
+const names=Array.from(field.list.options,o=>o.value).filter(n=>/^[а-яёa-z]/i.test(n)&&!/[0-9]/.test(n));
+const result=document.createElement('p');
+result.setAttribute('aria-live','polite');
+field.form.after(result);
+function suggest(){
+ result.replaceChildren();result.hidden=true;
+ const q=normalize(field.value);
+ if(q.length<4||names.some(n=>normalize(n).includes(q)))return;
+ for(const name of suggestions(q,names)){
+  const a=document.createElement('a');
+  a.href='catalog.html?q='+encodeURIComponent(name);
+  a.textContent=(document.documentElement.lang==='en'?'Did you mean ':'Возможно, ')+name+'?';
+  a.style.cssText='display:block;color:#096451;font-weight:600;padding:6px';
+  result.append(a);result.hidden=false
+ }
+}
+field.addEventListener('input',suggest);suggest()
+})();
