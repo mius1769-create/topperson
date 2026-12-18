@@ -3510,3 +3510,72 @@ places.push({...places.find(p=>p.id===83),id:682,source:"https://encspb.ru/objec
 places.push({...places.find(p=>p.id===133),id:683,source:"https://austria-forum.org/af/AEIOU/Franz_Joseph_I./Franz_Joseph_I._english",checked:"2026-12-17"});
 places.push({...places.find(p=>p.id===666),id:684,source:"https://www.habsburger.net/en/chapter/elisabeths-childhood",checked:"2026-12-17"});
 places.push({...places.find(p=>p.id===208),id:685,source:"https://encyclopedia.1914-1918-online.net/wp-content/uploads/2023/01/ams/957614/pdf/1914-1918-Online-constantine_i_king_of_greece-2014-10-08.pdf",checked:"2026-12-17"});
+
+places.push(...[
+  {
+    "id": 704,
+    "ru": "Хэбэй, Китай",
+    "en": "Hebei, China",
+    "lat": 41.7,
+    "lon": 115.7,
+    "kind": "find",
+    "precision": "region",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25487330/",
+    "checked": "2026-12-18"
+  },
+  {
+    "id": 705,
+    "ru": "Хэбэй, Китай",
+    "en": "Hebei, China",
+    "lat": 41.7,
+    "lon": 115.7,
+    "kind": "find",
+    "precision": "region",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/25487330/",
+    "checked": "2026-12-18"
+  },
+  {
+    "id": 706,
+    "ru": "Панджшер, Афганистан",
+    "en": "Panjshir, Afghanistan",
+    "lat": 35.3,
+    "lon": 69.65,
+    "kind": "origin",
+    "precision": "region",
+    "source": "https://forum.molgen.org/index.php/topic,3221.30.html#msg614735",
+    "checked": "2026-12-18"
+  },
+  {
+    "id": 707,
+    "ru": "Усиша, Россия",
+    "en": "Usisha, Russia",
+    "lat": 42.25,
+    "lon": 47.39,
+    "kind": "origin",
+    "precision": "region",
+    "source": "https://forum.molgen.org/index.php/topic,1846.105.html#msg620076",
+    "checked": "2026-12-18"
+  },
+  {
+    "id": 708,
+    "ru": "Рыманув, Польша (место погребения)",
+    "en": "Rymanów, Poland",
+    "lat": 49.57,
+    "lon": 21.87,
+    "kind": "burial",
+    "precision": "region",
+    "source": "https://forum.molgen.org/index.php/topic,3221.30.html#msg635098",
+    "checked": "2026-12-18"
+  },
+  {
+    "id": 709,
+    "ru": "Рязанская губерния, Россия",
+    "en": "Ryazan Governorate, Russia",
+    "lat": 54.63,
+    "lon": 39.74,
+    "kind": "family",
+    "precision": "region",
+    "source": "https://forum.molgen.org/index.php/topic,904.105.html#msg640167",
+    "checked": "2026-12-18"
+  }
+]);

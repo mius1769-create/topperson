@@ -25,7 +25,7 @@ window.HAPLO_ROOT_PHYLOGENY={
   ],
   MT:[
     {name:'L',group:'L',children:[{name:'L3',children:[
-      {name:'M',group:'M',children:[{name:'C',group:'C'}]},
+      {name:'M',group:'M',children:[{name:'C',group:'C'},{name:'D',group:'D'}]},
       {name:'N',group:'N',children:[
         {name:'A',group:'A'},
         {name:'N1',children:[{name:'I',group:'I'}]},

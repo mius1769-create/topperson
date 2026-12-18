@@ -221,6 +221,37 @@
       "https://doi.org/10.24240/23992964.2017.030102"
     ]
   },
+  "261": {
+    "fields": {
+      "evidenceMethod": "line"
+    },
+    "noteRu": "Ветвь императора реконструируют по сообщениям о тестах предполагаемых потомков по мужской линии. В обсуждении последовательно фигурировали D-CTS107, D-CTS8093 и D-Z1504. Это история пересмотра версии, а не три независимых теста Хигасиямы.",
+    "noteEn": "Reported male-line descendants underpin this reconstruction. D-CTS107, D-CTS8093 and D-Z1504 represent successive proposals.",
+    "urls": [
+      "https://forum.molgen.org/index.php/topic,11854.0.html#msg506643"
+    ]
+  },
+  "278": {
+    "fields": {
+      "evidenceMethod": "paternal"
+    },
+    "noteRu": "По сообщению MolGen, Big Y прошёл потомок Генрика Юхана Лённрота, брата Элиаса, по непрерывной мужской линии. Ветвь Элиаса реконструируют через общего отца братьев. В сообщении также указана N-BY21942 по YFull.",
+    "noteEn": "MolGen reports Big Y testing of a patrilineal descendant of Elias’s brother Henrik Johan. The assignment is indirect.",
+    "urls": [
+      "https://forum.molgen.org/index.php/topic,273.150.html#msg630488"
+    ]
+  },
+  "282": {
+    "fields": {
+      "evidenceMethod": "remains"
+    },
+    "noteRu": "Авторы препринта 2026 года исследовали ДНК из останков, приписываемых Оттону I и Генриху II, в соборах Магдебурга и Бамберга. Для обоих указана R-FTA63331. В дереве каталога R-Z17121 расположена выше этой ветви, а R-OTTO1 — ниже. Более точное обозначение взято из дерева, а не из препринта.",
+    "noteEn": "The 2026 preprint reports R-FTA63331 for both emperors. R-OTTO1 is a finer placement from the catalogue tree.",
+    "urls": [
+      "https://doi.org/10.64898/2026.03.18.712637",
+      "https://forum.molgen.org/index.php/topic,36.120.html#msg629830"
+    ]
+  },
   "316": {
     "fields": {
       "evidenceMethod": "paternal",
@@ -269,6 +300,17 @@
     "noteEn": "In the current catalog tree: N-Y10931 → N-Y618602 → N-VL11. The 2023 study of Dmitry Alexandrovich supports N1a; the deeper N-VL11 placement is reported in genetic compilations. Alexander Nevsky is assigned through his son, not his own remains. The dynasty entry describes a studied lineage, not every surname bearer.",
     "urls": [
       "https://pubmed.ncbi.nlm.nih.gov/37908771/"
+    ]
+  },
+  "430": {
+    "fields": {
+      "evidenceMethod": "remains"
+    },
+    "noteRu": "Авторы препринта 2026 года исследовали ДНК из останков, приписываемых Оттону I и Генриху II, в соборах Магдебурга и Бамберга. Для обоих указана R-FTA63331. В дереве каталога R-Z17121 расположена выше этой ветви, а R-OTTO1 — ниже. Более точное обозначение взято из дерева, а не из препринта.",
+    "noteEn": "The 2026 preprint reports R-FTA63331 for both emperors. R-OTTO1 is a finer placement from the catalogue tree.",
+    "urls": [
+      "https://doi.org/10.64898/2026.03.18.712637",
+      "https://forum.molgen.org/index.php/topic,36.120.html#msg629830"
     ]
   },
   "448": {
@@ -912,6 +954,14 @@
     "noteEn": "In the current catalog tree: N-Y10931 → N-Y618602 → N-VL11. The 2023 study of Dmitry Alexandrovich supports N1a; the deeper N-VL11 placement is reported in genetic compilations. Alexander Nevsky is assigned through his son, not his own remains. The dynasty entry describes a studied lineage, not every surname bearer.",
     "urls": [
       "https://pubmed.ncbi.nlm.nih.gov/37908771/"
+    ]
+  },
+  "638": {
+    "fields": {},
+    "noteRu": "В обсуждении MolGen отцовскую линию Элвиса связывают с фамилией Уоллес (Wallace). Это генеалогическая версия. Для её проверки нужны документы о родстве по мужской линии и сопоставимые результаты ДНК.",
+    "noteEn": "The proposed Wallace paternal connection is a genealogical hypothesis requiring documentary and DNA evidence.",
+    "urls": [
+      "https://forum.molgen.org/index.php/topic,57.60.html#msg624687"
     ]
   },
   "647": {

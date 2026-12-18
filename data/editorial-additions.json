@@ -1825,5 +1825,247 @@
       ],
       "source": "https://en.wikipedia.org/wiki/Henry_VII_of_England"
     }
+  },
+  {
+    "person": {
+      "id": 704,
+      "name": "Korguz",
+      "years": "XIII–XIV вв.",
+      "knownFor": "Ongut ruler allied with Kublai Khan",
+      "type": "Y",
+      "group": "Q",
+      "branch": "Q-M242",
+      "method": "Ancient DNA from burial M1m at Shuzhuanglou. The identification as Korguz remains tentative.",
+      "sample": "M1m",
+      "status": "Attribution needs verification",
+      "reviewGrade": "C",
+      "evidenceMethod": "reported",
+      "source": "Shuzhuanglou ancient DNA study (2014)",
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/25487330/",
+        "https://forum.molgen.org/index.php/topic,3221.30.html#msg577183"
+      ],
+      "contextRu": "В центральном погребении Шучжуанлоу в китайской провинции Хэбэй исследовали останки мужчины M1m. Анализ Y-хромосомы установил Q-M242. Более глубокая ветвь не определена. Археологические и исторические данные позволяют предположить, что это Коргуз. Личность погребённого окончательно не установлена.",
+      "contextEn": "Ancient DNA from burial M1m at Shuzhuanglou. The identification as Korguz remains tentative.",
+      "excludeFromKin": true
+    },
+    "translation": {
+      "name": "Коргуз",
+      "knownFor": "правитель онгутов при династии Юань, союзник Хубилая",
+      "method": "В центральном погребении Шучжуанлоу в китайской провинции Хэбэй исследовали останки мужчины M1m. Анализ Y-хромосомы установил Q-M242. Более глубокая ветвь не определена. Археологические и исторические данные позволяют предположить, что это Коргуз. Личность погребённого окончательно не установлена.",
+      "sample": "M1m",
+      "status": "Требуется проверка атрибуции"
+    },
+    "biography": {
+      "ru": [
+        "Коргуз — правитель онгутов при династии Юань, союзник Хубилая.",
+        "В некрополе Шучжуанлоу исследовали 13 скелетов из шести гробниц. Мужчина из центрального погребения и ещё двое мужчин принадлежали к гаплогруппе Q."
+      ],
+      "en": [
+        "Korguz — Ongut ruler allied with Kublai Khan."
+      ],
+      "source": "https://pubmed.ncbi.nlm.nih.gov/25487330/"
+    }
+  },
+  {
+    "person": {
+      "id": 705,
+      "name": "Korguz",
+      "years": "XIII–XIV вв.",
+      "knownFor": "Ongut ruler allied with Kublai Khan",
+      "type": "MT",
+      "group": "D",
+      "branch": "D4m2",
+      "method": "Ancient DNA from burial M1m at Shuzhuanglou. The identification as Korguz remains tentative.",
+      "sample": "M1m",
+      "status": "Attribution needs verification",
+      "reviewGrade": "C",
+      "evidenceMethod": "reported",
+      "source": "Shuzhuanglou ancient DNA study (2014)",
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/25487330/",
+        "https://forum.molgen.org/index.php/topic,3221.30.html#msg577183"
+      ],
+      "contextRu": "В центральном погребении Шучжуанлоу в китайской провинции Хэбэй исследовали останки мужчины M1m. Полное секвенирование митохондриального генома показало D4m2. Археологические и исторические данные позволяют предположить, что это Коргуз. Личность погребённого окончательно не установлена.",
+      "contextEn": "Ancient DNA from burial M1m at Shuzhuanglou. The identification as Korguz remains tentative.",
+      "excludeFromKin": true
+    },
+    "translation": {
+      "name": "Коргуз",
+      "knownFor": "правитель онгутов при династии Юань, союзник Хубилая",
+      "method": "В центральном погребении Шучжуанлоу в китайской провинции Хэбэй исследовали останки мужчины M1m. Полное секвенирование митохондриального генома показало D4m2. Археологические и исторические данные позволяют предположить, что это Коргуз. Личность погребённого окончательно не установлена.",
+      "sample": "M1m",
+      "status": "Требуется проверка атрибуции"
+    },
+    "biography": {
+      "ru": [
+        "Коргуз — правитель онгутов при династии Юань, союзник Хубилая.",
+        "В некрополе Шучжуанлоу исследовали 13 скелетов из шести гробниц. Для мужчины из центрального погребения удалось прочитать полный митохондриальный геном."
+      ],
+      "en": [
+        "Korguz — Ongut ruler allied with Kublai Khan."
+      ],
+      "source": "https://pubmed.ncbi.nlm.nih.gov/25487330/"
+    }
+  },
+  {
+    "person": {
+      "id": 706,
+      "name": "Ahmad Shah Massoud",
+      "years": "1953–2001",
+      "knownFor": "Afghan military commander and defence minister",
+      "type": "Y",
+      "group": "Q",
+      "branch": "Q-FT312820",
+      "method": "Reported paternal relative. Both the pedigree and the proposed YFull correspondence require verification.",
+      "sample": "",
+      "status": "Attribution needs verification",
+      "reviewGrade": "C",
+      "evidenceMethod": "paternal",
+      "source": "MolGen",
+      "urls": [
+        "https://forum.molgen.org/index.php/topic,3221.30.html#msg614735"
+      ],
+      "contextRu": "На MolGen результат Q-FT312820 связывают с родственником Масуда по отцовской линии. Там же приведено обозначение YFull Q-Y478758. Цепочка родства и соответствие ветвей требуют проверки.",
+      "contextEn": "Reported paternal relative. Both the pedigree and the proposed YFull correspondence require verification.",
+      "excludeFromKin": true
+    },
+    "translation": {
+      "name": "Ахмад Шах Масуд",
+      "knownFor": "афганский военачальник из Панджшера, министр обороны Афганистана",
+      "method": "На MolGen результат Q-FT312820 связывают с родственником Масуда по отцовской линии. Там же приведено обозначение YFull Q-Y478758. Цепочка родства и соответствие ветвей требуют проверки.",
+      "sample": "",
+      "status": "Требуется проверка атрибуции"
+    },
+    "biography": {
+      "ru": [
+        "Ахмад Шах Масуд — афганский военачальник из Панджшера, министр обороны Афганистана.",
+        "В 1992–1996 годах Масуд занимал пост министра обороны Афганистана. В обсуждении его происхождения исследователи родословных обращаются к мужской линии семьи из Панджшера."
+      ],
+      "en": [
+        "Ahmad Shah Massoud — Afghan military commander and defence minister."
+      ],
+      "source": "https://forum.molgen.org/index.php/topic,3221.30.html#msg614735"
+    }
+  },
+  {
+    "person": {
+      "id": 707,
+      "name": "Daud al-Usishi",
+      "years": "1686–1757",
+      "knownFor": "Dagestani theologian, teacher and judge",
+      "type": "Y",
+      "group": "J1",
+      "branch": "J-FTC22925",
+      "method": "A descendant reportedly took Big Y-700. The paternal pedigree remains unverified.",
+      "sample": "",
+      "status": "Attribution needs verification",
+      "reviewGrade": "C",
+      "evidenceMethod": "family",
+      "source": "MolGen",
+      "urls": [
+        "https://forum.molgen.org/index.php/topic,1846.105.html#msg620076"
+      ],
+      "contextRu": "По сообщению MolGen, потомок прошёл Big Y-700 и получил J-FTC22925. Для переноса результата на самого учёного нужно проверить каждое поколение прямой мужской линии.",
+      "contextEn": "A descendant reportedly took Big Y-700. The paternal pedigree remains unverified.",
+      "excludeFromKin": true
+    },
+    "translation": {
+      "name": "Дауд-Хаджи Усишинский",
+      "knownFor": "дагестанский богослов, педагог и кадий из Усиши",
+      "method": "По сообщению MolGen, потомок прошёл Big Y-700 и получил J-FTC22925. Для переноса результата на самого учёного нужно проверить каждое поколение прямой мужской линии.",
+      "sample": "",
+      "status": "Требуется проверка атрибуции"
+    },
+    "biography": {
+      "ru": [
+        "Дауд-Хаджи Усишинский — дагестанский богослов, педагог и кадий из Усиши.",
+        "Был известен в Дагестане как учёный и просветитель. Его также называют Хаджж Давуд бин Мухаммад бин Али аль-Усиши ад-Дарки."
+      ],
+      "en": [
+        "Daud al-Usishi — Dagestani theologian, teacher and judge."
+      ],
+      "source": "https://forum.molgen.org/index.php/topic,1846.105.html#msg620076"
+    }
+  },
+  {
+    "person": {
+      "id": 708,
+      "name": "Menachem Mendel of Rimanov",
+      "years": "1745–1815",
+      "knownFor": "Hasidic teacher in Poland and Galicia",
+      "type": "Y",
+      "group": "Q",
+      "branch": "Q-BZ3985",
+      "method": "Reported male-line descendant. The pedigree and correspondence with Q-BZ3989 remain unverified.",
+      "sample": "",
+      "status": "Attribution needs verification",
+      "reviewGrade": "C",
+      "evidenceMethod": "paternal",
+      "source": "MolGen",
+      "urls": [
+        "https://forum.molgen.org/index.php/topic,3221.30.html#msg635098"
+      ],
+      "contextRu": "На MolGen приведён результат Q-BZ3985 предполагаемого потомка по мужской линии. В том же сообщении указана ветвь YFull Q-BZ3989. Родословную и соотношение двух обозначений ещё предстоит проверить.",
+      "contextEn": "Reported male-line descendant. The pedigree and correspondence with Q-BZ3989 remain unverified.",
+      "excludeFromKin": true
+    },
+    "translation": {
+      "name": "Менахем-Мендл из Рыманова",
+      "knownFor": "хасидский наставник, один из распространителей хасидизма в Польше и Галиции",
+      "method": "На MolGen приведён результат Q-BZ3985 предполагаемого потомка по мужской линии. В том же сообщении указана ветвь YFull Q-BZ3989. Родословную и соотношение двух обозначений ещё предстоит проверить.",
+      "sample": "",
+      "status": "Требуется проверка атрибуции"
+    },
+    "biography": {
+      "ru": [
+        "Менахем-Мендл из Рыманова — хасидский наставник, один из распространителей хасидизма в Польше и Галиции.",
+        "В источниках его имя встречается также в форме Мендел Римановер. Географическое прозвание связано с городом Рыманув на юго-востоке современной Польши."
+      ],
+      "en": [
+        "Menachem Mendel of Rimanov — Hasidic teacher in Poland and Galicia."
+      ],
+      "source": "https://forum.molgen.org/index.php/topic,3221.30.html#msg635098"
+    }
+  },
+  {
+    "person": {
+      "id": 709,
+      "name": "Katin-Yartsev family",
+      "years": "Дворянский род",
+      "knownFor": "noble family of the Ryazan Governorate",
+      "type": "Y",
+      "group": "R1a",
+      "branch": "R-YP310",
+      "method": "A family member reportedly took the Genopoisk STRELKA test. R-YP310 is a reference in the post, not a confirmed terminal result.",
+      "sample": "",
+      "status": "Attribution needs verification",
+      "reviewGrade": "C",
+      "evidenceMethod": "family",
+      "source": "MolGen",
+      "urls": [
+        "https://forum.molgen.org/index.php/topic,904.105.html#msg640167"
+      ],
+      "contextRu": "На MolGen сообщили о тесте СТРЕЛКА Генопоиска для представителя рода и дали ссылку на R-YP310. Это ориентир для проверки. Конечный субклад и связь с конкретными историческими лицами не установлены.",
+      "contextEn": "A family member reportedly took the Genopoisk STRELKA test. R-YP310 is a reference in the post, not a confirmed terminal result.",
+      "excludeFromKin": true,
+      "recordKind": "family"
+    },
+    "translation": {
+      "name": "Катины-Ярцевы",
+      "knownFor": "дворянский род Рязанской губернии",
+      "method": "На MolGen сообщили о тесте СТРЕЛКА Генопоиска для представителя рода и дали ссылку на R-YP310. Это ориентир для проверки. Конечный субклад и связь с конкретными историческими лицами не установлены.",
+      "sample": "",
+      "status": "Требуется проверка атрибуции"
+    },
+    "biography": {
+      "ru": [
+        "Катины-Ярцевы — дворянский род Рязанской губернии."
+      ],
+      "en": [
+        "Katin-Yartsev family — noble family of the Ryazan Governorate."
+      ],
+      "source": "https://forum.molgen.org/index.php/topic,904.105.html#msg640167"
+    }
   }
 ]

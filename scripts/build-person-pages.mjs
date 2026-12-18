@@ -21,7 +21,7 @@ const personUrl=p=>base+'person/'+p.id+'/';
 const subclade=p=>env.window.HAPLO_SUBCLADE_LABEL(p,"ru");
 const localized=p=>({...p,...tr.ru[p.id]});
 const linked=new Map();
-for(const [a,b] of [[3,252],[41,149],[70,165],[82,201],[107,175],[119,146],[638,130],[688,687]]){
+for(const [a,b] of [[3,252],[41,149],[70,165],[82,201],[107,175],[119,146],[638,130],[688,687],[704,705]]){
  const y=people.find(p=>p.id===a),mt=people.find(p=>p.id===b);
  if(!y||!mt)continue;
  if(y.type!=='Y'||mt.type!=='MT'||localized(y).name!==localized(mt).name||y.years!==mt.years)throw Error('Check linked profiles '+a);
