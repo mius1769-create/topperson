@@ -37,3 +37,11 @@ test('owner-supplied images distinguish memorials, attributed portraits and reco
  for(const id of [11,253,263,297,298]){assert.equal(photos.local[id],`assets/manual-${id}.webp`);assert.ok(photos.manual[id].noteRu&&photos.manual[id].note);assert.ok(photos.manual[id].publicationAuthorized);}
  assert.match(photos.manual[11].noteRu,/не портрет/);assert.match(photos.manual[297].noteRu,/не подтверждена/);assert.match(photos.manual[298].noteRu,/реконструкция/);assert.ok(!photos.local[280]&&!photos.commons[280]);
 });
+
+test('Tironov has a labelled artistic reconstruction on his own profile',()=>{
+ const person=JSON.parse(fs.readFileSync(path.join(root,'data/people.json'),'utf8')).find(p=>p.id===542);
+ assert.equal(person.name,'Danilo Tironov');
+ assert.equal(photos.local[542],'assets/tironov-542.webp');
+ assert.match(photos.manual[542].noteRu,/Художественная реконструкция/);
+ assert.match(photos.manual[542].note,/Artistic reconstruction/);
+});

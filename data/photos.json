@@ -4369,6 +4369,7 @@
     "536": "top/536.webp",
     "537": "top/537.webp",
     "538": "top/538.webp",
+    "542": "assets/tironov-542.webp",
     "557": "top/557.webp",
     "561": "top/561.webp",
     "599": "top/599.webp",
@@ -4950,6 +4951,14 @@
       "note": "Artistic reconstruction: exact appearance unknown",
       "original": "top/538.webp",
       "match": "catalog ID"
+    },
+    "542": {
+      "attribution": "Художественная реконструкция; точное сходство неизвестно",
+      "attributionEn": "Artistic reconstruction; exact likeness unknown",
+      "noteRu": "Художественная реконструкция: точный облик не установлен",
+      "note": "Artistic reconstruction: exact appearance unknown",
+      "original": "Тиронов.png",
+      "match": "Danilo Tironov"
     },
     "557": {
       "attribution": "Художественная реконструкция; точное сходство неизвестно",
