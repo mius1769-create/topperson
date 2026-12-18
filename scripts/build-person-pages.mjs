@@ -172,7 +172,7 @@ function collection(slug,title,desc,records){
  }).join('');
  const links=shelves.filter(([s])=>s!==slug).map(([s,t])=>'<a href="../'+s+'/">'+esc(t)+'</a>').join(' · ');
  const controls='<div class="shelf-tools"><b>Персон: '+rows.length+' · ДНК-записей: '+(rows.length+count)+'</b><input type="search" aria-label="Поиск в коллекции" placeholder="Имя или гаплогруппа"><select aria-label="Тип линии"><option value="">Все линии</option><option value="y">Y-ДНК</option><option value="mt">мтДНК</option>'+(count?'<option value="both">Обе линии ('+count+')</option>':'')+'</select><output aria-live="polite"></output></div>';
- listPage('collection/'+slug+'/',title,desc,controls+'<div class="group-grid">'+items+'</div><p>'+links+'</p><script defer src="../../collection.js"></script>',rows,2);
+ listPage('collection/'+slug+'/',title,desc,controls+'<div class="group-grid">'+items+'</div><p>'+links+'</p><script type="module" src="../../collection.js?v=20"></script>',rows,2);
  console.log(slug,rows.length,count)
 }
 collection('genopoisk','Протестированы в Генопоиске','Персоны, для которых в каталоге отмечено тестирование в Генопоиске.',tested);

@@ -1,4 +1,4 @@
-import {normalize,suggestions} from './lookup.js';
+import {normalize,suggestions} from './lookup.js?v=20';
 import {cardSource} from './card-sources.js';
 const people=window.HAPLO_DISPLAY_RECORDS||[], translations=window.HAPLO_TRANSLATIONS||{};
 const view=new URLSearchParams(location.search).get('view');
@@ -248,11 +248,6 @@ function noHits(){
  reset.onclick=()=>{(mapMode?$('map-reset'):controls.querySelector('button')).click();$('filter').focus()};
  box.append(el('p',bilingual('Попробуйте указать только фамилию или убрать часть фильтров.','Try a surname alone or remove some filters.')),reset);
  const raw=$('filter').value.trim();
- const names=people.flatMap(p=>[translations.ru[p.id]?.name,translations.en[p.id]?.name]).filter(Boolean);
- for(const name of suggestions(raw,names)){
-  const b=el('button',bilingual('Возможно, ','Did you mean ')+name+'?');b.type='button';
-  b.onclick=()=>{$('filter').value=name;render()};box.append(b);
- }
  const marker=/^[a-zа-я][a-zа-я0-9 ‑–—-]{1,39}$/i.test(raw)&&/\d/.test(raw);
  if(marker){
   box.append(el('p',bilingual('В каталоге может не быть точного обозначения. Проверьте общую ветвь в разделе «Моя линия».','Try looking up a shared branch in My lineage.')));
@@ -268,7 +263,14 @@ function render(){setupFilters();const t=labels[lang],m=mapCopy[lang];document.d
  mapControls();
  document.getElementById('no-hits')?.remove();
  const q=normalize($('filter').value),dna=mapMode?mapDna:$('dna').value;
- let rows=people.filter(p=>(!dna||dna==='ALL'||p.type===dna)&&(category==='all'||tags(p).includes(category))&&(!q||[p.name,p.branch,...(paths[p.id]||[]),p.knownFor,translations.ru[p.id]?.knownFor,p.candidateBranch,window.HAPLO_SUBCLADE_LABEL(p,lang),p.group,translations.ru?.[p.id]?.name,translations.en?.[p.id]?.name].some(s=>normalize(s).includes(q))));
+ const eligible=people.filter(p=>(!dna||dna==='ALL'||p.type===dna)&&(category==='all'||tags(p).includes(category)));
+ let rows=eligible.filter(p=>(!q||[p.name,p.branch,...(paths[p.id]||[]),p.knownFor,translations.ru[p.id]?.knownFor,p.candidateBranch,window.HAPLO_SUBCLADE_LABEL(p,lang),p.group,translations.ru?.[p.id]?.name,translations.en?.[p.id]?.name].some(s=>normalize(s).includes(q))));
+ if(q&&!rows.length){
+  const raw=$('filter').value;
+  const aliases=p=>[p.name,translations.ru[p.id]?.name,translations.en[p.id]?.name].filter(Boolean);
+  const close=new Set(suggestions(raw,people.flatMap(aliases)));
+  rows=eligible.filter(p=>aliases(p).some(n=>close.has(n)));
+ }
  if(!mapMode)rows=refine(rows);
  $('map-panel').hidden=!mapMode;$('grid').hidden=mapMode;$('grid').replaceChildren();$('places').replaceChildren();$('unmapped-places').replaceChildren();$('unmapped-section').hidden=true;
  if(mapMode){

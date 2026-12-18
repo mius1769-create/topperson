@@ -37,7 +37,9 @@ export function discovery({root,people,localized,subclade,esc,base,jsonld,tr,pat
   const v=localized(p);
   return '<a class="sample" style="--branch:'+groupColor(groupKey(p))+'" href="person/'+id+'/"><span class="sample-face">'+esc(v.name[0])+(p.photo?'<img alt="" src="'+esc(p.photo)+'">':'')+'</span><span><b data-en="'+esc(tr.en?.[id]?.name||p.name)+'">'+esc(v.name)+'</b><small data-en="'+(p.type==='Y'?'Y-DNA':'mtDNA')+' · '+esc(subclade(p))+'">'+(p.type==='Y'?'Y-ДНК':'мтДНК')+' · '+esc(subclade(p))+'</small></span></a>';
  }).join('');
- sections('index.html','EXAMPLES','<div class="samples">'+cards+'</div>'+list);
+ const searchData=people.map(p=>[p.id,localized(p).name,tr.en?.[p.id]?.name||p.name,p.years,p.type,subclade(p)]);
+ const index='<script type="application/json" id="person-index">'+JSON.stringify(searchData).replace(/</g,'\\u003c')+'</script>';
+ sections('index.html','EXAMPLES','<div class="samples">'+cards+'</div>'+list+index);
  const home=root+'/index.html';
  fs.writeFileSync(home,fs.readFileSync(home,'utf8').replace(/data-stat="total">[^<]*/,'data-stat="total">'+people.length));
 }

@@ -11,3 +11,7 @@ test('Suggest names but never silently guess a marker',()=>{
  assert.deepEqual(suggestions('R-M418',['R-M417']),[]);
  assert.deepEqual(suggestions('Пушикн',['Пушкин']),['Пушкин']);
 });
+test('a shared surname retains all matching people',()=>{
+ const names=['Иван Пушкин','Пётр Пушкин','Анна Пушкина','Лев Пушкин','Олег Пушкин'];
+ assert.deepEqual(suggestions('Пушкен',names),names.filter(n=>!n.endsWith('а')));
+});

@@ -14,5 +14,5 @@ export function near(a,b){
 export function suggestions(query,names){
  const q=normalize(query);
  if(!/^[a-zа-я]{4,}$/i.test(q))return [];
- return [...new Set(names.filter(name=>normalize(name).split(/[ -]/).some(word=>near(q,word))))].slice(0,3);
+ return [...new Set(names.filter(name=>normalize(name).split(/[ -]/).some(word=>near(q,word))))];
 }

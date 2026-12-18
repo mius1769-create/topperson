@@ -58,26 +58,43 @@ function near(a,b){
 function suggestions(query,names){
  const q=normalize(query);
  if(!/^[a-zа-я]{4,}$/i.test(q))return [];
- return [...new Set(names.filter(name=>normalize(name).split(/[ -]/).some(word=>near(q,word))))].slice(0,3);
+ return [...new Set(names.filter(name=>normalize(name).split(/[ -]/).some(word=>near(q,word))))];
 }
 
 const field=document.getElementById('hero-query');
 if(!field?.list)return;
-const names=Array.from(field.list.options,o=>o.value).filter(n=>/^[а-яёa-z]/i.test(n)&&!/[0-9]/.test(n));
-const result=document.createElement('p');
+
+const data=JSON.parse(document.getElementById('person-index')?.textContent||'[]');
+const names=data.flatMap(row=>row.slice(1,3));
+const result=el('div','person-matches');
 result.setAttribute('aria-live','polite');
 field.form.after(result);
+let single;
 function suggest(){
- result.replaceChildren();result.hidden=true;
+ result.replaceChildren();result.hidden=true;single=null;
  const q=normalize(field.value);
- if(q.length<4||names.some(n=>normalize(n).includes(q)))return;
- for(const name of suggestions(q,names)){
-  const a=document.createElement('a');
-  a.href='catalog.html?q='+encodeURIComponent(name);
-  a.textContent=(document.documentElement.lang==='en'?'Did you mean ':'Возможно, ')+name+'?';
-  a.style.cssText='display:block;color:#096451;font-weight:600;padding:6px';
-  result.append(a);result.hidden=false
+ if(q.length<4||!/^[a-zа-я -]+$/i.test(q))return;
+ let hits=data.filter(row=>row.slice(1,3).some(n=>normalize(n).includes(q)));
+ if(!hits.length){
+  const close=new Set(suggestions(q,names));
+  hits=data.filter(row=>row.slice(1,3).some(n=>close.has(n)));
  }
+ if(!hits.length)return;
+ if(hits.length===1)single=hits[0][0];
+ result.hidden=false;
+ for(const [id,ru,en,years,type,branch] of hits.slice(0,5)){
+  const a=el('a');a.href='person/'+id+'/';
+  a.style.cssText='display:block;background:white;color:#133b40;padding:12px 16px;margin:6px 0;border:1px solid #bddcd4;border-radius:12px;text-decoration:none';
+  const dna=lang==='en'?(type==='Y'?'Y-DNA':'mtDNA'):(type==='Y'?'Y-ДНК':'мтДНК');
+  a.append(el('strong','',lang==='en'?en:ru),el('br'),el('small','',[years,dna,branch].filter(Boolean).join(' · ')));
+  result.append(a);
+ }
+ if(hits.length>5)result.append(el('small','',(lang==='en'?'Total: ':'Всего найдено: ')+hits.length));
 }
-field.addEventListener('input',suggest);suggest()
+field.form.addEventListener('submit',e=>{
+ suggest();
+ if(single){e.preventDefault();location.assign('person/'+single+'/')}
+});
+document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',suggest));
+field.addEventListener('input',suggest);suggest();
 })();
