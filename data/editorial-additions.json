@@ -372,33 +372,36 @@
       "type": "Y",
       "group": "G2a",
       "branch": "G2a",
-      "method": "Forum report of a collateral relative’s test; L1266 is an STR prediction, with no independently verified pedigree or lab result.",
+      "method": "A reported test of a collateral relative yields an STR prediction downstream of G-Y93425. Neither SNP confirmation nor the paternal pedigree is published.",
       "sample": "",
       "status": "reported",
       "reviewGrade": "C",
       "source": "MolGen: Известные представители G2a (2021)",
       "urls": [
         "https://forum.molgen.org/index.php?topic=1693.60",
-        "https://forum.molgen.org/index.php/topic,1387.msg528403.html#msg528403"
+        "https://forum.molgen.org/index.php/topic,1387.msg528403.html#msg528403",
+        "https://www.yfull.com/tree/G-Y93425/"
       ],
       "noPhoto": true,
-      "candidateBranch": "G-L1266"
+      "candidateBranch": "G-Y93425",
+      "excludeFromKin": true,
+      "evidenceMethod": "family"
     },
     "translation": {
       "name": "Нестор Аполлонович Лакоба",
       "knownFor": "государственный деятель советской Абхазии",
-      "method": "Форумное сообщение о тесте двоюродного внучатого племянника. G-L1266 предположен по STR-маркерам родственника; лабораторное подтверждение и патернальная цепочка не опубликованы.",
+      "method": "По сообщению о тесте двоюродного внучатого племянника, STR-предикция указывает на линию ниже G-Y93425. SNP-подтверждение и цепочка отцовского родства не опубликованы.",
       "sample": "",
       "status": "кандидат, требуется проверка"
     },
     "biography": {
       "ru": [
         "Нестор Лакоба — государственный деятель советской Абхазии, председатель Совнаркома и ЦИК Абхазской АССР.",
-        "На MolGen сообщается о тестировании родственника и предполагаемой принадлежности к G-L1266. Прямой анализ Лакобы и подтверждённая цепочка отцовского родства отсутствуют."
+        "По сообщению о тесте двоюродного внучатого племянника, STR-предикция указывает на линию ниже G-Y93425. SNP-подтверждение и цепочка отцовского родства не опубликованы."
       ],
       "en": [
         "Nestor Lakoba was a leading Soviet Abkhaz statesman.",
-        "A MolGen post reports the testing of a collateral relative and proposes G-L1266; neither the pedigree nor lab result is independently verified."
+        "A reported test of a collateral relative yields an STR prediction downstream of G-Y93425. Neither SNP confirmation nor the paternal pedigree is published."
       ],
       "source": "https://www.abaza.org/en/nestor-and-abkhazia"
     }

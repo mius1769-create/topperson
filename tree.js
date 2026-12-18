@@ -6,7 +6,7 @@ const paths={...verifiedPaths,...tentativePaths};
 function warning(r){
  if(r.id===88)return lang==='ru'?'Спорная атрибуция. R-L664 указан у тёзки из Нью-Джерси.':'Disputed attribution. R-L664 belongs to a namesake from New Jersey.';
  if([6,38,69,123,242,244].includes(r.id))return lang==='ru'?'Точная ветвь спорна.':'The precise branch is disputed.';
- if(tentativePaths[r.id])return (lang==='ru'?'Предполагаемая ветвь — ':'Proposed branch — ')+tentativePaths[r.id].at(-1);
+ if(tentativePaths[r.id])return (lang==='ru'?'Предполагаемая ветвь — ':'Proposed branch — ')+(r.candidateBranch||tentativePaths[r.id].at(-1));
  if(/^[CDP]/.test(r.reviewGrade||''))return lang==='ru'?'Атрибуция требует проверки — подробности в карточке.':'Attribution needs verification — see the profile.';
 }
 import {buildCatalogTree} from './tree-model.js';

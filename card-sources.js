@@ -3,6 +3,6 @@ export function cardSource(url){
  if(!url)return false;
  try{
   const u=new URL(url);
-  return u.protocol==='https:'&&!/(^|\.)ftdnastat\.github\.io\.?$/i.test(u.hostname);
+  return u.protocol==='https:'&&!/(^|\.)(?:ftdnastat\.github\.io|yfull\.com)\.?$/i.test(u.hostname);
  }catch{return false}
 }

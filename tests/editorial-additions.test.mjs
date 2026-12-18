@@ -19,7 +19,7 @@ test('December editorial additions are bilingual, sourced, mapped, and have gene
  }
 });
 test('tentative attribution never becomes an authoritative terminal branch',()=>{
- for(const [id,branch,candidate] of [[667,'H','H3s'],[668,'J-M172','J-FT18074'],[669,'G2a','G-L1266'],[670,'G2a','G-PF3296']]){
+ for(const [id,branch,candidate] of [[667,'H','H3s'],[668,'J-M172','J-FT18074'],[669,'G2a','G-Y93425'],[670,'G2a','G-PF3296']]){
   const p=rows.get(id);
   assert.equal(p.branch,branch);
   assert.equal(p.candidateBranch,candidate);

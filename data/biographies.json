@@ -1242,6 +1242,15 @@
     ],
     "source": null
   },
+  "123": {
+    "ru": [
+      "Франц Кафка — немецкоязычный писатель из Праги, автор романов «Процесс» и «Замок»."
+    ],
+    "en": [
+      "Franz Kafka was a German-language writer from Prague, known for The Trial and The Castle."
+    ],
+    "source": null
+  },
   "124": {
     "ru": [
       "Зинедин Зидан — Футболист.",
@@ -2502,56 +2511,48 @@
   },
   "464": {
     "ru": [
-      "Аргуная Шервашидзе (Чачба) — представитель абхазского княжеского дома Шервашидзе.",
-      "Род известен также под именем Чачба."
+      "Чачба (Шервашидзе) — абхазский владетельный княжеский род, по легендарной родословной происходящий от пленённого в царствование грузинского царя Давида IV представителя правящей династии Ширвана.",
+      "С 1184 по 1431 год — эриставы (наместники) Абхазии; с 1431 по 1864 год — владетельные князья Абхазского княжества. Младшие ветви рода — князья Дзяпш-ипа и Инал-ипа."
     ],
     "en": [
-      "Argunaia Shervashidze — Member of the Abkhaz princely house of Shervashidze.",
-      "The house is also known as Chachba."
+      "Chachba (Shervashidze) was an Abkhaz ruling princely house, traditionally said to descend from a member of the ruling dynasty of Shirvan captured during the reign of David IV of Georgia.",
+      "The house held the office of eristavi in Abkhazia from 1184 to 1431 and ruled the Principality of Abkhazia from 1431 to 1864. Junior branches included Dzyapsh-ipa and Inal-ipa."
     ],
     "source": "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
   },
   "465": {
     "ru": [
-      "Вардан Дадиани — грузинский феодал и представитель княжеского рода Дадиани.",
-      "Род Дадиани играл заметную роль в истории Мегрелии."
+      "Род мегрельских мтаваров (владетельных князей), правивших Мегрельским княжеством."
     ],
     "en": [
-      "Vardan Dadiani — Georgian nobleman of the Dadiani house.",
-      "The Dadiani house played a major role in the history of Mingrelia."
+      "The house of Mingrelian mtavars (ruling princes) who governed the Principality of Mingrelia."
     ],
     "source": "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
   },
   "466": {
     "ru": [
-      "Бежан Микадзе — представитель мегрельского княжеского рода Микадзе.",
-      "Представители рода занимали административные должности в Мегрелии."
+      "Мегрельский княжеский род."
     ],
     "en": [
-      "Bejan Mikadze — Member of the Mingrelian princely family of Mikadze.",
-      "Members of the family held administrative offices in Mingrelia."
+      "Mingrelian princely house."
     ],
     "source": "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
   },
   "467": {
     "ru": [
-      "Гела Геловани — представитель грузинского княжеского рода Геловани.",
-      "Род связан с историей Сванетии и Лечхуми."
+      "Грузинский княжеский род, владевший землями в Сванетии и Лечхуми."
     ],
     "en": [
-      "Gela Gelovani — Member of the Georgian princely family of Gelovani.",
-      "The family is associated with the history of Svaneti and Lechkhumi."
+      "Georgian princely house that held lands in Svaneti and Lechkhumi."
     ],
     "source": "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
   },
   "468": {
     "ru": [
-      "Гамлет Ачба — представитель абхазского княжеского рода Ачба.",
-      "Род известен также под фамилией Анчабадзе."
+      "Абхазский влиятельный княжеский род, по легендарной родословной происходивший от князей Абазгии и, соответственно, царей Абхазского царства (786–1008)."
     ],
     "en": [
-      "Hamlet Achba — Member of the Abkhaz princely house of Achba.",
-      "The house is also known as Anchabadze."
+      "An influential Abkhaz princely house, traditionally traced to the princes of Abasgia and hence the kings of the Abkhaz Kingdom (786–1008)."
     ],
     "source": "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
   },
@@ -4171,15 +4172,6 @@
     ],
     "en": [
       "Leonardo da Vinci — Renaissance artist and inventor."
-    ],
-    "source": null
-  },
-  "123": {
-    "ru": [
-      "Франц Кафка — немецкоязычный писатель из Праги, автор романов «Процесс» и «Замок»."
-    ],
-    "en": [
-      "Franz Kafka was a German-language writer from Prague, known for The Trial and The Castle."
     ],
     "source": null
   },

@@ -4423,88 +4423,114 @@
   },
   {
     "id": 464,
-    "name": "Argunaia Shervashidze",
-    "years": "XIII в.",
-    "knownFor": "Member of the Abkhaz princely house of Shervashidze",
+    "name": "House of Chachba (Shervashidze)",
+    "years": "",
+    "knownFor": "",
     "type": "Y",
     "group": "R1a",
-    "branch": "R-Z93",
-    "method": "Reported by Arshba with reference to the Georgian DNA Project; historical pedigree not independently verified",
+    "branch": "R-M420",
+    "method": "Proposed lineage attribution; a documented paternal pedigree has not been established.",
     "sample": "",
-    "status": "reported, unverified attribution",
+    "status": "proposed lineage attribution",
     "source": "Arshba",
     "urls": [
       "https://www.familytreedna.com/public/georgia?iframe=ydna-results-overview",
-      "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
-    ]
+      "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html",
+      "https://www.yfull.com/tree/R-FTB9922/",
+      "https://circassiandna.com/historical-figures/"
+    ],
+    "candidateBranch": "R-FTB9922",
+    "reviewGrade": "C",
+    "recordKind": "family",
+    "excludeFromKin": true
   },
   {
     "id": 465,
-    "name": "Vardan Dadiani",
-    "years": "XII в.",
-    "knownFor": "Georgian nobleman of the Dadiani house",
+    "name": "House of Dadiani",
+    "years": "",
+    "knownFor": "",
     "type": "Y",
-    "group": "G",
-    "branch": "G-M201",
-    "method": "Reported by Arshba with reference to the Georgian DNA Project; historical pedigree not independently verified",
+    "group": "G2a",
+    "branch": "G-P15",
+    "method": "The curator reports a lineage downstream of G-Y69247; a deeper subclade and paternal pedigree are unverified.",
     "sample": "",
-    "status": "reported, unverified attribution",
+    "status": "proposed lineage attribution",
     "source": "Arshba",
     "urls": [
       "https://www.familytreedna.com/public/georgia?iframe=ydna-results-overview",
-      "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
-    ]
+      "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html",
+      "https://www.yfull.com/tree/G-Y69247/"
+    ],
+    "candidateBranch": "G-Y69247",
+    "reviewGrade": "C",
+    "recordKind": "family",
+    "excludeFromKin": true
   },
   {
     "id": 466,
-    "name": "Bejan Mikadze",
-    "years": "XVI в.",
-    "knownFor": "Member of the Mingrelian princely family of Mikadze",
+    "name": "Mikadze",
+    "years": "",
+    "knownFor": "",
     "type": "Y",
-    "group": "G",
-    "branch": "G-M201",
-    "method": "Reported by Arshba with reference to the Georgian DNA Project; historical pedigree not independently verified",
+    "group": "G2a",
+    "branch": "G-P15",
+    "method": "The tested lineage’s genealogical link to the princely house is unconfirmed. G-Z31460 is a proposed attribution.",
     "sample": "",
-    "status": "reported, unverified attribution",
+    "status": "proposed lineage attribution",
     "source": "Arshba",
     "urls": [
       "https://www.familytreedna.com/public/georgia?iframe=ydna-results-overview",
-      "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
-    ]
+      "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html",
+      "https://www.yfull.com/tree/G-Z31460/"
+    ],
+    "candidateBranch": "G-Z31460",
+    "reviewGrade": "C",
+    "recordKind": "family",
+    "excludeFromKin": true
   },
   {
     "id": 467,
-    "name": "Gela Gelovani",
-    "years": "XVII в.",
-    "knownFor": "Member of the Georgian princely family of Gelovani",
+    "name": "Gelovani",
+    "years": "",
+    "knownFor": "",
     "type": "Y",
-    "group": "G",
-    "branch": "G-M201",
-    "method": "Reported by Arshba with reference to the Georgian DNA Project; historical pedigree not independently verified",
+    "group": "G2a",
+    "branch": "G-P15",
+    "method": "STR prediction places the lineage downstream of G-Z6692; the terminal subclade is not SNP-confirmed.",
     "sample": "",
-    "status": "reported, unverified attribution",
+    "status": "proposed lineage attribution",
     "source": "Arshba",
     "urls": [
       "https://www.familytreedna.com/public/georgia?iframe=ydna-results-overview",
-      "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
-    ]
+      "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html",
+      "https://www.yfull.com/tree/G-Z6692/"
+    ],
+    "candidateBranch": "G-Z6692",
+    "reviewGrade": "C",
+    "recordKind": "family",
+    "excludeFromKin": true
   },
   {
     "id": 468,
-    "name": "Hamlet Achba",
-    "years": "XVIII в.",
-    "knownFor": "Member of the Abkhaz princely house of Achba",
+    "name": "House of Achba (Anchabadze)",
+    "years": "",
+    "knownFor": "",
     "type": "Y",
     "group": "G2a",
-    "branch": "G-U1",
-    "method": "Reported by Arshba with reference to the Georgian DNA Project; historical pedigree not independently verified",
+    "branch": "G-P15",
+    "method": "Proposed lineage attribution; a documented paternal pedigree has not been established.",
     "sample": "",
-    "status": "reported, unverified attribution",
+    "status": "proposed lineage attribution",
     "source": "Arshba",
     "urls": [
       "https://www.familytreedna.com/public/georgia?iframe=ydna-results-overview",
-      "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
-    ]
+      "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html",
+      "https://www.yfull.com/tree/G-FTA56892/"
+    ],
+    "candidateBranch": "G-FTA56892",
+    "reviewGrade": "C",
+    "recordKind": "family",
+    "excludeFromKin": true
   },
   {
     "id": 469,

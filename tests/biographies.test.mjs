@@ -25,7 +25,7 @@ test('two Russian paragraphs per public profile and one parent per displayed bra
  const {paths,tentativePaths}=await import('../tree-paths.js');
  const parents=new Map();
  for(const p of shown){
-  assert.equal(p.biography.ru.length,2,String(p.id));
+  if(p.recordKind!=='family')assert.equal(p.biography.ru.length,2,String(p.id));
   const path=tentativePaths[p.id]||paths[p.id];
   assert.ok(path?.length,p.id+' missing');
   if(tentativePaths[p.id]){

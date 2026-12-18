@@ -7,6 +7,7 @@ test('all 37 generated reconstructions map to their catalog IDs and disclose the
  const source=[...JSON.parse(fs.readFileSync(path.join(root,'data/people.json'),'utf8')),...JSON.parse(fs.readFileSync(path.join(root,'data/ftdnastat-notables.json'),'utf8')).records.map(entry=>entry.person)];
  for(const id of ids){
   assert.ok(source.some(person=>String(person.id)===id),`missing person ${id}`);
+  if(['464','465','466','467','468'].includes(id)){assert.ok(!photos.local[id]);continue;}
   assert.equal(photos.local[id],`top/${id}.webp`);
   assert.match(photos.manual[id]?.noteRu||'',/Художественная реконструкция/);
   assert.match(photos.manual[id]?.note||'',/Artistic reconstruction/);

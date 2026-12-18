@@ -1919,39 +1919,39 @@
       "status": "сообщается в источнике; атрибуция не подтверждена"
     },
     "464": {
-      "name": "Аргуная Шервашидзе (Чачба)",
-      "knownFor": "представитель абхазского княжеского дома Шервашидзе",
-      "method": "По данным Arshba со ссылкой на грузинский ДНК-проект; историческая родословная независимо не подтверждена",
+      "name": "Род Чачба (Шервашидзе)",
+      "knownFor": "",
+      "method": "Предложенная атрибуция рода; документированная патернальная цепочка не установлена.",
       "sample": "",
-      "status": "сообщается в источнике; атрибуция не подтверждена"
+      "status": "предложенная атрибуция рода"
     },
     "465": {
-      "name": "Вардан Дадиани",
-      "knownFor": "грузинский феодал и представитель княжеского рода Дадиани",
-      "method": "По данным Arshba со ссылкой на грузинский ДНК-проект; историческая родословная независимо не подтверждена",
+      "name": "Род Дадиани",
+      "knownFor": "",
+      "method": "По сообщению куратора линия находится ниже G-Y69247; более глубокий субклад и патернальная цепочка не подтверждены.",
       "sample": "",
-      "status": "сообщается в источнике; атрибуция не подтверждена"
+      "status": "предложенная атрибуция рода"
     },
     "466": {
-      "name": "Бежан Микадзе",
-      "knownFor": "представитель мегрельского княжеского рода Микадзе",
-      "method": "По данным Arshba со ссылкой на грузинский ДНК-проект; историческая родословная независимо не подтверждена",
+      "name": "Микадзе",
+      "knownFor": "",
+      "method": "Генеалогическая связь протестированной линии с княжеским родом не подтверждена. G-Z31460 — предложенная атрибуция.",
       "sample": "",
-      "status": "сообщается в источнике; атрибуция не подтверждена"
+      "status": "предложенная атрибуция рода"
     },
     "467": {
-      "name": "Гела Геловани",
-      "knownFor": "представитель грузинского княжеского рода Геловани",
-      "method": "По данным Arshba со ссылкой на грузинский ДНК-проект; историческая родословная независимо не подтверждена",
+      "name": "Геловани",
+      "knownFor": "",
+      "method": "По STR-предикции линия находится ниже G-Z6692; конечный субклад не подтверждён SNP-тестом.",
       "sample": "",
-      "status": "сообщается в источнике; атрибуция не подтверждена"
+      "status": "предложенная атрибуция рода"
     },
     "468": {
-      "name": "Гамлет Ачба",
-      "knownFor": "представитель абхазского княжеского рода Ачба",
-      "method": "По данным Arshba со ссылкой на грузинский ДНК-проект; историческая родословная независимо не подтверждена",
+      "name": "Род Ачба",
+      "knownFor": "",
+      "method": "Предложенная атрибуция рода; документированная патернальная цепочка не установлена.",
       "sample": "",
-      "status": "сообщается в источнике; атрибуция не подтверждена"
+      "status": "предложенная атрибуция рода"
     },
     "469": {
       "name": "Тлабган Кецба",
@@ -4262,39 +4262,39 @@
       "status": "reported, unverified attribution"
     },
     "464": {
-      "name": "Argunaia Shervashidze",
-      "knownFor": "Member of the Abkhaz princely house of Shervashidze",
-      "method": "Reported by Arshba with reference to the Georgian DNA Project; historical pedigree not independently verified",
+      "name": "House of Chachba (Shervashidze)",
+      "knownFor": "",
+      "method": "Proposed lineage attribution; a documented paternal pedigree has not been established.",
       "sample": "",
-      "status": "reported, unverified attribution"
+      "status": "proposed lineage attribution"
     },
     "465": {
-      "name": "Vardan Dadiani",
-      "knownFor": "Georgian nobleman of the Dadiani house",
-      "method": "Reported by Arshba with reference to the Georgian DNA Project; historical pedigree not independently verified",
+      "name": "House of Dadiani",
+      "knownFor": "",
+      "method": "The curator reports a lineage downstream of G-Y69247; a deeper subclade and paternal pedigree are unverified.",
       "sample": "",
-      "status": "reported, unverified attribution"
+      "status": "proposed lineage attribution"
     },
     "466": {
-      "name": "Bejan Mikadze",
-      "knownFor": "Member of the Mingrelian princely family of Mikadze",
-      "method": "Reported by Arshba with reference to the Georgian DNA Project; historical pedigree not independently verified",
+      "name": "Mikadze",
+      "knownFor": "",
+      "method": "The tested lineage’s genealogical link to the princely house is unconfirmed. G-Z31460 is a proposed attribution.",
       "sample": "",
-      "status": "reported, unverified attribution"
+      "status": "proposed lineage attribution"
     },
     "467": {
-      "name": "Gela Gelovani",
-      "knownFor": "Member of the Georgian princely family of Gelovani",
-      "method": "Reported by Arshba with reference to the Georgian DNA Project; historical pedigree not independently verified",
+      "name": "Gelovani",
+      "knownFor": "",
+      "method": "STR prediction places the lineage downstream of G-Z6692; the terminal subclade is not SNP-confirmed.",
       "sample": "",
-      "status": "reported, unverified attribution"
+      "status": "proposed lineage attribution"
     },
     "468": {
-      "name": "Hamlet Achba",
-      "knownFor": "Member of the Abkhaz princely house of Achba",
-      "method": "Reported by Arshba with reference to the Georgian DNA Project; historical pedigree not independently verified",
+      "name": "House of Achba (Anchabadze)",
+      "knownFor": "",
+      "method": "Proposed lineage attribution; a documented paternal pedigree has not been established.",
       "sample": "",
-      "status": "reported, unverified attribution"
+      "status": "proposed lineage attribution"
     },
     "469": {
       "name": "Tlabgan Ketsba",

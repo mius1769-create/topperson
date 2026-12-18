@@ -1,4 +1,39 @@
 {
+  "2": {
+    "fields": {
+      "branch": "G-L91",
+      "candidateBranch": null,
+      "reviewGrade": "A",
+      "status": "Direct ancient DNA analysis",
+      "evidenceMethod": "remains"
+    },
+    "noteRu": "Прямое секвенирование генома Эци (Keller и соавт., 2012) подтверждает G-L91. Более глубокий G-L166 встречается в филогенетических сводках; независимое первичное подтверждение именно этого SNP не установлено. В качестве консервативного узла оставлен G-L91.",
+    "noteEn": "Direct sequencing of the Iceman (Keller et al., 2012) establishes G-L91. G-L166 is a deeper assignment in phylogenetic compilations without independently verified primary evidence for that SNP. G-L91 is the conservative anchor.",
+    "urls": [
+      "https://doi.org/10.1038/ncomms1701"
+    ]
+  },
+  "4": {
+    "fields": {
+      "evidenceMethod": "paternal",
+      "branch": "G-Y346578",
+      "treeUrl": "https://www.yfull.com/tree/G-Y346578/",
+      "source": "YFull",
+      "method": "Reported paternal grandson test; YFull YF105437 placement",
+      "status": "Reported paternal lineage result"
+    },
+    "noteRu": "Уточнение по YFull YTree v14.08.00 (16.12.2026): образец YF105437 находится в G-Y346578; на предоставленном редакции скриншоте он подписан Dzhugashvili. Атрибуция Сталину основана на сообщении о тесте внука по прямой мужской линии; первичный протокол и документальная связь этого образца с ним независимо не проверены. Это не анализ ДНК самого Сталина. В FTDNA тот же SNP-блок обозначен G-FTC6004 (FTC6008, Y346578). По YFull возраст формирования ветви — около 1100 лет, TMRCA — около 650 лет (95% ДИ 300–1200 лет).",
+    "noteEn": "Updated from YFull YTree v14.08.00 (16 Dec 2026): sample YF105437 is assigned to G-Y346578; the screenshot provided to the editors labels it Dzhugashvili. Attribution to Stalin is based on a reported test of a paternal grandson; the original report and documentary connection between the sample and that grandson have not been independently verified. This is not analysis of Stalin’s own DNA. FTDNA names this SNP block G-FTC6004 (FTC6008, Y346578). YFull estimates branch formation at 1100 years ago and TMRCA at 650 years ago (95% CI 300–1200 years).",
+    "urls": [
+      "https://www.yfull.com/tree/G-Y346578/",
+      "https://discover.familytreedna.com/y-dna/G-FTC6004/tree"
+    ]
+  },
+  "5": {
+    "fields": {
+      "branch": "G-P303"
+    }
+  },
   "6": {
     "fields": {},
     "noteRu": "Подписант Декларации независимости, отец сенатора Ричарда Стоктона (1764–1828). G-Z39863 — кандидат по фамильному проекту, не личный тест.",
@@ -20,27 +55,81 @@
     "nameRu": "Ричард Стоктон (1764–1828)",
     "nameEn": "Richard Stockton (1764–1828)"
   },
-  "423": {
+  "17": {
     "fields": {
-      "reviewGrade": "C",
-      "evidenceMethod": "reported",
-      "status": "Attribution needs verification",
-      "excludeFromKin": true
+      "branch": "I-S14887"
+    }
+  },
+  "25": {
+    "fields": {
+      "evidenceMethod": "remains",
+      "reviewGrade": "A"
     },
-    "noteRu": "Ранее была вторая запись под вариантом имени аль-Джалхами (E-A1831, форум Molgen). Сводка Discover указывает E-BY6700. Тождественность этих SNP и первичный результат не подтверждены; оставлена одна карточка с обеими ссылками.",
-    "noteEn": "A former duplicate used the spelling al-Jalahimah and the label E-A1831 (Molgen forum). The Discover compilation lists E-BY6700. SNP equivalence and the original result remain unverified; both source references are retained.",
+    "noteRu": "Begg и соавт. (2023) установили расхождение Y-ДНК композитора и пяти мужчин, документально происходящих по мужской линии от Аэрта ван Бетховена. Оно указывает на как минимум одно событие несоответствия биологической и документальной отцовской линии между 1572 и 1770 годами; конкретный человек не установлен. Субклады I-FT396000 и R-Z2567 — разные линии, а не ошибка каталога.",
+    "noteEn": "Begg et al. (2023) found a Y-DNA mismatch between the composer and five living documented patrilineal descendants of Aert van Beethoven. This indicates at least one extra-pair paternity event between 1572 and 1770; the specific individual is unknown. I-FT396000 and R-Z2567 represent separate lineages.",
     "urls": [
-      "https://forum.molgen.org/index.php?topic=1473.60"
+      "https://doi.org/10.1016/j.cub.2023.02.041"
     ]
   },
-  "5": {
+  "31": {
     "fields": {
-      "branch": "G-P303"
+      "branch": "I-A14623"
+    }
+  },
+  "45": {
+    "fields": {
+      "branch": "I-BY68371"
     }
   },
   "64": {
     "fields": {
       "branch": "J-FGC4465"
+    }
+  },
+  "66": {
+    "fields": {
+      "branch": "J-M319"
+    }
+  },
+  "70": {
+    "fields": {
+      "candidateBranch": null
+    },
+    "noteRu": "В источнике указано старое обозначение J2a1b. Без установленного соответствия конкретному SNP оставлен базовый узел J-M172; глубокая ветвь требует уточнения.",
+    "noteEn": "The source uses the historical label J2a1b. Without a verified SNP equivalence, the conservative anchor is J-M172; deeper placement needs review."
+  },
+  "74": {
+    "fields": {
+      "branch": "J-M319"
+    }
+  },
+  "75": {
+    "fields": {
+      "branch": "J-M319"
+    }
+  },
+  "86": {
+    "fields": {},
+    "noteRu": "Гедиминовичи представлены в каталоге ветвью N-Y13978. Для Тону Трубецкого опубликовано указание на R1a, но документальная мужская связь с княжеским родом и первичный результат не подтверждены. Фамилии недостаточно, чтобы считать это расхождением внутри одной биологической линии.",
+    "noteEn": "The Gediminid entry is N-Y13978. A secondary source lists Tõnu Trubetsky as R1a, but a documented paternal link to the princely house and the primary result have not been verified. A surname alone does not establish a biological lineage.",
+    "urls": []
+  },
+  "90": {
+    "fields": {
+      "branch": "R-CTS4179"
+    }
+  },
+  "97": {
+    "fields": {
+      "evidenceMethod": "paternal"
+    },
+    "noteRu": "R-A11924 приведён в сводке Discover; исходная атрибуция основана на тестировании дальнего родственника по мужской линии. ДНК самого поэта не анализировалась. Первичный протокол и полная цепочка родства требуют проверки.",
+    "noteEn": "R-A11924 is listed in the Discover compilation; the original attribution is based on a distant paternal relative. Pushkin’s own DNA was not analysed. The primary report and complete genealogy need verification.",
+    "urls": []
+  },
+  "98": {
+    "fields": {
+      "branch": "R-Y2630"
     }
   },
   "103": {
@@ -53,96 +142,40 @@
       "branch": "E-M81"
     }
   },
-  "66": {
+  "152": {
     "fields": {
-      "branch": "J-M319"
-    }
-  },
-  "74": {
-    "fields": {
-      "branch": "J-M319"
-    }
-  },
-  "75": {
-    "fields": {
-      "branch": "J-M319"
-    }
-  },
-  "17": {
-    "fields": {
-      "branch": "I-S14887"
-    }
-  },
-  "31": {
-    "fields": {
-      "branch": "I-A14623"
-    }
-  },
-  "45": {
-    "fields": {
-      "branch": "I-BY68371"
-    }
-  },
-  "90": {
-    "fields": {
-      "branch": "R-CTS4179"
-    }
-  },
-  "98": {
-    "fields": {
-      "branch": "R-Y2630"
-    }
-  },
-  "493": {
-    "fields": {},
-    "nameRu": "Констанция Венгерская (ум. 1240)",
-    "nameEn": "Constance (d. 1240)"
-  },
-  "497": {
-    "fields": {},
-    "nameRu": "Агнесса Чешская (ум. 1282)",
-    "nameEn": "Agnes (d. 1282)"
-  },
-  "509": {
-    "fields": {
-      "group": "U",
-      "branch": "U3b3c1",
-      "source": "Hajdu et al. (2026); YFull MTree",
-      "method": "Maternal-line genealogical reconstruction from BPDOM01; conflicting published assignment",
-      "status": "Disputed genealogical reconstruction",
       "reviewGrade": "C",
-      "evidenceMethod": "line",
-      "treeUrl": "https://www.yfull.com/mtree/U3b3c1/"
+      "evidenceMethod": "reported",
+      "excludeFromKin": true
     },
-    "noteRu": "Уточнение материнской линии Марии Ласкарины по древней ДНК её внука Белы Ростиславича (BPDOM01): исследование Hajdu et al. (2026), уточнение YFull MTree — U3b3c1*. В работе Zenczak et al. (2026) для этой родословной предложена B4b1a3a по образцу PIAST11, отождествлённому с Вацлавом Плоцким. Результаты несовместимы при непрерывной материнской родословной; U3b3c1 принимается как предпочтительная реконструкция, а не личный тест. Противоречие остаётся нерешённым.",
-    "noteEn": "Maternal-line refinement for Maria Laskarina based on the ancient DNA of her grandson Béla of Macsó (BPDOM01): Hajdu et al. (2026), refined to U3b3c1* in YFull MTree. Zenczak et al. (2026) proposed B4b1a3a for this pedigree based on PIAST11, attributed to Wacław of Płock. The results are incompatible if the maternal pedigree is uninterrupted; U3b3c1 is the preferred reconstruction, not a personal test. The discrepancy remains unresolved.",
+    "noteRu": "Vernesi и соавт. (2001) исследовали контрольный регион мтДНК зубов останков, традиционно приписываемых Луке. Это не подтверждает личность умершего и не является полным митогеномом; H2a2b — предполагаемое уточнение.",
+    "noteEn": "Vernesi et al. (2001) analysed the mtDNA control region from teeth of remains traditionally attributed to Luke. This neither establishes the identity nor provides a complete mitogenome; H2a2b is tentative.",
     "urls": [
-      "https://doi.org/10.1016/j.fsigen.2025.103381",
-      "https://www.biorxiv.org/content/10.1101/2025.07.25.666716v2",
-      "https://www.yfull.com/mtree/U3b3c1/",
-      "https://doi.org/10.1038/s41467-026-71457-1",
-      "https://forum.molgen.org/index.php?topic=2474.60"
+      "https://doi.org/10.1073/pnas.211540498"
     ]
   },
-  "520": {
+  "158": {
     "fields": {
-      "group": "U",
-      "branch": "U3b3c1",
-      "source": "Hajdu et al. (2026); YFull MTree",
-      "method": "Maternal-line genealogical reconstruction from BPDOM01; conflicting published assignment",
-      "status": "Disputed genealogical reconstruction",
-      "reviewGrade": "C",
       "evidenceMethod": "line",
-      "treeUrl": "https://www.yfull.com/mtree/U3b3c1/"
+      "branch": "J1c2c3",
+      "reviewGrade": "B"
     },
-    "noteRu": "Уточнение материнской линии Марии Ласкарины по древней ДНК её внука Белы Ростиславича (BPDOM01): исследование Hajdu et al. (2026), уточнение YFull MTree — U3b3c1*. В работе Zenczak et al. (2026) для этой родословной предложена B4b1a3a по образцу PIAST11, отождествлённому с Вацлавом Плоцким. Результаты несовместимы при непрерывной материнской родословной; U3b3c1 принимается как предпочтительная реконструкция, а не личный тест. Противоречие остаётся нерешённым.",
-    "noteEn": "Maternal-line refinement for Maria Laskarina based on the ancient DNA of her grandson Béla of Macsó (BPDOM01): Hajdu et al. (2026), refined to U3b3c1* in YFull MTree. Zenczak et al. (2026) proposed B4b1a3a for this pedigree based on PIAST11, attributed to Wacław of Płock. The results are incompatible if the maternal pedigree is uninterrupted; U3b3c1 is the preferred reconstruction, not a personal test. The discrepancy remains unresolved.",
+    "noteRu": "J1c2c3 по документированной общей матери с Ричардом III. Личного теста Эдуарда IV нет; перенос субклада по родословной.",
+    "noteEn": "J1c2c3 inferred through his documented shared mother with Richard III; no direct test.",
     "urls": [
-      "https://doi.org/10.1016/j.fsigen.2025.103381",
-      "https://www.biorxiv.org/content/10.1101/2025.07.25.666716v2",
-      "https://www.yfull.com/mtree/U3b3c1/",
-      "https://doi.org/10.1038/s41467-026-71457-1",
-      "https://forum.molgen.org/index.php?topic=2474.60"
+      "https://doi.org/10.1038/ncomms6631",
+      "https://doi.org/10.24240/23992964.2017.030102"
+    ]
+  },
+  "164": {
+    "fields": {
+      "reviewGrade": "A",
+      "evidenceMethod": "remains"
+    },
+    "noteRu": "K1f — классификация полного митогенома самого Эци; это независимое исследование материнской линии.",
+    "noteEn": "K1f is the classification of the Iceman’s own complete mitochondrial genome, independent of his paternal line.",
+    "urls": [
+      "https://doi.org/10.1038/ncomms1701"
     ]
   },
   "249": {
@@ -175,19 +208,6 @@
       "https://doi.org/10.1073/pnas.0811190106"
     ]
   },
-  "158": {
-    "fields": {
-      "evidenceMethod": "line",
-      "branch": "J1c2c3",
-      "reviewGrade": "B"
-    },
-    "noteRu": "J1c2c3 по документированной общей матери с Ричардом III. Личного теста Эдуарда IV нет; перенос субклада по родословной.",
-    "noteEn": "J1c2c3 inferred through his documented shared mother with Richard III; no direct test.",
-    "urls": [
-      "https://doi.org/10.1038/ncomms6631",
-      "https://doi.org/10.24240/23992964.2017.030102"
-    ]
-  },
   "252": {
     "fields": {
       "evidenceMethod": "remains",
@@ -201,17 +221,6 @@
       "https://doi.org/10.24240/23992964.2017.030102"
     ]
   },
-  "25": {
-    "fields": {
-      "evidenceMethod": "remains",
-      "reviewGrade": "A"
-    },
-    "noteRu": "Begg и соавт. (2023) установили расхождение Y-ДНК композитора и пяти мужчин, документально происходящих по мужской линии от Аэрта ван Бетховена. Оно указывает на как минимум одно событие несоответствия биологической и документальной отцовской линии между 1572 и 1770 годами; конкретный человек не установлен. Субклады I-FT396000 и R-Z2567 — разные линии, а не ошибка каталога.",
-    "noteEn": "Begg et al. (2023) found a Y-DNA mismatch between the composer and five living documented patrilineal descendants of Aert van Beethoven. This indicates at least one extra-pair paternity event between 1572 and 1770; the specific individual is unknown. I-FT396000 and R-Z2567 represent separate lineages.",
-    "urls": [
-      "https://doi.org/10.1016/j.cub.2023.02.041"
-    ]
-  },
   "316": {
     "fields": {
       "evidenceMethod": "paternal",
@@ -223,18 +232,6 @@
       "https://doi.org/10.1016/j.cub.2023.02.041"
     ]
   },
-  "86": {
-    "fields": {},
-    "noteRu": "Гедиминовичи представлены в каталоге ветвью N-Y13978. Для Тону Трубецкого опубликовано указание на R1a, но документальная мужская связь с княжеским родом и первичный результат не подтверждены. Фамилии недостаточно, чтобы считать это расхождением внутри одной биологической линии.",
-    "noteEn": "The Gediminid entry is N-Y13978. A secondary source lists Tõnu Trubetsky as R1a, but a documented paternal link to the princely house and the primary result have not been verified. A surname alone does not establish a biological lineage.",
-    "urls": []
-  },
-  "375": {
-    "fields": {},
-    "noteRu": "Гедиминовичи представлены в каталоге ветвью N-Y13978. Для Тону Трубецкого опубликовано указание на R1a, но документальная мужская связь с княжеским родом и первичный результат не подтверждены. Фамилии недостаточно, чтобы считать это расхождением внутри одной биологической линии.",
-    "noteEn": "The Gediminid entry is N-Y13978. A secondary source lists Tõnu Trubetsky as R1a, but a documented paternal link to the princely house and the primary result have not been verified. A surname alone does not establish a biological lineage.",
-    "urls": []
-  },
   "343": {
     "fields": {
       "evidenceMethod": "remains"
@@ -245,6 +242,25 @@
       "https://pubmed.ncbi.nlm.nih.gov/37908771/"
     ]
   },
+  "375": {
+    "fields": {},
+    "noteRu": "Гедиминовичи представлены в каталоге ветвью N-Y13978. Для Тону Трубецкого опубликовано указание на R1a, но документальная мужская связь с княжеским родом и первичный результат не подтверждены. Фамилии недостаточно, чтобы считать это расхождением внутри одной биологической линии.",
+    "noteEn": "The Gediminid entry is N-Y13978. A secondary source lists Tõnu Trubetsky as R1a, but a documented paternal link to the princely house and the primary result have not been verified. A surname alone does not establish a biological lineage.",
+    "urls": []
+  },
+  "423": {
+    "fields": {
+      "reviewGrade": "C",
+      "evidenceMethod": "reported",
+      "status": "Attribution needs verification",
+      "excludeFromKin": true
+    },
+    "noteRu": "Ранее была вторая запись под вариантом имени аль-Джалхами (E-A1831, форум Molgen). Сводка Discover указывает E-BY6700. Тождественность этих SNP и первичный результат не подтверждены; оставлена одна карточка с обеими ссылками.",
+    "noteEn": "A former duplicate used the spelling al-Jalahimah and the label E-A1831 (Molgen forum). The Discover compilation lists E-BY6700. SNP equivalence and the original result remain unverified; both source references are retained.",
+    "urls": [
+      "https://forum.molgen.org/index.php?topic=1473.60"
+    ]
+  },
   "429": {
     "fields": {
       "evidenceMethod": "line"
@@ -253,53 +269,6 @@
     "noteEn": "In the current catalog tree: N-Y10931 → N-Y618602 → N-VL11. The 2023 study of Dmitry Alexandrovich supports N1a; the deeper N-VL11 placement is reported in genetic compilations. Alexander Nevsky is assigned through his son, not his own remains. The dynasty entry describes a studied lineage, not every surname bearer.",
     "urls": [
       "https://pubmed.ncbi.nlm.nih.gov/37908771/"
-    ]
-  },
-  "578": {
-    "fields": {
-      "evidenceMethod": "paternal"
-    },
-    "noteRu": "На используемой версии древа N-Y10931 → N-Y618602 → N-VL11. Исследование останков Дмитрия Александровича (2023) поддерживает принадлежность к N1a; более глубокое размещение N-VL11 приведено в генетических сводках. Александр Невский отнесён к линии по сыну, а не по собственным останкам. Династическая запись обозначает изученную линию, не каждого носителя фамилии.",
-    "noteEn": "In the current catalog tree: N-Y10931 → N-Y618602 → N-VL11. The 2023 study of Dmitry Alexandrovich supports N1a; the deeper N-VL11 placement is reported in genetic compilations. Alexander Nevsky is assigned through his son, not his own remains. The dynasty entry describes a studied lineage, not every surname bearer.",
-    "urls": [
-      "https://pubmed.ncbi.nlm.nih.gov/37908771/"
-    ]
-  },
-  "2": {
-    "fields": {
-      "branch": "G-L91",
-      "candidateBranch": null,
-      "reviewGrade": "A",
-      "status": "Direct ancient DNA analysis",
-      "evidenceMethod": "remains"
-    },
-    "noteRu": "Прямое секвенирование генома Эци (Keller и соавт., 2012) подтверждает G-L91. Более глубокий G-L166 встречается в филогенетических сводках; независимое первичное подтверждение именно этого SNP не установлено. В качестве консервативного узла оставлен G-L91.",
-    "noteEn": "Direct sequencing of the Iceman (Keller et al., 2012) establishes G-L91. G-L166 is a deeper assignment in phylogenetic compilations without independently verified primary evidence for that SNP. G-L91 is the conservative anchor.",
-    "urls": [
-      "https://doi.org/10.1038/ncomms1701"
-    ]
-  },
-  "164": {
-    "fields": {
-      "reviewGrade": "A",
-      "evidenceMethod": "remains"
-    },
-    "noteRu": "K1f — классификация полного митогенома самого Эци; это независимое исследование материнской линии.",
-    "noteEn": "K1f is the classification of the Iceman’s own complete mitochondrial genome, independent of his paternal line.",
-    "urls": [
-      "https://doi.org/10.1038/ncomms1701"
-    ]
-  },
-  "647": {
-    "fields": {
-      "reviewGrade": "C",
-      "evidenceMethod": "reported",
-      "excludeFromKin": true
-    },
-    "noteRu": "Препринт Singh и соавт. (2026) обнаружил E-M81 на обороте рисунка Holy Child. Авторы отмечают смешанную ДНК и возможные современные загрязнения. Принадлежность ДНК самому Леонардо не установлена.",
-    "noteEn": "Singh et al. (2026 preprint) detected E-M81 on the reverse of the Holy Child drawing. Mixed DNA and modern handling are possible; the DNA has not been authenticated as Leonardo’s.",
-    "urls": [
-      "https://www.biorxiv.org/content/10.64898/2026.01.06.697880v1"
     ]
   },
   "448": {
@@ -314,50 +283,108 @@
       "https://bia.unibz.it/esploro/outputs/bookChapter/Maternal-and-Paternal-Lineages-in-King/991005930750801241"
     ]
   },
-  "152": {
+  "464": {
     "fields": {
+      "group": "R1a",
+      "branch": "R-M420",
+      "candidateBranch": "R-FTB9922",
       "reviewGrade": "C",
       "evidenceMethod": "reported",
       "excludeFromKin": true
     },
-    "noteRu": "Vernesi и соавт. (2001) исследовали контрольный регион мтДНК зубов останков, традиционно приписываемых Луке. Это не подтверждает личность умершего и не является полным митогеномом; H2a2b — предполагаемое уточнение.",
-    "noteEn": "Vernesi et al. (2001) analysed the mtDNA control region from teeth of remains traditionally attributed to Luke. This neither establishes the identity nor provides a complete mitogenome; H2a2b is tentative.",
-    "urls": [
-      "https://doi.org/10.1073/pnas.211540498"
-    ]
+    "noteRu": "Предложенная атрибуция рода; документированная патернальная цепочка не установлена.",
+    "noteEn": "Proposed lineage attribution; a documented paternal pedigree has not been established.",
+    "nameRu": "Род Чачба (Шервашидзе)",
+    "nameEn": "House of Chachba (Shervashidze)"
   },
-  "4": {
+  "465": {
     "fields": {
-      "evidenceMethod": "paternal",
-      "branch": "G-Y346578",
-      "treeUrl": "https://www.yfull.com/tree/G-Y346578/",
-      "source": "YFull",
-      "method": "Reported paternal grandson test; YFull YF105437 placement",
-      "status": "Reported paternal lineage result"
+      "group": "G2a",
+      "branch": "G-P15",
+      "candidateBranch": "G-Y69247",
+      "reviewGrade": "C",
+      "evidenceMethod": "reported",
+      "excludeFromKin": true
     },
-    "noteRu": "Уточнение по YFull YTree v14.08.00 (16.12.2026): образец YF105437 находится в G-Y346578; на предоставленном редакции скриншоте он подписан Dzhugashvili. Атрибуция Сталину основана на сообщении о тесте внука по прямой мужской линии; первичный протокол и документальная связь этого образца с ним независимо не проверены. Это не анализ ДНК самого Сталина. В FTDNA тот же SNP-блок обозначен G-FTC6004 (FTC6008, Y346578). По YFull возраст формирования ветви — около 1100 лет, TMRCA — около 650 лет (95% ДИ 300–1200 лет).",
-    "noteEn": "Updated from YFull YTree v14.08.00 (16 Dec 2026): sample YF105437 is assigned to G-Y346578; the screenshot provided to the editors labels it Dzhugashvili. Attribution to Stalin is based on a reported test of a paternal grandson; the original report and documentary connection between the sample and that grandson have not been independently verified. This is not analysis of Stalin’s own DNA. FTDNA names this SNP block G-FTC6004 (FTC6008, Y346578). YFull estimates branch formation at 1100 years ago and TMRCA at 650 years ago (95% CI 300–1200 years).",
-    "urls": [
-      "https://www.yfull.com/tree/G-Y346578/",
-      "https://discover.familytreedna.com/y-dna/G-FTC6004/tree"
-    ]
+    "noteRu": "По сообщению куратора линия находится ниже G-Y69247; более глубокий субклад и патернальная цепочка не подтверждены.",
+    "noteEn": "The curator reports a lineage downstream of G-Y69247; a deeper subclade and paternal pedigree are unverified.",
+    "nameRu": "Род Дадиани",
+    "nameEn": "House of Dadiani"
   },
-  "97": {
+  "466": {
     "fields": {
-      "evidenceMethod": "paternal"
+      "group": "G2a",
+      "branch": "G-P15",
+      "candidateBranch": "G-Z31460",
+      "reviewGrade": "C",
+      "evidenceMethod": "reported",
+      "excludeFromKin": true
     },
-    "noteRu": "R-A11924 приведён в сводке Discover; исходная атрибуция основана на тестировании дальнего родственника по мужской линии. ДНК самого поэта не анализировалась. Первичный протокол и полная цепочка родства требуют проверки.",
-    "noteEn": "R-A11924 is listed in the Discover compilation; the original attribution is based on a distant paternal relative. Pushkin’s own DNA was not analysed. The primary report and complete genealogy need verification.",
-    "urls": []
+    "noteRu": "Генеалогическая связь протестированной линии с княжеским родом не подтверждена. G-Z31460 — предложенная атрибуция.",
+    "noteEn": "The tested lineage’s genealogical link to the princely house is unconfirmed. G-Z31460 is a proposed attribution.",
+    "nameRu": "Микадзе",
+    "nameEn": "Mikadze"
   },
-  "70": {
+  "467": {
     "fields": {
-      "candidateBranch": null
+      "group": "G2a",
+      "branch": "G-P15",
+      "candidateBranch": "G-Z6692",
+      "reviewGrade": "C",
+      "evidenceMethod": "reported",
+      "excludeFromKin": true
     },
-    "noteRu": "В источнике указано старое обозначение J2a1b. Без установленного соответствия конкретному SNP оставлен базовый узел J-M172; глубокая ветвь требует уточнения.",
-    "noteEn": "The source uses the historical label J2a1b. Without a verified SNP equivalence, the conservative anchor is J-M172; deeper placement needs review."
+    "noteRu": "По STR-предикции линия находится ниже G-Z6692; конечный субклад не подтверждён SNP-тестом.",
+    "noteEn": "STR prediction places the lineage downstream of G-Z6692; the terminal subclade is not SNP-confirmed.",
+    "nameRu": "Геловани",
+    "nameEn": "Gelovani"
+  },
+  "468": {
+    "fields": {
+      "group": "G2a",
+      "branch": "G-P15",
+      "candidateBranch": "G-FTA56892",
+      "reviewGrade": "C",
+      "evidenceMethod": "reported",
+      "excludeFromKin": true
+    },
+    "noteRu": "Предложенная атрибуция рода; документированная патернальная цепочка не установлена.",
+    "noteEn": "Proposed lineage attribution; a documented paternal pedigree has not been established.",
+    "nameRu": "Род Ачба",
+    "nameEn": "House of Achba (Anchabadze)"
+  },
+  "493": {
+    "fields": {},
+    "nameRu": "Констанция Венгерская (ум. 1240)",
+    "nameEn": "Constance (d. 1240)"
+  },
+  "497": {
+    "fields": {},
+    "nameRu": "Агнесса Чешская (ум. 1282)",
+    "nameEn": "Agnes (d. 1282)"
   },
   "508": {
+    "fields": {
+      "group": "U",
+      "branch": "U3b3c1",
+      "source": "Hajdu et al. (2026); YFull MTree",
+      "method": "Maternal-line genealogical reconstruction from BPDOM01; conflicting published assignment",
+      "status": "Disputed genealogical reconstruction",
+      "reviewGrade": "C",
+      "evidenceMethod": "line",
+      "treeUrl": "https://www.yfull.com/mtree/U3b3c1/"
+    },
+    "noteRu": "Уточнение материнской линии Марии Ласкарины по древней ДНК её внука Белы Ростиславича (BPDOM01): исследование Hajdu et al. (2026), уточнение YFull MTree — U3b3c1*. В работе Zenczak et al. (2026) для этой родословной предложена B4b1a3a по образцу PIAST11, отождествлённому с Вацлавом Плоцким. Результаты несовместимы при непрерывной материнской родословной; U3b3c1 принимается как предпочтительная реконструкция, а не личный тест. Противоречие остаётся нерешённым.",
+    "noteEn": "Maternal-line refinement for Maria Laskarina based on the ancient DNA of her grandson Béla of Macsó (BPDOM01): Hajdu et al. (2026), refined to U3b3c1* in YFull MTree. Zenczak et al. (2026) proposed B4b1a3a for this pedigree based on PIAST11, attributed to Wacław of Płock. The results are incompatible if the maternal pedigree is uninterrupted; U3b3c1 is the preferred reconstruction, not a personal test. The discrepancy remains unresolved.",
+    "urls": [
+      "https://doi.org/10.1016/j.fsigen.2025.103381",
+      "https://www.biorxiv.org/content/10.1101/2025.07.25.666716v2",
+      "https://www.yfull.com/mtree/U3b3c1/",
+      "https://doi.org/10.1038/s41467-026-71457-1",
+      "https://forum.molgen.org/index.php?topic=2474.60"
+    ]
+  },
+  "509": {
     "fields": {
       "group": "U",
       "branch": "U3b3c1",
@@ -588,6 +615,27 @@
       "https://forum.molgen.org/index.php?topic=2474.60"
     ]
   },
+  "520": {
+    "fields": {
+      "group": "U",
+      "branch": "U3b3c1",
+      "source": "Hajdu et al. (2026); YFull MTree",
+      "method": "Maternal-line genealogical reconstruction from BPDOM01; conflicting published assignment",
+      "status": "Disputed genealogical reconstruction",
+      "reviewGrade": "C",
+      "evidenceMethod": "line",
+      "treeUrl": "https://www.yfull.com/mtree/U3b3c1/"
+    },
+    "noteRu": "Уточнение материнской линии Марии Ласкарины по древней ДНК её внука Белы Ростиславича (BPDOM01): исследование Hajdu et al. (2026), уточнение YFull MTree — U3b3c1*. В работе Zenczak et al. (2026) для этой родословной предложена B4b1a3a по образцу PIAST11, отождествлённому с Вацлавом Плоцким. Результаты несовместимы при непрерывной материнской родословной; U3b3c1 принимается как предпочтительная реконструкция, а не личный тест. Противоречие остаётся нерешённым.",
+    "noteEn": "Maternal-line refinement for Maria Laskarina based on the ancient DNA of her grandson Béla of Macsó (BPDOM01): Hajdu et al. (2026), refined to U3b3c1* in YFull MTree. Zenczak et al. (2026) proposed B4b1a3a for this pedigree based on PIAST11, attributed to Wacław of Płock. The results are incompatible if the maternal pedigree is uninterrupted; U3b3c1 is the preferred reconstruction, not a personal test. The discrepancy remains unresolved.",
+    "urls": [
+      "https://doi.org/10.1016/j.fsigen.2025.103381",
+      "https://www.biorxiv.org/content/10.1101/2025.07.25.666716v2",
+      "https://www.yfull.com/mtree/U3b3c1/",
+      "https://doi.org/10.1038/s41467-026-71457-1",
+      "https://forum.molgen.org/index.php?topic=2474.60"
+    ]
+  },
   "521": {
     "fields": {
       "group": "U",
@@ -601,6 +649,22 @@
     },
     "noteRu": "Уточнение материнской линии Марии Ласкарины по древней ДНК её внука Белы Ростиславича (BPDOM01): исследование Hajdu et al. (2026), уточнение YFull MTree — U3b3c1*. В работе Zenczak et al. (2026) для этой родословной предложена B4b1a3a по образцу PIAST11, отождествлённому с Вацлавом Плоцким. Результаты несовместимы при непрерывной материнской родословной; U3b3c1 принимается как предпочтительная реконструкция, а не личный тест. Противоречие остаётся нерешённым.",
     "noteEn": "Maternal-line refinement for Maria Laskarina based on the ancient DNA of her grandson Béla of Macsó (BPDOM01): Hajdu et al. (2026), refined to U3b3c1* in YFull MTree. Zenczak et al. (2026) proposed B4b1a3a for this pedigree based on PIAST11, attributed to Wacław of Płock. The results are incompatible if the maternal pedigree is uninterrupted; U3b3c1 is the preferred reconstruction, not a personal test. The discrepancy remains unresolved.",
+    "urls": [
+      "https://doi.org/10.1016/j.fsigen.2025.103381",
+      "https://www.biorxiv.org/content/10.1101/2025.07.25.666716v2",
+      "https://www.yfull.com/mtree/U3b3c1/",
+      "https://doi.org/10.1038/s41467-026-71457-1",
+      "https://forum.molgen.org/index.php?topic=2474.60"
+    ]
+  },
+  "522": {
+    "fields": {
+      "reviewGrade": "C",
+      "evidenceMethod": "remains",
+      "excludeFromKin": true
+    },
+    "noteRu": "B4b1a3a — непосредственно измеренная мтДНК образца PIAST11 (Zenczak et al., 2026), который авторы отождествили с Вацлавом Плоцким. По документированной материнской линии он должен иметь общую мтДНК с Марией Ласкариной; её внук Бела Ростиславич (BPDOM01) имеет U3b3c1*. Атрибуция останков или непрерывность родословной требует дополнительной проверки. Генотип образца не заменён реконструкцией.",
+    "noteEn": "B4b1a3a is the measured mtDNA of sample PIAST11 (Zenczak et al., 2026), attributed to Wacław of Płock. His documented maternal pedigree links him to Maria Laskarina, whose grandson Béla of Macsó (BPDOM01) carries U3b3c1*. Identification of the remains or continuity of the pedigree requires further review. The measured genotype has not been overwritten by reconstruction.",
     "urls": [
       "https://doi.org/10.1016/j.fsigen.2025.103381",
       "https://www.biorxiv.org/content/10.1101/2025.07.25.666716v2",
@@ -840,20 +904,26 @@
       "https://forum.molgen.org/index.php?topic=2474.60"
     ]
   },
-  "522": {
+  "578": {
+    "fields": {
+      "evidenceMethod": "paternal"
+    },
+    "noteRu": "На используемой версии древа N-Y10931 → N-Y618602 → N-VL11. Исследование останков Дмитрия Александровича (2023) поддерживает принадлежность к N1a; более глубокое размещение N-VL11 приведено в генетических сводках. Александр Невский отнесён к линии по сыну, а не по собственным останкам. Династическая запись обозначает изученную линию, не каждого носителя фамилии.",
+    "noteEn": "In the current catalog tree: N-Y10931 → N-Y618602 → N-VL11. The 2023 study of Dmitry Alexandrovich supports N1a; the deeper N-VL11 placement is reported in genetic compilations. Alexander Nevsky is assigned through his son, not his own remains. The dynasty entry describes a studied lineage, not every surname bearer.",
+    "urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/37908771/"
+    ]
+  },
+  "647": {
     "fields": {
       "reviewGrade": "C",
-      "evidenceMethod": "remains",
+      "evidenceMethod": "reported",
       "excludeFromKin": true
     },
-    "noteRu": "B4b1a3a — непосредственно измеренная мтДНК образца PIAST11 (Zenczak et al., 2026), который авторы отождествили с Вацлавом Плоцким. По документированной материнской линии он должен иметь общую мтДНК с Марией Ласкариной; её внук Бела Ростиславич (BPDOM01) имеет U3b3c1*. Атрибуция останков или непрерывность родословной требует дополнительной проверки. Генотип образца не заменён реконструкцией.",
-    "noteEn": "B4b1a3a is the measured mtDNA of sample PIAST11 (Zenczak et al., 2026), attributed to Wacław of Płock. His documented maternal pedigree links him to Maria Laskarina, whose grandson Béla of Macsó (BPDOM01) carries U3b3c1*. Identification of the remains or continuity of the pedigree requires further review. The measured genotype has not been overwritten by reconstruction.",
+    "noteRu": "Препринт Singh и соавт. (2026) обнаружил E-M81 на обороте рисунка Holy Child. Авторы отмечают смешанную ДНК и возможные современные загрязнения. Принадлежность ДНК самому Леонардо не установлена.",
+    "noteEn": "Singh et al. (2026 preprint) detected E-M81 on the reverse of the Holy Child drawing. Mixed DNA and modern handling are possible; the DNA has not been authenticated as Leonardo’s.",
     "urls": [
-      "https://doi.org/10.1016/j.fsigen.2025.103381",
-      "https://www.biorxiv.org/content/10.1101/2025.07.25.666716v2",
-      "https://www.yfull.com/mtree/U3b3c1/",
-      "https://doi.org/10.1038/s41467-026-71457-1",
-      "https://forum.molgen.org/index.php?topic=2474.60"
+      "https://www.biorxiv.org/content/10.64898/2026.01.06.697880v1"
     ]
   },
   "666": {
@@ -871,5 +941,15 @@
       "https://www.channel4.com/press/news/does-dna-eva-brauns-hairbrush-prove-hitler-married-jew",
       "https://forum.molgen.org/index.php/topic,7254.0.html"
     ]
+  },
+  "669": {
+    "fields": {
+      "candidateBranch": "G-Y93425",
+      "reviewGrade": "C",
+      "excludeFromKin": true,
+      "evidenceMethod": "family"
+    },
+    "noteRu": "По сообщению о тесте двоюродного внучатого племянника, STR-предикция указывает на линию ниже G-Y93425. SNP-подтверждение и цепочка отцовского родства не опубликованы.",
+    "noteEn": "A reported test of a collateral relative yields an STR prediction downstream of G-Y93425. Neither SNP confirmation nor the paternal pedigree is published."
   }
 }

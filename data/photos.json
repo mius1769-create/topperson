@@ -3090,6 +3090,17 @@
       "noteRu": "",
       "wikiTitle": "Nurhaci"
     },
+    "468": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Gerb_Anchabadze.svg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Gerb_Anchabadze.svg",
+      "artist": "Nadezhda Abashvili",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "Герб князей Анчабадзе — Nadezhda Abashvili · CC BY-SA 4.0",
+      "attributionEn": "Coat of arms of the Anchabadze princes — Nadezhda Abashvili · CC BY-SA 4.0",
+      "noteRu": "Герб рода Ачба (Анчабадзе)",
+      "note": "Coat of arms of the Achba (Anchabadze) house"
+    },
     "472": {
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Coat_of_arms_of_the_Ottoman_Empire_%281882%E2%80%931922%29.svg/330px-Coat_of_arms_of_the_Ottoman_Empire_%281882%E2%80%931922%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "credit": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Ottoman_Empire_(1882%E2%80%931922).svg",
@@ -4343,11 +4354,6 @@
     "437": "top/437.webp",
     "447": "top/447.webp",
     "454": "top/454.webp",
-    "464": "top/464.webp",
-    "465": "top/465.webp",
-    "466": "top/466.webp",
-    "467": "top/467.webp",
-    "468": "top/468.webp",
     "471": "top/471.webp",
     "474": "top/474.webp",
     "475": "top/475.webp",
@@ -4823,46 +4829,6 @@
       "noteRu": "Художественная реконструкция: точный облик не установлен",
       "note": "Artistic reconstruction: exact appearance unknown",
       "original": "top/454.webp",
-      "match": "catalog ID"
-    },
-    "464": {
-      "attribution": "Художественная реконструкция; точное сходство неизвестно",
-      "attributionEn": "Artistic reconstruction; exact likeness unknown",
-      "noteRu": "Художественная реконструкция: точный облик не установлен",
-      "note": "Artistic reconstruction: exact appearance unknown",
-      "original": "top/464.webp",
-      "match": "catalog ID"
-    },
-    "465": {
-      "attribution": "Художественная реконструкция; точное сходство неизвестно",
-      "attributionEn": "Artistic reconstruction; exact likeness unknown",
-      "noteRu": "Художественная реконструкция: точный облик не установлен",
-      "note": "Artistic reconstruction: exact appearance unknown",
-      "original": "top/465.webp",
-      "match": "catalog ID"
-    },
-    "466": {
-      "attribution": "Художественная реконструкция; точное сходство неизвестно",
-      "attributionEn": "Artistic reconstruction; exact likeness unknown",
-      "noteRu": "Художественная реконструкция: точный облик не установлен",
-      "note": "Artistic reconstruction: exact appearance unknown",
-      "original": "top/466.webp",
-      "match": "catalog ID"
-    },
-    "467": {
-      "attribution": "Художественная реконструкция; точное сходство неизвестно",
-      "attributionEn": "Artistic reconstruction; exact likeness unknown",
-      "noteRu": "Художественная реконструкция: точный облик не установлен",
-      "note": "Artistic reconstruction: exact appearance unknown",
-      "original": "top/467.webp",
-      "match": "catalog ID"
-    },
-    "468": {
-      "attribution": "Художественная реконструкция; точное сходство неизвестно",
-      "attributionEn": "Artistic reconstruction; exact likeness unknown",
-      "noteRu": "Художественная реконструкция: точный облик не установлен",
-      "note": "Artistic reconstruction: exact appearance unknown",
-      "original": "top/468.webp",
       "match": "catalog ID"
     },
     "471": {
