@@ -11,12 +11,16 @@ if(COUNTER_ID>0){
   ym(COUNTER_ID,'hit',clean(location.href),{referer:clean(document.referrer),title:'Линии истории'});
   const goal=name=>ym(COUNTER_ID,'reachGoal',name);
   document.addEventListener('click',event=>{const target=event.target.closest('a,button');if(!target)return;const href=target.getAttribute('href')||'';
-   if(href.endsWith('cousins.html'))goal('open_line');
+   if(target.id==='save-png')goal('download_png');
+   if(target.dataset.test&&['ybase','strelka','mt','fullmt'].includes(target.dataset.test))goal('test_'+target.dataset.test);
+   if(/person\/\d+/.test(location.pathname)&&/^\.\.\/\d+\//.test(href))goal('profile_next');
+   if(href.split('?')[0].endsWith('cousins.html'))goal('open_line');
    if(href.startsWith('https://genopoisk.ru/'))goal('test_site');
    if(href.startsWith('https://t.me/gnpsk'))goal('test_person');
    if(target.id==='share-line')goal('share_line');
    if(target.id==='share'||target.closest('.match-share-actions'))goal('share_card');
   });
+  for(const name of ['note-sent','empty-query','found-line'])document.addEventListener(name,()=>goal(name.replace('-','_')));
   document.addEventListener('proposal-ready',()=>goal('proposal_draft'));
   document.addEventListener('submit',event=>{if(event.target.id==='subclade-form')goal('search_line');if(event.target.id==='compare-form')goal('compare_people')});
  }

@@ -286,7 +286,8 @@ async function packageSearch(type,query,run){
   status.replaceChildren(lead);
  }
  const entries=matches.map(match=>({match,info:ageInfo({age:nodeAge(match.sharedNode),updated:tree.version},match.sharedNode.name,'https://ftdnastat.github.io/data/')})); 
- renderTimeline(entries,node.name);for(const entry of entries)results.append(renderMatch(entry.match,entry.info,node.name));addMapLink(matches);return true;
+ renderTimeline(entries,node.name);if(entries.length)document.dispatchEvent(new Event('found-line'));
+ for(const entry of entries)results.append(renderMatch(entry.match,entry.info,node.name));addMapLink(matches);return true;
 }
 const shareLine=document.getElementById('share-line');
 shareLine.onclick=async()=>{
@@ -340,7 +341,8 @@ async function runSearch(value){
    document.getElementById('results-count').textContent=t().found+': '+matches.length;
    status.textContent=tr('Общий узел по YFull MTree. Реконструкции спорных линий отмечены отдельно; прямое совпадение не доказывает близкого родства.','Shared node in YFull MTree. Disputed reconstructed lines are marked; a shared haplogroup does not prove close kinship.');
    summary.hidden=false;summary.append(el('strong','',t().chain+': '),el('span','','U → U3 → U3b → U3b3 → U3b3c → U3b3c1'));
-   const entries=matches.map(match=>({match,info}));renderTimeline(entries,parsed);for(const entry of entries)results.append(renderMatch(entry.match,entry.info,parsed));addMapLink(matches);return;
+   const entries=matches.map(match=>({match,info}));renderTimeline(entries,parsed);if(entries.length)document.dispatchEvent(new Event('found-line'));
+ for(const entry of entries)results.append(renderMatch(entry.match,entry.info,parsed));addMapLink(matches);return;
   }
  }
  status.textContent=t().loading;
@@ -360,7 +362,8 @@ async function runSearch(value){
   const info=ageInfo(mtPage,node,mtUrl);
   const entries=found.matches.map(match=>({match:{...match,shared:found.shared},info}));
   renderTimeline(entries,parsed);
-  for(const entry of entries)results.append(renderMatch(entry.match,entry.info,parsed));
+  if(entries.length)document.dispatchEvent(new Event('found-line'));
+ for(const entry of entries)results.append(renderMatch(entry.match,entry.info,parsed));
   addMapLink(found.matches);
   return;
  }
@@ -403,6 +406,7 @@ async function runSearch(value){
   return {match,info};
  });
  renderTimeline(entries,parsed.input);
+ if(entries.length)document.dispatchEvent(new Event('found-line'));
  for(const entry of entries)results.append(renderMatch(entry.match,entry.info,parsed.input));
  addMapLink(matches);
 }

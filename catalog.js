@@ -1,7 +1,10 @@
+import {normalize,suggestions} from './lookup.js';
 import {cardSource} from './card-sources.js';
 const people=window.HAPLO_DISPLAY_RECORDS||[], translations=window.HAPLO_TRANSLATIONS||{};
 const view=new URLSearchParams(location.search).get('view');
 const mapMode=view==='map';
+let emptyTimer;
+if(mapMode)await import('./vendor/leaflet/leaflet.js');
 // Keep old collection bookmarks working by showing the people catalog.
 if(view==='collections'){const url=new URL(location.href);url.searchParams.delete('view');history.replaceState(null,'',url);}
 import {places} from './map-places.js?v=molgen-17';
@@ -222,19 +225,50 @@ function portrait(p,v){
  return box;
 }
 
+function appendPages(container,items,make){
+ const size=matchMedia('(max-width: 760px)').matches?36:items.length;
+ let i=0;
+ const more=el('button');more.type='button';more.style.cssText='grid-column:1/-1;padding:14px;cursor:pointer';more.dataset.more='true';
+ function show(){
+  const fragment=document.createDocumentFragment(),limit=Math.min(items.length,i+size);
+  while(i<limit)fragment.append(make(items[i++]));
+  if(i<items.length){
+   more.textContent=bilingual('Показать ещё · осталось ','Load more · remaining ')+(items.length-i);
+   fragment.append(more)
+  }else more.remove();
+  container.append(fragment)
+ }
+ more.onclick=show;show()
+}
 function noHits(){
+ clearTimeout(emptyTimer);emptyTimer=setTimeout(()=>{if(document.getElementById('no-hits')&&$('filter').value.trim())document.dispatchEvent(new Event('empty-query'))},850);
  const box=el('div');box.id='no-hits';box.setAttribute('role','status');
+ box.style.cssText='display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:16px 0';
  const reset=el('button',bilingual('Сбросить поиск и фильтры','Clear search and filters'));reset.type='button';
  reset.onclick=()=>{(mapMode?$('map-reset'):controls.querySelector('button')).click();$('filter').focus()};
  box.append(el('p',bilingual('Попробуйте указать только фамилию или убрать часть фильтров.','Try a surname alone or remove some filters.')),reset);
+ const raw=$('filter').value.trim();
+ const names=people.flatMap(p=>[translations.ru[p.id]?.name,translations.en[p.id]?.name]).filter(Boolean);
+ for(const name of suggestions(raw,names)){
+  const b=el('button',bilingual('Возможно, ','Did you mean ')+name+'?');b.type='button';
+  b.onclick=()=>{$('filter').value=name;render()};box.append(b);
+ }
+ const marker=/^[a-zа-я][a-zа-я0-9 ‑–—-]{1,39}$/i.test(raw)&&/\d/.test(raw);
+ if(marker){
+  box.append(el('p',bilingual('В каталоге может не быть точного обозначения. Проверьте общую ветвь в разделе «Моя линия».','Try looking up a shared branch in My lineage.')));
+  const line=el('a',bilingual('Найти общую ветвь →','Find a shared branch →'));
+  const type=(mapMode?mapDna:$('dna').value)==='MT'?'mt':'y';
+  line.href='cousins.html?type='+type+'#input='+encodeURIComponent(raw);box.append(line);
+ }
+ const tree=el('a',bilingual('Открыть древо →','Open tree →'));tree.href='tree.html';tree.style.marginInlineStart='12px';box.append(tree);
  $('count').after(box);
 }
 function render(){setupFilters();const t=labels[lang],m=mapCopy[lang];document.documentElement.lang=lang;document.querySelectorAll('[data-t]').forEach(n=>n.textContent=t[n.dataset.t]);$('switch-lang').textContent=lang==='ru'?'EN':'RU';$('page-title').textContent=mapMode?t.mapTitle:(lang==='ru'?'Известные личности':'Notable people');$('intro').textContent=mapMode?t.mapIntro:t.intro;$('filter').placeholder=t.search;$('note').textContent=mapMode?'':t.note;$('map-note').textContent=t.mapNote+(lang==='ru'?' Границы указаны по современной карте. Число на метке показывает, сколько ДНК-записей объединено в этой точке.':' Countries reflect present-day geography. Marker counts are DNA records, not unique people.');
  $('categories').replaceChildren();for(const k of ['all','science','russia','politics','arts','history','other']){const b=el('button',t[k]);b.type='button';b.setAttribute('aria-pressed',String(category===k));b.onclick=()=>{category=k;render()};$('categories').append(b)}
  mapControls();
  document.getElementById('no-hits')?.remove();
- const q=$('filter').value.toLowerCase().trim(),dna=mapMode?mapDna:$('dna').value;
- let rows=people.filter(p=>(!dna||dna==='ALL'||p.type===dna)&&(category==='all'||tags(p).includes(category))&&[p.name,p.branch,...(paths[p.id]||[]),p.knownFor,translations.ru[p.id]?.knownFor,p.candidateBranch,window.HAPLO_SUBCLADE_LABEL(p,lang),p.group,translations.ru?.[p.id]?.name,translations.en?.[p.id]?.name].some(s=>String(s||'').toLowerCase().includes(q)));
+ const q=normalize($('filter').value),dna=mapMode?mapDna:$('dna').value;
+ let rows=people.filter(p=>(!dna||dna==='ALL'||p.type===dna)&&(category==='all'||tags(p).includes(category))&&(!q||[p.name,p.branch,...(paths[p.id]||[]),p.knownFor,translations.ru[p.id]?.knownFor,p.candidateBranch,window.HAPLO_SUBCLADE_LABEL(p,lang),p.group,translations.ru?.[p.id]?.name,translations.en?.[p.id]?.name].some(s=>normalize(s).includes(q))));
  if(!mapMode)rows=refine(rows);
  $('map-panel').hidden=!mapMode;$('grid').hidden=mapMode;$('grid').replaceChildren();$('places').replaceChildren();$('unmapped-places').replaceChildren();$('unmapped-section').hidden=true;
  if(mapMode){
@@ -249,7 +283,7 @@ function render(){setupFilters();const t=labels[lang],m=mapCopy[lang];document.d
  if(window.L&&!map){map=L.map('world-map').setView([35,0],2);map.attributionControl.setPrefix('<a href="https://leafletjs.com/" title="Leaflet">Leaflet</a>');L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',maxZoom:19}).addTo(map);layer=L.layerGroup().addTo(map);map.on('zoomend',drawMarkers)}
  if(!layer)$('world-map').textContent=t.fallback;
  $('map-results-title').textContent=lang==='ru'?'Персоны на карте':'People on the map';$('map-results-count').textContent=visibleRows.length+' '+m.records;
- for(const {p,loc} of visibleRows)$('places').append(mapPersonCard(p,loc));
+ appendPages($('places'),visibleRows,({p,loc})=>mapPersonCard(p,loc));
  if(!visibleRows.length){noHits();const empty=el('p',t.empty);empty.className='map-empty';$('places').append(empty)}
  const unmapped=rows.filter(p=>!locById.has(p.id)&&!opts.country&&(!opts.group||groupKey(p)===opts.group)&&(!opts.ids||opts.ids.has(p.id))&&(until===Infinity||(birthYear(p.years)!==null&&birthYear(p.years)<=until)));
  $('unmapped-section').hidden=!unmapped.length;
@@ -261,7 +295,7 @@ function render(){setupFilters();const t=labels[lang],m=mapCopy[lang];document.d
  if(layer&&initialMap&&visibleRows.length){map.fitBounds(visibleRows.map(({loc})=>[loc.lat,loc.lon]),{padding:[35,35],maxZoom:5});initialMap=false}drawMarkers();return}
  if(!rows.length)noHits();
  $('count').textContent=rows.length?t.count+': '+rows.length:t.empty;
- for(const p of rows){const v=localized(p),a=el('a');a.className='catalog-profile';a.href='person/'+p.id+'/';a.append(portrait(p,v));a.style.borderTop='4px solid '+groupColor(groupKey(p));a.append(el('h3',v.name),el('small',p.years||''),el('p',[...new Set([p.group,window.HAPLO_SUBCLADE_LABEL(p,lang)])].join(' · ')+' · '+(p.type==='Y'?'Y-DNA':'mtDNA')),el('p',v.knownFor||''),el('small',window.HAPLO_REVIEW_STATUS?.(p.reviewGrade,lang)||v.status||''));if(p.genopoiskTested){const badge=el('span',lang==='ru'?'Протестированы в Генопоиске':'Tested by Genopoisk');badge.className='genopoisk-badge';a.append(badge)}const shell=el('div');shell.className='catalog-card-shell';shell.append(a,trust(p),window.HAPLO_CORRECTION_BUTTON({...p,name:v.name},lang));$('grid').append(shell)}}
+ appendPages($('grid'),rows,p=>{const v=localized(p),a=el('a');a.className='catalog-profile';a.href='person/'+p.id+'/';a.append(portrait(p,v));a.style.borderTop='4px solid '+groupColor(groupKey(p));a.append(el('h3',v.name),el('small',p.years||''),el('p',[...new Set([p.group,window.HAPLO_SUBCLADE_LABEL(p,lang)])].join(' · ')+' · '+(p.type==='Y'?'Y-DNA':'mtDNA')),el('p',v.knownFor||''),el('small',window.HAPLO_REVIEW_STATUS?.(p.reviewGrade,lang)||v.status||''));if(p.genopoiskTested){const badge=el('span',lang==='ru'?'Протестированы в Генопоиске':'Tested by Genopoisk');badge.className='genopoisk-badge';a.append(badge)}const shell=el('div');shell.className='catalog-card-shell';shell.append(a,trust(p),window.HAPLO_CORRECTION_BUTTON({...p,name:v.name},lang));return shell})}
 $('birth-to').min=0;$('birth-to').max=lastYearIndex;$('birth-to').value=lastYearIndex;
 $('birth-to').oninput=render;$('country').onchange=()=>{initialMap=true;render()};
 $('map-reset').onclick=()=>{

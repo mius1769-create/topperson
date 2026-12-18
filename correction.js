@@ -1,21 +1,31 @@
 (function(){
- const recipient='genopoisk@mail.ru';
  window.HAPLO_CORRECTION_BUTTON=function(person,lang='ru'){
- const ru=lang==='ru',button=document.createElement('button');button.type='button';button.className='correction-button';button.textContent=ru?'Предложить исправление':'Suggest a correction';
- button.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();open(person,ru,button)});return button;
+ const tr=(a,b)=>lang==='ru'?a:b;
+ const trigger=document.createElement('button');trigger.type='button';trigger.className='correction-button';trigger.textContent=tr('Предложить исправление','Suggest a correction');
+ trigger.onclick=e=>{
+ e.preventDefault();e.stopPropagation();
+ const d=document.createElement('dialog');d.className='correction-dialog';d.setAttribute('aria-labelledby','note-title');
+ d.innerHTML='<form><div class="correction-head"><h2 id="note-title"></h2><button class="correction-close" type="button">×</button></div><p></p><label><span></span><textarea rows="5" name="text" required minlength="8" maxlength="2000"></textarea></label><label><span></span><input type="url" name="source" placeholder="https://" maxlength="500" pattern="https://.+"></label><input hidden name="website"><p class="correction-note"></p><button class="correction-submit"></button><p role="status"></p></form>';
+ const f=d.querySelector('form'),close=f.querySelector('button'),send=f.querySelector('.correction-submit'),status=f.querySelector('[role=status]');
+ f.querySelector('h2').textContent=trigger.textContent;
+ f.querySelector('p').textContent=person.name+' · '+person.branch;
+ close.setAttribute('aria-label',tr('Закрыть','Close'));close.onclick=()=>d.close();
+ f.querySelectorAll('span').forEach((el,i)=>el.textContent=i?tr('Публичный источник (HTTPS)','Public source (HTTPS)'):tr('Что исправить и почему? От 8 символов','What needs fixing and why? At least 8 characters'));
+ f.querySelector('.correction-note').textContent=tr('Сообщение увидит редакция. Не указывайте контакты, номера образцов и частные результаты ДНК.','Editors will review this message. Do not include contact details, sample IDs or private DNA data.');
+ send.textContent=tr('Отправить в редакцию','Send to the editors');
+ f.onsubmit=async ev=>{
+ ev.preventDefault();send.disabled=true;
+ try{
+ const body=new URLSearchParams(new FormData(f));body.set('card',person.id);
+ const r=await fetch('https://editor.genopoisk.ru/feedback',{method:'POST',credentials:'omit',referrerPolicy:'no-referrer',body,signal:AbortSignal.timeout(15000)});
+ const result=await r.json();if(!r.ok||!result.ok)throw Error();
+ status.textContent=tr('Обращение принято. Спасибо!','Received. Thank you!');send.hidden=true;
+ f.querySelectorAll('textarea,input').forEach(n=>n.disabled=true);
+ document.dispatchEvent(new Event('note-sent'))
+ }catch{send.disabled=false;status.textContent=tr('Отправка не подтверждена. Отправьте текст и ссылку на карточку по адресу genopoisk@mail.ru или повторите позже.','Delivery not confirmed. Email the correction and page URL to genopoisk@mail.ru or retry later.')}
  };
- function open(person,ru,trigger){
- document.getElementById('correction-dialog')?.remove();
- const d=document.createElement('dialog');d.id='correction-dialog';d.className='correction-dialog';d.setAttribute('aria-labelledby','correction-title');
- const tr=(a,b)=>ru?a:b;
- d.innerHTML='<form><div class="correction-head"><h2 id="correction-title"></h2><button type="button" class="correction-close" aria-label="'+tr('Закрыть','Close')+'">×</button></div><p class="correction-person"></p><label><span></span><input name="branch" required maxlength="100"></label><label><span></span><input name="email" type="email" required maxlength="254"></label><label><span></span><textarea name="reason" required maxlength="3000" rows="5"></textarea></label><label><span></span><input name="source" type="url" maxlength="500"></label><p class="correction-note"></p><button type="submit" class="correction-submit"></button><p class="correction-status" role="status"></p></form>';
- const f=d.querySelector('form');d.querySelector('h2').textContent=tr('Предложить исправление','Suggest a correction');
- d.querySelector('.correction-person').textContent=person.name+' · '+person.branch;
- const labels=[tr('Предлагаемый субклад *','Proposed subclade *'),tr('Ваша электронная почта *','Your email *'),tr('Почему нужно изменить данные? *','Why should the data change? *'),tr('Ссылка на источник (если есть)','Evidence link (optional)')];d.querySelectorAll('label span').forEach((n,i)=>n.textContent=labels[i]);
- d.querySelector('.correction-note').textContent=tr('Заявка будет подготовлена для отправки на '+recipient+' в вашей почтовой программе. Данные не публикуются автоматически.','Your email app will prepare a message to '+recipient+'. The information is not published automatically.');
- d.querySelector('.correction-submit').textContent=tr('Открыть письмо','Open email draft');
- d.querySelector('.correction-close').onclick=()=>d.close();d.addEventListener('click',e=>{if(e.target===d)d.close()});d.addEventListener('close',()=>{d.remove();trigger.focus()},{once:true});
- f.addEventListener('submit',e=>{e.preventDefault();const fields=new FormData(f);const body=[tr('Персона','Person')+': '+person.name,'ID: '+person.id,tr('Текущий субклад','Current subclade')+': '+person.branch,tr('Новый субклад','Proposed subclade')+': '+fields.get('branch'),tr('Обратная связь','Reply email')+': '+fields.get('email'),tr('Обоснование','Reason')+': '+fields.get('reason'),tr('Источник','Source')+': '+fields.get('source')].join('\n');location.href='mailto:'+recipient+'?subject='+encodeURIComponent(tr('TopPerson: исправление — ','TopPerson: correction — ')+person.name)+'&body='+encodeURIComponent(body);d.querySelector('.correction-status').textContent=tr('Проверьте письмо и отправьте его из почтовой программы.','Review and send the draft from your email app.');});
- document.body.append(d);d.showModal();f.elements.branch.focus();
- }
+ d.onclose=()=>{d.remove();trigger.focus()};document.body.append(d);d.showModal()
+ };return trigger
+ };
+ const slot=document.getElementById('person-feedback');if(slot)slot.append(window.HAPLO_CORRECTION_BUTTON(slot.dataset))
 })();
