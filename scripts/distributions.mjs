@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import {gunzipSync} from 'node:zlib';
 import {createHash} from 'node:crypto';
-import {buildTree} from '../ftdnastat-tree.js';
+import {buildTree,nodeAge} from '../ftdnastat-tree.js';
 import {distribution} from '../distribution.js';
 const root=new URL('../',import.meta.url);
 const cache=new URL('data/distributions.json',root);
@@ -14,7 +14,7 @@ const read=async file=>{
 };
 export async function refresh(people){
  const manifest=JSON.parse(await read('datapackage.json'));
- const data={version:manifest.version,groups:{...ref.groups,'MT:N':'MT:N','Y:Q1b':'Y:Q-L275'},branches:{},nodes:{}};
+ const data={version:manifest.version,groups:{...ref.groups,'MT:N':'MT:N','Y:Q1b':'Y:Q-L275'},branches:{},nodes:{},ages:{}};
  for(const type of ['Y','MT']){
   const file=type.toLowerCase()+'dna_tree.json.gz';
   const bytes=await read(file);
@@ -31,6 +31,7 @@ export async function refresh(people){
   function record(node){
    const key=type+':'+node.name;
    if(!(key in data.nodes))data.nodes[key]=distribution(node,tree.byId);
+   const age=nodeAge(node);if(age?.low&&age.high)data.ages[key]=age;
    return key;
   }
   for(const key of new Set(Object.values(data.groups))){

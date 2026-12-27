@@ -1,0 +1,57 @@
+@import url("../distribution.css?v=17") layer(charts);
+body:has(.person-nav){margin:0 auto;width:min(93%,1480px);font:17px/1.5 "Segoe UI",Arial,sans-serif;background:#f5f4ef;color:#191a1c}
+body:has(.person-nav).night{background:#161819;color:#f4f1ea}
+.person-nav,.person-nav div,.person-nav a,.profile17 .actions,.profile17 .pair-lines{display:flex;flex-wrap:wrap;align-items:center;gap:16px}
+.person-nav{padding:18px 0;border-bottom:3px solid;justify-content:space-between;font-weight:650}
+.person-nav a,.profile17 a{color:inherit;text-decoration:none}.person-nav a:hover{color:#ce4927}.person-nav .brand{gap:6px;font:bold 21px Arial}.person-nav img{filter:grayscale(1)}
+.person-nav .add17,.profile17 .button,.profile17 .choose,.profile17 .correction-button{display:inline-flex;align-items:center;justify-content:center;border:1px solid #171717;border-radius:4px;background:#ff603a;color:#141414;font:650 16px/1.35 "Segoe UI",Arial;padding:12px 18px;cursor:pointer;text-decoration:none}
+.person-nav button{font:inherit;background:none;color:inherit;border:0;cursor:pointer}
+.profile17{--paper:#fffefa;--soft:#f1eee7;--edge:#28262232;--ink2:#585954;--accent:#b53818;--deep:#1b1c1e;--inverse:white;max-width:1130px;margin:24px auto 60px;font:17px/1.55 "Segoe UI",Arial,sans-serif;overflow-wrap:anywhere;text-align:left}
+.night .profile17{--paper:#222426;--soft:#303235;--edge:#ffffff36;--ink2:#c5c3bb;--accent:#ff987b;--deep:#f4f1ea;--inverse:#181818}
+.profile17 *{box-sizing:border-box}.profile17 .crumb{display:block;padding:0 0 18px;font-size:15px;color:var(--ink2)}
+.profile17 a:not(.button,.choose,.related a,.pair-lines a){text-decoration:underline;text-underline-offset:4px;text-decoration-color:#ed754e}
+.profile17 a:hover,.profile17 summary:hover{color:var(--accent)}
+.profile17 .panel,.profile17 .next-line{display:block;margin:0 0 22px;padding:clamp(19px,3vw,36px);border:1px solid var(--edge);border-radius:10px;background:var(--paper)}
+.profile17 .hero{display:grid;grid-template-columns:minmax(170px,24%) minmax(0,1fr);gap:clamp(20px,3vw,44px);align-items:start;border-top:4px solid}
+.profile17 .portrait-wrap{width:100%;max-width:280px;margin:0}
+.profile17 .portrait{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:contain;background:var(--soft);border-radius:5px}
+.profile17 [data-gray=true]{filter:grayscale(1)}
+.profile17 .portrait.empty{display:grid;place-items:center;font-size:70px}
+.profile17 h1,.profile17 h2,.profile17 h3{font-family:"Segoe UI",Arial,sans-serif;letter-spacing:-.022em;line-height:1.12;text-transform:none;margin:0 0 18px;color:inherit}
+.profile17 h1{font-size:clamp(36px,4.6vw,64px);font-weight:750}
+.profile17 h2{font-size:clamp(23px,2.25vw,32px)}
+.profile17 h3{font-size:21px;margin:30px 0 16px}
+.profile17 p{margin:12px 0;max-width:none;font:inherit}.profile17 p:last-child{margin-bottom:0}
+.profile17 .role{font-size:21px}.profile17 small,.profile17 .muted,.profile17 .source17{display:block;letter-spacing:normal;text-transform:none;font:15px/1.45 "Segoe UI",Arial;color:var(--ink2);opacity:1}
+.profile17 .stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0}
+.profile17 .stats>div,.profile17 .pair-lines>*{background:var(--soft);padding:16px 19px;border-radius:6px}
+.profile17 .stats strong{display:block;font-size:clamp(24px,2.6vw,36px);line-height:1.2;margin-top:8px}
+.profile17 .badge{display:inline-block;background:var(--soft);padding:6px 10px;font:600 14px/1.35 "Segoe UI",Arial;border-left:3px solid #ef633d;margin:2px 6px 4px 0}
+.profile17 .actions{gap:10px;margin-top:20px}
+.profile17 .button.secondary,.profile17 .correction-button{background:transparent;color:inherit;border-color:var(--edge)}
+.profile17 .button:hover,.profile17 .choose:hover,.profile17 .correction-button:hover{background:var(--deep);color:var(--inverse)}
+.profile17 .next-line{background:var(--soft);border-left:4px solid #ff603a}
+.profile17 .next-line>a{display:inline-block;margin:4px 22px 6px 0;font-weight:600}
+.profile17 #person-feedback{margin-top:16px}
+.profile17 .pair-lines{margin-bottom:22px}.profile17 .pair-lines>*{background:var(--paper);flex:1 1 210px;font-size:20px}
+.profile17 .pair-lines strong{border-bottom:3px solid #ff603a}
+.profile17 figure.spread{display:block;background:var(--paper);color:inherit;border:1px solid var(--edge);margin:20px 0 0;border-radius:8px;padding:clamp(12px,2vw,26px);container-type:inline-size}
+.profile17 .spread figcaption{position:static;color:inherit;background:none;padding:0;font-size:22px}
+.profile17 .spread-ring div{background:var(--paper);color:var(--ink2)}
+.profile17 .spread-ring b,.profile17 .spread li span:last-child,.profile17 .spread p{color:inherit}
+.profile17 .spread li+li{border-color:var(--edge)}.profile17 .spread li{font-size:16px}
+.profile17 details{display:block;border:0;padding:8px 0;margin:0}.profile17 summary{cursor:pointer;color:var(--accent);font-size:16px;font-weight:650}
+.profile17 .lineage{list-style:none;border-left:2px solid var(--edge);padding:0 0 0 21px;margin:22px 0 20px 10px}
+.profile17 .lineage li{position:relative;margin:9px 0}.profile17 .lineage li:before{position:absolute;content:'';top:50%;width:22px;left:-22px;border-top:2px solid var(--edge)}
+.profile17 .lineage span{display:inline-block;background:var(--soft);padding:7px 13px;border-radius:4px;font:600 17px/1.4 Consolas,monospace}
+.profile17 .lineage .terminal{background:#ff603a;color:#171717}
+.profile17 .related{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,222px),1fr));gap:14px}
+.profile17 .related a{display:flex;flex-direction:column;align-items:start;gap:7px;background:var(--soft);border:1px solid transparent;border-radius:6px;padding:16px}
+.profile17 .related a:hover{border-color:#ff603a}.profile17 .related img{width:58px;height:72px;object-fit:contain;border-radius:3px}
+.profile17 .related strong{font-size:18px;line-height:1.25}
+.profile17 .age17{border-top:1px solid var(--edge);margin-top:18px;padding-top:14px}.profile17 .age17 b{display:block;font-size:22px}
+.profile17 .source17{margin-top:15px}.profile17 #share-status:empty{display:none}
+body:has(.person-nav) footer{padding:24px 0;border-top:2px solid}
+@media(max-width:740px){.profile17 .hero{grid-template-columns:1fr}.profile17 .portrait-wrap{max-width:190px}.profile17 .stats>div{padding:12px}.profile17 .stats small{font-size:13px}.profile17 .stats strong{font-size:21px}.profile17 .related{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.profile17 .related a{padding:10px}.profile17 .related strong{font-size:16px}.profile17 .related small{font-size:13px}.profile17 .actions>*{flex:1 1 145px;text-align:center}.profile17 .spread-grid{grid-template-columns:100%;gap:18px}.person-nav div{gap:12px}}
+@media(max-width:380px){.profile17 .stats,.profile17 .related{grid-template-columns:1fr}}
+.profile17 figure.spread{font:16px/1.5 "Segoe UI",Arial;text-align:left;min-height:0;height:auto;justify-items:stretch}.profile17 figure.spread p{font-size:14px;color:var(--ink2)}.profile17 .spread-grid{width:100%}.profile17 .spread-ring{max-width:210px}.profile17 .spread figcaption{font-weight:700}.profile17 .spread li span{font-size:inherit}.profile17 .spread summary{font-weight:600}

@@ -13,6 +13,14 @@ const read=p=>fs.readFileSync(path.join(root,p),'utf8');
 const env=vm.createContext({window:{}});
 for(const p of ['data.js','display-records.js','translations.js','photos.js'])vm.runInContext(read(p),env);
 const people=env.window.HAPLO_DISPLAY_RECORDS;
+const portraits=new Map(JSON.parse(read('lines15/records.js').slice(8,-1)).map(r=>[+r.i,r]));
+for(const p of people){
+ const r=portraits.get(p.id);
+ if(!r?.img||p.id===679||p.id===680)continue;
+ p.photo=new URL(r.img,process.env.SITE_URL||"https://top.genopoisk.ru/").href;
+ p.photoAttribution=[r.author,r.license].filter(Boolean).join(' · ')||'Архив проекта';
+ p.photoNoteRu=r.note;p.photoNote=r.note;p.photoCredit=r.credit;p.photoLicense=r.license;p.photoLicenseUrl=r.licenseUrl;
+}
 const tr=env.window.HAPLO_TRANSLATIONS;
 const base=(process.env.SITE_URL||'https://top.genopoisk.ru/').replace(/\/?$/,'/');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -28,7 +36,7 @@ for(const [a,b] of [[3,252],[41,149],[70,165],[82,201],[107,175],[119,146],[638,
  linked.set(a,mt);linked.set(b,y);
 }
 // Explicitly reviewed pairs with different spellings or date formats.
-for(const [a,b] of [[99,489],[343,691],[104,169],[14,174],[40,148],[314,207],[2,164],[329,681]]){
+for(const [a,b] of [[99,489],[343,691],[104,169],[14,174],[40,148],[314,207],[2,164],[329,681],[332,301]]){
  const y=people.find(p=>p.id===a),mt=people.find(p=>p.id===b);
  if(!y||!mt)continue;
  if(y.type!=='Y'||mt.type!=='MT'||linked.has(a)||linked.has(b))throw Error('Invalid paired records '+a);
@@ -56,13 +64,23 @@ const common=(a,b)=>{let i=0;while(i<a.length&&i<b.length&&a[i]===b[i])i++;retur
 // Trim only the presentation; original paths remain authoritative for matching.
 const rootKey=p=>p.group.match(/^[A-Z]/)?.[0]||p.group;
 const visiblePath=p=>{const chain=tentativePaths[p.id]||paths[p.id]||[], root=rootKey(p);const i=chain.findIndex(n=>p.type==='Y'?n.startsWith(root+'-'):n===root);return i>=0?chain.slice(i):chain.length?[chain.at(-1)]:[]};
+const geo=JSON.parse(read('data/distributions.json')),geoVersion=geo.version;
+const dates=JSON.parse(read('data/kin-tmrca.json'));
+function cachedDate(p){
+ const name=p.branch.replace(/\*$/,'');
+ const key=p.type+':'+name,latest=geo.ages?.[key];
+ if(latest)return {...latest,updated:geoVersion};
+ const page=dates.pages[(p.type==='Y'?'clade/':'mt-clade/')+name.toLowerCase()];
+ if(page?.path.at(-1)?.name===name&&page.age?.mean&&page.age.low&&page.age.high)return {...page.age,updated:page.updated||dates.retrieved};
+ return null
+}
 const folder=path.join(root,'person');
 fs.mkdirSync(folder,{recursive:true});
 // Remove only obsolete generated numeric profile directories.
 const visibleIds=new Set(people.map(p=>String(p.id)));
 for(const entry of fs.readdirSync(folder,{withFileTypes:true}))if(entry.isDirectory()&&/^\d+$/.test(entry.name)&&!visibleIds.has(entry.name))fs.rmSync(path.join(folder,entry.name),{recursive:true});
 for(const p of people){
- const v=localized(p), dna=p.type==='Y'?'Y-ДНК':'мтДНК', chain=paths[p.id]||[], shown=visiblePath(p), image=photo(p);
+ const v={...localized(p),name:portraits.get(p.id)?.n||localized(p).name}, dna=p.type==='Y'?'Y-ДНК':'мтДНК', chain=paths[p.id]||[], shown=visiblePath(p), image=photo(p);
  const status=env.window.HAPLO_REVIEW_STATUS(p.reviewGrade,'ru')||v.status;
  const title=v.name+' — '+dna+', '+p.group+' / '+subclade(p)+' | Линии истории';
  const proof=evidence(p,v);
@@ -77,7 +95,27 @@ for(const p of people){
  const href=personUrl(p);
  const profileSchema=jsonld({'@context':'https://schema.org','@graph':[{'@type':'ProfilePage','url':href,'name':title,'description':description,'mainEntity':{'@type':p.recordKind==='family'?'Organization':'Person','name':v.name,'url':href,...(image&&!p.photoNote&&!p.photoNoteRu?{image}:{} )}},breadcrumb([['Главная',base],['Персоны',base+'person/'],[v.name,href]])]});
  const html=`<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f6faf8"><title>${esc(title)}</title><meta name="description" content="${esc(description)}"><link rel="canonical" href="${esc(href)}"><meta property="og:type" content="profile"><meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="Линии истории"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${esc(href)}">${image?'<meta property="og:image" content="'+esc(image)+'">':''}<meta name="twitter:card" content="${image?'summary_large_image':'summary'}"><meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(description)}"><meta name="robots" content="index,follow,max-image-preview:large">${profileSchema}<link rel="stylesheet" href="../../connection.css"><link rel="stylesheet" href="../../correction.css"><link rel="stylesheet" href="../../person.css"></head><body><header><nav class="person-nav" aria-label="Основная навигация"><a class="brand" href="../../"><img class="gp-brand-logo" src="https://static.tildacdn.com/tild3332-3037-4665-a364-333561366235/f4dd8464-941f-4403-a.png" alt="Генопоиск" width="36" height="36"> ЛИНИИ <span>ИСТОРИИ</span></a><div><a href="../../cousins.html">Моя линия</a><a href="../../tree.html">Древо</a><a href="../../catalog.html">Персоны</a><a href="../../catalog.html?view=map">Карта</a><a href="../../?add=1">Добавить персону</a></div></nav></header><main><div class="crumb"><a href="../../">Главная</a> / <a href="../../catalog.html">Персоны</a> / ${esc(v.name)}</div><section class="panel hero"><div class="portrait-wrap">${image?'<img class="portrait" src="'+esc(image)+'" alt="'+esc(v.name)+'" width="200" height="250">':'<div class="portrait empty" aria-label="Нет фотографии">'+esc(v.name.slice(0,1))+'</div>'}</div><div class="identity">${p.genopoiskTested?'<a class="badge" href="../../collection/genopoisk/">✓ Протестированы в Генопоиске</a>':''}<h1>${esc(v.name)}</h1><p class="role">${esc(v.knownFor)}</p><p class="muted">${esc(p.years)}</p><div class="stats"><div><small>${dna} гаплогруппа</small><strong><a href="../../${groupRoute(p.type,p.group)}">${esc(p.group)}</a></strong></div><div><small>Субклад</small><strong>${esc(subclade(p))}</strong></div></div><p><span class="badge">${methods[proof.method][0]}</span> <span class="badge">${levels[proof.level][0]}</span></p><small>${sources.length?link(sources[0],'Источник ДНК ↗')+' · ':''}Каталог на ${new Date().toISOString().slice(0,10).split('-').reverse().join('.')}</small>${p.contextRu?'<p class="muted">'+esc(p.contextRu)+'</p>':''}${/\*$/.test(subclade(p))?'<p class="muted">* — в источнике не установлена более глубокая дочерняя ветвь; это не исключает будущего уточнения.</p>':''}<p class="muted">Достоверность: ${esc(status||"не оценена")} · <a href="../../methodology.html">Как проверяются данные</a></p><div class="actions"><a class="button" href="../../tree.html?person=${p.id}">На генетическом древе →</a><button type="button" class="button secondary" id="save-png" data-name="${esc(v.name)}" data-years="${esc(p.years)}" data-line="${esc(dna+' · '+subclade(p))}" data-method="${esc(v.method||p.method||status)}" data-status="${esc(status)}" data-source="${esc(sources.length?new URL(sources[0]).hostname:p.source||'См. карточку')}" data-id="${p.id}">Скачать PNG</button><button type="button" class="button secondary" id="share">Поделиться ↗</button></div><p id="share-status" aria-live="polite"></p></div></section>${nextSteps(p)}<section class="panel"><h2>О персоне</h2>${(p.biography?.ru||[v.knownFor]).filter(Boolean).map(x=>'<p>'+esc(x)+'</p>').join('')}${link(p.biography?.source,'Источник биографии ↗')}</section>${groupSummary(p.type,p.group,p)}${p.branch===p.group?'':branchSummary(p)}<section class="panel"><h2>Генетическая родословная</h2><p class="muted">Путь от корневой гаплогруппы персоны до доступного конечного узла. Если корневая ветвь не установлена в структуре, показан только доступный общий узел. Версия структуры: ${esc(version)}.</p>${shown.length?'<ol class="lineage">'+shown.map((x,i)=>'<li><span class="'+(i===shown.length-1?'terminal':'')+'">'+esc(labels[x]||x)+'</span></li>').join('')+'</ol>':'<p>Положение на древе не уточнено.</p>'}<p class="muted">${tentativePaths[p.id]?'Предполагаемая ветвь — '+esc(p.candidateBranch||tentativePaths[p.id].at(-1)):'Ветвь — '+esc(p.branch)}. ${p.id===88?'Принадлежность к R1a оспаривается.':p.candidateBranch?'Предполагаемый субклад не используется для расчёта родства без подтверждения.':''}</p>${link(p.treeUrl,'Открыть ветвь в источнике ↗')}</section><section class="panel"><h2>Другие персоны этой линии</h2><p class="muted">Совпадение узла не означает близкое родство. Статус атрибуции указан отдельно.</p>${exact.length?'<h3>То же обозначение ветви ('+exact.length+')</h3>'+relatedCards(exact):''}${downstream.length?'<h3>Нижележащие ветви ('+downstream.length+')</h3>'+relatedCards(downstream):''}${other.length?'<h3>Ближайшие общие узлы</h3>'+relatedCards(other):''}${!exact.length&&!downstream.length&&!other.length?'<p>В каталоге пока нет подходящих записей.</p>':''}</section><section class="panel"><h2>Источники генетических данных</h2><p><strong>${esc(p.source)}</strong></p><details><summary>Метод и основание атрибуции</summary><p>${esc(v.method)}</p>${v.sample?'<p>'+esc(v.sample)+'</p>':''}${p.reviewVerdict&&!p.genopoiskTested?'<p>'+esc(p.reviewVerdict)+'</p>':''}</details>${credits?'<details><summary>Сведения об изображении</summary><p>'+credits+'</p></details>':''}<ul class="sources">${sources.map(u=>'<li>'+link(u,new URL(u).hostname+' ↗')+'</li>').join('')}</ul></section></main><footer>Линии истории · Проект генетической генеалогии</footer><script src="../../correction.js?v=18" defer></script><script src="../../person-share.js?v=png1" defer></script></body></html>`;
- const dir=path.join(folder,String(p.id));fs.mkdirSync(dir,{recursive:true});fs.writeFileSync(path.join(dir,'index.html'),html);
+ const r=portraits.get(p.id);
+ const modern=html.replace('Чарлз Дарвин —','Чарльз Дарвин —')
+ .replace('<ul class="sources">', '<ul class="sources">'+(r?.refs||[]).filter(u=>cardSource(u)&&!sources.includes(u)).map(u=>'<li>'+link(u,new URL(u).hostname+' ↗')+'</li>').join(''))
+ .replace('<section class="panel"><h2>Генетическая родословная', (p.id===468?'<section class="panel"><h2>Художественная реконструкция</h2><img width="260" style="max-width:100%" src="../../lines15/f38a6e85b5bcd2302cff.webp" alt="Собирательный образ представителя рода"><p>Собирательный образ представителя рода. Иллюстрация не воспроизводит внешность конкретного исторического лица.</p></section>':'')+'<section class="panel"><h2>Генетическая родословная')
+ .replace('https://static.tildacdn.com/tild3332-3037-4665-a364-333561366235/f4dd8464-941f-4403-a.png','../../lines15/755a91f33e849870dfbc.webp').replace(/#126854|#3da995|#c2d4d1/g,c=>({"#126854":"#303a57","#3da995":"#db5932","#c2d4d1":"#b9b5ad"})[c])
+ .replace('<a href="../../?add=1">','<a href="../../about.html">О проекте</a><a href="../../?add=1">')
+ .replace('<link rel="stylesheet" href="../../person.css">','<link rel="stylesheet" href="../../distribution.css">').replace('<main>', '<main class="profile17" data-id="'+p.id+'" data-dna="'+p.type+'" data-node="'+esc(p.branch)+'" data-cached="'+esc(JSON.stringify(cachedDate(p)))+'" data-version="'+esc(geoVersion)+'">')
+ .replaceAll('src="'+base+'lines15/', 'src="../../lines15/')
+ .replace('href="../../?add=1"','class="add17" href="../../classic.html#add"')
+ .replace('href="../../cousins.html"', 'href="../../#mine"').replace('href="../../tree.html"', 'href="../../#tree"')
+ .replaceAll('href="../../catalog.html"','href="../../#people"').replace('href="../../catalog.html?view=map"','href="../../#map"')
+ .replace('class="choose"','data-compare="'+p.id+'" class="choose"')
+
+ .replace('На генетическом древе →</a>','На генетическом древе →</a><a class="button secondary" href="../../#map/'+p.id+'">На карте ↗</a>')
+ .replace('class="portrait"', 'data-gray="'+!!portraits.get(p.id)?.bw+'" class="portrait"')
+
+ .replace('<div id="person-feedback"',(p.type==='MT'?'<a href="../../guide.html">Сравнить возможности тестов</a>':'')+'<div id="person-feedback"')
+ .replace('</head>', '<link rel="stylesheet" href="../../lines15/profile.css?v=17"></head>')
+ .replace('person-share.js?v=png1','person-share.js?v=17')
+ .replace('</body>','<script type="module" src="../../lines15/profile.js?v=17"></script></body>');
+ const dir=path.join(folder,String(p.id));fs.mkdirSync(dir,{recursive:true});fs.writeFileSync(path.join(dir,'index.html'),modern);
 }
 fs.writeFileSync(path.join(folder,'index.html'),'<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Все персональные страницы — Линии истории</title><link rel="stylesheet" href="../person.css"><link rel="canonical" href="'+base+'person/"></head><body><main><a href="../catalog.html">← Каталог</a><h1>Все персональные страницы</h1><ul class="directory">'+[...people].sort((a,b)=>localized(a).name.localeCompare(localized(b).name,'ru')).map(p=>'<li><a href="'+p.id+'/">'+esc(localized(p).name)+' — '+esc(subclade(p))+'</a></li>').join('')+'</ul></main></body></html>');
 const groups=new Map();
@@ -194,7 +232,7 @@ for(const filename of ['index.html','catalog.html','tree.html','cousins.html','c
  const file=path.join(root,filename);if(!fs.existsSync(file))continue;
  const prefix='../'.repeat(filename.split('/').length-1);
  let html=fs.readFileSync(file,'utf8');
- if(filename.includes('/')){
+ if(filename.includes('/')&&!html.includes('class="profile17"')){
   if(!html.includes('<header>')){
    const shared=read('methodology.html').match(/<header>.*?<\/header>/s)[0];
    const header=shared.replaceAll('href="./','href="').replaceAll('href="','href="'+prefix);
