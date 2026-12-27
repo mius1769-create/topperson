@@ -138,7 +138,7 @@ for(let i=0;i<=weekIndex;i++){
  weeklyRoutes.push(route);archive.unshift({listName:headline+' · '+date,listUrl:url});if(i===weekIndex)weeklyCurrent=card;
 }
 listPage('weekly/','Персона недели','Еженедельные исторические и генетические разборы известных людей: биографии, субклады, статус атрибуции и источники.',weeklyCurrent+'<section class="panel"><h2>Архив выпусков</h2><ul>'+archive.map(x=>'<li><a href="'+esc(x.listUrl)+'">'+esc(x.listName)+'</a></li>').join('')+'</ul></section>',archive,1);
-const homePath=path.join(root,'index.html');let weeklyHome=fs.readFileSync(homePath,'utf8');weeklyHome=weeklyHome.replace(/<!-- WEEKLY_START -->[\s\S]*?<!-- WEEKLY_END -->/,'<!-- WEEKLY_START -->'+weeklyCurrent+'<!-- WEEKLY_END -->');fs.writeFileSync(homePath,weeklyHome);
+const homePath=path.join(root,'classic.html');let weeklyHome=fs.readFileSync(homePath,'utf8');weeklyHome=weeklyHome.replace(/<!-- WEEKLY_START -->[\s\S]*?<!-- WEEKLY_END -->/,'<!-- WEEKLY_START -->'+weeklyCurrent+'<!-- WEEKLY_END -->');fs.writeFileSync(homePath,weeklyHome);
 
 // Keep primary-page canonical and Open Graph URLs aligned with the configured deployment base.
 for(const filename of ['index.html','catalog.html','tree.html','cousins.html','methodology.html']){

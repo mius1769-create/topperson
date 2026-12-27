@@ -19,7 +19,7 @@ test('canonical markers and evidence distinguish direct samples, lineage and dis
  assert.equal(proof(25).method,'remains');assert.equal(proof(316).method,'paternal');
  assert.match(read('person/25/index.html'),/1572 и 1770/);
  assert.match(read('person/184/index.html'),/дочерняя ветвь/);
- assert.match(read('index.html'),/мтДНК · T2a1a\*/);
+ assert.match(read('classic.html'),/мтДНК · T2a1a\*/);
 });
 
 test('Stalin refined paternal-line attribution uses the equivalent SNP block',()=>{

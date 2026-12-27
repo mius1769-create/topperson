@@ -39,7 +39,7 @@ export function discovery({root,people,localized,subclade,esc,base,jsonld,tr,pat
  }).join('');
  const searchData=people.map(p=>[p.id,localized(p).name,tr.en?.[p.id]?.name||p.name,p.years,p.type,subclade(p)]);
  const index='<script type="application/json" id="person-index">'+JSON.stringify(searchData).replace(/</g,'\\u003c')+'</script>';
- sections('index.html','EXAMPLES','<div class="samples">'+cards+'</div>'+list+index);
- const home=root+'/index.html';
+ sections('classic.html','EXAMPLES','<div class="samples">'+cards+'</div>'+list+index);
+ const home=root+'/classic.html';
  fs.writeFileSync(home,fs.readFileSync(home,'utf8').replace(/data-stat="total">[^<]*/,'data-stat="total">'+people.length));
 }
