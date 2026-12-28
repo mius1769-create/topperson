@@ -1,0 +1,43 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync,existsSync} from 'node:fs';
+import {indexMaps,findMap,mapPanel} from '../tools/map-generator/profiles.mjs';
+
+test('Lineage maps require exact matches within each DNA type',()=>{
+ const y={name:'R-M269',dna:'Y',path:'assets/maps/y-dna/r-m269.webp',png:'assets/maps/y-dna/r-m269.png',version:'2026.12.01'};
+ const mt={name:'H1',dna:'mt',path:'assets/maps/mt-dna/h1.webp',png:'assets/maps/mt-dna/h1.png',version:'2026.12.01'};
+ const maps=new Map([['Y:R-M269',y],['MT:H1',mt]]);
+ assert.equal(findMap(maps,{type:'MT',branch:'H1*'}),undefined);
+ assert.equal(findMap(maps,{type:'MT',branch:'H1'}),mt);
+ assert.equal(findMap(maps,{type:'Y',branch:'R-M269'},'R-M2690'),undefined);
+ assert.equal(findMap(maps,{type:'MT',branch:'R-M269'}),undefined);
+ assert.equal(findMap(maps,{type:'MT',branch:'H1a'}),undefined);
+ assert.equal(mapPanel(undefined,y),'');
+ const both=mapPanel(y,mt);
+ assert.ok(both.includes('aria-pressed="true"')&&both.includes('aria-pressed="false"'));
+ assert.equal(both.match(/<img [^>]* src=/g).length,1);
+ assert.ok(both.includes('data-src="../../assets/maps/mt-dna/h1.webp"'));
+ assert.ok(!mapPanel(y).includes('lm-switch'));
+});
+
+test('Published panel and exact branch agree across all generated cards',{skip:!existsSync('data/map-manifest.json')},()=>{
+ const maps=indexMaps('.'),records=JSON.parse(readFileSync('lines15/records.js','utf8').slice(8,-1));
+ for(const p of records){
+  const expected=findMap(maps,{type:p.t,branch:p.s});
+  const html=readFileSync('person/'+p.i+'/index.html','utf8');
+  const start=html.indexOf('class="panel lm-panel"');
+  assert.equal(start!==-1,!!expected,'Card '+p.i+' · '+p.s);
+  if(!expected)continue;
+  const panel=html.slice(start,html.indexOf('</section>',start));
+  if(p.proposed||p.v==='Предикция / спорная атрибуция')assert.ok(panel.includes('lm-caution'),p.i);
+  const pair=records.find(x=>x.i===p.other);
+  if(pair){
+   const second=findMap(maps,{type:pair.t,branch:pair.s});
+   assert.equal(panel.includes('lm-switch'),!!second,p.i);
+   if(second)assert.ok(panel.includes('data-src="../../'+second.path+'"')&&panel.includes('href="../../'+second.png+'" download'),p.i);
+  }
+  assert.ok(start>html.indexOf('class="spread"')&&start<html.indexOf('Генетическая родословная'));
+  assert.ok(panel.includes('src="../../'+expected.path+'"')&&panel.includes('href="../../'+expected.png+'" download'));
+  assert.ok(panel.includes('loading="lazy"')&&panel.includes('CC BY 4.0')&&panel.includes('Natural Earth'));
+ }
+});

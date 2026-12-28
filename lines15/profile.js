@@ -54,7 +54,51 @@ export function prepare(p,r,all,en){
  text(p,'.identity .badge:not(a)',r.em||'See source');
  const bio=one(p,'.next-line + section');if(r.eb?.length){bio.querySelectorAll('p').forEach(x=>x.remove());for(const b of r.eb)bio.append(Object.assign(document.createElement('p'),{textContent:b}))}
 }
+function bindMaps(p,en){
+ const panel=one(p,'.lm-panel');
+ if(!panel)return;
+ // As with the distribution chart, attach the live data citation separately from the static person sources.
+ one(panel,'.lm-attribution a').href=external+'en/data/';
+ const views=[...panel.querySelectorAll('.lm-view')],buttons=[...panel.querySelectorAll('.lm-switch button')];
+ const translate=s=>s.replace('Y-ДНК','Y-DNA').replace('мтДНК','mtDNA');
+ if(en){
+  text(panel,'h2','Geography of the genetic lineage');
+  text(panel,'.lm-note','Colours show the share of people on this branch and its descendants among database participants from each country. This is not the frequency in the general population. Each map has its own scale.');
+  const notes=panel.querySelectorAll('.lm-attribution span');
+  notes[0].textContent='Genopoisk calculations based on ';notes[1].textContent='Boundaries by ';
+  for(const el of panel.querySelectorAll('.lm-credit b,.lm-switch button'))el.textContent=translate(el.textContent);
+  for(const view of views){
+   text(view,'.lm-caution','The attribution is tentative. This map shows statistics for the branch itself.');
+   text(view,'.lm-alias span','Node label on the map');
+   text(view,'.lm-links .lm-open','Enlarge map ↗');text(view,'a[download]','Download PNG ↓');
+   one(view,'img').alt='Share by country · '+one(view,'.lm-credit b').textContent;
+  }
+ }
+ buttons.forEach((button,i)=>button.onclick=()=>{
+  const next=one(views[i],'img');
+  if(!next.hasAttribute('src'))next.src=next.dataset.src;
+  views.forEach((view,j)=>{view.hidden=i!==j;buttons[j].setAttribute('aria-pressed',String(i===j))});
+ });
+ for(const anchor of panel.querySelectorAll('.lm-open'))anchor.onclick=event=>{
+  if(event.ctrlKey||event.metaKey||event.shiftKey||!window.HTMLDialogElement)return;
+  event.preventDefault();
+  const modal=document.createElement('dialog'),close=document.createElement('button'),zoom=document.createElement('button');
+  const toolbar=document.createElement('div'),scroll=document.createElement('div'),img=new Image();
+  modal.className='lm-modal';
+  img.alt=one(anchor.closest('.lm-view'),'img').alt;img.src=anchor.href;
+  modal.setAttribute('aria-label',img.alt);
+  close.textContent=en?'Close ×':'Закрыть ×';close.onclick=()=>modal.close();
+  zoom.textContent='100%';zoom.onclick=img.onclick=()=>{
+   const enlarged=scroll.classList.toggle('lm-actual');
+   zoom.textContent=enlarged?(en?'Fit':'По размеру окна'):'100%';
+  };
+  toolbar.append(zoom,close);scroll.append(img);modal.append(toolbar,scroll);panel.append(modal);
+  modal.onclose=()=>modal.remove();
+  modal.showModal();
+ };
+}
 export async function connect(p,en=false){
+ bindMaps(p,en);
  const {id,dna,node,version}=p.dataset, tr=(ru,eng)=>en?eng:ru;
  route(p,id);
  const source=one(p,'.sources'),line=one(p,'.lineage');
