@@ -25,6 +25,10 @@ body:has(.person-nav).night{background:#161819;color:#f4f1ea}
 .profile17 .lm-links{margin-top:14px;font:600 16px/1.45 "Segoe UI",Arial}
 .profile17 .lm-credit{font-size:16px;margin:14px 0}
 .profile17 .lm-caution{font-size:16px;border-left:3px solid #ff603a;padding-left:12px}
+.profile17 .lm-parent{font-weight:600;background:var(--soft);padding:15px;border-left:4px solid #ff603a}
+.profile17 .lm-geo{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+.profile17 .lm-geo [aria-pressed=true]{background:var(--deep);color:var(--inverse)}
+.profile17 .lm-border[hidden]{display:none}
 .profile17 .lm-modal[open]{display:grid;grid-template-rows:auto minmax(0,1fr);width:97vw;height:96dvh;max-width:97vw;max-height:96dvh;margin:auto;padding:8px;background:var(--paper);border:0;position:fixed;inset:0}
 .profile17 .lm-modal::backdrop{background:#000b}
 .profile17 .lm-modal>div:first-child{justify-content:flex-end;padding-bottom:8px}

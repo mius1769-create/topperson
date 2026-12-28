@@ -52,9 +52,11 @@ jobs:
         run: |
           set -euo pipefail
           node tools/map-generator/data.mjs --all
+          node tools/map-generator/check-data.mjs --all
           args=()
           if [[ "$FORCE_MAPS" == true ]]; then args+=(--force); fi
           python tools/map-generator/render.py --input data/map-statistics/all.json "${args[@]}"
+          python tools/map-generator/render_regions.py --workers 3 "${args[@]}"
           python tools/map-generator/qa-all.py
       - name: Rebuild profiles against verified maps
         run: |

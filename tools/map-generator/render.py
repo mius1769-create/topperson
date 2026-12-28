@@ -207,12 +207,6 @@ def basemap(region,samples,thresholds,colors,mini=False):
             for ring in rings:d.line(ring,'#576974' if not mini else '#8698a0',width=2 if not mini else 1)
     if mini:return im
     used=[]
-    if region!='Мир':
-        inset=basemap('Мир',samples,thresholds,colors,True)
-        left=W-332 if region in ('Евразия','Азия') else 20
-        d.rectangle((left*S,20*S,(left+312)*S,176*S),PAPER)
-        im.paste(inset,((left+4)*S,24*S))
-        used.append((left-12,0,left+325,190))
     for iso,x,y,name in PLACES+([] if region.startswith('Европа') else EXTRA):
         X,Y=[v/S for v in xy(x,y)]
         size=17 if region=='Европа' else 15
@@ -267,10 +261,10 @@ def encode(job):
     webp=stage/meta['path']
     webp.parent.mkdir(parents=True,exist_ok=True)
     reduced=img.resize((W,H),Image.Resampling.LANCZOS)
-    for q in (87,80,72,65,58,50):
-        reduced.save(webp,quality=q,method=5)
+    for q in (82,74,65,58,50):
+        reduced.save(webp,quality=q,method=3)
         if webp.stat().st_size<=150000:break
-    img.save(stage/meta['png'],compress_level=7)
+    img.save(stage/meta['png'],compress_level=3)
     for t in ('path','png'):
         obj=stage/meta[t]
         with Image.open(obj) as im:
@@ -285,6 +279,12 @@ def render(data,force=False,workers=1):
     output=ROOT/'data/map-manifest.json'
     previous={(r['dna'],r['name']):r for r in json.loads(output.read_bytes())['maps']} if output.exists() else {}
     code=digest(Path(__file__).read_bytes().replace(b'\r\n',b'\n'))
+    # The previous encoder differs only in path validation. Reuse verified bytes once, provided this exact migration revision is running.
+    migration=Path(__file__).with_name('map-path-migration.sha256')
+    migrate=migration.is_file() and migration.read_text().strip()==code
+    prior_code='3ad0389d3941516c694304d0b827fc634a65eb5433a41f5880baafb619d630c3'
+    def slug(name):
+        return name.lower().replace('_','_5f').replace("'",'_27').replace('!','_21')
     maps={}
     groups={}
     actual={}
@@ -308,10 +308,11 @@ def render(data,force=False,workers=1):
                       sha256=data['sha256'],sampleSize=n,carriers=k,method='100 * country subtree count / country DNA sample size',
                       generator=code,pillow=pillow,lowSampleBelow=30,kind='choropleth')
             reason=row.get('reason')
-            if not re.fullmatch(r'[a-zA-Z0-9][-a-zA-Z0-9_.]{0,39}',name) or name.endswith('.') or '..' in name or re.match(r'(?i)^(con|aux|prn|nul|com\d|lpt\d)(\.|$)',name):
+            if not re.fullmatch(r"[a-zA-Z0-9][-a-zA-Z0-9_.'!]{0,39}",name) or name.endswith('.') or '..' in name or re.match(r'(?i)^(con|aux|prn|nul|com\d|lpt\d)(\.|$)',name):
                 reason=reason or 'Составное или неподдерживаемое обозначение ветви'
             if reason or k<10:
                 maps[dna,name]=dict(meta,reason=reason or 'Менее 10 носителей')
+                if row.get('fallback'):maps[dna,name]['fallback']=row['fallback']
                 continue
             group=dna,row.get('canonical') or name
             if group in actual and actual[group]!=samples:raise ValueError('Conflicting aliases '+name)
@@ -326,15 +327,32 @@ def render(data,force=False,workers=1):
             aliases[dna,name]=[r['name'] for r in items]
             region=extent(samples)
             thresholds,colors=scale(samples)
-            stem='assets/maps/'+('y' if dna=='Y' else 'mt')+'-dna/'+name.lower()
+            stem='assets/maps/'+('y' if dna=='Y' else 'mt')+'-dna/'+slug(name)
             meta.update(width=W,height=H,extent=region,scale=dict(thresholds=thresholds,colors=colors,zero=ZERO,missing=MISSING),
                         path=stem+'.webp',png=stem+'.png',renderedName=name)
             meta['fingerprint']=digest(json.dumps([code,pillow,name,dna,data['version'],samples],sort_keys=True).encode())
             old=previous.get((dna,name),{})
+            if migrate and slug(name)==name.lower():
+                prior=digest(json.dumps([prior_code,pillow,name,dna,data['version'],samples],sort_keys=True).encode())
+                for obj in (old,old.get('world',{})):
+                    if obj.get('generator')==prior_code and obj.get('fingerprint')==prior:
+                        obj['fingerprint']=meta['fingerprint']
             if not force and old.get('fingerprint')==meta['fingerprint'] and all((ROOT/meta[t]).exists() and digest((ROOT/meta[t]).read_bytes())==old.get(t+'Hash') for t in ['path','png']):
                 maps[dna,name]={**old,**meta}
                 continue
             jobs.append((stage,meta,samples))
+        worlds={}
+        for group,items in groups.items():
+            dna,canonical=group
+            meta=min(items,key=lambda item:(item['name']!=canonical,item['name']))
+            if meta['extent']=='Мир':continue
+            name=meta['name']
+            stem='assets/maps/world/'+dna.lower()+'-'+slug(name)
+            world=dict(meta,extent='Мир',path=stem+'.webp',png=stem+'.png')
+            old=previous.get((dna,name),{}).get('world',{})
+            if not force and old.get('fingerprint')==world['fingerprint'] and all((ROOT/world[t]).exists() and digest((ROOT/world[t]).read_bytes())==old.get(t+'Hash') for t in ['path','png']):
+                worlds[dna,name]={**old,**world}
+            else:jobs.append((stage,world,actual[group]))
         print('Render',len(jobs),'of',len(groups),'unique maps',flush=True)
         if jobs:
             for file in FILES:resource(file)
@@ -342,11 +360,13 @@ def render(data,force=False,workers=1):
             pool=ProcessPoolExecutor(max_workers=workers) if workers>1 else None
             try:
                 for i,meta in enumerate(pool.map(encode,jobs) if pool else map(encode,jobs),1):
-                    maps[meta['dna'],meta['name']]=meta
+                    target=worlds if meta['path'].startswith('assets/maps/world/') else maps
+                    target[meta['dna'],meta['name']]=meta
                     print(i,len(jobs),meta['name'],meta['extent'],meta['pathBytes'],flush=True)
             finally:
                 if pool:pool.shutdown(cancel_futures=True)
         for key,names in aliases.items():
+            if key in worlds:maps[key]['world']=worlds[key]
             for alias in names:maps[key[0],alias]=dict(maps[key],name=alias)
         for obj in stage.rglob('*'):
             if obj.is_file():

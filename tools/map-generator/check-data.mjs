@@ -14,7 +14,7 @@ if(all){
  assert.equal(ids.length,data.audit.Y.records+data.audit.mt.records);
  assert.equal(data.rows.filter(r=>r.ids.length).length,data.audit.Y.unique+data.audit.mt.unique);
 }else assert.equal(data.rows.length,8);
-let checked=0;
+let checked=0,regionalChecked=0,fallbackCount=0;
 const aliasIds=new Map();
 if(all){
  const file='snp_index.tsv.gz',buf=read(file);
@@ -41,22 +41,42 @@ for(const dna of ['Y','mt']){
  }
  const rows=data.rows.filter(r=>r.dna===dna);
  const stats=new Map(rows.filter(r=>r.canonical).map(r=>[r.canonical,{}]));
+ const regional=new Map([...stats.keys()].map(name=>[name,{}]));
+ const regions=data.audit[dna].regions;
+ const regionTotals={},subtreeTotals=new Map();
+ if(all){
+  assert.equal(new Set(Object.values(regions)).size,18);
+  assert.equal(regions['Russia (Republic of Dagestan)'],'RU-DA');
+  assert.equal(regions['Russia (Republic of Tatarstan)'],'RU-TA');
+  assert(!regions['Russian Federation']);
+ }
  assert.equal(rows.filter(r=>r.ids?.length).length,all?data.audit[dna].unique:0);
  const totals={};
  for(const n of nodes){
   const applicable=[totals];
+  const regionalTargets=[regionTotals];
+  const direct=Object.entries(n.countries).reduce((s,[label,count])=>s+(label in excluded?0:count),0);
   for(let p=n;p;p=index.get(p.parent)){
-   if(stats.has(p.name))applicable.push(stats.get(p.name));
+   subtreeTotals.set(p.id,(subtreeTotals.get(p.id)||0)+direct);
+   if(stats.has(p.name)){
+    applicable.push(stats.get(p.name));
+    regionalTargets.push(regional.get(p.name));
+   }
   }
   for(const [label,count] of Object.entries(n.countries)){
    if(label in excluded)continue;
    const iso=labels[label];
    assert.ok(iso);
    for(const s of applicable)s[iso]=(s[iso]||0)+count;
+   if(all&&label.startsWith('Russia (Republic of ')){
+    assert.match(regions[label],/^RU-[A-Z]{2}$/);
+    for(const s of regionalTargets)s[regions[label]]=(s[regions[label]]||0)+count;
+   }
   }
  }
  for(const r of rows){
   if(!r.canonical){
+   assert(!r.fallback);
    assert.ok(r.reason&&r.total===0&&!Object.keys(r.countries).length);
    assert.ok(r.name.endsWith('*')||r.candidates.length!==1);
    continue;
@@ -74,8 +94,33 @@ for(const dna of ['Y','mt']){
   for(const [iso,pair] of Object.entries(r.countries))assert.deepEqual(pair,[k[iso]||0,totals[iso]]);
   assert.equal(r.total,Object.values(k).reduce((a,b)=>a+b,0));
   assert.equal(!!r.reason,r.total<10);
+  if(all){
+   assert.equal(r.total,subtreeTotals.get(n.id));
+   assert.deepEqual(regionTotals,data.audit[dna].regionTotals);
+   assert.deepEqual(Object.keys(r.regions).sort(),Object.keys(regionTotals).filter(iso=>regionTotals[iso]>0).sort());
+   for(const [iso,pair] of Object.entries(r.regions)){
+    assert.deepEqual(pair,[regional.get(r.canonical)[iso]||0,regionTotals[iso]]);
+    regionalChecked++;
+   }
+   let expected;
+   if(r.total<10&&r.ids.length){
+    let ancestor=n;
+    for(let levels=1;levels<=3&&ancestor.parent!==null;levels++){
+     ancestor=index.get(ancestor.parent);
+     if(subtreeTotals.get(ancestor.id)<10)continue;
+     expected={name:ancestor.name,levels};
+     const target=rows.find(t=>t.name===ancestor.name);
+     assert(target&&!target.reason&&target.canonical===ancestor.name);
+     fallbackCount+=r.ids.length;
+     break;
+    }
+   }
+   assert.deepEqual(r.fallback,expected,r.name);
+   if(r.parentOnly)assert(!r.ids.length&&rows.some(t=>t.fallback?.name===r.name));
+  }
   checked+=Object.keys(r.countries).length;
   if(!all)console.log(r.name,Object.keys(r.countries).length,'pairs OK');
  }
 }
 console.log(checked,'country pairs validated from parent links');
+if(all)console.log(regionalChecked,'regional pairs checked,',fallbackCount,'fallback profiles');

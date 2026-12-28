@@ -63,16 +63,32 @@ function bindMaps(p,en){
  const translate=s=>s.replace('Y-ДНК','Y-DNA').replace('мтДНК','mtDNA');
  if(en){
   text(panel,'h2','Geography of the genetic lineage');
-  text(panel,'.lm-note','Colours show the share of people on this branch and its descendants among database participants from each country. This is not the frequency in the general population. Each map has its own scale.');
+  text(panel,'.lm-note','Colours show the share of people on the mapped branch and its descendants among database participants from each country or region. This is not the frequency in the general population. Each map has its own scale.');
   const notes=panel.querySelectorAll('.lm-attribution span');
   notes[0].textContent='Genopoisk calculations based on ';notes[1].textContent='Boundaries by ';
   for(const el of panel.querySelectorAll('.lm-credit b,.lm-switch button'))el.textContent=translate(el.textContent);
   for(const view of views){
    text(view,'.lm-caution','The attribution is tentative. This map shows statistics for the branch itself.');
    text(view,'.lm-alias span','Node label on the map');
+   const fallback=one(view,'.lm-parent')?.dataset;
+   if(fallback)text(view,'.lm-parent','Insufficient data for '+fallback.child+'. This map shows the broader parent branch '+fallback.parent+' ('+fallback.levels+' levels up). Its frequencies do not apply to '+fallback.child+'.');
+   text(view,'.lm-border','The Russian administrative system shown here includes Crimea, Sevastopol, the DPR, LPR, Zaporizhzhia and Kherson regions. It differs from internationally recognised borders. Actual control is not shown.');
+   for(const btn of view.querySelectorAll('.lm-geo button'))btn.textContent={main:'Main region',world:'World',regional:'Russian federal subjects'}[btn.dataset.view];
    text(view,'.lm-links .lm-open','Enlarge map ↗');text(view,'a[download]','Download PNG ↓');
    one(view,'img').alt='Share by country · '+one(view,'.lm-credit b').textContent;
   }
+ }
+ for(const view of views){
+  const image=one(view,'img'),links=view.querySelectorAll('a.lm-open,a[download]'),note=one(view,'.lm-border');
+  const geo=view.querySelectorAll('.lm-geo button');
+  for(const button of geo)button.onclick=()=>{
+   const data=button.dataset;
+   image.src=data.img;image.width=Number(data.width);image.height=Number(data.height);
+   image.alt=button.textContent+' · '+one(view,'.lm-credit b').textContent;
+   for(const a of links)a.href=data.png;
+   if(note)note.hidden=data.view!=='regional';
+   for(const btn of geo)btn.setAttribute('aria-pressed',String(btn===button));
+  };
  }
  buttons.forEach((button,i)=>button.onclick=()=>{
   const next=one(views[i],'img');

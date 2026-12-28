@@ -121,9 +121,9 @@ for(const p of people){
  .replace('class="portrait"', 'data-gray="'+!!portraits.get(p.id)?.bw+'" class="portrait"')
 
  .replace('<div id="person-feedback"',(p.type==='MT'?'<a href="../../guide.html">Сравнить возможности тестов</a>':'')+'<div id="person-feedback"')
- .replace('</head>', '<link rel="stylesheet" href="../../lines15/profile.css?v=18"></head>')
+ .replace('</head>', '<link rel="stylesheet" href="../../lines15/profile.css?v=19"></head>')
  .replace('person-share.js?v=png1','person-share.js?v=17')
- .replace('</body>','<script type="module" src="../../lines15/profile.js?v=18"></script></body>');
+ .replace('</body>','<script type="module" src="../../lines15/profile.js?v=19"></script></body>');
  const dir=path.join(folder,String(p.id));fs.mkdirSync(dir,{recursive:true});fs.writeFileSync(path.join(dir,'index.html'),modern);
 }
 fs.writeFileSync(path.join(folder,'index.html'),'<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Все персональные страницы — Линии истории</title><link rel="stylesheet" href="../person.css"><link rel="canonical" href="'+base+'person/"></head><body><main><a href="../catalog.html">← Каталог</a><h1>Все персональные страницы</h1><ul class="directory">'+[...people].sort((a,b)=>localized(a).name.localeCompare(localized(b).name,'ru')).map(p=>'<li><a href="'+p.id+'/">'+esc(localized(p).name)+' — '+esc(subclade(p))+'</a></li>').join('')+'</ul></main></body></html>');

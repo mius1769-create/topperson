@@ -5,7 +5,8 @@ import {pathToFileURL} from 'node:url';
 import assert from 'node:assert/strict';
 const {chromium}=createRequire(import.meta.url)(process.env.PLAYWRIGHT_PATH||'playwright');
 const url=process.env.PILOT_URL||'http://127.0.0.1:8765/';
-const all=process.argv.includes('--all');
+const regions=process.argv.includes('--regions');
+const all=regions||process.argv.includes('--all');
 const out=resolve(all?'../map-all-qa':'../map-pilot-qa');mkdirSync(out,{recursive:true});
 const browser=await chromium.launch({channel:'chrome',headless:true});
 const report=[];
@@ -67,11 +68,33 @@ try{
    assert.match(await active.getAttribute('src'),path.startsWith('#')?/i-m253/:/h4a/);
    assert.equal(await local.evaluate(()=>document.documentElement.scrollWidth),390);
   }
-  await local.goto(pathToFileURL(resolve('../Genopoisk-Maps-All/index.html')).href);
+  if(regions){
+   await local.goto(url+'#person/292');
+   for(const mode of ['world','regional','main']){
+    await local.locator('[data-view="'+mode+'"]').click({timeout:5000});
+    await local.locator('.lm-view:visible img').evaluate(el=>el.decode());
+    const link=await local.locator('.lm-view:visible [download]').getAttribute('href');
+    assert.ok(link.includes('/'+({world:'world',regional:'regions',main:'y-dna'}[mode])+'/'));
+    assert.equal(await local.locator('.lm-border').isVisible(),mode==='regional');
+    assert.equal(await local.evaluate(()=>document.documentElement.scrollWidth),390);
+    if(mode==='regional'){
+     await local.locator('.lm-links .lm-open').click();
+     await local.locator('dialog img').evaluate(el=>el.decode());
+     await local.locator('dialog img').click();
+     await local.keyboard.press('Escape');
+    }
+   }
+  }
+  await local.goto(pathToFileURL(resolve(regions?'../Genopoisk-Maps-Regions/index.html':'../Genopoisk-Maps-All/index.html')).href);
   await local.locator('input').fill('Дарвин');
   assert.equal(await local.locator('.listing:visible').count(),1);
   await local.locator('.listing:visible').click();
   await local.locator('img').evaluate(el=>el.decode());
+  if(regions){
+   await local.locator('[data-view="regional"]').click();
+   await local.locator('img').evaluate(el=>el.decode());
+   assert.equal(await local.locator('.lm-border').isVisible(),true);
+  }
   await local.locator('summary').click();
   assert.equal(await local.evaluate(()=>document.documentElement.scrollWidth),390);
   console.log('Both paired cards and full gallery passed');

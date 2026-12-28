@@ -18,6 +18,11 @@ test('Lineage maps require exact matches within each DNA type',()=>{
  assert.equal(both.match(/<img [^>]* src=/g).length,1);
  assert.ok(both.includes('data-src="../../assets/maps/mt-dna/h1.webp"'));
  assert.ok(!mapPanel(y).includes('lm-switch'));
+ const fallback=mapPanel({...y,name:'R-child',fallback:{name:y.name,levels:2},world:y,regional:y});
+ assert.match(fallback,/data-parent="R-M269" data-levels="2"/);
+ assert.match(fallback,/data-view="regional"/);
+ assert.match(fallback,/data-view="world"/);
+ assert.ok(fallback.includes('Фактический контроль не показан'));
 });
 
 test('Published panel and exact branch agree across all generated cards',{skip:!existsSync('data/map-manifest.json')},()=>{
@@ -29,6 +34,11 @@ test('Published panel and exact branch agree across all generated cards',{skip:!
   assert.equal(start!==-1,!!expected,'Card '+p.i+' · '+p.s);
   if(!expected)continue;
   const panel=html.slice(start,html.indexOf('</section>',start));
+  const first=panel.split('<div class="lm-view"')[1];
+  if(expected.fallback)assert.ok(first.includes('data-parent="'+expected.fallback.name+'"')&&first.includes('data-child="'+expected.name+'"'),p.i);
+  for(const item of [expected.regional,expected.world].filter(Boolean)){
+   assert.ok(first.includes('data-img="../../'+item.path+'"')&&first.includes('data-png="../../'+item.png+'"'),p.i);
+  }
   if(p.proposed||p.v==='Предикция / спорная атрибуция')assert.ok(panel.includes('lm-caution'),p.i);
   const pair=records.find(x=>x.i===p.other);
   if(pair){

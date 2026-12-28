@@ -34,6 +34,11 @@ function country(label){
 }
 const sum=obj=>Object.values(obj).reduce((a,b)=>a+b,0);
 const add=(counts,key,n)=>counts[key]=(counts[key]||0)+n;
+const regions=Object.fromEntries(Object.entries({
+ Adygea:'AD',Altai:'AL',Bashkortostan:'BA',Buryatia:'BU',Chechnya:'CE',Chuvashia:'CU',
+ Dagestan:'DA',Ingushetia:'IN','Kabardino-Balkaria':'KB',Kalmykia:'KL','Karachay-Cherkessia':'KC',
+ Karelia:'KR',Komi:'KO','Mari El':'ME',Mordovia:'MO','North Ossetia-Alania':'SE',Tatarstan:'TA',Udmurtia:'UD'
+}).map(([label,id])=>['Russia (Republic of '+label+')','RU-'+id]));
 for(const dna of ['Y','mt']){
  const file=dna.toLowerCase()+'dna_tree.json.gz';
  const bytes=await get(file),res=manifest.resources.find(r=>r.path===file);
@@ -44,6 +49,7 @@ for(const dna of ['Y','mt']){
  const byId=new Map(nodes.map(n=>[n.id,n]));
  assert.equal(nodes.length,byId.size);
  const denominator={},excluded={},labels={},roots=[],seen=new Set();
+ const regionTotals={};
  let discrepancies=0;
  for(const node of nodes){
   if(node.parent===null)roots.push(node.id);
@@ -56,6 +62,12 @@ for(const dna of ['Y','mt']){
    labels[label]=iso;
    add(denominator,iso,n);
    add(node.counts,iso,n);
+   if(all&&label.startsWith('Russia (')){
+    const key=regions[label];
+    assert(key,'Unreviewed region '+label);
+    add(regionTotals,key,n);
+    add(node.regions??={},key,n);
+   }
   }
  }
  const stack=[...roots];
@@ -112,6 +124,7 @@ for(const dna of ['Y','mt']){
    }
   }
  }
+ if(all)Object.assign(out.audit[dna],{regions,regionTotals});
  for(const name of targets){
   const row={dna,name,countries:{},total:0};
   if(all)row.ids=records.filter(r=>r.s===name).map(r=>r.i);
@@ -133,12 +146,16 @@ for(const dna of ['Y','mt']){
   }
   row.canonical=hit.name;
   row.method=hit.method;
-  const numerator={},todo=[hit.id];
+  aggregate(row,hit.id);
+ }
+ function aggregate(row,id){
+  const numerator={},regional={},todo=[id];
   row.nodes=0;
   while(todo.length){
    const n=byId.get(todo.pop());
    row.nodes++;
    for(const [iso,k] of Object.entries(n.counts))add(numerator,iso,k);
+   if(n.regions)for(const [iso,k] of Object.entries(n.regions))add(regional,iso,k);
    todo.push(...n.children);
   }
   for(const [iso,n] of Object.entries(denominator).sort()){
@@ -147,7 +164,40 @@ for(const dna of ['Y','mt']){
    if(n>0)row.countries[iso]=[k,n];
   }
   row.total=sum(numerator);
+  if(all){
+   row.regions={};
+   for(const [iso,n] of Object.entries(regionTotals).sort()){
+    const k=regional[iso]||0;
+    assert(k<=n);
+    if(n>0)row.regions[iso]=[k,n];
+   }
+   assert(sum(regional)<=numerator.RU||!sum(regional));
+  }
   if(row.total<10)row.reason='Менее 10 записей с определённой страной происхождения';
+ }
+ if(all){
+  const existing=out.rows.filter(r=>r.dna===dna);
+  const names=new Map(existing.map(r=>[r.name.toUpperCase(),r]));
+  for(const r of existing){
+   if(!r.canonical||!r.reason||!r.ids.length)continue;
+   let node=byId.get(r.candidates.find(c=>c.name===r.canonical).id);
+   for(let levels=1;levels<=3&&node.parent!==null;levels++){
+    node=byId.get(node.parent);
+    const {id,name}=node;
+    let parent=names.get(name.toUpperCase());
+    if(!parent){
+     parent={dna,name,canonical:name,ids:[],parentOnly:true,countries:{},method:'exact',candidates:[{id,name,method:'exact'}]};
+     aggregate(parent,id);
+     if(parent.reason)continue;
+     names.set(name.toUpperCase(),parent);
+     out.rows.push(parent);
+    }
+    if(!parent.reason&&parent.canonical===name){
+     r.fallback={name,levels};
+     break;
+    }
+   }
+  }
  }
 }
 fs.mkdirSync(dest,{recursive:true});

@@ -3,6 +3,7 @@ import hashlib
 import json
 from pathlib import Path
 from PIL import Image, ImageColor
+from concurrent.futures import ThreadPoolExecutor
 
 root = Path(__file__).resolve().parents[2]
 if not __debug__:
@@ -37,6 +38,7 @@ rows=index(data['rows'])
 maps=index(manifest['maps'])
 assert manifest['version']==data['version'] and rows.keys()==maps.keys()
 files={}
+extras={'world':{},'regional':{}}
 groups={}
 skipped=0
 for key,row in rows.items():
@@ -44,6 +46,10 @@ for key,row in rows.items():
     m=maps[key]
     assert m['sha256']==data['sha256'] and m['version']==data['version'] and m['source']==data['source'], key
     assert m['canonical']==row.get('canonical') and m.get('reason')==row.get('reason'), key
+    assert m.get('fallback')==row.get('fallback'),key
+    if row.get('fallback'):
+        target=maps[dna,row['fallback']['name']]
+        assert row['reason'] and 1<=row['fallback']['levels']<=3 and not target.get('reason'),key
     pairs=row['countries']
     if row.get('canonical'):
         assert {c:n for c,(_,n) in pairs.items()}=={c:n for c,n in data['audit'][dna]['denominator'].items() if n}, key
@@ -61,18 +67,40 @@ for key,row in rows.items():
     assert sorted(set(cuts))==cuts and len(cuts)==7 and cuts[0]==0, key
     assert len(set(palette['colors']+[palette['zero'],palette['missing']]))==9, key
     group=dna,m['canonical']
-    stem='assets/maps/'+dna.lower()+'-dna/'+m['renderedName'].lower()
+    slug=m['renderedName'].lower().replace("'","_27").replace("!","_21")
+    stem='assets/maps/'+dna.lower()+'-dna/'+slug
     assert m['path']==stem+'.webp' and m['png']==stem+'.png', key
     assert groups.setdefault(group,stem)==stem, key
+    assert bool(m.get('world'))==(m['extent']!='Мир'), key
+    regions=row['regions']
+    assert bool(m.get('regional'))==any(k for k,n in regions.values()),key
+    for part,folder in [('world','world'),('regional','regions')]:
+        asset=m.get(part)
+        if not asset:continue
+        location='assets/maps/'+folder+'/'+dna.lower()+('-dna/' if part=='regional' else '-')+slug
+        assert asset['path']==location+'.webp' and asset['png']==location+'.png', key
+        assert asset['version']==data['version'],key
+        if part=='world':
+            assert asset['extent']=='Мир' and asset['scale']==palette and asset['carriers']==row['total'], key
+        else:
+            assert asset['subjects']==89 and asset['regionsWithData']==len(row['regions']), key
+            assert asset['carriers']==sum(k for k,n in regions.values()) and asset['sampleSize']==sum(n for k,n in regions.values()),key
+        assert extras[part].setdefault(location,asset)==asset,key
     if stem in files:
         other=files[stem]
         assert other['canonical']==m['canonical'] and other['pathHash']==m['pathHash'] and other['pngHash']==m['pngHash'], key
         continue
     files[stem]=m
+
+def validate(m):
     check_image(m,'path','WEBP',1)
     check_image(m,'png','PNG',2)
 
-sizes=[m['pathBytes'] for m in files.values()]
+images=[*files.values(),*extras['world'].values(),*extras['regional'].values()]
+with ThreadPoolExecutor(max_workers=2) as pool:
+    list(pool.map(validate,images))
+sizes=[m['pathBytes'] for m in images]
 print('Rows:',len(rows),'Skipped:',skipped,'Unique:',len(files),'Aliases:',len(rows)-len(files)-skipped)
+print('World:',len(extras['world']),'Regional:',len(extras['regional']))
 print('WebP total, mean, max, above 150 kB:',sum(sizes),round(sum(sizes)/len(sizes)),max(sizes),sum(s>150000 for s in sizes))
-print('PNG total:',sum(m['pngBytes'] for m in files.values()))
+print('PNG total:',sum(m['pngBytes'] for m in images))
