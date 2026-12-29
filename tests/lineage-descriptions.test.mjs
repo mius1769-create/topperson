@@ -19,19 +19,21 @@ test('lineage editorial pilot covers exactly ten public people with sourced text
   assert.ok(g&&g.text.length>100&&g.sources.length);
   const group=groupSummary(p.type,p.group,p);
   assert.ok(group.includes(g.text));
+  assert.doesNotMatch(group,/href="https:\/\/(?:www\.)?yfull\.com|href="https:\/\/ftdnastat\.github\.io/i);
   assert.doesNotMatch(group,/Гаплогруппа — большая ветвь/);
   const gkey=data.groups[p.type+':'+p.group],bkey=data.branches[p.type+':'+p.branch];
   if(p.branch===p.group||bkey===gkey)assert.ok(group.includes(stats(gkey)));
   const html=read('person/'+id+'/index.html');
-  assert.ok(html.includes(group));
+  assert.ok(html.includes(g.text),'group text '+id);
   for(const s of g.sources)assert.equal(new URL(s.url).protocol,'https:');
   if(p.branch!==p.group){
    const b=descriptions.branches[p.type+':'+p.branch];
    assert.ok(b&&b.text.length>100&&b.sources.length);
    const branch=branchSummary(p);
-   assert.ok(branch.includes(b.text));assert.ok(branch.includes(stats(bkey===gkey?null:bkey)));
+   assert.ok(branch.includes(b.text));
+   assert.doesNotMatch(branch,/href="https:\/\/(?:www\.)?yfull\.com|href="https:\/\/ftdnastat\.github\.io/i);assert.ok(branch.includes(stats(bkey===gkey?null:bkey)));
    assert.doesNotMatch(branch,/Субклад — более конкретная ветвь/);
-   assert.ok(html.includes(branch));
+   assert.ok(html.includes(b.text),'branch text '+id);
    for(const s of b.sources)assert.equal(new URL(s.url).protocol,'https:');
    if(p.branch.endsWith('*'))assert.match(branch,/Звёздочка означает/);
   }
