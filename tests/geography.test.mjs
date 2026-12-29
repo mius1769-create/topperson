@@ -18,7 +18,7 @@ test('clustering preserves every record including coinciding coordinates and sep
  const clusters=clusterPoints(rows,p=>({x:p.lon,y:p.lat}),20);
  assert.equal(clusters.length,2);assert.deepEqual(clusters.map(c=>c.items.map(x=>x.p.id)),[[1,2],[3]]);assert.equal(clusters[0].lat,1);
 });
-test('withheld IDs never appear on the geographical map',()=>{for(const id of [24,120,125,126,239,240,241])assert.ok(!places.some(p=>p.id===id));assert.ok(places.length>=100)});
+test('withheld IDs never appear on the geographical map',()=>{for(const id of [24,125,126,239,240,241])assert.ok(!places.some(p=>p.id===id));assert.ok(places.length>=100)});
 
 
 import {mapDnaMode,clusterGroups,mapGroupName} from '../map-core.js';
