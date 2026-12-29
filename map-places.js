@@ -1233,6 +1233,18 @@ export const places = [
     "checked": "2026-12-11"
   },
   {
+    "id": 120,
+    "lat": 48.39841,
+    "lon": 9.99155,
+    "ru": "Ульм, Германия",
+    "en": "Ulm, Germany",
+    "source": "https://library.ethz.ch/en/collections-and-archives/platforms/einstein-online/jugend-1879-1896.html",
+    "geoSource": "https://www.geonames.org/2820256/ulm.html",
+    "precision": "city",
+    "kind": "birth",
+    "checked": "2026-12-29"
+  },
+  {
     "id": 121,
     "lat": 33.76833,
     "lon": -118.19556,
