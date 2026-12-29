@@ -137,6 +137,15 @@
       "branch": "Q-L275"
     }
   },
+  "120": {
+    "fields": {
+      "unpublished": false,
+      "excludeFromKin": true,
+      "evidenceMethod": "paternal"
+    },
+    "noteRu": "Атрибуция Y-ДНК Эйнштейну не подтверждена (категория D). E-Z830 — спорная гипотеза по предполагаемому родственнику; документальная цепочка мужского родства не опубликована. Карточка сохранена ради биографии, не используется для расчёта генетического родства.",
+    "noteEn": "Einstein’s Y-DNA attribution is unconfirmed (grade D). E-Z830 is a disputed hypothesis based on a purported relative; a documented paternal pedigree has not been published. This profile is retained for its biography and excluded from genetic kinship calculations."
+  },
   "124": {
     "fields": {
       "branch": "E-M81"

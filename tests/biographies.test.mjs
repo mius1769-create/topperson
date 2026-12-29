@@ -9,7 +9,7 @@ vm.runInNewContext(fs.readFileSync(new URL('../display-records.js',import.meta.u
 const shown=context.window.HAPLO_DISPLAY_RECORDS;
 
 test('every visible person has one or two paragraphs in Russian and English',()=>{
- assert.equal(shown.length,678);
+ assert.equal(shown.length,679);
  for(const person of shown){
   for(const lang of ['ru','en']){
    const paragraphs=person.biography?.[lang];
@@ -26,6 +26,7 @@ test('two Russian paragraphs per public profile and one parent per displayed bra
  const parents=new Map();
  for(const p of shown){
   if(p.recordKind!=='family')assert.equal(p.biography.ru.length,2,String(p.id));
+  if(p.reviewGrade==='D'&&p.excludeFromKin){assert.equal(p.id,120);continue;}
   const path=tentativePaths[p.id]||paths[p.id];
   assert.ok(path?.length,p.id+' missing');
   if(tentativePaths[p.id]){

@@ -43,9 +43,13 @@ test('confirmed branches replace old claims while candidates do not become tree 
  assert.equal(cleanSuggestedBranch('не установлено; Q1b1a — гипотеза'),null);
 });
 
-test('D cases and owner-withheld records are absent from the built public data',()=>{
+test('D cases and owner-withheld records stay excluded except explicitly restored Einstein',()=>{
  const bundle=fs.readFileSync(new URL('../data.js',import.meta.url),'utf8');
- for(const id of [24,120,125,126,236,239,240,241])assert.doesNotMatch(bundle,new RegExp('"id":'+id+'[,}]'));
+ for(const id of [24,125,126,236,239,240,241])assert.doesNotMatch(bundle,new RegExp('"id":'+id+'[,}]'));
+ const records=JSON.parse(bundle.split('window.HAPLO_RECORDS=')[1].trim().replace(/;$/,''));
+ const einstein=records.find(p=>p.id===120);
+ assert.equal(einstein.reviewGrade,'D');assert.equal(einstein.excludeFromKin,true);assert.equal(einstein.candidateBranch,'E-Z830');assert.match(einstein.contextRu,/не подтверждена/);
+ assert.match(fs.readFileSync(new URL('../person/120/index.html',import.meta.url),'utf8'),/не подтверждено/);
 });
 
 test('2026 recheck retains all 145 reviewed IDs and source provenance',()=>{
