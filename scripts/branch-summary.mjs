@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import {distributionHTML} from '../distribution.js';
+import {cardSource} from '../card-sources.js';
 const data=JSON.parse(fs.readFileSync(new URL('../data/distributions.json',import.meta.url),'utf8'));
 const descriptions=JSON.parse(fs.readFileSync(new URL('../data/lineage-descriptions.json',import.meta.url),'utf8'));
 const pilotIds=new Set(descriptions.pilotIds);
@@ -11,7 +12,7 @@ function statistics(key){
 }
 function editorial(entry,person){
  if(!entry)return '';
- const links=(entry.sources||[]).filter(s=>{try{return new URL(s.url).protocol==='https:'}catch{return false}}).map(s=>'<a href="'+esc(s.url)+'">'+esc(s.title)+' ↗</a>').join(' · ');
+ const links=(entry.sources||[]).filter(s=>{try{return new URL(s.url).protocol==='https:'}catch{return false}}).map(s=>cardSource(s.url)&&new URL(s.url).hostname!=='github.com'?'<a href="'+esc(s.url)+'">'+esc(s.title)+' ↗</a>':esc(s.title)).join(' · ');
  const caveat=person&&['C','D','P','A/C','B/C'].includes(person.reviewGrade)?'<p class="muted">Атрибуция этой генетической линии персоне требует подтверждения.</p>':'';
  return '<p>'+esc(entry.text)+'</p>'+caveat+(links?'<p class="muted">Источники: '+links+'</p>':'');
 }
