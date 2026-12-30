@@ -551,14 +551,14 @@
   },
   "53": {
     "ru": [
-      "Дэви Крокетт — Пионер американского фронтира, конгрессмен.",
-      "Представлял Теннесси в Конгрессе США и погиб при обороне Аламо."
+      "Дэви Крокетт — американский народный герой, политик и участник Техасской революции. В 1821–1823 годах он был депутатом законодательного собрания Теннесси, а в 1827–1831 и 1833–1835 годах представлял этот штат в Конгрессе США.",
+      "Начав политическую карьеру как сторонник Эндрю Джексона, Крокетт впоследствии перешёл в оппозицию к нему. В 1836 году он погиб в сражении за Аламо. Его судьба стала частью исторической памяти о борьбе Техаса за независимость."
     ],
     "en": [
-      "Davy Crockett — Frontiersman, congressman.",
-      "Represented Tennessee in Congress and died defending the Alamo."
+      "Davy Crockett was an American folk hero, politician and participant in the Texas Revolution. He served in the Tennessee state legislature in 1821–1823 and represented Tennessee in the U.S. Congress in 1827–1831 and 1833–1835.",
+      "Initially a supporter of Andrew Jackson, Crockett later joined the opposition to him. He died at the Battle of the Alamo in 1836, and his life became part of the historical memory of the struggle for Texan independence."
     ],
-    "source": null
+    "source": "https://history.house.gov/People/Detail/11603?ret=True"
   },
   "54": {
     "ru": [
@@ -948,14 +948,14 @@
   },
   "90": {
     "ru": [
-      "Дэвид Хьюм — Философ, историк, экономист.",
-      "Один из ведущих философов шотландского Просвещения, автор «Трактата о человеческой природе»."
+      "Дэвид Хьюм — один из главных философов шотландского Просвещения. Он стремился исследовать человеческую природу с опорой на опыт и наблюдение, изучал происхождение убеждений, роль чувств в принятии решений и основания нравственных суждений.",
+      "Современники особенно ценили его исторические сочинения и эссе. В последующие столетия влияние Хьюма на философию возросло: его скептический подход к познанию, анализ религиозных убеждений и исследование человеческого разума стали важной частью философского наследия XVIII века."
     ],
     "en": [
-      "David Hume — Philosopher, historian, economist.",
-      "Leading Scottish Enlightenment philosopher and author of A Treatise of Human Nature."
+      "David Hume was a leading philosopher of the Scottish Enlightenment. He sought to investigate human nature through experience and observation, examining the origins of belief, the influence of feeling on decisions, and the basis of moral judgments.",
+      "His historical works and essays were especially admired in his lifetime. In later centuries his philosophical influence grew: his sceptical approach to knowledge, analysis of religious belief, and study of the human mind became important parts of the eighteenth-century philosophical legacy."
     ],
-    "source": null
+    "source": "https://plato.stanford.edu/archives/sum2026/entries/hume/"
   },
   "91": {
     "ru": [
@@ -1003,12 +1003,14 @@
   },
   "95": {
     "ru": [
-      "Макс фон Сидов — Актёр."
+      "Макс фон Сидов — шведский актёр театра и кино, получивший мировую известность благодаря сотрудничеству с Ингмаром Бергманом. В «Седьмой печати» (1957) он сыграл рыцаря, вступившего в шахматную партию со Смертью. Среди его других работ у Бергмана — «Лицо» и «Девичий источник».",
+      "В фильмах Яна Труэля «Эмигранты» (1971) и «Поселенцы» (1972) фон Сидов исполнил роль Карла-Оскара. За семь десятилетий в кино он работал с режиссёрами разных стран, включая Мартина Скорсезе, Ридли Скотта и Стивена Спилберга, а также выступал на шведской театральной сцене."
     ],
     "en": [
-      "Max von Sydow — Actor."
+      "Max von Sydow was a Swedish stage and screen actor who gained international recognition through his collaboration with Ingmar Bergman. In The Seventh Seal (1957), he played a knight who challenges Death to chess. His other Bergman films included The Magician and The Virgin Spring.",
+      "He portrayed Karl-Oskar in Jan Troell's The Emigrants (1971) and The New Land (1972). Over seven decades in film, von Sydow worked with directors from around the world, including Martin Scorsese, Ridley Scott and Steven Spielberg, while also performing on the Swedish stage."
     ],
-    "source": null
+    "source": "https://sok.riksarkivet.se/sbl/Presentation.aspx?id=35017"
   },
   "96": {
     "ru": [
@@ -1340,21 +1342,25 @@
   },
   "133": {
     "ru": [
-      "Иосиф II — император Священной Римской империи."
+      "Иосиф II — император Священной Римской империи (1765–1790), один из представителей просвещённого абсолютизма. До 1780 года он правил Габсбургской монархией совместно с Марией Терезией, после её смерти — самостоятельно.",
+      "Руководствуясь идеями Просвещения, Иосиф стремился перестроить государство на рациональных началах. Его реформы затронули судопроизводство, медицину, государственное управление и религиозную политику. Преобразования распространились даже на театральную и музыкальную жизнь монархии."
     ],
     "en": [
-      "Joseph II — emperor of the Holy Roman Empire."
+      "Joseph II, Holy Roman Emperor from 1765 to 1790, was a representative of enlightened absolutism. He governed the Habsburg Monarchy alongside Maria Theresa until 1780 and ruled alone after her death.",
+      "Drawing on Enlightenment ideas, Joseph sought to reorganize government on rational principles. His reforms affected the courts, medicine, public administration and religious policy. The changes extended even to the monarchy's theatre and musical life."
     ],
-    "source": null
+    "source": "https://www.habsburger.net/en/persons/habsburg-emperor/joseph-ii"
   },
   "134": {
     "ru": [
-      "Леопольд II — император Священной Римской империи."
+      "Леопольд II — представитель династии Габсбургов-Лотарингских, великий герцог Тосканский (1765–1790). В Тоскане он правил под именем Пьетро Леопольдо и зарекомендовал себя как сторонник преобразований.",
+      "В 1790 году, после смерти брата Иосифа II, Леопольд возглавил Габсбургскую монархию и стал императором Священной Римской империи. Его императорское правление закончилось в 1792 году. Шестнадцать детей Леопольда продолжили династию."
     ],
     "en": [
-      "Leopold II — emperor of the Holy Roman Empire."
+      "Leopold II, a member of the House of Habsburg-Lorraine, was Grand Duke of Tuscany from 1765 to 1790. Known there as Pietro Leopoldo, he established a reputation as a reform-minded ruler.",
+      "Following the death of his brother Joseph II in 1790, Leopold succeeded him as ruler of the Habsburg Monarchy and became Holy Roman Emperor. His imperial reign ended in 1792. His sixteen children carried on the dynasty."
     ],
-    "source": null
+    "source": "https://www.habsburger.net/en/persons/habsburg-emperor/leopold-ii"
   },
   "135": {
     "ru": [
@@ -1767,14 +1773,14 @@
   },
   "180": {
     "ru": [
-      "Диана, принцесса Уэльская — принцесса Уэльская.",
-      "Первая супруга будущего короля Карла III; известна благотворительной деятельностью."
+      "Диана Спенсер стала принцессой Уэльской после брака с принцем Чарльзом в 1981 году. У супругов родились сыновья Уильям и Гарри. Диана была одной из самых известных представительниц британской королевской семьи.",
+      "Особое место в её жизни занимала благотворительность: она поддерживала более ста организаций, привлекала внимание к проблемам бездомных, больных ВИЧ и СПИДом и детей. В 1997 году она активно выступала за борьбу с последствиями применения противопехотных мин. После гибели Дианы в автокатастрофе в Париже её благотворительную деятельность продолжили памятные проекты."
     ],
     "en": [
-      "Diana, Princess of Wales — Princess of Wales.",
-      "First wife of the future King Charles III, known for her charitable work."
+      "Diana Spencer became Princess of Wales after marrying Prince Charles in 1981. They had two sons, William and Harry. Diana was one of the best-known members of the British royal family.",
+      "Charity was central to her public life: she supported over a hundred organizations and drew attention to homelessness, people living with HIV and AIDS, and children in need. In 1997 she campaigned against the impact of anti-personnel landmines. After her death in a car crash in Paris, commemorative charitable projects continued her work."
     ],
-    "source": null
+    "source": "https://www.royal.uk/diana-princess-wales"
   },
   "181": {
     "ru": [
@@ -2235,12 +2241,14 @@
   },
   "233": {
     "ru": [
-      "Антон Вранчич — епископ, писатель, историк и дипломат."
+      "Антон Вранчич — далматинский гуманист, церковный деятель и дипломат, родившийся в Шибенике в 1504 году. Получил классическое образование. С 1527 года служил при дворе Яноша Запольяи и выполнял дипломатические поручения при европейских дворах.",
+      "Перейдя в 1549 году на службу к Фердинанду I Габсбургу, Вранчич участвовал в переговорах с Османской империей. Мирное соглашение 1568 года стало важным успехом его дипломатической карьеры. В 1569 году он стал архиепископом Эстергома и примасом католической церкви Венгрии. Его литературное наследие включает описания путешествий и обширную переписку."
     ],
     "en": [
-      "Antun Vrančić — bishop, writer, historian, diplomat."
+      "Antun Vrančić was a Dalmatian humanist, churchman and diplomat born in Šibenik in 1504. He received a classical education and from 1527 served at the court of John Zápolya, undertaking diplomatic missions to European courts.",
+      "Entering the service of Ferdinand I of Habsburg in 1549, Vrančić took part in negotiations with the Ottoman Empire. The peace agreement of 1568 was a major success in his diplomatic career. In 1569 he became Archbishop of Esztergom and Catholic Primate of Hungary. His literary legacy includes travel accounts and extensive correspondence."
     ],
-    "source": null
+    "source": "https://www.treccani.it/enciclopedia/antonio-veranzio_(Dizionario-Biografico)/"
   },
   "234": {
     "ru": [
@@ -3312,12 +3320,14 @@
   },
   "545": {
     "ru": [
-      "Иван Бунин — писатель, лауреат Нобелевской премии по литературе."
+      "Иван Бунин — русский писатель, поэт и переводчик, лауреат Нобелевской премии по литературе 1933 года. Детство и юность провёл в средней полосе России. Его литературные труды были отмечены Пушкинской премией, а в 1909 году он был избран почётным членом Российской академии наук.",
+      "Среди наиболее известных произведений Бунина — «Деревня», «Суходол», «Господин из Сан-Франциско», «Митина любовь» и автобиографический роман «Жизнь Арсеньева». В своих произведениях он обращался к сложностям человеческого характера, нравственным вопросам и судьбам России. В 1920 году эмигрировал и жил во Франции."
     ],
     "en": [
-      "Ivan Bunin — writer and Nobel laureate."
+      "Ivan Bunin was a Russian writer, poet and translator who received the 1933 Nobel Prize in Literature. He spent his early years in central Russia. His literary work earned the Pushkin Prize, and in 1909 he was elected an honorary member of the Russian Academy of Sciences.",
+      "His best-known works include The Village, Dry Valley, The Gentleman from San Francisco, Mitya's Love and the autobiographical novel The Life of Arseniev. He explored the complexities of human character, moral questions and Russian life. In 1920 he emigrated and lived in France."
     ],
-    "source": "https://topdnk.ru/catalog/bunin/"
+    "source": "https://www.nobelprize.org/prizes/literature/1933/bunin/biographical/"
   },
   "546": {
     "ru": [
@@ -3818,12 +3828,14 @@
   },
   "601": {
     "ru": [
-      "Джозеф Барбера — художник-мультипликатор."
+      "Джозеф Барбера — американский художник-мультипликатор и сооснователь студии Hanna-Barbera. Начал карьеру в нью-йоркской студии Van Beuren, затем переехал в Калифорнию и работал в анимационном подразделении MGM. Там началось его многолетнее творческое сотрудничество с Уильямом Ханной.",
+      "Их совместная работа подарила зрителям Тома и Джерри, а позднее — Йоги Медведя, «Флинтстоунов» и «Джетсонов». Созданная партнёрами студия выпускала также мультсериал «Смурфики». Барбера запомнился нескольким поколениям зрителей как один из мастеров американской телевизионной анимации."
     ],
     "en": [
-      "Joseph Barbera — animator."
+      "Joseph Barbera was an American animator and co-founder of Hanna-Barbera. He began his career at the Van Beuren studio in New York before moving to California to work in MGM's animation department. There he began his long creative partnership with William Hanna.",
+      "Their collaboration brought audiences Tom and Jerry, followed by Yogi Bear, The Flintstones and The Jetsons. Their studio also produced the animated series The Smurfs. Barbera is remembered by generations of viewers as a leading figure in American television animation."
     ],
-    "source": null
+    "source": "https://interviews.televisionacademy.com/interviews/joseph-barbera"
   },
   "602": {
     "ru": [
