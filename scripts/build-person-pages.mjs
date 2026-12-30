@@ -53,7 +53,7 @@ function nextSteps(p){
  const label=r=>'<small>'+(r.type==='Y'?'Отцовская линия':'Материнская линия')+'</small>'+esc(r.group+' · '+subclade(r));
  const both=other?'<h2>Две линии одной персоны</h2><div class="pair-lines"><strong>'+label(p)+'</strong><a href="../'+other.id+'/">'+label(other)+' →</a></div>':'';
  const product=(id,title)=>'<a data-test="'+id+'" rel="noreferrer" href="https://genopoisk.ru/'+id+'?utm_source=lines&amp;utm_medium=profile">'+title+' ↗</a>';
- return '<section class="next-line">'+both+'<h2>Как узнать свою '+(y?'отцовскую':'материнскую')+' линию?</h2><p>Если вам известен субклад, проверьте, где сходятся ветви. Совпадение само по себе не доказывает близкого родства.</p><a class="choose" href="../../cousins.html?type='+(y?'y':'mt')+'">У меня есть результат →</a><p>Подобрать исследование</p>'+(y?product('ybase','Y Базовый')+product('strelka','STRELKA')+'<a href="../../guide.html">Сравнить возможности тестов</a>':product('mt','мтДНК Базовый')+product('fullmt','Полный митогеном'))+'<div id="person-feedback" data-id="'+p.id+'" data-name="'+esc(localized(p).name)+'" data-branch="'+esc(subclade(p))+'"></div></section>'
+ return '<section class="next-line">'+both+'<h2>Как узнать свою '+(y?'отцовскую':'материнскую')+' линию?</h2><p>Если вам известен субклад, проверьте, где сходятся ветви. Совпадение само по себе не доказывает близкого родства.</p><a class="choose" href="../../cousins.html?type='+(y?'y':'mt')+'">У меня есть результат →</a><p>Подобрать исследование</p>'+(y?product('ybase','Y Базовый')+product('strelka','STRELKA'):product('mt','мтДНК Базовый')+product('fullmt','Полный митогеном'))+'<a href="../../'+(y?'guide.html':'guide-mt.html')+'">Сравнить возможности тестов</a><div id="person-feedback" data-id="'+p.id+'" data-name="'+esc(localized(p).name)+'" data-branch="'+esc(subclade(p))+'"></div></section>'
 }
 
 const link=(url,caption)=>cardSource(url)?'<a href="'+esc(url)+'" rel="noopener noreferrer" target="_blank">'+esc(caption)+'</a>':'';
@@ -120,7 +120,6 @@ for(const p of people){
  .replace('На генетическом древе →</a>','На генетическом древе →</a><a class="button secondary" href="../../#map/'+p.id+'">На карте ↗</a>')
  .replace('class="portrait"', 'data-gray="'+!!portraits.get(p.id)?.bw+'" class="portrait"')
 
- .replace('<div id="person-feedback"',(p.type==='MT'?'<a href="../../guide.html">Сравнить возможности тестов</a>':'')+'<div id="person-feedback"')
  .replace('</head>', '<link rel="stylesheet" href="../../lines15/profile.css?v=19"></head>')
  .replace('person-share.js?v=png1','person-share.js?v=17')
  .replace('</body>','<script type="module" src="../../lines15/profile.js?v=19"></script></body>');
@@ -231,13 +230,13 @@ for(const [slug,title,desc,ids] of shelves){
 
 const extraRoutes=[...shelves.map(([slug])=>'collection/'+slug+'/'),'weekly/',...weeklyRoutes,'haplogroup/','collection/genopoisk/',...groupEntries.map(g=>groupRoute(g.type,g.group))];
 console.log('Generated '+groupEntries.length+' haplogroup pages; '+tested.length+' Genopoisk records');
-fs.writeFileSync(path.join(root,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+['','guide.html','catalog.html','tree.html','cousins.html','faq.html','about.html','person/','methodology.html',...extraRoutes,...people.map(p=>'person/'+p.id+'/')].map(p=>'<url><loc>'+esc(base+p)+'</loc></url>').join('\n')+'</urlset>\n');
+fs.writeFileSync(path.join(root,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+['','guide.html','guide-mt.html','catalog.html','tree.html','cousins.html','faq.html','about.html','person/','methodology.html',...extraRoutes,...people.map(p=>'person/'+p.id+'/')].map(p=>'<url><loc>'+esc(base+p)+'</loc></url>').join('\n')+'</urlset>\n');
 console.log('Generated '+people.length+' static person pages');
 
 fs.writeFileSync(path.join(root,'robots.txt'),'User-agent: *\nAllow: /\nSitemap: '+base+'sitemap.xml\n');
 
 // The analytics module is inert until a verified counter ID is configured.
-for(const filename of ['index.html','catalog.html','tree.html','cousins.html','compare.html','faq.html','about.html','methodology.html','person/index.html',...people.map(p=>'person/'+p.id+'/index.html'),...extraRoutes.map(r=>r+'index.html')]){
+for(const filename of ['index.html','guide.html','guide-mt.html','catalog.html','tree.html','cousins.html','compare.html','faq.html','about.html','methodology.html','person/index.html',...people.map(p=>'person/'+p.id+'/index.html'),...extraRoutes.map(r=>r+'index.html')]){
  const file=path.join(root,filename);if(!fs.existsSync(file))continue;
  const prefix='../'.repeat(filename.split('/').length-1);
  let html=fs.readFileSync(file,'utf8');
