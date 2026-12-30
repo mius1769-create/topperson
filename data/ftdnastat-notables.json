@@ -325,14 +325,14 @@
       },
       "biography": {
         "ru": [
-          "Эммануил Сведенборг — шведский учёный, философ и богослов.",
-          "Его религиозные труды повлияли на последующие духовные движения."
+          "Эммануил Сведенборг — шведский учёный, инженер, философ и религиозный писатель. Изучал математику и естественные науки в Уппсале и во время поездок по Европе. В 1716 году поступил на службу в Бергсколлегиум, где занимался горным делом и техническими проектами.",
+          "Сведенборг написал один из первых шведских учебников по алгебре. Его научные интересы охватывали естественную философию, анатомию и физиологию. Позднее он сосредоточился на религиозных сочинениях, которые принесли ему известность далеко за пределами Швеции."
         ],
         "en": [
-          "Emanuel Swedenborg was a Swedish scientist, philosopher and theologian.",
-          "His theological writings influenced later religious movements."
+          "Emanuel Swedenborg was a Swedish scientist, engineer, philosopher and religious writer. He studied mathematics and the natural sciences in Uppsala and during journeys across Europe. In 1716 he was appointed to the Board of Mines, where he worked on mining and technical projects.",
+          "Swedenborg wrote an early Swedish algebra textbook. His scientific interests included natural philosophy, anatomy and physiology. Later he concentrated on religious writings, which brought him recognition far beyond Sweden."
         ],
-        "source": null
+        "source": "https://sok.riksarkivet.se/sbl/Presentation.aspx?id=34840"
       }
     },
     {
@@ -843,14 +843,14 @@
       },
       "biography": {
         "ru": [
-          "Роберт Брюс — шотландский король.",
-          "Возглавил борьбу за независимость Шотландии и победил при Бэннокбёрне."
+          "Роберт Брюс — король Шотландии в 1306–1329 годах. Возглавил борьбу шотландцев за независимость от английской короны. После первых неудач сумел восстановить власть над значительной частью страны и в 1314 году одержал победу над армией Эдуарда II при Баннокберне.",
+          "В 1320 году шотландская знать направила папе римскому Арбротскую декларацию, отстаивавшую законность власти Роберта и самостоятельность королевства. В 1324 году папа признал Роберта королём независимой Шотландии. Роберт Брюс вошёл в историю как один из главных деятелей шотландской борьбы за государственный суверенитет."
         ],
         "en": [
-          "Robert the Bruce was a Scottish king.",
-          "He led Scotland's independence struggle and won the Battle of Bannockburn."
+          "Robert the Bruce was King of Scotland from 1306 to 1329. He led the Scottish struggle for independence from the English crown. After early setbacks he regained control of much of the country and defeated Edward II's army at Bannockburn in 1314.",
+          "In 1320 Scottish nobles sent the Declaration of Arbroath to the pope, defending Robert's legitimacy and the kingdom's independence. In 1324 the pope recognized Robert as king of an independent Scotland. Robert the Bruce is remembered as a leading figure in Scotland's struggle for sovereignty."
         ],
-        "source": null
+        "source": "https://www.royal.uk/robert-i-r-1306-1329"
       }
     },
     {
@@ -1324,14 +1324,14 @@
       },
       "biography": {
         "ru": [
-          "Георг Шернъельм — шведский поэт и учёный.",
-          "Его творчество занимает заметное место в истории шведской поэзии XVII века."
+          "Георг Шернъельм — шведский поэт, лингвист и государственный деятель XVII века. Его наиболее знаменитое литературное произведение — аллегорическая поэма «Геркулес», написанная гекзаметром. Шернъельм считается одним из основоположников классической шведской поэзии.",
+          "Он занимался исследованием древних слов, в 1643 году издал словарь Gambla Swea och Göta Måles Fatebvr. Как участник законодательной комиссии работал с памятниками средневекового права и в 1663 году опубликовал «Вестгётский закон» (Västgötalagen)."
         ],
         "en": [
-          "Georg Stiernhielm was a Swedish poet and scholar.",
-          "His writings hold an important place in the history of seventeenth-century Swedish poetry."
+          "Georg Stiernhielm was a seventeenth-century Swedish poet, linguist and public official. His best-known literary work is the allegorical poem Hercules, composed in hexameter. He is regarded as one of the founders of classical Swedish poetry.",
+          "He studied archaic vocabulary and published the dictionary Gambla Swea och Göta Måles Fatebvr in 1643. As a member of the law commission he worked with medieval legal texts and published Västgötalagen, the Westrogothic law, in 1663."
         ],
-        "source": null
+        "source": "https://sok.riksarkivet.se/sbl/Presentation.aspx?id=20162"
       }
     },
     {
@@ -1544,12 +1544,14 @@
       },
       "biography": {
         "ru": [
-          "Авраам Линкольн — 16-й президент США, руководивший страной в годы Гражданской войны."
+          "Авраам Линкольн — 16-й президент США (1861–1865), возглавивший страну во время Гражданской войны 1861–1865 годов. До этого он был членом Палаты представителей Иллинойса (1834–1842) и конгрессменом США (1847–1849). Избранный президентом в 1860 году, он руководил действиями Союза против Конфедерации.",
+          "Ключевыми достижениями его президентства являются подписание Прокламации об освобождении рабов (1 января 1863 г.), которая провозгласила свободу рабов на мятежных территориях, и произнесение Геттисбергской речи (19 ноября 1863 г.). Линкольн активно продвигал принятие Тринадцатой поправки к Конституции США, навсегда запрещающей рабство. В апреле 1865 года Линкольн погиб в результате покушения."
         ],
         "en": [
-          "Abraham Lincoln — 16th US president, who led the country during the Civil War."
+          "Abraham Lincoln was the 16th President of the United States (1861–1865), who led the nation during the American Civil War of 1861–1865. Prior to his presidency, he served as a member of the Illinois House of Representatives (1834–1842) and as a U.S. Congressman (1847–1849). Elected president in 1860, he oversaw the Union's war effort against the Confederacy.",
+          "Key achievements of his presidency include issuing the Emancipation Proclamation (January 1, 1863), which declared the freedom of slaves in rebelling states, and delivering the Gettysburg Address (November 19, 1863). Lincoln actively championed the passage of the Thirteenth Amendment to the U.S. Constitution, which abolished slavery except as a punishment for crime. Lincoln was assassinated in April 1865."
         ],
-        "source": null
+        "source": "https://history.house.gov/People/Listing/L/LINCOLN,-Abraham-(L000313)/"
       }
     },
     {
@@ -1719,12 +1721,14 @@
       },
       "biography": {
         "ru": [
-          "Андерс Буре — шведский картограф, составитель карт Скандинавии."
+          "Андерс Буре — шведский картограф и государственный служащий XVII века, считающийся основоположником национальной картографии. Работал в королевской канцелярии, где с 1603 года занимался составлением карт по поручению будущего короля Карла IX.",
+          "В 1611 году создал карту северных провинций Швеции («Lapponia»), а в 1626 году — детальную карту всей Скандинавии («Orbis Arctoi»), которая стала эталоном для поколений картографов. В 1628 году был назначен генерал-математиком (фактически главой Lantmäteriet — государственной картографической службы), разработал инструкции для её работы. Также участвовал в дипломатических миссиях, включая переговоры с Россией."
         ],
         "en": [
-          "Anders Bure — Swedish cartographer who mapped Scandinavia."
+          "Anders Bure was a Swedish cartographer and royal chancery official of the 17th century, regarded as the father of Swedish cartography. He began his mapmaking work in 1603 under the commission of the future King Charles IX.",
+          "His major achievements include the publication of the map of Sweden's northern provinces («Lapponia») in 1611, followed by a comprehensive map of Scandinavia («Orbis Arctoi») in 1626, which set the standard for later cartographers. In 1628, he was appointed General Mathematician, effectively becoming the first head of Lantmäteriet (the Swedish Mapping, Cadastral, and Land Registration Authority), and he developed instructions for its work. He also undertook diplomatic missions, including to Russia."
         ],
-        "source": null
+        "source": "https://sok.riksarkivet.se/sbl/Presentation.aspx?id=17153"
       }
     },
     {
@@ -5186,12 +5190,14 @@
       },
       "biography": {
         "ru": [
-          "Петтер Дасс — норвежский поэт и лютеранский пастор."
+          "Петтер Дасс — норвежский священник и поэт XVII века. Его главное произведение — «Труба Нурланна» (Nordlands Trompet), опубликованное посмертно в 1739 году. Он писал духовные песни и стихи о природе и жизни людей северной Норвегии.",
+          "Духовная карьера Дасса была тесно связана с северной Норвегией: с 1672 года он служил капелланом в Несне, а с 1689 года и до своей смерти занимал пост пастора в одном из самых богатых приходов — Алстауге в Хельгеланде. Его поэзия, сочетающая описания природы, быта северян и религиозные мотивы, сделала его ключевой фигурой региональной идентичности. В конце XX века он был признан «норландцем тысячелетия» в опросе газеты «Нурдлюс», что подчёркивает его непреходящее культурное значение."
         ],
         "en": [
-          "Petter Dass — Norwegian poet and Lutheran pastor."
+          "Petter Dass was a seventeenth-century Norwegian priest and poet. His best-known work, Nordlands Trompet, was published posthumously in 1739. He composed religious songs and poetry about the landscape and people of northern Norway.",
+          "Dass's clerical career was closely tied to Northern Norway: from 1672 he served as a chaplain in Nesna, and from 1689 until his death he held the position of parish priest in one of the wealthiest parishes, Alstahaug in Helgeland. His poetry, blending descriptions of nature, the life of northerners, and religious themes, made him a key figure in regional identity. At the end of the 20th century, he was voted \"Nordlander of the Millennium\" in a poll by the newspaper Nordlys, underscoring his lasting cultural significance."
         ],
-        "source": null
+        "source": "https://nbl.snl.no/Petter_Dass"
       }
     },
     {
