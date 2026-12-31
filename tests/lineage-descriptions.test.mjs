@@ -117,3 +117,14 @@ test('January exact-node descriptions cover actual matching pages and retain sam
   assert.ok(read('person/'+p.id+'/index.html').includes(entry.text),'missing exact-node prose '+p.id);
  }
 });
+
+test('January edited biographies appear on the generated person pages',()=>{
+ const bios=JSON.parse(read('data/biographies.json'));
+ const ids=["17","29","30","49","73","106","144","161","178","179","328","529","599"];
+ const escape=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ for(const id of ids){
+  const html=read('person/'+id+'/index.html');
+  assert.ok(bios[id].ru.length===2&&bios[id].en.length===2,'paragraphs '+id);
+  for(const p of bios[id].ru)assert.ok(html.includes(escape(p)),'biography '+id);
+ }
+});
