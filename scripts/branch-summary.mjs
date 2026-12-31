@@ -28,7 +28,7 @@ function treeEntry(p,isGroup,key){
  const parent=node?.parent||(index>0?chain[index-1]:null);
  const kind=p.type==='Y'?'отцовская':'материнская';
  const parts=[];
- const overview=isGroup?descriptions.groups[code]:null;
+ const overview=isGroup?descriptions.groups[code]:descriptions.branches[code];
  const ancestry=node?.ancestry||(index>=0?chain.slice(0,index+1):[]);
  const rootName=data.groups[p.type+':'+p.group]?.split(':')[1]||p.group;
  const rootIndex=ancestry.lastIndexOf(rootName);
@@ -46,7 +46,7 @@ function treeEntry(p,isGroup,key){
   if(parent)parts.push('Её ближайшая родительская ветвь на древе — '+parent+'.');
   else parts.push('Для этого обозначения в доступном древе не удалось однозначно определить родительскую ветвь.');
  }
- if(history){
+ if(overview&&!isGroup){parts.push(overview.text);}else if(history){
   const anchor=contextKey.split(':')[1];
   if(anchor!==(marker||clean)&&anchor!==parent)parts.push('Более древняя ветвь на этом пути — '+anchor+'.');
   parts.push(history.text);
@@ -87,7 +87,8 @@ export function branchSummary(p){
  const key=data.branches[p.type+':'+p.branch],group=data.groups[p.type+':'+p.group];
  const branchKey=p.type+':'+p.branch;
  const note=descriptions.notes?.[p.id];
- const entry=descriptions.branches[branchKey]||(p.id&&p.group?treeEntry(p,false,key):null);
+ const curated=descriptions.branches[branchKey];
+ const entry=(curated?.includeStats?null:curated)||(p.id&&p.group?treeEntry(p,false,key):null);
  const custom=editorial(entry,p)+(entry&&note?.key===branchKey?'<p>'+esc(note.text)+'</p>':'');
  const star=p.branch.endsWith('*')?'Звёздочка означает, что более глубокая дочерняя ветвь не установлена в доступной атрибуции. ':'';
  return '<section class="panel"><h2>О субкладе '+esc(p.branch)+'</h2>'+(custom?(custom+(star?'<p class="muted">'+star+'</p>':'')):'<p>Субклад — более конкретная ветвь гаплогруппы, выделенная по наследуемым мутациям. Чем точнее определён субклад, тем точнее можно установить положение линии на древе. '+star+'</p>')+statistics(key===group?null:key)+'</section>';
