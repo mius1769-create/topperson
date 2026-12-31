@@ -14,7 +14,7 @@ const read=async file=>{
 };
 export async function refresh(people){
  const manifest=JSON.parse(await read('datapackage.json'));
- const data={version:manifest.version,groups:{...ref.groups,'MT:N':'MT:N','Y:Q1b':'Y:Q-L275'},branches:{},nodes:{},ages:{}};
+ const data={version:manifest.version,groups:{...ref.groups,'MT:N':'MT:N','Y:Q1b':'Y:Q-L275'},branches:{},nodes:{},ages:{},lineages:{}};
  for(const type of ['Y','MT']){
   const file=type.toLowerCase()+'dna_tree.json.gz';
   const bytes=await read(file);
@@ -28,9 +28,17 @@ export async function refresh(people){
     generateLookup(tree,manifest.version,gunzipSync(index).toString('utf8'),people);
    }catch(e){if(process.env.TREE_DIR)throw e;console.warn('Live SNP lookup only',e.message)}
   }
+  // Match exact group names only. A broad label is not always a unique node.
+  for(const p of people.filter(p=>p.type===type)){
+   const key=type+':'+p.group;
+   if(!data.groups[key]&&type==='MT'&&tree.resolve(p.group)?.name===p.group)data.groups[key]=key;
+  }
   function record(node){
    const key=type+':'+node.name;
    if(!(key in data.nodes))data.nodes[key]=distribution(node,tree.byId);
+   const parent=tree.byId.get(node.parent);
+   const childNames=(node.children||[]).map(id=>tree.byId.get(id)?.name).filter(Boolean);
+   data.lineages[key]={parent:parent?.name||null,children:childNames.slice(0,3),count:childNames.length};
    const age=nodeAge(node);if(age?.low&&age.high)data.ages[key]=age;
    return key;
   }

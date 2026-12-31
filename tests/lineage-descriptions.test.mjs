@@ -60,3 +60,20 @@ test('published profiles use every available matching lineage description',()=>{
  assert.match(groupSummary('Y','J1'),/Гаплогруппа — большая ветвь/);
  assert.match(branchSummary({type:'Y',branch:'unknown'}),/Субклад — более конкретная ветвь/);
 });
+
+test('all current and future published profiles contain sourced lineage panels',()=>{
+ for(const p of people){
+  const html=read('person/'+p.id+'/index.html');
+  assert.doesNotMatch(html,/Гаплогруппа — большая ветвь|Субклад — более конкретная ветвь/);
+  const panels=[groupSummary(p.type,p.group,p)];
+  if(p.branch!==p.group)panels.push(branchSummary(p));
+  for(const panel of panels){
+   assert.match(panel,/Источники:/);
+   assert.doesNotMatch(panel,/undefined|NaN/);
+   assert.ok(html.includes(panel),'lineage missing on page '+p.id);
+  }
+ }
+ const synthetic={id:999999,type:'Y',group:'R1b',branch:'R-UNLISTED'};
+ assert.match(branchSummary(synthetic),/R-UNLISTED/);
+ assert.doesNotMatch(branchSummary(synthetic),/R-M269|R-BY54766/);
+});
