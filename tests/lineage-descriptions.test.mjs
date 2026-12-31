@@ -105,3 +105,26 @@ test('Broad assignments retain the published marker explanation',()=>{
  assert.ok(entry&&read('person/'+id+'/index.html').includes(entry.text),'missing marker history '+id+' '+marker);
  }
 });
+
+test('January exact-node descriptions cover actual matching pages and retain sample statistics',()=>{
+ const keys=["MT:J1c2c3","Y:I-BY70495","MT:K2a2a","Y:G-P303","Y:I-FTA24986","Y:E-M81","MT:J1c","MT:K1a1b1a","MT:R30b","Y:E-M35","MT:H1af2","MT:H1b","Y:E-V13","Y:R-YP569","Y:R-CTS11962","Y:I-S63","Y:R-M269","Y:G-P15","MT:H3","MT:K1a9","Y:R-DF98","MT:U5b2c1","MT:U2","Y:I-L596","Y:N-Z1936","Y:R-L1029","Y:I-PH908","Y:J-FTC22925","Y:N-VL11","Y:E-Y30588","Y:R-Z4471","Y:G-M201","Y:I-Y47396","Y:I-FT396000","Y:I-FT412956","Y:I-A9877","Y:I-BY189611","Y:I-Y32632","Y:I-BY27818","Y:I-FTA17261","Y:J-BY161126","Y:J-FT381313","Y:R-FTB35148","Y:R-YP326","Y:R-BY172059","Y:R-FT148920","Y:E-BY36878","MT:A2"];
+ const matching=people.filter(p=>keys.includes(p.type+':'+p.branch)&&p.branch!==p.group);
+ assert.ok(matching.length>=100,'coverage '+matching.length);
+ for(const p of matching){
+  const key=p.type+':'+p.branch, entry=descriptions.branches[key];
+  assert.ok(entry?.includeStats&&entry.sources.length>=2,key);
+  assert.ok(data.nodes[data.branches[key]]?.rows?.length,key);
+  assert.ok(read('person/'+p.id+'/index.html').includes(entry.text),'missing exact-node prose '+p.id);
+ }
+});
+
+test('January edited biographies appear on the generated person pages',()=>{
+ const bios=JSON.parse(read('data/biographies.json'));
+ const ids=["17","29","30","49","73","106","144","161","178","179","328","529","599"];
+ const escape=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ for(const id of ids){
+  const html=read('person/'+id+'/index.html');
+  assert.ok(bios[id].ru.length===2&&bios[id].en.length===2,'paragraphs '+id);
+  for(const p of bios[id].ru)assert.ok(html.includes(escape(p)),'biography '+id);
+ }
+});
