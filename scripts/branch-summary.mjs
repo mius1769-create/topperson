@@ -19,22 +19,6 @@ function editorial(entry,person){
 const dates=JSON.parse(fs.readFileSync(new URL('../data/kin-tmrca.json',import.meta.url),'utf8'));
 const fmt=n=>n.toLocaleString('ru-RU');
 const join=new Intl.ListFormat('ru',{type:'conjunction'});
-const context={
- 'Y:A':'A объединяет несколько древних отцовских линий у основания древа Y-хромосомы. Для их различения важны обозначения отдельных мутаций.',
- 'Y:I2a1a':'I2a1a входит в состав I2, одной из двух основных ветвей европейской отцовской линии I. В разных версиях древа буквенно-цифровые индексы меняются, поэтому для сравнения полезнее названия мутаций.',
- 'Y:N1a':'N1a входит в отцовскую линию N-M231. Её дочерние ветви прослеживаются у разных народов Северной Евразии. Для сопоставления родословных особенно важны более поздние мутации.',
- 'MT:L':'L — собирательное обозначение древних материнских линий, разнообразие которых особенно велико в Африке. От одной из них, L3, происходят ветви M и N.',
- 'MT:B':'B объединяет материнские линии, известные в Восточной Азии и Америке. Их история связана с разными переселениями. Одного обозначения B недостаточно, чтобы определить путь конкретной семьи.',
- 'MT:D':'D — ветвь материнской линии M. Её потомки известны в Восточной Азии и Сибири, а отдельные линии D участвовали в заселении Америки.',
- 'MT:F':'F — материнская ветвь внутри R9. Её дочерние линии встречаются в Восточной и Юго-Восточной Азии. Среди них различают несколько ветвей F1.',
-};
-const extra={
- 'MT:B':{title:'Материнские линии Азии и Америки',url:'https://pmc.ncbi.nlm.nih.gov/articles/PMC1682412/'},
- 'MT:D':{title:'Материнские линии Азии и Америки',url:'https://pmc.ncbi.nlm.nih.gov/articles/PMC1952074/'},
- 'Y:N1a':{title:'Филогеография гаплогруппы N',url:'https://pubmed.ncbi.nlm.nih.gov/27392075/'},
- 'MT:L':{title:'Материнские линии Африки',url:'https://pubmed.ncbi.nlm.nih.gov/21368343/'},
- 'MT:F':{title:'Материнские линии Восточной Азии',url:'https://evolutsioon.ut.ee/publications/Yao2002.pdf'}
-};
 function treeEntry(p,isGroup,key){
  const name=isGroup?p.group:p.branch, code=p.type+':'+name;
  const marker=key?.slice(key.indexOf(':')+1);
@@ -44,9 +28,17 @@ function treeEntry(p,isGroup,key){
  const parent=node?.parent||(index>0?chain[index-1]:null);
  const kind=p.type==='Y'?'отцовская':'материнская';
  const parts=[];
+ const overview=isGroup?descriptions.groups[code]:null;
+ const ancestry=node?.ancestry||(index>=0?chain.slice(0,index+1):[]);
+ const rootName=data.groups[p.type+':'+p.group]?.split(':')[1]||p.group;
+ const rootIndex=ancestry.lastIndexOf(rootName);
+ const matches=ancestry.slice(rootIndex+1).reverse().map(n=>p.type+':'+n);
+ if(!isGroup&&!matches.length&&!key&&clean!==rootName)matches.push(p.type+':'+clean);
+ const contextKey=!isGroup&&(!key||key!==data.groups[p.type+':'+p.group])&&matches.find(k=>descriptions.history?.[k]&&k!==p.type+':'+p.group&&k!==data.groups[p.type+':'+p.group]);
+ const history=contextKey&&descriptions.history[contextKey];
  const canonical=marker&&marker!==clean?' ('+marker+')':'';
  if(isGroup){
-  parts.push(context[code]||name+canonical+' — '+kind+' линия'+(parent?' внутри ветви '+parent:'')+'.');
+  parts.push(overview?.text||name+canonical+' — '+kind+' линия'+(parent?' внутри ветви '+parent:'')+'.');
  }else if(key&&key===data.groups[p.type+':'+p.group]){
   parts.push(name+' и '+p.group+' обозначают один узел древа. В этой карточке более узкая линия не установлена.');
  }else{
@@ -54,7 +46,15 @@ function treeEntry(p,isGroup,key){
   if(parent)parts.push('Её ближайшая родительская ветвь на древе — '+parent+'.');
   else parts.push('Для этого обозначения в доступном древе не удалось однозначно определить родительскую ветвь.');
  }
- if(node?.count>1&&isGroup){
+ if(history){
+  const anchor=contextKey.split(':')[1];
+  if(anchor!==(marker||clean)&&anchor!==parent)parts.push('Более древняя ветвь на этом пути — '+anchor+'.');
+  parts.push(history.text);
+ }else if(!isGroup&&parent&&ancestry.length>=3&&!['RSRS','Y-Adam'].includes(ancestry.at(-3))){
+  const ancestor=ancestry.at(-3);
+  if(ancestor!==parent&&ancestor!==name&&ancestor!==p.group&&!ancestor.includes("'"))parts.push('На один уровень выше '+parent+' находится '+ancestor+'.');
+ }
+ if(node?.count>1&&!isGroup&&!history&&!name.endsWith('*')){
   parts.push((node.count>3?'Среди её дочерних ветвей — ':'От этого узла отходят ветви ')+join.format(node.children)+'.');
  }
  const exact=marker||clean;
@@ -72,13 +72,15 @@ function treeEntry(p,isGroup,key){
  }else parts.push('География этой линии по имеющейся выборке пока не установлена.');
  const sources=[{title:'FTDNAStat · '+(key?data.version:pathVersion),url:'https://ftdnastat.github.io/data/'}];
  if(dated)sources.push({title:'Оценка общего предка · FamilyTreeDNA Discover',url:'https://discover.familytreedna.com/'});
- if(extra[code])sources.push(extra[code]);
+ if(overview||history)sources.unshift(...(overview||history).sources);
+
  return {text:parts.join(' '),sources};
 }
 export function groupSummary(type,group,person=null){
  const hasSubclade=person&&person.branch!==group&&data.branches[type+':'+person.branch]!==data.groups[type+':'+group];
  const key=data.groups[type+':'+group];
- const custom=person?editorial(descriptions.groups[type+':'+group]||treeEntry({...person,type,group},true,key),person):'';
+ const entry=descriptions.groups[type+':'+group];
+ const custom=person?editorial(entry&&!entry.includeStats?entry:treeEntry({...person,type,group},true,key),person):'';
  return '<section class="panel"><h2>О гаплогруппе '+esc(group)+'</h2>'+(custom||'<p>Гаплогруппа — большая ветвь генетического древа, объединяющая людей с общими наследуемыми мутациями. '+(type==='Y'?'Y-ДНК передаётся по прямой отцовской линии от отца к сыну.':'Митохондриальная ДНК передаётся от матери детям и прослеживает прямую материнскую линию.')+' Это лишь одна линия предков человека, а не его национальность или всё происхождение.</p>')+(hasSubclade?'':statistics(key))+'</section>';
 }
 export function branchSummary(p){

@@ -79,3 +79,20 @@ test('all current and future published profiles contain sourced lineage panels',
  assert.match(branchSummary(synthetic),/R-UNLISTED/);
  assert.doesNotMatch(branchSummary(synthetic),/R-M269|R-BY54766/);
 });
+
+test('editorial history stays on the correct side of the tree',()=>{
+ for(const p of people){
+  const g=descriptions.groups[p.type+':'+p.group];
+  assert.ok(g?.text.length>100&&g.sources.length,'group '+p.type+':'+p.group);
+ }
+ for(const [key,h] of Object.entries(descriptions.history)){
+  assert.ok(h.text.length>70&&h.sources.length,key);
+  for(const s of h.sources)assert.equal(new URL(s.url).protocol,'https:');
+ }
+ const p={id:999999,type:'Y',group:'R1b',branch:'R-UNKNOWN'};
+ const missing=branchSummary(p);
+ assert.ok(!missing.includes(descriptions.history['Y:R-M269'].text));
+ const actual=people.find(p=>p.branch==='R-M269');
+ assert.ok(branchSummary(actual).includes(descriptions.history['Y:R-M269'].text));
+ assert.ok(!branchSummary(actual).includes(descriptions.history['Y:R-U106'].text));
+});

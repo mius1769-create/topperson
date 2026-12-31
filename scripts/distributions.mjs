@@ -38,7 +38,7 @@ export async function refresh(people){
    if(!(key in data.nodes))data.nodes[key]=distribution(node,tree.byId);
    const parent=tree.byId.get(node.parent);
    const childNames=(node.children||[]).map(id=>tree.byId.get(id)?.name).filter(Boolean);
-   data.lineages[key]={parent:parent?.name||null,children:childNames.slice(0,3),count:childNames.length};
+   data.lineages[key]={ancestry:tree.path(node).map(n=>n.name),parent:parent?.name||null,children:childNames.slice(0,3),count:childNames.length};
    const age=nodeAge(node);if(age?.low&&age.high)data.ages[key]=age;
    return key;
   }
