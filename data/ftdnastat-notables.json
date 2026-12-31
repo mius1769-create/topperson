@@ -2178,12 +2178,14 @@
       },
       "biography": {
         "ru": [
-          "Чеддарский человек — мезолитический человек, останки которого найдены в пещере Гофа."
+          "В 1903 году рабочие прокладывали дренаж в пещере Гофа в Чеддарском ущелье на юго-западе Англии и обнаружили почти полный человеческий скелет. По месту находки его назвали Чеддарским человеком. Он жил около десяти тысяч лет назад, в эпоху мезолита, когда обитатели Британии добывали пищу охотой и собирательством.",
+          "Прохлада пещеры и минеральные отложения помогли сохранить древнюю ДНК. Учёные использовали её вместе с данными о строении черепа для реконструкции лица. Цвет глаз и оттенок кожи на реконструкции отражают вероятностную оценку этих признаков по генетическим данным."
         ],
         "en": [
-          "Cheddar Man — Mesolithic individual whose remains were found in Gough's Cave."
+          "In 1903 workers improving drainage in Gough’s Cave in Cheddar Gorge, Somerset, uncovered an almost complete human skeleton. Named Cheddar Man after the site, he lived some 10,000 years ago in Mesolithic Britain, when people lived by hunting and gathering.",
+          "Cool temperatures and mineral deposits helped preserve DNA in the cave. Researchers combined genetic evidence with the shape of the skull to reconstruct his face. The eye and skin colours shown in the reconstruction reflect estimates from DNA, with some uncertainty."
         ],
-        "source": null
+        "source": "https://www.nhm.ac.uk/discover/cheddar-man-mesolithic-britain-blue-eyed-boy.html"
       }
     },
     {
@@ -5616,12 +5618,14 @@
       },
       "biography": {
         "ru": [
-          "Генрих II Святой — Генрих II, император Священной Римской империи."
+          "После смерти Оттона III в 1002 году баварский герцог Генрих добился избрания королём. В Майнце его помазал архиепископ Виллигиз. Признания знати в разных частях королевства Генриху пришлось добиваться уже после коронации. Императором Священной Римской империи он стал в 1014 году.",
+          "Особое место в планах Генриха занимал Бамберг. В 1007 году на синоде во Франкфурте король добился создания здесь епископства, выделив для него земли из двух соседних епархий. Богатые пожалования обеспечили новой кафедре доходы, а образцом для соборного духовенства Генрих считал строгий уклад Хильдесхайма, где сам получил образование."
         ],
         "en": [
-          "Saint Henry — Henry II, Holy Roman Emperor."
+          "After Otto III died in 1002, Duke Henry of Bavaria secured election as king. Archbishop Willigis anointed him in Mainz. Henry still had to win the support of nobles across the kingdom after his coronation. He became Holy Roman Emperor in 1014.",
+          "Bamberg held a special place in Henry’s plans. In 1007 he persuaded a synod in Frankfurt to establish a bishopric there from parts of two neighbouring dioceses. Substantial gifts endowed the new see. For its cathedral clergy Henry looked to the strict discipline of Hildesheim, where he had been educated."
         ],
-        "source": null
+        "source": "https://erzbistum.erzbistum-bamberg.de/bistum-allgemein/geschichte-001"
       }
     },
     {
@@ -6668,12 +6672,14 @@
       },
       "biography": {
         "ru": [
-          "Династия Арпадов — венгерская правящая династия эпохи Средневековья."
+          "Арпады — династия, с которой связано становление Венгерского государства в Карпатском бассейне. Представители рода правили Венгрией до 1301 года. Королевская базилика в Секешфехерваре на протяжении столетий служила усыпальницей венгерских монархов.",
+          "В 1848 году при раскопках базилики обнаружили погребения короля Белы III и его супруги Анны Антиохийской. Спустя более полутора веков исследователи сравнили Y-хромосому короля с образцами из других захоронений. Так удалось выделить ещё одного мужчину из той же отцовской линии, известного в исследовании под номером HU52."
         ],
         "en": [
-          "Árpád dynasty — medieval ruling dynasty of Hungary."
+          "The Árpád dynasty played a central role in the formation of the Hungarian state in the Carpathian Basin. Its rulers governed Hungary until 1301. For centuries the royal basilica at Székesfehérvár served as a burial place for Hungarian monarchs.",
+          "Excavations in 1848 uncovered the graves of King Béla III and his wife Anna of Antioch. More than a century and a half later, researchers compared the king’s Y chromosome with samples from other burials. They identified another man of the same paternal lineage, known in the study as HU52."
         ],
-        "source": null
+        "source": "https://www.nature.com/articles/s41431-020-0683-z"
       }
     }
   ]
