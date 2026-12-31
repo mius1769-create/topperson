@@ -93,3 +93,10 @@ export function branchSummary(p){
  const star=p.branch.endsWith('*')?'Звёздочка означает, что более глубокая дочерняя ветвь не установлена в доступной атрибуции. ':'';
  return '<section class="panel"><h2>О субкладе '+esc(p.branch)+'</h2>'+(custom?(custom+(star?'<p class="muted">'+star+'</p>':'')):'<p>Субклад — более конкретная ветвь гаплогруппы, выделенная по наследуемым мутациям. Чем точнее определён субклад, тем точнее можно установить положение линии на древе. '+star+'</p>')+statistics(key===group?null:key)+'</section>';
 }
+
+export function markerSummary(p,label){
+ if(p.type!=='Y'||p.branch!==p.group||label===p.group)return '';
+ const entry=descriptions.branches[p.type+':'+label];
+ if(!entry?.includeStats)return '';
+ return '<section class="panel"><h2>О маркере '+esc(label)+'</h2>'+editorial(entry,p)+'</section>';
+}
