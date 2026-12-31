@@ -96,3 +96,12 @@ test('editorial history stays on the correct side of the tree',()=>{
  assert.ok(branchSummary(actual).includes(descriptions.history['Y:R-M269'].text));
  assert.ok(!branchSummary(actual).includes(descriptions.history['Y:R-U106'].text));
 });
+
+test('Broad assignments retain the published marker explanation',()=>{
+ for(const id of [15,16,21,23,35,37,39,40,41,42,43,70,72,80,81,83,84,85,86,87,88,92,100,101,230,231,233,234,574,589,630,649,656,671,672,673,674,675,676,677,678]){
+ const p=people.find(x=>Number(x.id)===id);
+ const marker=ctx.window.HAPLO_SUBCLADE_LABEL(p,'ru');
+ const entry=descriptions.branches[p.type+':'+marker];
+ assert.ok(entry&&read('person/'+id+'/index.html').includes(entry.text),'missing marker history '+id+' '+marker);
+ }
+});
