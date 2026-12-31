@@ -430,14 +430,14 @@
   },
   "42": {
     "ru": [
-      "Билл Клинтон — 42-й президент США.",
-      "Дважды избирался президентом США и занимал пост в 1993–2001 годах."
+      "В первый год президентства Билл Клинтон добился от Конгресса США принятия программы по сокращению бюджетного дефицита. Она сочетала сокращение государственных расходов с повышением налогов, которое затронуло прежде всего людей с высокими доходами.",
+      "С 1992 по 1994 год дефицит федерального бюджета снизился с 290 до 203 миллиардов долларов. По мере роста экономики увеличивались и налоговые поступления. В 1999 году доходы бюджета превысили расходы на 124 миллиарда долларов."
     ],
     "en": [
-      "Bill Clinton — 42nd U.S. president.",
-      "Twice elected US president, serving from 1993 to 2001."
+      "Bill Clinton made deficit reduction a priority in his first year as US president. In 1993 he secured congressional approval for a package combining spending cuts with tax increases that fell mainly on higher incomes.",
+      "The federal deficit fell from $290 billion in 1992 to $203 billion in 1994. As economic growth boosted tax receipts, the budget recorded a $124 billion surplus in 1999."
     ],
-    "source": null
+    "source": "https://millercenter.org/president/clinton/domestic-affairs"
   },
   "43": {
     "ru": [
@@ -659,14 +659,14 @@
   },
   "63": {
     "ru": [
-      "Дастин Хофман — Актёр.",
-      "Получил премии «Оскар» за фильмы «Крамер против Крамера» и «Человек дождя»."
+      "В 1967 году американский актёр Дастин Хоффман сыграл главную роль в «Выпускнике» Майка Николса. Спустя два года на экраны вышел «Полуночный ковбой» Джона Шлезингера, где партнёром Хоффмана стал Джон Войт.",
+      "В семейной драме «Крамер против Крамера» (1979) Хоффман сыграл вместе с Мерил Стрип. В фильме Барри Левинсона «Человек дождя» (1988) Хоффман и Том Круз исполнили роли братьев, которые отправляются в путешествие через Америку."
     ],
     "en": [
-      "Dustin Hoffman — Actor.",
-      "Won Academy Awards for Kramer vs. Kramer and Rain Man."
+      "Director Mike Nichols cast American actor Dustin Hoffman in The Graduate (1967). Two years later Hoffman appeared opposite Jon Voight in John Schlesinger’s Midnight Cowboy.",
+      "Hoffman starred with Meryl Streep in the family drama Kramer vs. Kramer (1979). In Barry Levinson’s Rain Man (1988), he and Tom Cruise played brothers on a journey across the United States."
     ],
-    "source": null
+    "source": "https://goldenglobes.com/person/dustin-hoffman/"
   },
   "64": {
     "ru": [
@@ -851,14 +851,14 @@
   },
   "81": {
     "ru": [
-      "Николай Пржевальский — географ и путешественник.",
-      "Исследовал Центральную Азию и описал ряд ранее неизвестных европейской науке животных."
+      "Русский путешественник Николай Пржевальский прошёл по Центральной Азии более четырёх тысяч километров за одну Лобнорскую экспедицию. Он обследовал Лобнор — озеро, которое со временем меняло своё положение. Продолжить путь помешали болезнь и война в Западном Китае.",
+      "В следующую экспедицию Пржевальский отправился из Зайсана с отрядом из тринадцати человек. Путь в Тибет пролегал через Джунгарскую Гоби и горные хребты Наньшаня."
     ],
     "en": [
-      "Nikolay Przhevalsky — Geographer and explorer.",
-      "Explored Central Asia and described animals previously unknown to European science."
+      "Russian explorer Nikolay Przhevalsky travelled more than 4,000 kilometres across Central Asia on his expedition to Lop Nur, a lake whose location shifted over time. Illness and war in western China cut the journey short.",
+      "On a later expedition, he set out from Zaysan with a party of thirteen, crossed the Dzungarian Gobi and the Nanshan ranges, and reached Tibet."
     ],
-    "source": null
+    "source": "https://przhevalsky.rgo.ru/"
   },
   "82": {
     "ru": [
@@ -1014,12 +1014,14 @@
   },
   "96": {
     "ru": [
-      "Вильям-Александр — Король Нидерландов."
+      "Виллем-Александр стал королём Нидерландов в 2013 году. Ещё в бытность принцем он особенно интересовался тем, как в стране управляют водными ресурсами и развивают инфраструктуру. В круг его интересов входил и спорт.",
+      "С 2002 по 2013 год принц возглавлял фонд исторических коллекций Оранско-Нассауского дома. В те же годы он представлял семью в совете, который управлял королевскими владениями."
     ],
     "en": [
-      "Willem-Alexander — King of the Netherlands."
+      "Willem-Alexander became King of the Netherlands in 2013. While preparing for the throne, he took a particular interest in water management, infrastructure and sport.",
+      "From 2002 to 2013 he chaired the House of Orange-Nassau Historic Collections Trust. During the same period he represented the royal family on the management board of the Royal Domains."
     ],
-    "source": null
+    "source": "https://www.royal-house.nl/members-royal-house/king-willem-alexander/preparing-for-the-role-of-monarch"
   },
   "97": {
     "ru": [
@@ -1074,14 +1076,14 @@
   },
   "102": {
     "ru": [
-      "Дж. Роберт Оппенгеймер — Теоретический физик; проект «Манхэттен».",
-      "Научный руководитель Лос-Аламосской лаборатории в рамках Манхэттенского проекта."
+      "В 1942 году физик-теоретик Джулиус Роберт Оппенгеймер присоединился к Манхэттенскому проекту. Он руководил созданием лаборатории в Лос-Аламосе и собрал там физиков, которым предстояло разработать атомную бомбу.",
+      "С 1947 по 1966 год Оппенгеймер возглавлял Институт перспективных исследований в Принстоне. Первые пять лет он совмещал эту работу с должностью председателя консультативного комитета Комиссии по атомной энергии США."
     ],
     "en": [
-      "J. Robert Oppenheimer — Theoretical physicist; Manhattan Project.",
-      "Scientific director of the Los Alamos laboratory during the Manhattan Project."
+      "Theoretical physicist J. Robert Oppenheimer joined the Manhattan Project in 1942. He oversaw the creation of the Los Alamos laboratory and brought together physicists to develop the atomic bomb.",
+      "From 1947 to 1966 he directed the Institute for Advanced Study in Princeton. Until 1952 he also chaired the General Advisory Committee of the US Atomic Energy Commission."
     ],
-    "source": null
+    "source": "https://www.ias.edu/scholars/oppenheimer"
   },
   "103": {
     "ru": [
@@ -1198,12 +1200,14 @@
   },
   "116": {
     "ru": [
-      "Линдон Б. Джонсон — 36-й президент США."
+      "Президент США Линдон Джонсон назвал свою программу внутренних реформ «Великим обществом». Борьбу с бедностью он связал с расширением доступа к образованию и медицинской помощи. При Джонсоне Конгресс также принял закон о защите избирательных прав.",
+      "Всё больше внимания президента требовала война во Вьетнаме. К 1968 году период масштабных законодательных реформ, с которого начиналось «Великое общество», подошёл к концу."
     ],
     "en": [
-      "Lyndon B. Johnson — 36th U.S. president."
+      "US President Lyndon B. Johnson called his domestic reform programme the Great Society. It linked the fight against poverty with legislation to protect voting rights and broaden access to education and health care.",
+      "The Vietnam War increasingly occupied Johnson’s attention. By 1968 the period of major domestic legislation that had defined the Great Society had drawn to a close."
     ],
-    "source": null
+    "source": "https://millercenter.org/president/lbjohnson/domestic-affairs"
   },
   "118": {
     "ru": [
@@ -1251,14 +1255,14 @@
   },
   "122": {
     "ru": [
-      "Фрэнсис Форд Коппола — Режиссёр, продюсер, сценарист.",
-      "Режиссёр трилогии «Крёстный отец» и фильма «Апокалипсис сегодня»."
+      "Фрэнсис Форд Коппола снял «Крёстного отца» (1972) и вместе с автором романа Марио Пьюзо написал сценарий фильма. К истории семьи Корлеоне режиссёр вернулся ещё дважды, в 1974 и 1990 годах.",
+      "Между двумя продолжениями Коппола выпустил «Апокалипсис сегодня» (1979), где выступил режиссёром, продюсером и соавтором сценария. После смерти Пьюзо в 1999 году он отказался от замысла четвёртой части «Крёстного отца»."
     ],
     "en": [
-      "Francis Ford Coppola — Director, producer, screenwriter.",
-      "Directed The Godfather trilogy and Apocalypse Now."
+      "Francis Ford Coppola directed The Godfather (1972) and co-wrote the screenplay with novelist Mario Puzo. He returned to the story of the Corleone family in two sequels, released in 1974 and 1990.",
+      "Between the sequels, Coppola directed, produced and co-wrote Apocalypse Now (1979). After Puzo died in 1999, Coppola abandoned plans for a fourth Godfather film."
     ],
-    "source": null
+    "source": "https://www.oscars.org/governors-awards/francis-ford-coppola"
   },
   "123": {
     "ru": [
@@ -1282,14 +1286,14 @@
   },
   "127": {
     "ru": [
-      "Дэвид Аттенборо — Радиоведущий и естествоиспытатель.",
-      "Создал документальные циклы о природе, включая Life on Earth и Planet Earth."
+      "Британский телеведущий и натуралист Дэвид Аттенборо вспоминал, что интерес к природе у него начался с детской коллекции окаменелостей. Зрителям он знаком по документальным сериалам «Голубая планета» и «Планета Земля».",
+      "Когда Аттенборо руководил телеканалом BBC Two, он решал, какие новые программы увидят зрители. По его заказу появились и документальный цикл об истории науки «Восхождение человека», и музыкальная передача The Old Grey Whistle Test."
     ],
     "en": [
-      "David Attenborough — Broadcaster and naturalist.",
-      "Created nature documentary series including Life on Earth and Planet Earth."
+      "British broadcaster and naturalist David Attenborough traced his interest in the natural world to his childhood fossil collection. Television audiences know him for The Blue Planet and Planet Earth.",
+      "As controller of BBC Two, Attenborough also shaped what audiences saw beyond natural history. He commissioned both the documentary series The Ascent of Man and the music programme The Old Grey Whistle Test."
     ],
-    "source": null
+    "source": "https://www.bafta.org/stories/david-attenborough-a-life-in-television/"
   },
   "128": {
     "ru": [
@@ -1401,12 +1405,14 @@
   },
   "139": {
     "ru": [
-      "Вильям I Нидерландов — король Нидерландов."
+      "Виллем I стал первым монархом Королевства Нидерландов. За годы до восшествия на престол он правил немецкими княжествами Фульда и Корвей. В 1802 году Наполеон передал их ему в возмещение за нидерландские владения, утраченные в 1795 году.",
+      "Виллем принял королевский титул 16 марта 1815 года. Церемония вступления на престол прошла 21 сентября в Брюсселе. Спустя четверть века, 7 октября 1840 года, король отрёкся от престола."
     ],
     "en": [
-      "William I of the Netherlands — king of the Netherlands."
+      "Willem I was the first king of the Kingdom of the Netherlands. In 1802 Napoleon granted him the German principalities of Fulda and Corvey as compensation for the Dutch domains he had lost in 1795.",
+      "He accepted the throne on 16 March 1815. His investiture took place in Brussels on 21 September that year. He abdicated on 7 October 1840."
     ],
-    "source": null
+    "source": "https://www.royal-house.nl/topics/history/kings-and-queens/king-willem-i-1772-1843"
   },
   "140": {
     "ru": [
@@ -1844,39 +1850,47 @@
   },
   "185": {
     "ru": [
-      "Карл I Английский — король Англии."
+      "Карл I в 1625 году унаследовал престолы Англии, Шотландии и Ирландии. Его конфликт с английским парламентом перерос в гражданскую войну. В августе 1642 года король поднял штандарт в Ноттингеме, призывая сторонников вступить в его войско.",
+      "В январе 1649 года Карл сам оказался перед судом. Он отказался признать полномочия судей, поскольку палата общин учредила суд без участия палаты лордов. 30 января короля казнили."
     ],
     "en": [
-      "Charles I of England — king of England."
+      "Charles I was King of England, Scotland, and Ireland from 1625. His reign was marked by escalating tensions with Parliament, leading to the English Civil War. A firm believer in the divine right of kings, he sought to rule without parliamentary oversight.",
+      "In August 1642, he raised the royal standard in Nottingham, marking the start of armed conflict. In January 1649, he refused to recognize the legitimacy of a court established by Parliament without the House of Lords. He was sentenced to death and executed on 30 January 1649."
     ],
-    "source": null
+    "source": "https://www.royal.uk/charles-i"
   },
   "186": {
     "ru": [
-      "Георг I Великобритании — король Великобритании."
+      "Георг I — курфюрст Ганноверский и британский монарх с 1714 года. Наследовал британский престол после смерти королевы Анны в соответствии с Актом о престолонаследии 1701 года, который исключал католиков из линии наследования.",
+      "В 1715 году сторонники Джеймса Стюарта подняли в Шотландии восстание, но вернуть престол Стюартам им не удалось. В 1721 году правительство Георга возглавил Роберт Уолпол, которого принято считать первым британским премьер-министром."
     ],
     "en": [
-      "George I of Great Britain — king of Great Britain."
+      "George I was the Elector of Hanover and King of Great Britain from 1714. He succeeded to the British throne following Queen Anne’s death under the terms of the 1701 Act of Settlement, which excluded Catholics from the succession.",
+      "In 1715, supporters of the Stuart dynasty challenged his rule with a Jacobite rising in Scotland, which was ultimately suppressed. From 1721, governance increasingly fell to Robert Walpole, who became the de facto first British prime minister."
     ],
-    "source": null
+    "source": "https://www.royal.uk/george-i"
   },
   "187": {
     "ru": [
-      "Георг III Великобритании — король Великобритании."
+      "Георг III в 1760 году унаследовал британский престол от деда, Георга II, и правил до 1820 года. Он первым среди британских монархов Ганноверской династии родился в Англии, а его родным языком был английский.",
+      "При Георге III тринадцать североамериканских колоний добились независимости от Великобритании. Король до конца противился их отделению. Налоговые меры, которые обострили конфликт, разрабатывал не сам Георг, хотя они пользовались поддержкой парламента."
     ],
     "en": [
-      "George III of Great Britain — king of Great Britain."
+      "George III succeeded his grandfather George II in 1760 and reigned until 1820. He was the first British monarch of the House of Hanover born in England and the first to speak English as his native language.",
+      "Thirteen North American colonies won independence during his reign. George opposed their separation to the end, although he had not devised the tax measures that helped provoke the conflict and had Parliament’s support."
     ],
-    "source": null
+    "source": "https://www.royal.uk/george-iii"
   },
   "188": {
     "ru": [
-      "Георг V Великобритании — король Великобритании."
+      "Георг V занимал британский престол с 1910 по 1936 год. В 1911 году он вместе с королевой Марией отправился в Индию. Из всех британских монархов, носивших титул императора Индии, только Георг V посетил страну в этом качестве.",
+      "Именно при Георге V у британского королевского дома появилось имя Виндзоров. В 1917 году, когда из-за Первой мировой войны в стране усилились антинемецкие настроения, король выбрал для династии название Виндзорского замка."
     ],
     "en": [
-      "George V of Great Britain — king of Great Britain."
+      "George V reigned from 1910 to 1936. In 1911 he travelled to India with Queen Mary. He was the only British monarch to visit India while holding the title of King-Emperor.",
+      "During the First World War, anti-German sentiment grew in Britain. In 1917 George chose a new name for the royal house, Windsor, after Windsor Castle."
     ],
-    "source": null
+    "source": "https://www.royal.uk/george-v"
   },
   "189": {
     "ru": [
@@ -2435,14 +2449,14 @@
   },
   "259": {
     "ru": [
-      "Виктория — британская королева XIX века, чьим именем названа эпоха.",
-      "За долгие годы её правления Британская империя расширилась, а викторианская эпоха стала важным культурным понятием."
+      "Виктория родилась в 1819 году в Кенсингтонском дворце. Ей было восемнадцать, когда после смерти Вильгельма IV в 1837 году она унаследовала британский престол. В первые годы правления молодая королева часто обращалась за советом к премьер-министру лорду Мельбурну.",
+      "В 1840 году Виктория вышла замуж за принца Альберта, который стал её близким советником. За время её правления, продолжавшегося до 1901 года, Великобритания пережила промышленный подъём, а владения Британской империи значительно расширились."
     ],
     "en": [
-      "Victoria was a nineteenth-century British queen whose name defines an era.",
-      "During her long reign, the British Empire expanded and the Victorian era became an important cultural term."
+      "Victoria was Queen of the United Kingdom from 1837 to 1901. Born at Kensington Palace in 1819, she ascended the throne at age 18 after the death of her uncle, William IV. In her early reign, she was guided by Prime Minister Lord Melbourne, who influenced her political outlook.",
+      "In 1840, she married Prince Albert of Saxe-Coburg and Gotha, who became a close advisor. Their union shaped royal life and public duties. The Victorian era is associated with industrial progress and the vast expansion of the British Empire."
     ],
-    "source": null
+    "source": "https://www.royal.uk/encyclopedia/victoria-r-1837-1901"
   },
   "301": {
     "ru": [
