@@ -40,10 +40,23 @@ test('lineage editorial pilot covers exactly ten public people with sourced text
   if(p.reviewGrade==='C')assert.match(group,/требует подтверждения/);
  }
 });
-test('profiles outside pilot and group listing retain previous descriptions',()=>{
- const p=people.find(p=>p.id===25);
- assert.ok(p&&!descriptions.pilotIds.includes(p.id));
- assert.match(groupSummary(p.type,p.group,p),/Гаплогруппа — большая ветвь/);
- assert.match(branchSummary(p),/Субклад — более конкретная ветвь/);
+test('published profiles use every available matching lineage description',()=>{
+ for(const p of people){
+  const g=descriptions.groups[p.type+':'+p.group],b=descriptions.branches[p.type+':'+p.branch];
+  if(g)assert.ok(groupSummary(p.type,p.group,p).includes(g.text),'group '+p.id);
+  if(b&&p.branch!==p.group)assert.ok(branchSummary(p).includes(b.text),'branch '+p.id);
+ }
+ for(const [id,note] of Object.entries(descriptions.notes)){
+  const p=people.find(p=>String(p.id)===id);
+  assert.equal(p.type+':'+p.branch,note.key);
+  const html=read('person/'+id+'/index.html');
+  for(const entry of [descriptions.groups[p.type+':'+p.group],descriptions.branches[note.key]]){
+   assert.ok(entry.text.length>100&&html.includes(entry.text),'missing lineage '+id);
+   assert.ok(entry.sources.length&&entry.sources.every(s=>new URL(s.url).protocol==='https:'));
+  }
+  assert.ok(html.includes(note.text),'missing person note '+id);
+  assert.ok(!branchSummary({...p,id:-1}).includes(note.text));
+ }
  assert.match(groupSummary('Y','J1'),/Гаплогруппа — большая ветвь/);
+ assert.match(branchSummary({type:'Y',branch:'unknown'}),/Субклад — более конкретная ветвь/);
 });
