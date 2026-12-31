@@ -4605,12 +4605,14 @@
       },
       "biography": {
         "ru": [
-          "Liangdao Man — человек, известный по археологической находке на острове Ляндао."
+          "На маленьком острове Ляндао в Тайваньском проливе при строительстве дороги обнажился древний слой раковин. Там обнаружили человеческий скелет возрастом около восьми тысяч лет. Имя этого человека неизвестно, и в научную литературу он вошёл по названию острова.",
+          "Исследователи восстановили его митохондриальный геном и сравнили с 550 современными образцами из разных групп населения Тайваня. Так учёные смогли проследить историю одной материнской линии задолго до появления на Тайване первых земледельческих поселений. Определить по этой линии, на каком языке говорил сам человек, невозможно."
         ],
         "en": [
-          "Liangdao Man — individual known from an archaeological discovery on Liangdao Island."
+          "Road construction on Liang Island in the Taiwan Strait exposed an ancient shell midden. A human skeleton approximately 8,000 years old was found there. Researchers named the individual Liangdao Man after the island.",
+          "Researchers reconstructed his mitochondrial genome and compared it with 550 modern samples from different populations in Taiwan. The comparison traced a maternal lineage back to a time before farming communities appeared on Taiwan. The lineage alone cannot tell us which language he spoke."
         ],
-        "source": null
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3951936/"
       }
     },
     {
@@ -6262,12 +6264,14 @@
       },
       "biography": {
         "ru": [
-          "Тутанхамон — древнеегипетский фараон XVIII династии."
+          "Тутанхамон взошёл на египетский престол ребёнком и правил около десяти лет. При нём после религиозных преобразований Эхнатона возобновилось почитание прежних богов. Возвращение к культу Амона отразилось и в имени царя — Тутанхатон стал Тутанхамоном.",
+          "В 1922 году в Долине царей экспедиция Говарда Картера обнаружила почти неразграбленную гробницу фараона. На расчистку помещений и описание тысяч предметов ушло около десяти лет. Царское погребение сохранило и останки самого Тутанхамона, умершего в юности."
         ],
         "en": [
-          "Tutankhamun — ancient Egyptian pharaoh of the Eighteenth Dynasty."
+          "Tutankhamun came to the Egyptian throne as a child and ruled for about ten years. His reign saw the restoration of traditional worship after Akhenaten’s religious reforms. His change of name from Tutankhaten to Tutankhamun reflected the return of the cult of Amun.",
+          "In 1922 Howard Carter’s expedition discovered the pharaoh’s almost intact tomb in the Valley of the Kings. Clearing its chambers and recording thousands of objects took about a decade. The burial also preserved the remains of Tutankhamun himself, who died in his teens."
         ],
-        "source": null
+        "source": "https://www.ucl.ac.uk/museums-static/digitalegypt/chronology/tutankhamun.html"
       }
     },
     {
