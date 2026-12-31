@@ -128,3 +128,15 @@ test('January edited biographies appear on the generated person pages',()=>{
   for(const p of bios[id].ru)assert.ok(html.includes(escape(p)),'biography '+id);
  }
 });
+
+test('Additional reviewed biographies get matching exact-node descriptions',()=>{
+ const keys=["MT:H2a2a1f","MT:H4a","MT:H2a1","MT:I2","MT:K1f","MT:K1b2b","MT:L0d","MT:L3f1","MT:T2f1a1","Y:T-FT78438","Y:E-M78","MT:U5b1","Y:R-Y4135","Y:E-V22","Y:E-Y260948","Y:E-BY56509","Y:E-Y145455","Y:E-L791","Y:I-F2044","Y:I-FT1754","Y:I-FGC57472","Y:I-FGC72882","Y:I-Y113353","Y:I-BY114902","Y:I-Z166","Y:I-FTA44407","Y:I-A1843","Y:N-FT403557","Y:R-DC782","Y:R-FTB15831","Y:R-BY133097","Y:R-FTC36275","Y:R-BY60318","Y:R-GJM7","Y:R-BY16583","Y:R-S11625","Y:R-JN82","Y:I-FT276480","Y:R-BY56066","Y:R-FTE96153","Y:D-CTS4093","Y:Q-FT284461","Y:Q-M3","Y:I-S2524","Y:I-FT334733","Y:R-FGC53179","Y:R-FTA18300","Y:R-U152","Y:I-FT18647","Y:R-YP4451"];
+ const ids=["145","148","151","155","164","167","175","177","203","210","247","301","553","577","599","612","620","624","638","266","267","268","269","270","271","274","276","278","281","283","288","289","291","293","294","295","296","297","314","319","321","323","328","332","347","351","387","394","397","399"];
+ for(const id of ids){
+  const p=people.find(p=>String(p.id)===id);
+  assert.ok(p&&keys.includes(p.type+':'+p.branch),'profile '+id);
+  const entry=descriptions.branches[p.type+':'+p.branch];
+  assert.ok(entry?.includeStats&&entry.sources.length>=2,id);
+  assert.ok(read('person/'+id+'/index.html').includes(entry.text),'missing lineage '+id);
+ }
+});
