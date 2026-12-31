@@ -70,7 +70,9 @@ test('all current and future published profiles contain sourced lineage panels',
   for(const panel of panels){
    assert.match(panel,/Источники:/);
    assert.doesNotMatch(panel,/undefined|NaN/);
-   assert.ok(html.includes(panel),'lineage missing on page '+p.id);
+   // The site skin remaps the three chart colours after panel generation.
+   const themed=panel.replaceAll('#126854','#303a57').replaceAll('#3da995','#db5932').replaceAll('#c2d4d1','#b9b5ad');
+   assert.ok(html.includes(themed),'lineage missing on page '+p.id);
   }
  }
  const synthetic={id:999999,type:'Y',group:'R1b',branch:'R-UNLISTED'};
