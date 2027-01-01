@@ -216,3 +216,19 @@ test('Batch of 50 second accepted tranche: eight five-paragraph biographies and 
   if(keys.includes(key))assert.ok(html.includes(escape(descriptions.branches[key].text)),'lineage '+id);
  }
 });
+
+test('Batch of 50 third accepted tranche: seven expanded biographies and two exact branches render',()=>{
+ const bios=JSON.parse(read('data/biographies.json'));
+ const ids=["51","103","163","208","237","546","548"];
+ const keys=["Y:A-BY31569","Y:I-Y6340"];
+ const escape=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ for(const id of ids){
+  const html=read('person/'+id+'/index.html');
+  assert.ok(bios[id].ru.length===5&&bios[id].en.length===5,id);
+  assert.equal(new URL(bios[id].source).protocol,'https:');
+  for(const p of bios[id].ru)assert.ok(html.includes(escape(p)),'biography '+id);
+  const p=people.find(p=>String(p.id)===id),key=p.type+':'+p.branch;
+  if(keys.includes(key))assert.ok(html.includes(escape(descriptions.branches[key].text)),'lineage '+id);
+  if(id==="103")assert.equal(p.years,"b. 1946");
+ }
+});
