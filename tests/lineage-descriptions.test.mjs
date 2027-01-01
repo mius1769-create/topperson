@@ -232,3 +232,19 @@ test('Batch of 50 third accepted tranche: seven expanded biographies and two exa
   if(id==="103")assert.equal(p.years,"b. 1946");
  }
 });
+
+test('Batch of 50 fourth accepted tranche: seven manually reviewed biographies render',()=>{
+ const bios=JSON.parse(read('data/biographies.json'));
+ const ids=["56","64","68","77","110","521","527"];
+ const keys=["Y:J-FGC4465","Y:E-COR1","Y:R-FT156714"];
+ const escape=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ for(const id of ids){
+  const html=read('person/'+id+'/index.html');
+  assert.ok(bios[id].ru.length===5&&bios[id].en.length===5,id);
+  assert.equal(new URL(bios[id].source).protocol,'https:');
+  for(const p of bios[id].ru)assert.ok(html.includes(escape(p)),'biography '+id);
+  const p=people.find(p=>String(p.id)===id),key=p.type+':'+p.branch;
+  if(keys.includes(key))assert.ok(html.includes(escape(descriptions.branches[key].text)),'lineage '+id);
+  if(id==="77")assert.equal(p.years,"c. 1520–1587");
+ }
+});
