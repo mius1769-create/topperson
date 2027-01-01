@@ -155,3 +155,17 @@ test('January funded batch biographies and exact-node descriptions render',()=>{
   if(keys.includes(key)) assert.ok(html.includes(descriptions.branches[key].text),'lineage '+id);
  }
 });
+
+
+test('Second January funded batch biographies and exact-node descriptions render',()=>{
+ const bios=JSON.parse(read('data/biographies.json'));
+ const ids=["104","159","244","252","273","277","285","290"];
+ const keys=["MT:J1c2c","Y:I-Y31088","Y:N-FT145276","Y:R-FTE202","Y:R-S8075","Y:E-Z17107","Y:E-Y161794"];
+ const escape=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ for(const id of ids){
+  const html=read('person/'+id+'/index.html');
+  assert.ok(bios[id].ru.length===2&&bios[id].en.length===2,id);
+  for(const p of bios[id].ru)assert.ok(html.includes(escape(p)),'biography '+id);
+ }
+ for(const p of people.filter(p=>keys.includes(p.type+':'+p.branch)))assert.ok(read('person/'+p.id+'/index.html').includes(escape(descriptions.branches[p.type+':'+p.branch].text)),'lineage '+p.id);
+});
