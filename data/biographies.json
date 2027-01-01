@@ -820,14 +820,20 @@
   },
   "78": {
     "ru": [
-      "Иоанн Лоример Ворден — американский адмирал.",
-      "Командовал броненосцем Monitor в сражении на рейде Хэмптон-Роудс."
+      "Джон Лоример Ворден (1818–1897) — американский морской офицер, чьё имя связано с переходом военного флота к эпохе броненосцев.",
+      "Родился в округе Уэстчестер, штат Нью-Йорк. В 1834 году поступил на службу мичманом; служил в Бразильской, Средиземноморской и Тихоокеанской эскадрах.",
+      "В 1846 году получил звание лейтенанта. В годы Гражданской войны в 1862 году командовал кораблём «Монитор» во время его исторического боя с «Вирджинией».",
+      "Впоследствии Ворден руководил строительством броненосцев. В 1868 году получил звание коммодора, в 1869–1874 годах возглавлял Военно-морскую академию.",
+      "В звании контр-адмирала командовал Европейской эскадрой в 1875–1877 годах. Вышел в отставку в 1886 году; в память о нём четыре корабля ВМС США носили его имя."
     ],
     "en": [
-      "John Lorimer Worden — U.S. rear admiral.",
-      "Commanded the ironclad Monitor at the Battle of Hampton Roads."
+      "John Lorimer Worden (1818–1897) was an American naval officer associated with the transition to ironclad warships.",
+      "Born in Westchester County, New York, he entered the Navy as a midshipman in 1834 and served in the Brazil, Mediterranean and Pacific squadrons.",
+      "Promoted to lieutenant in 1846, he later commanded USS Monitor in its historic engagement with Virginia during the Civil War in 1862.",
+      "Worden subsequently supervised ironclad construction, became a commodore in 1868 and headed the Naval Academy from 1869 to 1874.",
+      "As a rear admiral, he commanded the European Squadron in 1875–1877. He retired in 1886; four US Navy ships have borne his name."
     ],
-    "source": null
+    "source": "https://www.history.navy.mil/browse-by-topic/wars-conflicts-and-operations/civil-war/people-civil-war/USN/john-l-worden.html"
   },
   "79": {
     "ru": [
@@ -842,14 +848,20 @@
   },
   "80": {
     "ru": [
-      "Александр Можайский — адмирал; пионер авиации.",
-      "Работал над созданием одного из ранних проектов самолёта в Российской империи."
+      "Александр Можайский — российский морской офицер и изобретатель, разработавший один из ранних проектов самолёта.",
+      "Родился в 1825 году в Роченсальме (ныне Котка). В 1841 году окончил Морской кадетский корпус в Санкт-Петербурге и начал службу на Балтийском флоте.",
+      "В 1853–1855 годах участвовал в экспедиции фрегата «Диана» к Японии. Позднее принимал участие в осуществлении крестьянской реформы 1861 года.",
+      "Можайский исследовал аппараты тяжелее воздуха. В ноябре 1881 года получил патент на конструкцию летательной машины и довёл свой проект до стадии испытаний.",
+      "Его вклад — практическая разработка аппарата тяжелее воздуха на раннем этапе истории авиации. Подтверждённый продолжительный полёт с двигателем не установлен."
     ],
     "en": [
-      "Alexander Mozhaysky — Admiral; aviation pioneer.",
-      "Worked on an early aircraft project in the Russian Empire."
+      "Alexander Mozhaysky was a Russian naval officer and inventor who developed an early aircraft design.",
+      "Born in 1825 in Rochensalm (now Kotka), he graduated from the Naval Cadet Corps in Saint Petersburg in 1841 and began serving in the Baltic Fleet.",
+      "In 1853–1855 he participated in the expedition of the frigate Diana toward Japan. Later he took part in the implementation of the peasant reform of 1861.",
+      "Mozhaysky investigated heavier-than-air machines. In November 1881 he obtained a patent for a flying machine and proceeded to experimental testing.",
+      "His contribution was the practical engineering of a heavier-than-air aircraft in the early history of aviation. Sustained powered flight has not been conclusively demonstrated."
     ],
-    "source": null
+    "source": "https://www.prlib.ru/news/1292500"
   },
   "81": {
     "ru": [
@@ -1669,12 +1681,20 @@
   },
   "166": {
     "ru": [
-      "Крейг Вентер — биолог и предприниматель."
+      "Крейг Вентер — американский геномный исследователь, один из ведущих участников развития крупномасштабного секвенирования ДНК.",
+      "До научной карьеры служил медицинским работником ВМС США во Вьетнаме. Позднее занимался геномными исследованиями и основал собственный исследовательский институт.",
+      "В 2001 году команда Вентера опубликовала черновую последовательность генома человека одновременно с результатами международного публичного проекта. В 2007 году был представлен индивидуальный диплоидный геном.",
+      "В 2010 году его исследовательская группа сообщила о бактериальной клетке, управляемой синтетическим геномом. Это стало важной вехой в развитии синтетической биологии.",
+      "Другие направления его работы включают генетическое разнообразие океанических микроорганизмов и исследования микробиома. В 2011 году Университет Питтсбурга присудил ему премию Диксона."
     ],
     "en": [
-      "Craig Venter — biologist and entrepreneur."
+      "Craig Venter is an American genomics researcher who helped advance large-scale DNA sequencing.",
+      "Before his scientific career he served as a US Navy medical corpsman in Vietnam. He subsequently pursued genome research and founded his own research institute.",
+      "In 2001 Venter's team published a draft human genome alongside the international public project's results. In 2007 an individual diploid genome was reported.",
+      "In 2010 his research group reported a bacterial cell controlled by a synthetic genome, a milestone in synthetic biology.",
+      "His other research includes ocean microbial genetic diversity and microbiome studies. In 2011 the University of Pittsburgh awarded him the Dickson Prize."
     ],
-    "source": null
+    "source": "https://www.jcvi.org/about/j-craig-venter"
   },
   "167": {
     "ru": [
@@ -1841,12 +1861,20 @@
   },
   "182": {
     "ru": [
-      "Гарри, принц — принц Великобритании."
+      "Принц Гарри, герцог Сассекский, родился в Лондоне в 1984 году. Он младший сын короля Карла III и принцессы Дианы.",
+      "Десять лет служил в британских вооружённых силах, в том числе дважды находился в командировке в Афганистане. Завершил военную карьеру в 2015 году.",
+      "В 2006 году совместно с принцем Сейсо из Лесото основал организацию Sentebale, занимающуюся поддержкой уязвимых детей.",
+      "После посещения американских Warrior Games в 2013 году Гарри инициировал международные Игры «Инвиктус». Первые соревнования для раненых и больных военнослужащих и ветеранов состоялись в Лондоне в 2014 году.",
+      "В 2018 году женился на Меган Маркл. В 2020 году супруги отказались от исполнения обязанностей работающих членов королевской семьи."
     ],
     "en": [
-      "Prince Harry — Prince of Britain."
+      "Prince Harry, Duke of Sussex, was born in London in 1984, the younger son of King Charles III and Diana, Princess of Wales.",
+      "He served for ten years in the British Armed Forces, including two tours in Afghanistan, and ended his military career in 2015.",
+      "In 2006 he co-founded Sentebale with Prince Seeiso of Lesotho to support vulnerable children.",
+      "After visiting the American Warrior Games in 2013, Harry established the international Invictus Games. The first adaptive sporting competition for wounded, injured and sick personnel and veterans took place in London in 2014.",
+      "In 2018 he married Meghan Markle. In 2020 the couple stepped back from duties as working members of the royal family."
     ],
-    "source": null
+    "source": "https://www.royal.uk/sussex"
   },
   "183": {
     "ru": [
@@ -2234,14 +2262,20 @@
   },
   "220": {
     "ru": [
-      "Сергей Эйзенштейн — советский режиссёр и теоретик кино.",
-      "Режиссёр фильмов «Броненосец Потёмкин» и «Александр Невский»."
+      "Сергей Эйзенштейн (1898–1948) — советский кинорежиссёр и теоретик кино, один из создателей языка кинематографического монтажа.",
+      "Его ранние фильмы «Стачка», «Броненосец „Потёмкин“» и «Октябрь» отличались вниманием к коллективному действию, а не только к судьбе отдельного героя.",
+      "В своих исследованиях Эйзенштейн выделял метрический, ритмический, тональный, обертональный и интеллектуальный монтаж. Соединение кадров позволяло создавать эмоциональные, ритмические и смысловые эффекты.",
+      "В 1930 году получил приглашение в Голливуд, где его проекты остались нереализованными. В 1938 году вышел исторический фильм «Александр Невский».",
+      "Его режиссёрские эксперименты и теоретические труды стали важной частью истории кино и продолжают изучаться кинематографистами."
     ],
     "en": [
-      "Sergei Eisenstein — Soviet film director and film theorist.",
-      "Directed Battleship Potemkin and Alexander Nevsky."
+      "Sergei Eisenstein (1898–1948) was a Soviet film director and theorist who helped shape the language of cinematic montage.",
+      "His early films Strike, Battleship Potemkin and October emphasized collective action rather than only individual protagonists.",
+      "Eisenstein distinguished metric, rhythmic, tonal, overtonal and intellectual montage. The juxtaposition of shots could create emotional, rhythmic and intellectual effects.",
+      "Invited to Hollywood in 1930, he pursued projects there that remained unrealized. His historical film Alexander Nevsky appeared in 1938.",
+      "His experiments and theoretical writings became an important part of film history and continue to be studied by filmmakers."
     ],
-    "source": null
+    "source": "https://www.bfi.org.uk/features/where-begin-sergei-eisenstein"
   },
   "221": {
     "ru": [
@@ -2272,23 +2306,37 @@
   },
   "224": {
     "ru": [
-      "Евгений Гришковец — писатель, драматург, режиссёр, актёр, музыкант."
+      "Евгений Гришковец — российский драматург, прозаик и исполнитель моноспектаклей.",
+      "В 1990 году окончил филологический факультет Кемеровского государственного университета. Основал студенческий театр «Ложа», в котором поставил восемь спектаклей; в 1998 году переехал в Калининград.",
+      "Его известные моноспектакли — «Как я съел собаку», «Одновременно», «Планета» и «Дредноуты». Среди пьес — «Зима», «Город», «Записки русского путешественника». МХТ поставил «Осаду» в 2003 году и «Весы» в 2017 году.",
+      "В прозе Гришковца представлены книги «Рубашка», «Реки» и «Асфальт». Он также сыграл в фильмах «Азазель», «Прогулка» и «Сатисфакция».",
+      "За свою работу удостоен «Антибукера», двух «Золотых масок» за «Как я съел собаку» и премии «Триумф». В 2011 году стал почётным гражданином Калининграда."
     ],
     "en": [
-      "Eugene Grishkovets — writer, dramatist, director, actor, musician."
+      "Evgeny Grishkovets is a Russian playwright, prose writer and solo performer.",
+      "In 1990 he graduated from Kemerovo State University with a degree in philology. He founded the student theatre Lozha, where he staged eight productions; in 1998 he moved to Kaliningrad.",
+      "His acclaimed solo performances include How I Ate a Dog, Simultaneously, Planet and Dreadnoughts. His plays include Winter, City and Notes of a Russian Traveler. The Moscow Art Theatre staged Siege in 2003 and Scales in 2017.",
+      "His books include Shirt, Rivers and Asphalt. He appeared in films including Azazel, Walk and Satisfaction.",
+      "His distinctions include the Antibooker, two Golden Masks for How I Ate a Dog, and the Triumph prize. In 2011 he became an honorary citizen of Kaliningrad."
     ],
-    "source": null
+    "source": "https://mxat.ru/o-teatre/imena/persona/grishkovets/"
   },
   "225": {
     "ru": [
-      "Людовик XVI — французский король, правивший в годы начала Великой французской революции.",
-      "Он был свергнут вместе с монархией и казнён в революционном Париже."
+      "Людовик XVI — французский король, при котором началась Великая французская революция.",
+      "Внук Людовика XV, он стал наследником престола в 1765 году и вступил на престол в 1774 году. Его брак с Марией-Антуанеттой связывал Бурбонов с Габсбургами.",
+      "Финансовый кризис и трудности преобразования государственного управления осложняли правление. В 1789 году король созвал Генеральные штаты, что стало важным этапом революционных событий.",
+      "В том же году королевская семья была вынуждена покинуть Версаль и переехать в Париж. В ходе революции монархия была упразднена.",
+      "Людовик XVI был казнён в 1793 году. Его судьба стала символом завершения эпохи абсолютной монархии во Франции."
     ],
     "en": [
-      "Louis XVI was the French king at the beginning of the French Revolution.",
-      "He was deposed with the monarchy and executed in revolutionary Paris."
+      "Louis XVI was the French king during whose reign the French Revolution began.",
+      "A grandson of Louis XV, he became heir in 1765 and succeeded to the throne in 1774. His marriage to Marie Antoinette linked the Bourbons and Habsburgs.",
+      "A financial crisis and difficulties reforming the government complicated his reign. In 1789 he convened the Estates General, a major stage in the revolutionary events.",
+      "That year the royal family was forced to leave Versailles and move to Paris. The monarchy was abolished during the Revolution.",
+      "Louis XVI was executed in 1793. His fate became a symbol of the end of absolute monarchy in France."
     ],
-    "source": null
+    "source": "https://en.chateauversailles.fr/discover/history/great-characters/louis-xvi"
   },
   "226": {
     "ru": [
@@ -2301,21 +2349,37 @@
   },
   "230": {
     "ru": [
-      "Егор Титов — футболист, капитан «Спартака» и сборной России."
+      "Егор Титов — российский футболист, полузащитник, связавший большую часть игровой карьеры с московским «Спартаком».",
+      "Родился 29 мая 1976 года, прошёл школу «Спартака» и выступал за его основную команду с 1995 по 2008 год.",
+      "В 1996–2001 годах выиграл шесть чемпионатов России подряд, в 1998 и 2003 годах — Кубок России. В 1998 и 2000 годах признавался российским футболистом года.",
+      "Выступал за сборную России; после ухода из «Спартака» играл за «Химки» и «Локомотив Астана», в 2009 году стал серебряным призёром чемпионата Казахстана.",
+      "Позднее продолжил работу в сфере футбольного образования, участвуя в деятельности футбольной академии."
     ],
     "en": [
-      "Egor Titov — footballer, captain of 'Spartak' and the Russian national team."
+      "Yegor Titov is a Russian midfielder whose playing career was closely identified with Spartak Moscow.",
+      "Born on May 29, 1976, he trained in the Spartak youth system and played for its first team from 1995 to 2008.",
+      "He won six consecutive Russian league titles in 1996–2001 and the Russian Cup in 1998 and 2003. He was named Russian Player of the Year in 1998 and 2000.",
+      "He represented Russia internationally; after leaving Spartak, he played for Khimki and Lokomotiv Astana, winning a silver medal in Kazakhstan's championship in 2009.",
+      "He subsequently continued his involvement in football education through academy work."
     ],
-    "source": null
+    "source": "https://spartakmoskva.ru/news/3233-egor-titov-pochemu-ja-uhozhu"
   },
   "231": {
     "ru": [
-      "Алексей Булдаков — актёр театра и кино."
+      "Алексей Булдаков (1951–2019) — российский актёр театра и кино, народный артист России.",
+      "Родился в селе Макаровка. В 1969 году окончил театральную студию при Павлодарском театре имени Чехова.",
+      "Играл в театрах Павлодара, Томска, Караганды и Рязани. С 1985 по 1992 год работал в театре-студии при «Беларусьфильме».",
+      "В кинематографе дебютировал в 1982 году в фильме «Сквозь огонь». Широкую известность получил благодаря роли генерала Иволгина в комедии Александра Рогожкина «Особенности национальной охоты» и её продолжении «Особенности национальной рыбалки».",
+      "В 1989 году стал заслуженным артистом РСФСР, в 2009 году — народным артистом России. Помимо актёрской работы, записывал музыкальные произведения и озвучивал анимационные фильмы."
     ],
     "en": [
-      "Alexey Buldakov — theater and film actor."
+      "Aleksey Buldakov (1951–2019) was a Russian stage and film actor and People's Artist of Russia.",
+      "Born in Makarovka, he graduated from the theatre studio at the Chekhov Theatre in Pavlodar in 1969.",
+      "He performed in theatres in Pavlodar, Tomsk, Karaganda and Ryazan. From 1985 to 1992 he worked with the Belarusfilm studio theatre.",
+      "He made his film debut in Through the Fire (1982). General Ivolgin in Alexander Rogozhkin's Peculiarities of the National Hunt and its follow-up Peculiarities of the National Fishing made him widely recognizable.",
+      "He was named Honored Artist of the RSFSR in 1989 and People's Artist of Russia in 2009. He also made musical recordings and voiced animated films."
     ],
-    "source": null
+    "source": "https://mosfilm.ru/cinema/persons/buldakov-aleksey-ivanovich/"
   },
   "233": {
     "ru": [
@@ -2368,25 +2432,37 @@
   },
   "242": {
     "ru": [
-      "Николай Миклухо-Маклай — путешественник, этнограф и антрополог.",
-      "Исследовал народы Новой Гвинеи и выступал против расовых предрассудков."
+      "Николай Миклухо-Маклай — русский путешественник, этнограф и биолог, исследовавший население Юго-Восточной Азии, Австралии и Океании.",
+      "Родился в 1846 году в Новгородской губернии. В 1863 году поступил в Петербургский университет, а после отчисления продолжил обучение в Гейдельберге, Лейпциге и Йене.",
+      "Опыт естественнонаучных полевых исследований получил, участвуя в экспедиции Эрнста Геккеля в 1866 году.",
+      "20 сентября 1871 года прибыл на северо-восточное побережье Новой Гвинеи на корабле «Витязь». За три визита провёл среди местных жителей около двух с половиной лет.",
+      "Изучал местные языки, быт и обычаи, выстраивал отношения с общинами и сочетал этнографию с естественнонаучными наблюдениями. Его исследования продолжались более пятнадцати лет."
     ],
     "en": [
-      "Nikolai Miklouho-Maklakov — traveler, ethnographer and anthropologist.",
-      "Studied the peoples of New Guinea and opposed racial prejudice."
+      "Nikolai Miklouho-Maclay was a Russian traveler, ethnographer and biologist who studied the peoples of Southeast Asia, Australia and Oceania.",
+      "Born in 1846 in Novgorod province, he entered Saint Petersburg University in 1863 and after his expulsion continued his studies in Heidelberg, Leipzig and Jena.",
+      "He gained experience in natural-science field research through an expedition with Ernst Haeckel in 1866.",
+      "On September 20, 1871, he arrived aboard Vityaz on the northeastern coast of New Guinea. Across three visits, he spent about two and a half years living among the local population.",
+      "He studied languages, everyday life and customs, developed relationships with local communities and combined ethnography with natural-science observations. His research continued for more than fifteen years."
     ],
-    "source": null
+    "source": "https://expedition.mikluho-maclay.ru/"
   },
   "243": {
     "ru": [
-      "Мухаммед Али — боксёр.",
-      "Олимпийский чемпион 1960 года и многократный чемпион мира по боксу в тяжёлом весе."
+      "Мухаммед Али (1942–2016) — американский боксёр, первый трёхкратный чемпион мира в тяжёлом весе.",
+      "Родился в Луисвилле под именем Кассиус Клей. На Олимпийских играх 1960 года в Риме завоевал золото в полутяжёлом весе и затем начал профессиональную карьеру.",
+      "В 1964 году принял имя Мухаммед Али. В 1967 году отказался от призыва в армию, лишился чемпионского титула и был отстранён от соревнований до 1970 года.",
+      "После возвращения на ринг вновь завоевал титул в 1974 году в бою с Джорджем Форманом, а в 1978 году стал чемпионом в третий раз.",
+      "Али запомнился также общественной деятельностью, выступлениями за гражданские права и благотворительностью. В 1983 году вошёл в Олимпийский зал славы США."
     ],
     "en": [
-      "Muhammad Ali — boxer.",
-      "1960 Olympic champion and multiple world heavyweight boxing champion."
+      "Muhammad Ali (1942–2016) was an American boxer and the first three-time world heavyweight champion.",
+      "Born Cassius Clay in Louisville, he won the light-heavyweight gold medal at the Rome Olympics in 1960 before beginning his professional career.",
+      "In 1964 he adopted the name Muhammad Ali. In 1967 he refused induction into military service, lost his title and was suspended from boxing until 1970.",
+      "After returning to the ring, he regained the championship against George Foreman in 1974 and won the title for a third time in 1978.",
+      "Ali was also remembered for public activism, civil rights advocacy and philanthropy. In 1983 he entered the US Olympic Hall of Fame."
     ],
-    "source": null
+    "source": "https://usopm.org/muhammad-ali/"
   },
   "244": {
     "ru": [
@@ -2652,14 +2728,20 @@
   },
   "463": {
     "ru": [
-      "Династия Габсбургов — европейская монархическая династия.",
-      "Представители дома правили Австрией, Испанией и Священной Римской империей."
+      "Габсбурги — европейская правящая династия, на протяжении столетий занимавшая важное место в политической истории Центральной Европы.",
+      "Название рода происходит от замка Габсбург в швейцарском кантоне Аргау. Рудольф I был избран королём в 1273 году; после 1278 года династия укрепилась в Австрии и Штирии.",
+      "С XV века до окончания существования Священной Римской империи в 1806 году её императорский престол почти непрерывно занимали представители этой семьи. Брачные союзы сыграли важную роль в расширении её владений, включая Богемию и Венгрию.",
+      "При Марии Терезии проводились административные и образовательные реформы, включая введение обязательного школьного обучения; династия покровительствовала искусствам.",
+      "Габсбургская монархия прекратила существование в 1918 году. Карточка посвящена правящему дому, а не биографии одного его представителя."
     ],
     "en": [
-      "House of Habsburg — European royal dynasty.",
-      "Members of the house ruled Austria, Spain and the Holy Roman Empire."
+      "The Habsburgs were a European ruling dynasty that occupied an important place in Central European political history for centuries.",
+      "The family name derives from Habsburg Castle in the Swiss canton of Aargau. Rudolf I was elected king in 1273; after 1278 the dynasty consolidated its position in Austria and Styria.",
+      "From the fifteenth century until the Holy Roman Empire ended in 1806, members of the family held its imperial throne almost continuously. Marriage alliances played an important role in expanding its territories, including Bohemia and Hungary.",
+      "Under Maria Theresa, administrative and educational reforms included compulsory schooling; the dynasty also patronized the arts.",
+      "The Habsburg monarchy ended in 1918. This profile concerns a ruling house rather than the biography of one individual."
     ],
-    "source": "https://arshba.ru/y-dnk-izvestnih-ludey-t791.html"
+    "source": "https://www.kaisergruft.com/en/history"
   },
   "464": {
     "ru": [

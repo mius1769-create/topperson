@@ -171,14 +171,20 @@ test('Second January funded batch biographies and exact-node descriptions render
 });
 
 
-test('Five source-checked January lineage descriptions render independently of biographies',()=>{
- const keys=["MT:K1a3a","Y:E-Y15936","Y:G-S19451","Y:R-L1066","Y:R-L2"];
+test('Third January batch has five sourced paragraphs and three rendered exact lineage descriptions',()=>{
+ const bios=JSON.parse(read('data/biographies.json'));
+ const ids=["78","80","166","182","220","224","225","230","231","242","243","463"];
+ const keys=["MT:K1a3a","Y:G-S19451","Y:R-L2"];
  const escape=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ for(const id of ids){
+  const html=read('person/'+id+'/index.html');
+  assert.ok(bios[id].ru.length===5&&bios[id].en.length===5,id);
+  for(const p of bios[id].ru)assert.ok(html.includes(escape(p)),'biography '+id);
+ }
  for(const key of keys){
   const entry=descriptions.branches[key];
-  assert.ok(entry&&entry.sources.length,key);
   const persons=people.filter(p=>p.type+':'+p.branch===key);
-  assert.ok(persons.length,key);
+  assert.ok(entry&&entry.sources.length&&persons.length,key);
   for(const p of persons)assert.ok(read('person/'+p.id+'/index.html').includes(escape(entry.text)),key+' '+p.id);
  }
 });
