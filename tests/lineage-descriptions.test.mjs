@@ -140,3 +140,18 @@ test('Additional reviewed biographies get matching exact-node descriptions',()=>
   assert.ok(read('person/'+id+'/index.html').includes(entry.text),'missing lineage '+id);
  }
 });
+
+
+test('January funded batch biographies and exact-node descriptions render',()=>{
+ const bios=JSON.parse(read('data/biographies.json'));
+ const ids=["76","85","88","91","111","123","156","168","170","171","196","199","202","205","206","209","214","215","216"];
+ const keys=["Y:J-Z631","MT:J2","MT:T2b2","MT:W6","Y:T-M70"];
+ const escape=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ for(const id of ids){
+  const html=read('person/'+id+'/index.html');
+  assert.ok(bios[id].ru.length===2&&bios[id].en.length===2,id);
+  for(const p of bios[id].ru)assert.ok(html.includes(escape(p)),'biography '+id);
+  const p=people.find(p=>String(p.id)===id),key=p.type+':'+p.branch;
+  if(keys.includes(key)) assert.ok(html.includes(descriptions.branches[key].text),'lineage '+id);
+ }
+});
