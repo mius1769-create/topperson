@@ -188,3 +188,15 @@ test('Third January batch has five sourced paragraphs and three rendered exact l
   for(const p of persons)assert.ok(read('person/'+p.id+'/index.html').includes(escape(entry.text)),key+' '+p.id);
  }
 });
+
+
+test('Batch of 50 first accepted tranche: nine expanded biographies appear on pages',()=>{
+ const bios=JSON.parse(read('data/biographies.json'));
+ const ids=["98","162","169","211","221","235","544","582","588"];
+ const escape=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ for(const id of ids){
+  const html=read('person/'+id+'/index.html');
+  assert.ok(bios[id].ru.length===5&&bios[id].en.length===5,id);
+  for(const p of bios[id].ru)assert.ok(html.includes(escape(p)),'biography '+id);
+ }
+});
