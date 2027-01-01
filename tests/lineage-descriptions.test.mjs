@@ -169,3 +169,16 @@ test('Second January funded batch biographies and exact-node descriptions render
  }
  for(const p of people.filter(p=>keys.includes(p.type+':'+p.branch)))assert.ok(read('person/'+p.id+'/index.html').includes(escape(descriptions.branches[p.type+':'+p.branch].text)),'lineage '+p.id);
 });
+
+
+test('Five source-checked January lineage descriptions render independently of biographies',()=>{
+ const keys=["MT:K1a3a","Y:E-Y15936","Y:G-S19451","Y:R-L1066","Y:R-L2"];
+ const escape=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ for(const key of keys){
+  const entry=descriptions.branches[key];
+  assert.ok(entry&&entry.sources.length,key);
+  const persons=people.filter(p=>p.type+':'+p.branch===key);
+  assert.ok(persons.length,key);
+  for(const p of persons)assert.ok(read('person/'+p.id+'/index.html').includes(escape(entry.text)),key+' '+p.id);
+ }
+});
