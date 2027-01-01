@@ -200,3 +200,19 @@ test('Batch of 50 first accepted tranche: nine expanded biographies appear on pa
   for(const p of bios[id].ru)assert.ok(html.includes(escape(p)),'biography '+id);
  }
 });
+
+
+test('Batch of 50 second accepted tranche: eight five-paragraph biographies and exact branches render',()=>{
+ const bios=JSON.parse(read('data/biographies.json'));
+ const ids=["219","245","462","547","550","578","586","587"];
+ const keys=["Y:E-BY165837","Y:R-FT28743","Y:R-Z280","Y:N-Y24022","Y:C-F8951"];
+ const escape=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ for(const id of ids){
+  const html=read('person/'+id+'/index.html');
+  assert.ok(bios[id].ru.length===5&&bios[id].en.length===5,id);
+  assert.equal(new URL(bios[id].source).protocol,'https:');
+  for(const p of bios[id].ru)assert.ok(html.includes(escape(p)),'biography '+id);
+  const p=people.find(p=>String(p.id)===id),key=p.type+':'+p.branch;
+  if(keys.includes(key))assert.ok(html.includes(escape(descriptions.branches[key].text)),'lineage '+id);
+ }
+});
