@@ -13,7 +13,7 @@ test('public Genopoisk results keep source attribution and submitted branches',(
   assert.equal(person.source,'Genopoisk');
   assert.deepEqual(person.urls,['https://genopoisk.ru/']);
   assert.ok(person.genopoiskTested&&person.noPhoto&&translation.name);
-  if(person.id===651){
+  if(person.id!==658){
    assert.equal(biography.ru.length,5);
    assert.equal(biography.en.length,5);
   }else{
@@ -30,7 +30,7 @@ test('supplemental FTDNAStat people have distinct IDs, sources and bilingual pro
   assert.ok(person.id>260&&person.type==='Y'&&person.source==='FTDNAStat');
   assert.ok(person.urls.some(url=>url.includes('ftdnastat.github.io/en/clade/')));
   assert.ok(translation.name);
-  const expanded=new Set([261,262,263,264,265,272,280,282,286,298,299,300,313,315,316,317,318,320,324,326,327,329,330,331,333,334,335,336,337,338,339,340,341,343,344,345,346,348,350,352,354,355,356,357,358,359,360,364,368,373,370,371,372,374,375,376,377,378,379,380,381,382,384,386,388,389,391,395,398,400,403,408,409,410,411,413,417,419,420,422,423,425,426,427,429,431,432,433,434,435,436,439,441,443,445,446,447,449,452,457]);
+  const expanded=new Set([261,262,263,264,265,272,280,282,286,298,299,300,313,315,316,317,318,320,324,326,327,329,330,331,333,334,335,336,337,338,339,340,341,343,344,345,346,348,350,352,354,355,356,357,358,359,360,364,368,373,370,371,372,374,375,376,377,378,379,380,381,382,384,386,388,389,391,395,398,400,403,408,409,410,411,413,417,419,420,422,423,425,426,427,429,431,432,433,434,435,436,439,441,443,445,446,447,449,452,457,322,325,342,349,353,361,362,363,365,366,367,369,383,385,390,392,393,396,404,405,407,412,416,421,424,428,437,438,440,444,450,451,454,455,456]);
   for(const lang of ['ru','en']){
    if(expanded.has(person.id))assert.equal(biography[lang].length,5,String(person.id));
    else assert.ok(biography[lang].length>=1&&biography[lang].length<=2,String(person.id));
