@@ -49,7 +49,7 @@ for key,row in rows.items():
     assert m.get('fallback')==row.get('fallback'),key
     if row.get('fallback'):
         target=maps[dna,row['fallback']['name']]
-        assert row['reason'] and 1<=row['fallback']['levels']<=3 and not target.get('reason'),key
+        assert row['reason'] and (0 if row['fallback'].get('kind')=='paragroup' else 1)<=row['fallback']['levels'] and not target.get('reason'),key
     pairs=row['countries']
     if row.get('canonical'):
         assert {c:n for c,(_,n) in pairs.items()}=={c:n for c,n in data['audit'][dna]['denominator'].items() if n}, key

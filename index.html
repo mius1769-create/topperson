@@ -839,7 +839,7 @@ async function person(r){
  main.innerHTML='<p role=status>'+esc(r.n)+'…</p>';
  const valid=()=>seq===profileRequest&&location.hash==='#person/'+r.i;
  try{
- const [res,mod]=await Promise.all([fetch('person/'+r.i+'/',{cache:'no-cache'}),import('./lines15/profile.js?v=19')]);
+ const [res,mod]=await Promise.all([fetch('person/'+r.i+'/',{cache:'no-cache'}),import('./lines15/profile.js?v=20')]);
  if(!res.ok)throw Error('profile');
  const html=await res.text();if(!valid())return;
  const part=html.match(/<main class="profile17"[^>]*>([\s\S]*?)<\/main>/);

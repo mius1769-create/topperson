@@ -57,11 +57,18 @@ for (const file of pages) {
       const esc=s=>s.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('>','&gt;').replaceAll('<','&lt;');
       const notice='data-child="'+esc(r.name)+'" data-parent="'+esc(r.fallback.name)+'" data-levels="'+r.fallback.levels+'"';
       if(!html.includes(notice))throw Error('Missing parent notice on '+file);
+      if(r.fallback.kind==='paragroup'&&!html.includes(notice+' data-kind="paragroup"'))throw Error('Missing paragroup notice on '+file);
       fallbackPages++;
     }
   }
 }
 
+// Regression: these three public profiles must have a verified geographic map.
+for(const id of [97,27,184]){
+ const file='person/'+id+'/index.html',entry=expected.get(file);
+ if(!entry||entry.line.reason||!fs.readFileSync(file,'utf8').includes('class="panel lm-panel"'))throw Error('Missing regression map '+file);
+ console.log('Verified map:',id,entry.r.name,'=>',entry.line.name,'carriers',entry.line.carriers);
+}
 const webp = [...refs].filter(r => /\.webp$/i.test(r)).length;
 const png = [...refs].filter(r => /\.png$/i.test(r)).length;
 

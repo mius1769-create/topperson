@@ -178,11 +178,24 @@ for(const dna of ['Y','mt']){
  if(all){
   const existing=out.rows.filter(r=>r.dna===dna);
   const names=new Map(existing.map(r=>[r.name.toUpperCase(),r]));
+  // Only compare against an actual node of the released tree. For a star
+  // paragroup, the unstarred node includes descendant branches and is not exact.
+  const exactNames=new Map();
+  for(const node of nodes){
+   const k=node.name.toUpperCase();
+   if(!exactNames.has(k))exactNames.set(k,[]);
+   exactNames.get(k).push(node);
+  }
   for(const r of existing){
-   if(!r.canonical||!r.reason||!r.ids.length)continue;
-   let node=byId.get(r.candidates.find(c=>c.name===r.canonical).id);
-   for(let levels=1;levels<=3&&node.parent!==null;levels++){
-    node=byId.get(node.parent);
+   if(!r.reason||!r.ids.length)continue;
+   const paragroup=r.name.endsWith('*');
+   const base=paragroup?exactNames.get(r.name.slice(0,-1).toUpperCase()):null;
+   if(paragroup?base?.length!==1:!r.canonical)continue;
+   let node=paragroup?base[0]:byId.get(r.candidates.find(c=>c.name===r.canonical).id);
+   let levels=0;
+   if(!paragroup){node=byId.get(node.parent);levels=1}
+   // Walk to the nearest adequately sampled ancestor, never the tree root.
+   for(;node&&node.parent!==null;node=byId.get(node.parent),levels++){
     const {id,name}=node;
     let parent=names.get(name.toUpperCase());
     if(!parent){
@@ -193,7 +206,7 @@ for(const dna of ['Y','mt']){
      out.rows.push(parent);
     }
     if(!parent.reason&&parent.canonical===name){
-     r.fallback={name,levels};
+     r.fallback={name,levels,...(paragroup?{kind:'paragroup'}:{})};
      break;
     }
    }
