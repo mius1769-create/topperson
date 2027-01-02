@@ -10,7 +10,9 @@ const rows=new Map(c.window.HAPLO_DISPLAY_RECORDS.map(r=>[r.id,r]));
 test('December editorial additions are bilingual, sourced, mapped, and have generated profiles',()=>{
  for(let id=662;id<=670;id++){
   const p=rows.get(id);
-  assert.ok(p&&p.urls.length&&p.biography.ru.length===2&&p.biography.en.length===2, String(id));
+  const minimum = [662,663,664,668,669,670].includes(id) ? 5 : 2;
+  assert.ok(p&&p.urls.length&&p.biography.ru.length>=minimum&&p.biography.en.length===p.biography.ru.length, String(id));
+  assert.ok([...p.biography.ru,...p.biography.en].every(paragraph=>typeof paragraph==='string'&&paragraph.trim().length>0), String(id));
   assert.ok(c.window.HAPLO_TRANSLATIONS.ru[id].name);
   assert.ok(places.some(x=>x.id===id));
   const html=fs.readFileSync(new URL('../person/'+id+'/index.html',import.meta.url),'utf8');
