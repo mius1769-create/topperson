@@ -248,3 +248,20 @@ test('Batch of 50 fourth accepted tranche: seven manually reviewed biographies r
   if(id==="77")assert.equal(p.years,"c. 1520–1587");
  }
 });
+
+
+test('Batch of 50 final tranche: nineteen expanded bilingual biographies and exact branches render',()=>{
+ const bios=JSON.parse(read('data/biographies.json'));
+ const ids=["100","108","152","531","4","72","212","249","250","251","302","303","304","305","309","310","311","312","472"];
+ const keys=["MT:U5b1a","MT:U5b2b","MT:U5a1d","MT:U5a2d","MT:U5a1","Y:J-L581","MT:H1af2"];
+ const escape=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ for(const id of ids){
+  const html=read('person/'+id+'/index.html');
+  assert.ok(bios[id].ru.length===5&&bios[id].en.length===5,id);
+  assert.equal(new URL(bios[id].source).protocol,'https:');
+  for(const p of bios[id].ru)assert.ok(html.includes(escape(p)),'biography '+id);
+  const p=people.find(p=>String(p.id)===id),key=p.type+':'+p.branch;
+  if(keys.includes(key))assert.ok(html.includes(escape(descriptions.branches[key].text)),'lineage '+id);
+  if(id==="310")assert.equal(p.years,"5650–5555 BCE");
+ }
+});
