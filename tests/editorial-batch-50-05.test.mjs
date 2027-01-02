@@ -5,7 +5,7 @@ import vm from 'node:vm';
 const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const expected=JSON.parse(read('data/biographies.json'));
 const c=vm.createContext({window:{}});
-vm.runInContext(read('display-records.js'),c);
+for(const f of ['data.js','display-records.js'])vm.runInContext(read(f),c);
 const rows=new Map(c.window.HAPLO_DISPLAY_RECORDS.map(r=>[r.id,r]));
 test('Editorial batch 50-05: all 50 generated biographies match reviewed bilingual text and source',()=>{
  for(const id of [640,643,644,645,646,650,660,661,662,663,664,668,669,670,671,672,673,674,675,676,677,678,679,680,681,682,683,685,686,687,688,689,690,691,692,694,696,697,698,699,700,701,702,704,705,706,707,708,709,651]){
