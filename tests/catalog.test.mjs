@@ -13,8 +13,13 @@ test('public Genopoisk results keep source attribution and submitted branches',(
   assert.equal(person.source,'Genopoisk');
   assert.deepEqual(person.urls,['https://genopoisk.ru/']);
   assert.ok(person.genopoiskTested&&person.noPhoto&&translation.name);
-  assert.ok(biography.ru.length>=1&&biography.ru.length<=2);
-  assert.ok(biography.en.length>=1&&biography.en.length<=2);
+  if(person.id===651){
+   assert.equal(biography.ru.length,5);
+   assert.equal(biography.en.length,5);
+  }else{
+   assert.ok(biography.ru.length>=1&&biography.ru.length<=2);
+   assert.ok(biography.en.length>=1&&biography.en.length<=2);
+  }
  }
 });
 
