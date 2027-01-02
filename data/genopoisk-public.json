@@ -67,15 +67,21 @@
         "status": "по данным Генопоиска"
       },
       "biography": {
+        "source": "https://mossoveta.ru/truppa/actors/derevianko/",
         "ru": [
-          "Павел Деревянко — российский актёр театра, кино и телевидения.",
-          "Он известен ролями в российских фильмах и телесериалах, а также работой в театре."
+          "Павел Юрьевич Деревянко — российский актёр театра и кино, родившийся в 1976 году в Таганроге.",
+          "В 2000 году окончил Российскую академию театрального искусства, где учился в мастерской Леонида Хейфеца.",
+          "Работал в Российском академическом молодёжном театре и участвовал в постановках других московских сцен. Среди театральных ролей — Башмачкин в «Шинели», Хома Брут в «Вие» и кот Бегемот в «Мастере и Маргарите».",
+          "В кино известен ролями в фильмах «Ехали два шофёра», «Брестская крепость» и других картинах. В исторической драме о защитниках крепости сыграл полкового комиссара Ефима Фомина.",
+          "Его творческий диапазон включает комедийные, драматические и исторические роли. Деревянко сотрудничает с Театром имени Моссовета, в репертуаре которого представлен и русский классический театр."
         ],
         "en": [
-          "Pavel Derevyanko is a Russian stage, film and television actor.",
-          "He is known for roles in Russian films and television series as well as stage performances."
-        ],
-        "source": "https://ru.wikipedia.org/wiki/Деревянко,_Павел_Юрьевич"
+          "Pavel Yuryevich Derevyanko is a Russian stage and film actor born in Taganrog in 1976.",
+          "He graduated from the Russian Academy of Theatre Arts in 2000, studying under Leonid Kheifets.",
+          "He worked at the Russian Academic Youth Theatre and appeared on other Moscow stages. His roles include Bashmachkin in The Overcoat, Khoma Brut in Viy and Behemoth in The Master and Margarita.",
+          "His films include Two Drivers Were Driving and Fortress of War. In the historical drama about the fortress defenders, he played regimental commissar Yefim Fomin.",
+          "His career encompasses comedy, drama and historical roles. Derevyanko has worked with the Mossovet Theatre, whose repertoire includes Russian classics."
+        ]
       }
     },
     {
