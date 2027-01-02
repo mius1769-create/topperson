@@ -33,7 +33,7 @@ export function indexMaps(root){
  }
  for(const r of rows)if(r.reason&&r.fallback){
   const {name,levels}=r.fallback, parent=index.get(key(r.dna,name));
-  if(!parent||parent.fallback||!Number.isInteger(levels)||levels<1||levels>3||index.has(key(r.dna,r.name)))throw Error('Invalid map fallback '+r.name);
+  if(!parent||parent.fallback||!Number.isInteger(levels)||levels<(r.fallback.kind==='paragroup'?0:1)||r.fallback.kind==='paragroup'&&!r.name.endsWith('*')||index.has(key(r.dna,r.name)))throw Error('Invalid map fallback '+r.name);
   index.set(key(r.dna,r.name),{...parent,name:r.name,fallback:r.fallback});
  }
  return index;
@@ -55,6 +55,7 @@ export function geoControls(m,prefix){
  return '<div class="lm-geo">'+buttons.map(([id,a,title])=>'<button type="button" data-view="'+id+'" aria-pressed="'+(id==='main')+'" data-img="'+esc(prefix+a.path)+'" data-png="'+esc(prefix+a.png)+'" data-width="'+(+a.width||1440)+'" data-height="'+(+a.height||1020)+'">'+title+'</button>').join('')+'</div>'+(m.regional?'<p class="lm-border muted" hidden>'+borderNote+'</p>':'');
 }
 export function fallbackNotice(m){
+ if(m.fallback?.kind==='paragroup')return '<p class="lm-parent" data-child="'+esc(m.name)+'" data-parent="'+esc(m.fallback.name)+'" data-levels="'+m.fallback.levels+'" data-kind="paragroup">Отдельной карты парагруппы '+esc(m.name)+' нет. Для ориентира показана вся более широкая ветвь '+esc(m.fallback.name)+', включая дочерние ветви. Её частоты нельзя приписывать парагруппе '+esc(m.name)+'.</p>';
  return m.fallback?'<p class="lm-parent" data-child="'+esc(m.name)+'" data-parent="'+esc(m.fallback.name)+'" data-levels="'+m.fallback.levels+'">Для ветви '+esc(m.name)+' недостаточно данных. Показана более широкая родительская ветвь '+esc(m.fallback.name)+' (уровней выше — '+m.fallback.levels+'). Её частоты нельзя приписывать ветви '+esc(m.name)+'.</p>':'';
 }
 export function mapPanel(primary,other){

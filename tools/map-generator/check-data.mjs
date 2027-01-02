@@ -76,9 +76,25 @@ for(const dna of ['Y','mt']){
  }
  for(const r of rows){
   if(!r.canonical){
-   assert(!r.fallback);
+
    assert.ok(r.reason&&r.total===0&&!Object.keys(r.countries).length);
    assert.ok(r.name.endsWith('*')||r.candidates.length!==1);
+   let expected;
+   if(all&&r.ids.length&&r.name.endsWith('*')){
+    const base=nodes.filter(n=>n.name.toUpperCase()===r.name.slice(0,-1).toUpperCase());
+    if(base.length===1){
+     let levels=0;
+     for(let p=base[0];p&&p.parent!==null;p=index.get(p.parent),levels++){
+      if(subtreeTotals.get(p.id)<10)continue;
+      const target=rows.find(t=>t.name===p.name);
+      assert(target&&!target.reason&&target.canonical===p.name);
+      expected={name:p.name,levels,kind:'paragroup'};
+      fallbackCount+=r.ids.length;
+      break;
+     }
+    }
+   }
+   assert.deepEqual(r.fallback,expected,r.name);
    continue;
   }
   const match=r.candidates.filter(c=>c.name===r.canonical);
@@ -105,8 +121,9 @@ for(const dna of ['Y','mt']){
    let expected;
    if(r.total<10&&r.ids.length){
     let ancestor=n;
-    for(let levels=1;levels<=3&&ancestor.parent!==null;levels++){
+    for(let levels=1;ancestor.parent!==null;levels++){
      ancestor=index.get(ancestor.parent);
+     if(ancestor.parent===null)break;
      if(subtreeTotals.get(ancestor.id)<10)continue;
      expected={name:ancestor.name,levels};
      const target=rows.find(t=>t.name===ancestor.name);

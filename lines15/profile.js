@@ -71,7 +71,8 @@ function bindMaps(p,en){
    text(view,'.lm-caution','The attribution is tentative. This map shows statistics for the branch itself.');
    text(view,'.lm-alias span','Node label on the map');
    const fallback=one(view,'.lm-parent')?.dataset;
-   if(fallback)text(view,'.lm-parent','Insufficient data for '+fallback.child+'. This map shows the broader parent branch '+fallback.parent+' ('+fallback.levels+' levels up). Its frequencies do not apply to '+fallback.child+'.');
+   if(fallback?.kind==='paragroup')text(view,'.lm-parent','No separate map is available for paragroup '+fallback.child+'. For context, the map shows the entire broader branch '+fallback.parent+', including descendants. Its frequencies do not apply to the paragroup.');
+   else if(fallback)text(view,'.lm-parent','Insufficient data for '+fallback.child+'. This map shows the broader parent branch '+fallback.parent+' ('+fallback.levels+' levels up). Its frequencies do not apply to '+fallback.child+'.');
    text(view,'.lm-border','The Russian administrative system shown here includes Crimea, Sevastopol, the DPR, LPR, Zaporizhzhia and Kherson regions. It differs from internationally recognised borders. Actual control is not shown.');
    for(const btn of view.querySelectorAll('.lm-geo button'))btn.textContent={main:'Main region',world:'World',regional:'Russian federal subjects'}[btn.dataset.view];
    text(view,'.lm-links .lm-open','Enlarge map ↗');text(view,'a[download]','Download PNG ↓');

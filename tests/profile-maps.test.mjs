@@ -23,6 +23,10 @@ test('Lineage maps require exact matches within each DNA type',()=>{
  assert.match(fallback,/data-view="regional"/);
  assert.match(fallback,/data-view="world"/);
  assert.ok(fallback.includes('Фактический контроль не показан'));
+ assert.match(mapPanel({...y,name:'R-deep',fallback:{name:y.name,levels:6}}),/data-levels="6"/);
+ const para=mapPanel({...mt,name:'H1*',fallback:{name:mt.name,levels:0,kind:'paragroup'}});
+ assert.match(para,/data-child="H1\*" data-parent="H1" data-levels="0" data-kind="paragroup"/);
+ assert.ok(para.includes('включая дочерние ветви'));
 });
 
 test('Published panel and exact branch agree across all generated cards',{skip:!existsSync('data/map-manifest.json')},()=>{
